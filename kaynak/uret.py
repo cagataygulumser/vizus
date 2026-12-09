@@ -329,3 +329,154 @@ yaz('/robots.txt', f'User-agent: *\nAllow: /\nSitemap: {ALAN}/sitemap.xml\n')
 yaz('/CNAME', 'vizus.cagataygulumser.com\n')
 yaz('/.nojekyll', '')
 print('sayfa:', len(yollar) + 1, '· araç TR:', len(ARAC), '· araç EN:', len([a for a in ARAC if a[0] not in YALNIZ_TR]))
+
+# ================= Blogger çıktısı =================
+# Site Blogger'da barınır (vizus.cagataygulumser.com); görseller GitHub Pages'ten gelir.
+# Çıktı: blogger/tema.xml (tema) ve blogger/sayfalar/<adres>.html (her Blogger sayfasının gövdesi).
+VARLIK = 'https://cagataygulumser.github.io/vizus/'
+B_YOL = {
+ 'tr': dict(ana='/', kitap='/p/kitap.html', giz='/p/gizlilik.html', sart='/p/kosullar.html', destek='/p/destek.html', yeni='/p/yenilikler.html'),
+ 'en': dict(ana='/p/en.html', kitap='/p/book.html', giz='/p/privacy.html', sart='/p/terms.html', destek='/p/support.html', yeni='/p/whats-new.html'),
+}
+EN_ADRES = ['en', 'book', 'privacy', 'terms', 'support', 'whats-new']
+
+def xhtml(h):
+    h = re.sub(r'<(img|meta|link|br|input)\b([^>]*?)\s*/?>', r'<\1\2 />', h)
+    h = h.replace('<details open>', '<details open="open">')
+    h = h.replace('src="/img/', 'src="' + VARLIK + 'img/')
+    return h
+
+def blogger():
+    global ELMA
+    eski_elma, eski_yol = ELMA, {d: T[d]['yol'] for d in T}
+    ELMA = ''
+    for d in T: T[d]['yol'] = B_YOL[d]
+    cik = os.path.join(KOK, 'blogger'); os.makedirs(os.path.join(cik, 'sayfalar'), exist_ok=True)
+    def kabuk(t, o):
+        y = t['yol']; d = t['dil']
+        menu = ''.join('<a href="%s" data-yol="%s">%s</a>' % (y[k], y[k], e(ad)) for k, ad in t['menu'])
+        es = json.dumps({y[k]: o['yol'][k] for k in y})
+        alt = ' · '.join('<a href="%s">%s</a>' % (y[k], e(t['alt'][k])) for k in ('kitap', 'yeni', 'destek', 'giz', 'sart'))
+        ust = f"""<header class="ust kabuk-{d}">
+  <a class="marka" href="{y['ana']}">{LOGO}<span>Vizus</span></a>
+  <nav>{menu}</nav>
+  <div class="ust-sag">
+    <a class="dil" href="{o['yol']['ana']}" data-dil="{o['dil']}" data-es='{e(es)}'>{t['diger_ad']}</a>
+    <a class="dugme kucuk" href="{MAGAZA[d]}">{e(t['indir_k'])}</a>
+  </div>
+</header>"""
+        altb = f"""<footer class="alt kabuk-{d}">
+  <div class="alt-ic">
+    <a class="marka" href="{y['ana']}">{LOGO}<span>Vizus</span></a>
+    <p class="alt-bag">{alt}</p>
+    <p>{e(t['alt_not'])}</p>
+    <p>{e(t['satici'])} · <a href="mailto:{E_POSTA}">{E_POSTA}</a> · <a href="https://www.cagataygulumser.com">{e(t['site'])}</a></p>
+    <p class="kucuk-yazi">© {datetime.date.today().year} Çağatay Gülümser. Apple, App Store, iPhone {'ve' if d=='tr' else 'and'} iPad, Apple Inc. {'şirketinin ticari markalarıdır.' if d=='tr' else 'trademarks.'}</p>
+  </div>
+</footer>"""
+        return ust, altb
+    tr, en = T['tr'], T['en']
+    ust_tr, alt_tr = kabuk(tr, en); ust_en, alt_en = kabuk(en, tr)
+    css = open(os.path.join(CIKTI, 'site.css'), encoding='utf-8').read()
+    css += """
+/* Blogger: iki dilin kabuğu temada birlikte durur; sayfanın diline göre biri gösterilir. */
+.kabuk-en{display:none}
+html.en .kabuk-tr{display:none}
+html.en header.kabuk-en{display:flex}
+html.en footer.kabuk-en{display:block}
+.ust nav a.secili{background:var(--lacivert);color:#fff}
+#main{padding:0;max-width:none}
+#main>.widget{margin:0}
+.dugme.kucuk::before,.dugme.buyuk::before{content:"↓";font-weight:800}
+"""
+    js = """(function(){
+  var sakla=function(d){try{localStorage.setItem('vizus-dil',d)}catch(e){}};
+  var oku=function(){try{return localStorage.getItem('vizus-dil')}catch(e){return null}};
+  var yol=location.pathname;
+  document.querySelectorAll('.ust nav a').forEach(function(a){if(a.getAttribute('data-yol')===yol)a.classList.add('secili')});
+  document.querySelectorAll('a.dil').forEach(function(a){
+    try{var es=JSON.parse(a.getAttribute('data-es'));if(es[yol])a.setAttribute('href',es[yol])}catch(e){}
+    a.addEventListener('click',function(){sakla(a.getAttribute('data-dil'))});
+  });
+  document.querySelectorAll('.kim-s, .icindekiler, .sss').forEach(function(kap){
+    var d=kap.querySelectorAll('details');
+    d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x)y.open=false})})});
+  });
+})();"""
+    bas_js = "(function(){var en=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}if(!s&&(navigator.language||'tr').toLowerCase().indexOf('tr')!==0){location.replace('/p/en.html')}}}})();" % json.dumps(EN_ADRES)
+    tema = f"""<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:js='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.3.0' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta charset='utf-8'/>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<b:if cond='data:view.isHomepage'>
+<title>{e(tr['baslik'])}</title>
+<meta content='{e(tr['ozet'])}' name='description'/>
+<b:else/>
+<title><data:view.title.escaped/></title>
+<b:if cond='data:view.description'><meta expr:content='data:view.description.escaped' name='description'/></b:if>
+</b:if>
+<link expr:href='data:view.url.canonical' rel='canonical'/>
+<meta content='website' property='og:type'/>
+<meta expr:content='data:view.title.escaped' property='og:title'/>
+<meta content='{VARLIK}img/paylasim-tr.jpg' property='og:image'/>
+<meta content='summary_large_image' name='twitter:card'/>
+<meta content='app-id=6839302205' name='apple-itunes-app'/>
+<meta content='#0b2a5c' name='theme-color'/>
+<link href='{VARLIK}ikon.svg' rel='icon' type='image/svg+xml'/>
+<link href='{VARLIK}ikon-180.png' rel='apple-touch-icon'/>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap' rel='stylesheet'/>
+<script>//<![CDATA[
+{bas_js}
+//]]></script>
+<b:skin><![CDATA[
+{css}
+]]></b:skin>
+</head>
+<body>
+{xhtml(ust_tr)}
+{xhtml(ust_en)}
+<main id='icerik'>
+<b:if cond='data:view.isHomepage'>
+{xhtml(ana(tr))}
+</b:if>
+<b:section class='main' id='main' showaddelement='false'>
+<b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+<b:includable id='main'>
+<b:if cond='data:view.isPage'><b:loop values='data:posts' var='post'><data:post.body/></b:loop></b:if>
+<b:if cond='data:view.isError'><article class='metin'><h1>{e(tr['yok_b'])} / {e(en['yok_b'])}</h1><p class='giris'>{e(tr['yok'])} {e(en['yok'])}</p><p><a class='ok' href='/'>{e(tr['yok_git'])}</a></p></article></b:if>
+</b:includable>
+</b:widget>
+</b:section>
+</main>
+{xhtml(alt_tr)}
+{xhtml(alt_en)}
+<script>//<![CDATA[
+{js}
+//]]></script>
+</body>
+</html>
+"""
+    open(os.path.join(cik, 'tema.xml'), 'w', encoding='utf-8').write(tema)
+    sayfalar = {
+     'kitap': (tr['k']['h1'], kitap(tr)), 'yenilikler': (tr['y']['baslik'], yenilik(tr)), 'destek': (tr['d']['baslik'], destek(tr)),
+     'gizlilik': (tr['g']['baslik'], yasal_sayfa(tr, 'g', GIZ, tr['ek_giz'])), 'kosullar': (tr['s']['baslik'], yasal_sayfa(tr, 's', SART, tr['ek_sart'])),
+     'en': ('Vizus: Optician & Eye Doctor Tools', ana(en)), 'book': (en['k']['h1'], kitap(en)), 'whats-new': (en['y']['baslik'], yenilik(en)), 'support': (en['d']['baslik'], destek(en)),
+     'privacy': (en['g']['baslik'], yasal_sayfa(en, 'g', GIZ, en['ek_giz'])), 'terms': (en['s']['baslik'], yasal_sayfa(en, 's', SART, en['ek_sart'])),
+    }
+    liste = []
+    for adres, (baslik, govde) in sayfalar.items():
+        open(os.path.join(cik, 'sayfalar', adres + '.html'), 'w', encoding='utf-8').write(xhtml(govde))
+        liste.append({'adres': adres, 'baslik': baslik})
+    json.dump(liste, open(os.path.join(cik, 'sayfalar.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    ELMA = eski_elma
+    for d in T: T[d]['yol'] = eski_yol[d]
+    # tema geçerli XML mi?
+    import xml.dom.minidom
+    xml.dom.minidom.parseString(tema.replace('<!DOCTYPE html>', '').encode('utf-8'))
+    print('blogger: tema', len(tema) // 1024, 'KB ·', len(sayfalar), 'sayfa')
+
+blogger()
