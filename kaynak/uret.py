@@ -424,14 +424,13 @@ html.en footer.kabuk-en{display:block}
 <meta content='width=device-width, initial-scale=1' name='viewport'/>
 <b:if cond='data:view.isHomepage'>
 <title>{e(tr['baslik'])}</title>
+<meta content='{e(tr['baslik'])}' property='og:title'/>
 <meta content='{e(tr['ozet'])}' name='description'/>
 <b:else/>
-<title><data:view.title.escaped/></title>
-<b:if cond='data:view.description'><meta expr:content='data:view.description.escaped' name='description'/></b:if>
+@@BASLIKLAR@@
 </b:if>
 <link expr:href='data:view.url.canonical' rel='canonical'/>
 <meta content='website' property='og:type'/>
-<meta expr:content='data:view.title.escaped' property='og:title'/>
 <meta content='{VARLIK}img/paylasim-tr.jpg' property='og:image'/>
 <meta content='summary_large_image' name='twitter:card'/>
 <meta content='app-id=6839302205' name='apple-itunes-app'/>
@@ -479,6 +478,14 @@ html.en footer.kabuk-en{display:block}
      'en': ('Vizus: Optician & Eye Doctor Tools', ana(en)), 'book': (en['k']['h1'], kitap(en)), 'whats-new': (en['y']['baslik'], yenilik(en)), 'support': (en['d']['baslik'], destek(en)),
      'privacy': (en['g']['baslik'], yasal_sayfa(en, 'g', GIZ, en['ek_giz'])), 'terms': (en['s']['baslik'], yasal_sayfa(en, 's', SART, en['ek_sart'])),
     }
+    zincir = ''
+    for i, (adres, (baslik, govde)) in enumerate(sayfalar.items()):
+        tam = baslik if 'Vizus' in baslik else baslik + ' | Vizus'
+        zincir += "<b:%s cond='data:view.url contains &quot;/p/%s.html&quot;'%s><title>%s</title><meta content='%s' property='og:title'/>" % ('if' if i == 0 else 'elseif', adres, '>' if i == 0 else '/', e(tam), e(tam))
+        zincir = zincir.replace("'>>", "'>")
+    zincir += "<b:else/><title><data:view.title.escaped/></title></b:if>"
+    tema = tema.replace('@@BASLIKLAR@@', zincir)
+    open(os.path.join(cik, 'tema.xml'), 'w', encoding='utf-8').write(tema)
     liste = []
     for adres, (baslik, govde) in sayfalar.items():
         open(os.path.join(cik, 'sayfalar', adres + '.html'), 'w', encoding='utf-8').write(xhtml(govde))

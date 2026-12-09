@@ -6,14 +6,13 @@
 <meta content='width=device-width, initial-scale=1' name='viewport'/>
 <b:if cond='data:view.isHomepage'>
 <title>Vizus: Optisyen ve Göz Hekimi Araçları</title>
+<meta content='Vizus: Optisyen ve Göz Hekimi Araçları' property='og:title'/>
 <meta content='Optisyenler ve göz hekimleri için 68 araç tek uygulamada: cam gösterimi, ölçüm, hesap, testler, klinik araçlar ve Optisyenlik 101 kitabı.' name='description'/>
 <b:else/>
-<title><data:view.title.escaped/></title>
-<b:if cond='data:view.description'><meta expr:content='data:view.description.escaped' name='description'/></b:if>
+<b:if cond='data:view.url contains &quot;/p/kitap.html&quot;'><title>Optisyenlik 101 | Vizus</title><meta content='Optisyenlik 101 | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/yenilikler.html&quot;'/><title>Yenilikler | Vizus</title><meta content='Yenilikler | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/destek.html&quot;'/><title>Destek | Vizus</title><meta content='Destek | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/gizlilik.html&quot;'/><title>Gizlilik politikası | Vizus</title><meta content='Gizlilik politikası | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/kosullar.html&quot;'/><title>Kullanım koşulları | Vizus</title><meta content='Kullanım koşulları | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/en.html&quot;'/><title>Vizus: Optician &amp; Eye Doctor Tools</title><meta content='Vizus: Optician &amp; Eye Doctor Tools' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/book.html&quot;'/><title>Opticianry 101 | Vizus</title><meta content='Opticianry 101 | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/whats-new.html&quot;'/><title>What&#x27;s new | Vizus</title><meta content='What&#x27;s new | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/support.html&quot;'/><title>Support | Vizus</title><meta content='Support | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/privacy.html&quot;'/><title>Privacy policy | Vizus</title><meta content='Privacy policy | Vizus' property='og:title'/><b:elseif cond='data:view.url contains &quot;/p/terms.html&quot;'/><title>Terms of use | Vizus</title><meta content='Terms of use | Vizus' property='og:title'/><b:else/><title><data:view.title.escaped/></title></b:if>
 </b:if>
 <link expr:href='data:view.url.canonical' rel='canonical'/>
 <meta content='website' property='og:type'/>
-<meta expr:content='data:view.title.escaped' property='og:title'/>
 <meta content='https://cagataygulumser.github.io/vizus/img/paylasim-tr.jpg' property='og:image'/>
 <meta content='summary_large_image' name='twitter:card'/>
 <meta content='app-id=6839302205' name='apple-itunes-app'/>
