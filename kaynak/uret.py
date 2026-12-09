@@ -387,7 +387,7 @@ html.en footer.kabuk-en{display:block}
 .ust nav a.secili{background:var(--lacivert);color:#fff}
 #main{padding:0;max-width:none}
 #main>.widget{margin:0}
-.dugme.kucuk::before,.dugme.buyuk::before{content:"↓";font-weight:800}
+.dugme.kucuk::before,.dugme.buyuk::before{content:"\\2193";font-weight:800;margin-right:2px}
 """
     js = """(function(){
   var sakla=function(d){try{localStorage.setItem('vizus-dil',d)}catch(e){}};

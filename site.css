@@ -32,7 +32,7 @@ p{margin:0}
 .not{color:var(--soluk);font-size:14.5px;margin-top:12px}
 .giris{font-size:clamp(18px,2.1vw,21px);color:#33445f;max-width:34em}
 .ok{display:inline-block;margin-top:18px;font:700 17px/1 var(--baslik);text-decoration:none;border-bottom:3px solid var(--sari);padding-bottom:4px;color:var(--lacivert)}
-.ok::after{content:" →"}
+.ok::after{content:" \2192"}
 .rozet{display:inline-block;background:var(--sari);color:var(--lacivert);font:700 12.5px/1 var(--baslik);letter-spacing:.06em;text-transform:uppercase;padding:7px 10px;border-radius:7px;margin-bottom:14px}
 
 main>section,main>article{padding:clamp(48px,8vw,96px) clamp(16px,5vw,56px);max-width:1180px;margin:0 auto}
@@ -67,7 +67,7 @@ summary{list-style:none;cursor:pointer;display:flex;justify-content:space-betwee
 summary::-webkit-details-marker{display:none}
 summary small{color:var(--soluk);font-weight:600;font-size:13.5px;white-space:nowrap}
 summary small::after{content:"+";display:inline-block;margin-left:10px;font:700 20px/1 var(--baslik);color:var(--mavi);vertical-align:-2px}
-details[open] summary small::after{content:"–"}
+details[open] summary small::after{content:"\2013"}
 summary:hover span{color:var(--mavi)}
 .arac{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:11px}
 .arac li{display:grid;gap:2px;font-size:15.5px}
@@ -121,7 +121,7 @@ summary:hover span{color:var(--mavi)}
 .sss{margin-top:34px;border-bottom:1px solid var(--cizgi)}
 .sss summary{font:700 18px/1.3 var(--baslik);padding:17px 2px}
 .sss summary::after{content:"+";font:700 22px/1 var(--baslik);color:var(--mavi)}
-.sss details[open] summary::after{content:"–"}
+.sss details[open] summary::after{content:"\2013"}
 .sss details p{font-family:var(--okuma);font-size:18px;padding:0 2px 18px;color:#33445f}
 .surum .arac{margin-top:14px}
 .surum .arac li{padding-left:18px;position:relative}
