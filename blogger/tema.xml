@@ -231,7 +231,7 @@ html.en footer.kabuk-en{display:block}
 <section class="kitap-t">
   <img src="https://cagataygulumser.github.io/vizus/img/tr-kitap-9.jpg" alt="Optisyenlik 101" width="660" height="1434" loading="lazy" />
   <div>
-    <span class="rozet">1.1 sürümüyle geliyor</span>
+    
     <h2>Optisyenlik 101</h2>
     <p class="giris">Optisyenler ve öğrenciler için saha rehberi artık uygulamanın içinde.</p>
     <a class="ok" href="/p/kitap.html">Kitabı incele</a>

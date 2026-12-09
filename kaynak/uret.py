@@ -9,7 +9,7 @@ CIKTI = os.path.join(KOK, 'cikti')
 UYG = os.environ.get('VIZUS_KAYNAK', '/home/claude/Vizus/Vizus')
 ALAN = 'https://vizus.cagataygulumser.com'
 # Kitap satışa açılınca True yapın; sayfalardaki "yakında" notları kalkar.
-KITAP_YAYINDA = False
+KITAP_YAYINDA = True
 E_POSTA = 'iletisim@cagataygulumser.com'
 MAGAZA = {'tr': 'https://apps.apple.com/tr/app/id6839302205', 'en': 'https://apps.apple.com/app/id6839302205'}
 
