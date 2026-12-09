@@ -481,7 +481,7 @@ html.en footer.kabuk-en{display:block}
     zincir = ''
     for i, (adres, (baslik, govde)) in enumerate(sayfalar.items()):
         tam = baslik if 'Vizus' in baslik else baslik + ' | Vizus'
-        zincir += "<b:%s cond='data:view.url contains &quot;/p/%s.html&quot;'%s><title>%s</title><meta content='%s' property='og:title'/>" % ('if' if i == 0 else 'elseif', adres, '>' if i == 0 else '/', e(tam), e(tam))
+        zincir += "<b:%s cond='data:view.title == &quot;%s&quot;'%s><title>%s</title><meta content='%s' property='og:title'/>" % ('if' if i == 0 else 'elseif', adres, '>' if i == 0 else '/', e(tam), e(tam))
         zincir = zincir.replace("'>>", "'>")
     zincir += "<b:else/><title><data:view.title.escaped/></title></b:if>"
     tema = tema.replace('@@BASLIKLAR@@', zincir)
