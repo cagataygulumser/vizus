@@ -398,10 +398,22 @@ html.en footer.kabuk-en{display:block}
     try{var es=JSON.parse(a.getAttribute('data-es'));if(es[yol])a.setAttribute('href',es[yol])}catch(e){}
     a.addEventListener('click',function(){sakla(a.getAttribute('data-dil'))});
   });
-  document.querySelectorAll('.kim-s, .icindekiler, .sss').forEach(function(kap){
-    var d=kap.querySelectorAll('details');
-    d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x)y.open=false})})});
-  });
+  var bagla=function(){
+    document.querySelectorAll('.kim-s, .icindekiler, .sss').forEach(function(kap){
+      var d=kap.querySelectorAll('details');
+      d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x)y.open=false})})});
+    });
+    var h=document.querySelector('main h1');
+    if(h&&yol!=='/')document.title=h.textContent.replace(/\\s+/g,' ').trim()+' \\u00b7 Vizus';
+  };
+  // Sayfa gövdesi temadan gelmediyse Blogger beslemesinden alınır.
+  if(/^\\/p\\//.test(yol)&&!document.querySelector('.sayfa-govde')){
+    fetch('/feeds/pages/default?alt=json&max-results=50').then(function(r){return r.json()}).then(function(j){
+      var g=(j.feed.entry||[]).filter(function(x){return x.link.some(function(l){return l.rel==='alternate'&&l.href.split('?')[0].slice(-yol.length)===yol})})[0];
+      if(g){var k=document.createElement('div');k.className='sayfa-govde';k.innerHTML=g.content.$t;document.getElementById('main').appendChild(k)}
+      bagla();
+    }).catch(bagla);
+  }else{bagla()}
 })();"""
     bas_js = "(function(){var en=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}if(!s&&(navigator.language||'tr').toLowerCase().indexOf('tr')!==0){location.replace('/p/en.html')}}}})();" % json.dumps(EN_ADRES)
     tema = f"""<?xml version="1.0" encoding="UTF-8" ?>
@@ -446,11 +458,11 @@ html.en footer.kabuk-en{display:block}
 <b:section class='main' id='main' showaddelement='false'>
 <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
 <b:includable id='main'>
-<b:if cond='data:view.isPage'><b:loop values='data:posts' var='post'><data:post.body/></b:loop></b:if>
-<b:if cond='data:view.isError'><article class='metin'><h1>{e(tr['yok_b'])} / {e(en['yok_b'])}</h1><p class='giris'>{e(tr['yok'])} {e(en['yok'])}</p><p><a class='ok' href='/'>{e(tr['yok_git'])}</a></p></article></b:if>
+<b:if cond='data:view.isSingleItem'><b:loop values='data:posts' var='post'><div class='sayfa-govde'><data:post.body/></div></b:loop></b:if>
 </b:includable>
 </b:widget>
 </b:section>
+<b:if cond='data:view.isError'><article class='metin'><h1>{e(tr['yok_b'])} / {e(en['yok_b'])}</h1><p class='giris'>{e(tr['yok'])} {e(en['yok'])}</p><p><a class='ok' href='/'>{e(tr['yok_git'])}</a></p></article></b:if>
 </main>
 {xhtml(alt_tr)}
 {xhtml(alt_en)}
