@@ -490,7 +490,7 @@ html.en footer.kabuk-en{display:block}
       d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x)y.open=false})})});
     });
     var h=document.querySelector('main h1');
-    if(h&&yol!=='/')document.title=h.textContent.replace(/\\s+/g,' ').trim()+' \\u00b7 Vizus';
+    if(h&&yol!=='/'&&!document.querySelector('.vitrin'))document.title=h.textContent.replace(/\\s+/g,' ').trim()+' \\u00b7 Vizus';
   };
   // Sayfa gövdesi temadan gelmediyse Blogger beslemesinden alınır.
   if(/^\\/p\\//.test(yol)&&!document.querySelector('.sayfa-govde')){
