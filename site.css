@@ -1,11 +1,11 @@
 :root{--lacivert:#0b2a5c;--mavi:#004aad;--acik:#2f86ff;--sari:#ffd400;--murekkep:#14233b;--soluk:#5b6b85;--zemin:#f3f6fb;--kart:#fff;--cizgi:#dbe3f0;--mavi-zemin:#e8effb;
---baslik:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;--govde:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--okuma:"Source Serif 4",Georgia,serif}
+--baslik:"Exo 2",system-ui,-apple-system,"Segoe UI",sans-serif;--govde:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--okuma:"Source Serif 4",Georgia,serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;font:17px/1.55 var(--govde);color:var(--murekkep);background:var(--zemin)}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--mavi)}
-h1,h2,h3{font-family:var(--baslik);line-height:1.08;margin:0;letter-spacing:-.02em}
+h1,h2,h3{font-family:var(--baslik);line-height:1.1;margin:0;letter-spacing:-.01em}
 h2{font-size:clamp(28px,4.4vw,44px);font-weight:800}
 h3{font-size:21px;font-weight:700;letter-spacing:-.01em}
 p{margin:0}
@@ -147,3 +147,8 @@ summary:hover span{color:var(--mavi)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dugme{transition:none}}
 .kitap-k .rozet{display:table}
+
+.pro.yeni{background:var(--mavi);color:#fff;margin-left:4px}
+.haber{margin-top:18px;font-size:15.5px;line-height:1.5;max-width:34em}
+.haber .rozet{margin:0 6px 0 0;vertical-align:1px}
+.haber a{font-weight:700;color:var(--lacivert);white-space:nowrap}

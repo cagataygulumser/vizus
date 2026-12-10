@@ -22,7 +22,15 @@ e = html.escape
 kat = open(os.path.join(UYG, 'Model/Katalog.swift'), encoding='utf-8').read()
 ARAC = re.findall(r'Arac\(id: "([^"]+)", ad: "([^"]+)", kisa: "([^"]+)", kitle: \.(\w+), grup: "([^"]+)"', kat)
 YALNIZ_TR = set(re.findall(r'"([^"]+)"', re.search(r'yalnizTR: Set<String> = \[([^\]]+)\]', kat).group(1)))
-PRO_ARAC = {'studyo', 'simulator', 'iol', 'cizim', 'kamera'}
+# 1.2 App Store'da yayına girince True yapıp yeniden üretin: "1.2 ile geliyor" rozetleri kalkar, sayılar ve PRO listesi büyür.
+SURUM12_YAYINDA = False
+PRO_ARAC = set(re.findall(r'"([^"]+)"', re.search(r'proAraclar: Set<String> = \[([^\]]+)\]', open(os.path.join(UYG, 'Model/ProMagaza.swift'), encoding='utf-8').read()).group(1))) if SURUM12_YAYINDA else {'studyo', 'simulator', 'iol', 'cizim', 'kamera'}
+SURUM12_TARIH = ('10 Aralık 2026', '10 December 2026')
+YENI12 = {'miyopikontrol', 'defter'} | {a[0] for a in ARAC if a[4] == 'oyun'}
+if SURUM12_YAYINDA: YENI12 = set()
+YAYINDA = [a for a in ARAC if a[0] not in YENI12]
+N_TR, N_EN = len(YAYINDA), len([a for a in YAYINDA if a[0] not in YALNIZ_TR])
+N_OYUN = len([a for a in ARAC if a[4] == 'oyun'])
 GRUP = [  # (kimlik, TR, EN, kitle)
     ('magaza', 'Mağazada göster', 'Show in the shop', 'o'),
     ('olcu', 'Ölçü ve hesap', 'Measure and calculate', 'o'),
@@ -35,6 +43,7 @@ GRUP = [  # (kimlik, TR, EN, kitle)
     ('egitim', 'Eğitim', 'Learning', 'i'),
     ('mevzuat', 'Mevzuat', 'Regulations (Türkiye)', 'i'),
     ('rehber', 'Rehber', 'Directory', 'i'),
+    ('oyun', 'Oyunlar', 'Games', 'i'),
 ]
 prof = open(os.path.join(UYG, 'Arayuz/ProfilGorunumu.swift'), encoding='utf-8').read()
 def yasal(tur):
@@ -52,21 +61,21 @@ T = {
   menu=[('ana', 'Vizus'), ('kitap', 'Optisyenlik 101'), ('yeni', 'Yenilikler'), ('destek', 'Destek')],
   indir='App Store\'dan indir', indir_k='İndir', ucretsiz='Ücretsiz indirilir · iPhone ve iPad',
   baslik='Vizus: Optisyen ve Göz Hekimi Araçları',
-  ozet='Optisyenler ve göz hekimleri için 68 araç tek uygulamada: cam gösterimi, ölçüm, hesap, testler, klinik araçlar ve Optisyenlik 101 kitabı.',
+  ozet='Optisyenler ve göz hekimleri için %d araç tek uygulamada:' % N_TR + ' cam gösterimi, ölçüm, hesap, testler, klinik araçlar ve Optisyenlik 101 kitabı.',
   h1=['Mağazada', 've klinikte', 'gereken her araç', 'tek uygulamada.'],
   h_alt='Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.',
-  sayi=[('68', 'araç'), ('2', 'dil: Türkçe ve İngilizce'), ('0', 'toplanan kişisel veri')],
-  kim_b='Kimin için?', kim=[('o', 'Optisyenler', 'Müşteriye göstererek anlatın, ölçün, hesaplayın.'), ('h', 'Göz hekimleri', 'Muayene, hasta anlatımı ve kayıt için klinik araçlar.'), ('i', 'İkisi için', 'Eğitim, mevzuat ve rehber.')],
+  sayi=[(str(N_TR), 'araç'), ('2', 'dil: Türkçe ve İngilizce'), ('0', 'toplanan kişisel veri')],
+  kim_b='Kimin için?', kim=[('o', 'Optisyenler', 'Müşteriye göstererek anlatın, ölçün, hesaplayın.'), ('h', 'Göz hekimleri', 'Muayene, hasta anlatımı ve kayıt için klinik araçlar.'), ('i', 'İkisi için', 'Eğitim, oyunlar, mevzuat ve rehber.')],
   arac_say='{} araç', pro_rozet='PRO',
   ekran_b='Uygulamadan', ekran=[('ana', 'Ana ekran: araçlar kategorilere ayrılmış'), ('studyo-0', 'Cam Gösterim Stüdyosu'), ('simulator-0', 'Gözlük Camı Simülatörü'), ('esel-0', 'Görme Eşeli'), ('iol-0', 'IOL Simülatörü'), ('kitap-9', 'Optisyenlik 101'), ('kitapoku-9', 'Kitaptan bir sayfa')],
   pro_b='Vizus PRO', pro_alt='Araçların çoğu ücretsizdir. Seçkin araçlar PRO olmadan günde üç kez denenebilir; PRO bunları sınırsız açar.',
-  pro_m=['Cam Gösterim Stüdyosu, Gözlük Camı Simülatörü, IOL Simülatörü, Kornea ve Retina Çizimi ve Biyomikroskop Kamera: sınırsız kullanım', 'Görme eşelini telefondan yöneten uzaktan kumanda', 'Araç ekranlarında kendi işletme logonuz ve adınız', 'Sonuçları kaydetme ve yazdırma'],
+  pro_m=['@@PRO@@: sınırsız kullanım', 'Görme eşelini telefondan yöneten uzaktan kumanda', 'Araç ekranlarında kendi işletme logonuz ve adınız', 'Sonuçları kaydetme ve yazdırma'],
   pro_f='Yıllık abonelik · Türkiye ₺449 · ABD $19,99', pro_n='Ödeme Apple üzerinden alınır; aboneliği Apple hesabınızdan yönetir ve iptal edersiniz. Diğer ülkelerde fiyat App Store\'da yerel para biriminde gösterilir.',
   kitap_b='Optisyenlik 101', kitap_alt='Optisyenler ve öğrenciler için saha rehberi artık uygulamanın içinde.', kitap_git='Kitabı incele',
   giz_b='Verileriniz sizde kalır', giz_alt='Vizus hesap açmanızı istemez, reklam ve izleme aracı içermez. Girdiğiniz değerler, kayıtlarınız ve kamera görüntüsü yalnızca cihazınızda işlenir.', giz_git='Gizlilik politikası',
   alt=dict(giz='Gizlilik', sart='Kullanım koşulları', destek='Destek', yeni='Yenilikler', kitap='Optisyenlik 101'),
   alt_not='Vizus tıbbi cihaz değildir; tanı koymaz, tedavi ya da reçete önermez.', satici='Satıcı: Seviye Gülümser', site='Optisyen Çağatay Gülümser',
-  yakinda='1.1 sürümüyle geliyor',
+  yakinda='1.1 sürümüyle geliyor', yeni12='1.2 ile geliyor', haber12='%d oyun, Ders Defteri, mevzuatın güncel metni ve yeni kitap okuyucu.' % N_OYUN, haber_git='Neler geliyor?',
   k=dict(
    baslik='Optisyenlik 101: Optisyenler ve öğrenciler için saha rehberi', ozet='18 bölümlük optisyenlik saha rehberi Vizus uygulamasında: reçete okuma, ölçüm, camlar, çerçeveler, atölye ve şikâyet çözümü. İlk bölüm ücretsiz.',
    ust='KİTAP', h1='Optisyenlik 101', alt='Optisyenler ve öğrenciler için saha rehberi. Yaklaşık on yıllık mağaza tecrübesinden süzülen 18 bölüm; Vizus\'un içinde, araçlarla birlikte.', yazar='Çağatay Gülümser',
@@ -90,21 +99,21 @@ T = {
   menu=[('ana', 'Vizus'), ('kitap', 'Opticianry 101'), ('yeni', "What's new"), ('destek', 'Support')],
   indir='Download on the App Store', indir_k='Download', ucretsiz='Free to download · iPhone and iPad',
   baslik='Vizus: Optician & Eye Doctor Tools',
-  ozet='58 tools for opticians and eye doctors in one app: lens demos, measurement, calculators, tests, clinical tools and the Opticianry 101 book.',
+  ozet='%d tools for opticians and eye doctors in one app:' % N_EN + ' lens demos, measurement, calculators, tests, clinical tools and the Opticianry 101 book.',
   h1=['Every tool', 'the shop and', 'the clinic need,', 'in one app.'],
   h_alt='Vizus brings lens demos, measurement, calculators, tests and patient-education tools together for opticians and eye doctors. No account, works offline.',
-  sayi=[('58', 'tools'), ('2', 'languages: English and Turkish'), ('0', 'personal data collected')],
-  kim_b='Who is it for?', kim=[('o', 'Opticians', 'Show the customer, measure and calculate.'), ('h', 'Eye doctors', 'Clinical tools for examination, patient education and records.'), ('i', 'For both', 'Learning and reference.')],
+  sayi=[(str(N_EN), 'tools'), ('2', 'languages: English and Turkish'), ('0', 'personal data collected')],
+  kim_b='Who is it for?', kim=[('o', 'Opticians', 'Show the customer, measure and calculate.'), ('h', 'Eye doctors', 'Clinical tools for examination, patient education and records.'), ('i', 'For both', 'Learning, games and reference.')],
   arac_say='{} tools', pro_rozet='PRO',
   ekran_b='Inside the app', ekran=[('ana', 'Home: tools grouped by category'), ('studyo-0', 'Lens Demo Studio'), ('simulator-0', 'Spectacle Lens Simulator'), ('esel-0', 'Visual acuity chart'), ('iol-0', 'IOL Simulator'), ('kitap-9', 'Opticianry 101'), ('kitapoku-9', 'A page from the book')],
   pro_b='Vizus PRO', pro_alt='Most tools are free. The premium tools can be tried three times a day without PRO; PRO unlocks them without limits.',
-  pro_m=['Lens Demo Studio, Spectacle Lens Simulator, IOL Simulator, Cornea and Retina Drawing and Slit-Lamp Camera: unlimited use', 'A remote control that runs the acuity chart from your phone', 'Your own practice logo and name on the tool screens', 'Saving and printing results'],
+  pro_m=['@@PRO@@: unlimited use', 'A remote control that runs the acuity chart from your phone', 'Your own practice logo and name on the tool screens', 'Saving and printing results'],
   pro_f='Yearly subscription · US $19.99 · Türkiye ₺449', pro_n='Payment is handled by Apple; you manage and cancel the subscription from your Apple account. In other countries the App Store shows the price in local currency.',
   kitap_b='Opticianry 101', kitap_alt='A field guide for opticians and students, now inside the app.', kitap_git='See the book',
   giz_b='Your data stays with you', giz_alt='Vizus needs no account and contains no ads or trackers. The values you enter, your saved results and the camera image are processed only on your device.', giz_git='Privacy policy',
   alt=dict(giz='Privacy', sart='Terms of use', destek='Support', yeni="What's new", kitap='Opticianry 101'),
   alt_not='Vizus is not a medical device; it does not diagnose or recommend treatment or prescriptions.', satici='Seller: Seviye Gülümser', site='Optisyen Çağatay Gülümser',
-  yakinda='Coming with version 1.1',
+  yakinda='Coming with version 1.1', yeni12='Coming in 1.2', haber12='%d games, a study notebook and a new book reader.' % N_OYUN, haber_git='See what is coming',
   k=dict(
    baslik='Opticianry 101: a field guide for opticians and students', ozet='An 18-chapter opticianry field guide inside the Vizus app: reading prescriptions, measurement, lenses, frames, the workshop and troubleshooting. Chapter 1 is free.',
    ust='BOOK', h1='Opticianry 101', alt='A field guide for opticians and students. Eighteen chapters distilled from about ten years on the shop floor; inside Vizus, alongside the tools.', yazar='Çağatay Gülümser',
@@ -122,6 +131,25 @@ T = {
   ek_sart=('The Opticianry 101 book', 'The full book is unlocked with a one-time, non-renewing in-app purchase and can be restored on devices signed in with the same Apple account. Vizus PRO subscribers are offered a lower price; the discounted and the regular product unlock the same content. Refund requests are made to Apple. The book is for personal use and may not be copied or distributed.'),
   yok_b='Page not found', yok='The page you are looking for is not here.', yok_git='Back to home',
  ),
+}
+
+S12 = {
+ 'tr': [('Oyunlar', '%d oyun: Günün Vakası, Hatayı Bul, Fokometre Yarışı, Çerçeve Ustası, Fundus Avcısı, Retinoskopi Refleksi, iki kişilik Optik Düello, Kelime Avı ve diğerleri.' % N_OYUN),
+        ('Ders Defteri', 'Yazıyla ya da kalemle not; yanlış yaptığınız soruyu ve sözlük terimini tek dokunuşla ekleyin. Kart kart tekrar ve PDF.'),
+        ('Mevzuatın güncel metni', '5193 sayılı Kanun, Optisyenlik Müesseseleri Hakkında Yönetmelik ve 12 metin daha uygulamanın içinde: madde madde, aranabilir, tarihli.'),
+        ('Kitap artık gerçek bir okuyucu', 'Gündüz, sepya ve gece teması; altı yazı tipi; not alma, vurgulama, sesli okuma ve her bölüm için 10 soruluk sınav.'),
+        ('Miyopi Kontrol Camları', 'DIMS, HALT, CARE ve DOT teknolojileri şemaları ve kanıtlarıyla yan yana.'),
+        ('Renk testi', 'Ishihara düzeninde 15 plakalık tarama.'),
+        ('Cam Gösterim Stüdyosu', 'Fotokromik canlandırma ve seçim özetini paylaşma.'),
+        ('Rehber', 'Tam ekran Türkiye haritası ve daha derli toplu liste.'),
+        ('Kısa uygulama turu', 'İlk açılışta isteyenin geçebildiği tanıtım; ana sayfada yaklaşan önemli gün kartı.')],
+ 'en': [('Games', '%d games: Case of the Day, Spot the Error, Lensmeter Race, Frame Master, Fundus Hunter, Retinoscopy Reflex, two-player Optics Duel, Word Hunt and more.' % N_OYUN),
+        ('Study Notebook', 'Typed or handwritten notes; add a missed question or a glossary term with one tap. Flashcard review and PDF export.'),
+        ('The book becomes a real reader', 'Day, sepia and night themes; six typefaces; notes, highlighting, read aloud and a 10-question quiz for every chapter.'),
+        ('Myopia Control Lenses', 'DIMS, HALT, CARE and DOT side by side with diagrams and evidence.'),
+        ('Colour test', '15-plate screening in the Ishihara layout.'),
+        ('Lens Demo Studio', 'Photochromic animation and a shareable summary.'),
+        ('A short app tour', 'A skippable introduction on first launch; an upcoming awareness day card on the home screen.')],
 }
 
 LOGO = '<svg viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60 61) scale(.98) translate(-60 -59)"><g fill="currentColor"><rect x="14" y="22" width="28" height="14" rx="3"/><rect x="78" y="22" width="28" height="14" rx="3"/><rect x="25" y="42" width="23" height="12" rx="3"/><rect x="72" y="42" width="23" height="12" rx="3"/><rect x="35" y="60" width="18" height="10" rx="2.5"/><rect x="67" y="60" width="18" height="10" rx="2.5"/><rect x="43.5" y="76" width="13" height="8" rx="2"/><rect x="63.5" y="76" width="13" height="8" rx="2"/></g><circle cx="60" cy="96" r="5.5" fill="#ffd400"/></g></svg>'
@@ -156,7 +184,7 @@ def sayfa(t, anahtar, baslik, ozet, govde, yol, es_yol, sinif=''):
 <link rel="apple-touch-icon" href="/ikon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
 </head>
 <body class="{sinif}">
@@ -201,19 +229,24 @@ def ana(t):
             if kitle != kod: continue
             liste = [a for a in araclar if a[4] == gid]
             if not liste: continue
-            ogeler = ''.join('<li><b>%s</b>%s<span>%s</span></li>' % (e(ad(a)), ' <i class="pro">PRO</i>' if a[0] in PRO_ARAC else '', e(kisa(a))) for a in liste)
+            ogeler = ''.join('<li><b>%s</b>%s%s<span>%s</span></li>' % (e(ad(a)), ' <i class="pro">PRO</i>' if a[0] in PRO_ARAC else '', ' <i class="pro yeni">1.2</i>' if a[0] in YENI12 else '', e(kisa(a))) for a in liste)
             gr += f'<details><summary><span>{e(gtr if d=="tr" else gen)}</span><small>{t["arac_say"].format(len(liste))}</small></summary><ul class="arac">{ogeler}</ul></details>'
         kim += f'<section class="kim-s"><h3>{e(kb)}</h3><p>{e(ka)}</p>{gr}</section>'
     ekran = ''.join(f'<figure><img src="/img/{d}-{k}.jpg" alt="{e(a)}" width="660" height="1434" loading="lazy"><figcaption>{e(a)}</figcaption></figure>' for k, a in t['ekran'])
     sayi = ''.join(f'<div><b>{s}</b><span>{e(a)}</span></div>' for s, a in t['sayi'])
     satir = ''.join(f'<span class="s{i}">{e(s)}</span>' for i, s in enumerate(t['h1']))
     rozet = '' if KITAP_YAYINDA else f'<span class="rozet">{e(t["yakinda"])}</span>'
+    pro_ad = [ad(a) for a in ARAC if a[0] in PRO_ARAC and a[0] not in YENI12]
+    pro_ad = ', '.join(pro_ad[:-1]) + (' ve ' if d == 'tr' else ' and ') + pro_ad[-1]
+    t = dict(t, pro_m=[m.replace('@@PRO@@', pro_ad) for m in t['pro_m']])
+    haber = '' if SURUM12_YAYINDA else f'<p class="haber"><span class="rozet">{e(t["yeni12"])}</span> {e(t["haber12"])} <a href="{t["yol"]["yeni"]}">{e(t["haber_git"])}</a></p>'
     g = f'''<section class="kahraman">
   <div class="kahraman-yazi">
     <h1 class="esel">{satir}</h1>
     <p class="giris">{e(t['h_alt'])}</p>
     {indir(t)}
     <p class="not">{e(t['ucretsiz'])}</p>
+    {haber}
   </div>
   <div class="kahraman-gorsel"><img src="/img/{d}-ana.jpg" alt="{e(t['ekran'][0][1])}" width="660" height="1434"></div>
 </section>
@@ -297,12 +330,17 @@ def destek(t):
 
 def yenilik(t):
     yy, d = t['y'], t['dil']
-    n10 = [(swift(a), swift(b)) for a, b in NOT10 if 'Optisyenlik 101' not in a]
+    # Uygulamadaki liste yeniden eskiye sıralı; 1.0 notları "Koyu görünüm" maddesiyle başlar, öncesi sonraki sürümlere aittir.
+    ilk10 = next(i for i, (a, _) in enumerate(NOT10) if a == 'Koyu görünüm')
+    n10 = [(swift(a), swift(b)) for a, b in NOT10[ilk10:] if 'Optisyenlik 101' not in a]
     if d == 'en':
         n10 = [(EN(a), EN(b)) for a, b in n10 if a not in ('Akademi ve Sınav Merkezi', 'Optik mağaza ve göz merkezi rehberi')]
     l10 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in n10)
     l11 = ''.join(f'<li><span>{e(m)}</span></li>' for m in yy['s11_m'])
+    l12 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in S12[d])
+    t12 = SURUM12_TARIH[0 if d == 'tr' else 1] if SURUM12_YAYINDA else ('yakında' if d == 'tr' else 'coming soon')
     return f'''<article class="metin"><h1>{e(yy['h1'])}</h1>
+<section class="surum"><h2>{'Sürüm' if d == 'tr' else 'Version'} 1.2 <small>{e(t12)}</small></h2><ul class="arac">{l12}</ul></section>
 <section class="surum"><h2>{e(yy['s11'])} <small>{e(yy['s11_d'])}</small></h2><ul class="arac">{l11}</ul></section>
 <section class="surum"><h2>{e(yy['s10'])} <small>{e(yy['s10_d'])}</small></h2><ul class="arac">{l10}</ul></section></article>'''
 
@@ -439,7 +477,7 @@ html.en footer.kabuk-en{display:block}
 <link href='{VARLIK}ikon-180.png' rel='apple-touch-icon'/>
 <link href='https://fonts.googleapis.com' rel='preconnect'/>
 <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
-<link href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap' rel='stylesheet'/>
+<link href='https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap' rel='stylesheet'/>
 <script>//<![CDATA[
 {bas_js}
 //]]></script>
