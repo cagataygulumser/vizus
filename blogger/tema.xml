@@ -181,6 +181,62 @@ summary:hover span{color:var(--mavi)}
 .haber .rozet{margin:0 6px 0 0;vertical-align:1px}
 .haber a{font-weight:700;color:var(--lacivert);white-space:nowrap}
 
+/* Açılış (vitrin): koyu sahne. Araç seçilince başlık, ekran ve eksen işareti birlikte "odaklanır". */
+.vitrin{padding:0!important;max-width:none!important;background:#0b2a5c;color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.v-ic{max-width:1180px;margin:0 auto;padding:clamp(40px,6vw,84px) clamp(16px,5vw,56px) 0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:start}
+.v-yazi{padding-bottom:clamp(36px,5vw,64px)}
+.vitrin h1{color:#fff;font-weight:800;letter-spacing:-.025em}
+.v-don{display:block;font-size:clamp(50px,7.4vw,102px);line-height:.96;transition:filter .24s ease,opacity .24s ease}
+.v-don span{display:block;white-space:nowrap}
+.v-don.bulanik{filter:blur(14px);opacity:.25}
+.v-sabit{display:block;font-size:clamp(19px,2.2vw,25px);line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#ffd400;margin-top:22px;max-width:19em;text-wrap:balance}
+.v-alt{font-size:clamp(16.5px,1.6vw,18.5px);line-height:1.55;color:#c9d8f3;max-width:33em;margin-top:14px}
+.v-indir{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:28px}
+.v-indir .dugme{background:#ffd400;color:#0b2a5c;box-shadow:0 14px 30px -16px rgba(0,0,0,.7)}
+.v-indir .dugme:hover{background:#fff}
+.v-indir .not{color:#9db8ea;margin:0}
+.vitrin .haber{color:#c9d8f3;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14)}
+.vitrin .haber a{color:#fff}
+.vitrin :focus-visible{outline-color:#ffd400}
+.v-sahne{position:relative;align-self:stretch;min-height:520px;display:flex;justify-content:center;padding-left:clamp(0px,4vw,60px)}
+.v-halka{position:absolute;left:calc(50% + clamp(0px,2vw,30px));top:330px;width:700px;height:700px;margin:-350px 0 0 -350px;overflow:visible;pointer-events:none}
+.v-halka circle{fill:none;stroke:rgba(255,255,255,.2);stroke-width:1.2}
+.v-halka circle:first-child{fill:rgba(47,134,255,.13)}
+.v-halka>path{stroke:rgba(255,255,255,.42);stroke-width:1.2;fill:none}
+.v-sayi text{fill:#9db8ea;font:600 13px var(--baslik);text-anchor:middle}
+.v-eksen{transition:transform .9s cubic-bezier(.3,.9,.3,1)}
+.v-eksen path{stroke:#ffd400;stroke-width:5;stroke-linecap:round;fill:none}
+.v-telefon{position:relative;width:min(318px,70vw);aspect-ratio:660/1434;margin-bottom:-150px;border-radius:44px;border:9px solid #0d1626;background:#0d1626;box-shadow:0 50px 90px -30px rgba(2,10,30,.85),0 0 0 1.5px rgba(255,255,255,.16);overflow:hidden;align-self:flex-start}
+.v-telefon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;filter:blur(16px);transform:scale(1.04);transition:opacity .5s ease,filter .6s ease,transform .6s ease}
+.v-telefon img.acik{opacity:1;filter:none;transform:none}
+.v-secici{position:relative;z-index:2;background:#071d42;border-top:1px solid rgba(255,255,255,.12)}
+.v-serit{max-width:1180px;margin:0 auto;padding:0 clamp(16px,5vw,56px);display:grid;grid-template-columns:repeat(6,1fr);overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth}
+.v-serit::-webkit-scrollbar{display:none}
+.v-serit button{position:relative;appearance:none;background:none;border:0;margin:0;cursor:pointer;text-align:left;padding:20px 14px 22px 0;font:700 16px/1.2 var(--baslik);color:#9db8ea;white-space:nowrap;transition:color .2s}
+.v-serit button:hover{color:#fff}
+.v-serit button[aria-pressed=true]{color:#fff}
+.v-serit button::before,.v-serit button::after{content:"";position:absolute;left:0;right:14px;top:-1px;height:3px;border-radius:0 0 3px 3px}
+.v-serit button[aria-pressed=true]::before{background:rgba(255,255,255,.22)}
+.v-serit button[aria-pressed=true]::after{background:#ffd400;transform-origin:left}
+.oto .v-serit button[aria-pressed=true]::after{animation:v-sure 5.2s linear both}
+.oto .v-serit:hover button::after,.oto .v-serit:focus-within button::after{animation-play-state:paused}
+@keyframes v-sure{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes v-odak{from{filter:blur(18px);opacity:0}to{filter:none;opacity:1}}
+.v-don,.v-telefon{animation:v-odak .9s ease-out both}
+.v-telefon{animation-delay:.15s}
+@media (max-width:900px){
+  .vitrin{display:flex;flex-direction:column}
+  .v-ic{display:contents}
+  .v-yazi{padding:36px clamp(16px,5vw,56px) 30px;order:1}
+  .v-secici{order:2;border-bottom:1px solid rgba(255,255,255,.12)}
+  .v-sahne{min-height:0;height:360px;order:3;padding:34px 0 0;overflow:hidden}
+  .v-halka{left:50%;top:260px;width:600px;height:600px;margin:-300px 0 0 -300px}
+  .v-telefon{width:250px;margin-bottom:0}
+  .v-serit{display:flex;gap:6px}
+  .v-serit button{padding:18px 16px 20px 0;flex:none}
+}
+@media (prefers-reduced-motion:reduce){.v-don,.v-telefon{animation:none}.v-don,.v-telefon img,.v-eksen{transition:none}.v-serit{scroll-behavior:auto}}
+
 /* Blogger: iki dilin kabuğu temada birlikte durur; sayfanın diline göre biri gösterilir. */
 .kabuk-en{display:none}
 html.en .kabuk-tr{display:none}
@@ -212,15 +268,17 @@ html.en footer.kabuk-en{display:block}
 </header>
 <main id='icerik'>
 <b:if cond='data:view.isHomepage'>
-<section class="kahraman">
-  <div class="kahraman-yazi">
-    <h1 class="esel"><span class="s0">Mağazada</span><span class="s1">ve klinikte</span><span class="s2">gereken her araç</span><span class="s3">tek uygulamada.</span></h1>
-    <p class="giris">Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.</p>
-    <a class="dugme buyuk" href="https://apps.apple.com/tr/app/id6839302205"><span>App Store&#x27;dan indir</span></a>
-    <p class="not">Ücretsiz indirilir · iPhone ve iPad</p>
-    <p class="haber"><span class="rozet">1.2 ile geliyor</span> 14 oyun, Ders Defteri, mevzuatın güncel metni ve yeni kitap okuyucu. <a href="/p/yenilikler.html">Neler geliyor?</a></p>
+<section class="vitrin">
+  <div class="v-ic">
+    <div class="v-yazi">
+      <h1><span class="v-don"><span>Progresifi</span><span>gösterin.</span></span><span class="v-sabit">Mağazada ve klinikte gereken her araç tek uygulamada.</span></h1>
+      <p class="v-alt">Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.</p>
+      <div class="v-indir"><a class="dugme buyuk" href="https://apps.apple.com/tr/app/id6839302205"><span>App Store&#x27;dan indir</span></a><p class="not">Ücretsiz indirilir · iPhone ve iPad</p></div>
+      <p class="haber"><span class="rozet">1.2 ile geliyor</span> 14 oyun, Ders Defteri, mevzuatın güncel metni ve yeni kitap okuyucu. <a href="/p/yenilikler.html">Neler geliyor?</a></p>
+    </div>
+    <div class="v-sahne"><svg class="v-halka" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false"><circle r="256" /><circle r="290" /><path d="M256.0 -0.0L277.0 -0.0M255.0 -22.3L263.0 -23.0M252.1 -44.5L265.9 -46.9M247.3 -66.3L255.0 -68.3M240.6 -87.6L253.7 -92.3M232.0 -108.2L239.3 -111.6M221.7 -128.0L239.9 -138.5M209.7 -146.8L216.3 -151.4M196.1 -164.6L206.8 -173.6M181.0 -181.0L186.7 -186.7M164.6 -196.1L173.6 -206.8M146.8 -209.7L151.4 -216.3M128.0 -221.7L138.5 -239.9M108.2 -232.0L111.6 -239.3M87.6 -240.6L92.3 -253.7M66.3 -247.3L68.3 -255.0M44.5 -252.1L46.9 -265.9M22.3 -255.0L23.0 -263.0M0.0 -256.0L0.0 -277.0M-22.3 -255.0L-23.0 -263.0M-44.5 -252.1L-46.9 -265.9M-66.3 -247.3L-68.3 -255.0M-87.6 -240.6L-92.3 -253.7M-108.2 -232.0L-111.6 -239.3M-128.0 -221.7L-138.5 -239.9M-146.8 -209.7L-151.4 -216.3M-164.6 -196.1L-173.6 -206.8M-181.0 -181.0L-186.7 -186.7M-196.1 -164.6L-206.8 -173.6M-209.7 -146.8L-216.3 -151.4M-221.7 -128.0L-239.9 -138.5M-232.0 -108.2L-239.3 -111.6M-240.6 -87.6L-253.7 -92.3M-247.3 -66.3L-255.0 -68.3M-252.1 -44.5L-265.9 -46.9M-255.0 -22.3L-263.0 -23.0M-256.0 -0.0L-277.0 -0.0M-255.0 22.3L-263.0 23.0M-252.1 44.5L-265.9 46.9M-247.3 66.3L-255.0 68.3M-240.6 87.6L-253.7 92.3M-232.0 108.2L-239.3 111.6M-221.7 128.0L-239.9 138.5M-209.7 146.8L-216.3 151.4M-196.1 164.6L-206.8 173.6M-181.0 181.0L-186.7 186.7M-164.6 196.1L-173.6 206.8M-146.8 209.7L-151.4 216.3M-128.0 221.7L-138.5 239.9M-108.2 232.0L-111.6 239.3M-87.6 240.6L-92.3 253.7M-66.3 247.3L-68.3 255.0M-44.5 252.1L-46.9 265.9M-22.3 255.0L-23.0 263.0M-0.0 256.0L-0.0 277.0M22.3 255.0L23.0 263.0M44.5 252.1L46.9 265.9M66.3 247.3L68.3 255.0M87.6 240.6L92.3 253.7M108.2 232.0L111.6 239.3M128.0 221.7L138.5 239.9M146.8 209.7L151.4 216.3M164.6 196.1L173.6 206.8M181.0 181.0L186.7 186.7M196.1 164.6L206.8 173.6M209.7 146.8L216.3 151.4M221.7 128.0L239.9 138.5M232.0 108.2L239.3 111.6M240.6 87.6L253.7 92.3M247.3 66.3L255.0 68.3M252.1 44.5L265.9 46.9M255.0 22.3L263.0 23.0" /><g class="v-sayi"><text x="232.0" y="5.0">0</text><text x="200.9" y="-111.0">30</text><text x="116.0" y="-195.9">60</text><text x="0.0" y="-227.0">90</text><text x="-116.0" y="-195.9">120</text><text x="-200.9" y="-111.0">150</text><text x="-232.0" y="5.0">180</text></g><g class="v-eksen"><path d="M-296 0L-240 0M240 0L296 0" /></g></svg><div class="v-telefon"><img src="https://cagataygulumser.github.io/vizus/img/tr-studyo-0.jpg" alt="Cam gösterimi" width="660" height="1434" class="acik" /><img src="https://cagataygulumser.github.io/vizus/img/tr-simulator-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-esel-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-iol-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-kitap-9.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-ana.jpg" alt="" width="660" height="1434" loading="lazy" /></div></div>
   </div>
-  <div class="kahraman-gorsel"><img src="https://cagataygulumser.github.io/vizus/img/tr-ana.jpg" alt="Ana ekran: araçlar kategorilere ayrılmış" width="660" height="1434" /></div>
+  <div class="v-secici" role="group" aria-label="Uygulamadan bir araç seçin"><div class="v-serit"><button type="button" aria-pressed="true" data-soz="Progresifi|gösterin." data-aci="20">Cam gösterimi</button><button type="button" aria-pressed="false" data-soz="Kalınlığı|kıyaslayın." data-aci="55">Cam kalınlığı</button><button type="button" aria-pressed="false" data-soz="Görmeyi|ölçün." data-aci="90">Görme eşeli</button><button type="button" aria-pressed="false" data-soz="Merceği|anlatın." data-aci="125">IOL simülatörü</button><button type="button" aria-pressed="false" data-soz="Kitabı|açın." data-aci="160">Optisyenlik 101</button><button type="button" aria-pressed="false" data-soz="Hepsini|bulun." data-aci="180">Tüm araçlar</button></div></div>
 </section>
 <section class="sayilar" aria-label="Vizus: Optisyen ve Göz Hekimi Araçları"><div><b>68</b><span>araç</span></div><div><b>2</b><span>dil: Türkçe ve İngilizce</span></div><div><b>0</b><span>toplanan kişisel veri</span></div></section>
 <section class="kim"><h2>Kimin için?</h2><div class="kim-iz"><section class="kim-s"><h3>Optisyenler</h3><p>Müşteriye göstererek anlatın, ölçün, hesaplayın.</p><details><summary><span>Mağazada göster</span><small>11 araç</small></summary><ul class="arac"><li><b>Cam Gösterim Stüdyosu</b> <i class="pro">PRO</i><span>Kaplama, kalınlık, progresif ve renkli camı canlı gösterin</span></li><li><b>Gözlük Camı Simülatörü</b> <i class="pro">PRO</i><span>PD, montaj yüksekliği, prizmatik etki ve kenar kalınlığı</span></li><li><b>PD ve Montaj Yüksekliği Ölçer</b><span>Kamerayla, gözlük yüzdeyken ölçüm</span></li><li><b>Çerçeve Tarayıcı</b><span>Fotoğraftan cam şekli ve 3B kalınlık önizlemesi</span></li><li><b>Sanal Gözlük Deneme</b><span>Kamerada gerçek ölçekli çerçeve</span></li><li><b>Böyle Görüyor</b><span>Miyopi, astigmat, katarakt… nasıl görünür?</span></li><li><b>Miyopi Kontrol Camları</b> <i class="pro yeni">1.2</i><span>DIMS, HALT, CARE, DOT: teknolojiler yan yana</span></li><li><b>Mavi Işık Simülatörü</b><span>Filtreli camın görsel farkı</span></li><li><b>Sürücü Camı Simülatörü</b><span>Gece sürüşünde parlama ve kontrast</span></li><li><b>Polarize Testi</b><span>Camın polarize olup olmadığını gösterin</span></li><li><b>Yüz Şekli Testi</b><span>Yüz şekline göre çerçeve formu</span></li></ul></details><details><summary><span>Ölçü ve hesap</span><small>10 araç</small></summary><ul class="arac"><li><b>Optik Hesaplayıcı</b><span>Transpoze, verteks, desantrasyon, kalınlık ve prizma tek ekranda</span></li><li><b>Atölye Simülatörü</b><span>Merkezleme ve ham cam çapı</span></li><li><b>Fokometre Simülatörü</b><span>Lensmetre okuma alıştırması</span></li><li><b>Çerçeve Ölçüsü Okuyucu</b><span>52□18-140 ne demek?</span></li><li><b>Reçete: Oku ve Alıştır</b><span>Reçete değerlerinin açıklaması ve yazma alıştırması</span></li><li><b>Lens Kutusu Okuyucu</b><span>BC, DIA, PWR, CYL, AX</span></li><li><b>Güneş Gözlüğü Kategorisi</b><span>Kategori 0–4 ve işaretler</span></li><li><b>SGK Katkı Payı Hesaplayıcı</b><span>Çerçeve ve cam katkı tutarı</span></li><li><b>Ekran Mesafesi Ölçer</b><span>Kamerayla çalışma mesafesi</span></li><li><b>Anizometropi Hesaplayıcı</b><span>Görüntü boyutu farkı ve okurken dikey prizma</span></li></ul></details><details><summary><span>Müşteriyle testler</span><small>12 araç</small></summary><ul class="arac"><li><b>Renk Körlüğü Testi</b><span>Sayı ve şekil plakaları, D-15 renk dizme</span></li><li><b>Astigmat Testi</b><span>Saat kadranı çizgileriyle astigmat taraması</span></li><li><b>Amsler (Sarı Nokta) Testi</b><span>Sarı nokta için ızgara; bozulan kareleri işaretleyin</span></li><li><b>Görme Keskinliği Testi</b><span>E harfiyle uzak görme taraması</span></li><li><b>Yakın Okuma Kartı</b><span>Mesafeye göre kendini ayarlayan okuma kartı</span></li><li><b>Kontrast Duyarlılığı Testi</b><span>Soluklaşan harflerle kontrast duyarlılığı</span></li><li><b>Kırmızı-Yeşil (Duokrom) Testi</b><span>Kırmızı-yeşil zeminle numara dengesi</span></li><li><b>Kör Nokta Testi</b><span>Kör noktanızı kendiniz bulun</span></li><li><b>Baskın Göz Testi</b><span>Hangi gözünüzün baskın olduğunu bulun</span></li><li><b>Ardıl Görüntü Testi</b><span>Karşıt renklerde ardıl görüntü deneyi</span></li><li><b>Renk Tonu Sıralama Oyunu</b><span>Renkleri tonuna göre dizin; klinik puanlama için D-15</span></li><li><b>Göz Sağlığı Bilgi Yarışması</b><span>Göz sağlığı üzerine 10 soruluk yarışma</span></li></ul></details><details><summary><span>Kısa anketler</span><small>5 araç</small></summary><ul class="arac"><li><b>Kuru Göz Testi</b><span>Belirtilere göre kuru göz puanı</span></li><li><b>Dijital Göz Yorgunluğu Testi</b><span>Ekran kullanımı ve belirtilere göre puan</span></li><li><b>Çocuk Miyopi Risk Testi</b><span>Çocuğun alışkanlıklarına göre risk düzeyi</span></li><li><b>Glokom Risk Testi</b><span>Bilinen risk etkenlerini yoklar</span></li><li><b>Ne Zaman Göz Muayenesi?</b><span>Yaşa ve riske göre önerilen muayene aralığı</span></li></ul></details></section><section class="kim-s"><h3>Göz hekimleri</h3><p>Muayene, hasta anlatımı ve kayıt için klinik araçlar.</p><details><summary><span>Muayene</span><small>4 araç</small></summary><ul class="arac"><li><b>Görme Eşeli</b><span>Ayarlanabilir mesafe, kalibre optotip</span></li><li><b>Fiksasyon Hedefi</b><span>Çocuklar için dikkat çekici hedefler</span></li><li><b>Pupilla Cetveli ve Işık</b><span>Muayene ışığı ve çap cetveli</span></li><li><b>Görme Alanı Taraması</b><span>Eşik üstü tarama</span></li></ul></details><details><summary><span>Şaşılık ve nöro-oftalmoloji</span><small>5 araç</small></summary><ul class="arac"><li><b>OKN Tamburu</b><span>Optokinetik nistagmus şeritleri</span></li><li><b>Worth 4 Nokta</b><span>Füzyon ve supresyon</span></li><li><b>Parks Üç Adım Testi</b><span>Parks-Bielschowsky karar yardımcısı</span></li><li><b>Örtme Testi Simülatörü</b><span>Şaşılık ve örtme-açma eğitimi</span></li><li><b>Kırmızı Desatürasyon</b><span>Optik sinir için renk doygunluğu karşılaştırması</span></li></ul></details><details><summary><span>Cerrahi ve hasta anlatımı</span><small>4 araç</small></summary><ul class="arac"><li><b>IOL Simülatörü</b> <i class="pro">PRO</i><span>Göz içi mercek görüşünü hastaya gösterin</span></li><li><b>GİL Defokus Eşeli</b><span>Mercek defokus eğrisini mesafeye göre eşelde gösterin</span></li><li><b>Kapsüloreksis Alıştırması</b><span>El becerisi alıştırması</span></li><li><b>İndirekt Oftalmoskopi</b><span>Ters görüntü alıştırması</span></li></ul></details><details><summary><span>Kayıt ve çizim</span><small>3 araç</small></summary><ul class="arac"><li><b>Biyomikroskop Kamera</b> <i class="pro">PRO</i><span>Slit lamba fotoğraf yardımcısı</span></li><li><b>Kornea ve Retina Çizimi</b> <i class="pro">PRO</i><span>Şema üstüne bulgu çizin, paylaşın</span></li><li><b>ICD-10 Göz Kodları</b><span>Tanı kodu arama</span></li></ul></details></section><section class="kim-s"><h3>İkisi için</h3><p>Eğitim, oyunlar, mevzuat ve rehber.</p><details><summary><span>Eğitim</span><small>11 araç</small></summary><ul class="arac"><li><b>Optisyenlik 101</b><span>Saha rehberi kitabı: 18 bölüm, sorular ve kontrol listeleri</span></li><li><b>Göz Anatomisi Bulmacası</b><span>Parçaları yerine koyun</span></li><li><b>Torik Lens Rotasyonu</b><span>LARS kuralı alıştırması</span></li><li><b>Işın Laboratuvarı</b><span>Mercek, prizma ve göz modeli</span></li><li><b>Formül Kartları</b><span>En çok kullanılan 26 optik formül; çevirin, tekrar edin</span></li><li><b>Akademi ve Sınav Merkezi</b><span>Kısa dersler ve 12 dersin 1.600 soruluk sınavları</span></li><li><b>Ders Defteri</b> <i class="pro yeni">1.2</i><span>Notlar, yanlışlarım, terimlerim; tekrar kartları ve PDF</span></li><li><b>Optik Sözlük</b><span>Terimler, sade açıklamalar</span></li><li><b>Canlı Göz Atlası</b><span>Kamerada kendi gözünüz üstünde anatomi</span></li><li><b>Optik ve Göz Sağlığı Tarihi</b><span>Zaman çizelgesi</span></li><li><b>Önemli Günler</b><span>Göz sağlığı takvimi ve hatırlatma bildirimleri</span></li></ul></details><details><summary><span>Mevzuat</span><small>4 araç</small></summary><ul class="arac"><li><b>Mevzuat Kütüphanesi</b><span>Kanun, yönetmelik ve tebliğler: özet ve güncel metin</span></li><li><b>Ehliyet Göz Şartı ve Kodları</b><span>Görme şartı kontrolü ve göz kodları</span></li><li><b>Meslek Göz Şartı</b><span>Mesleklere göre görme koşulları</span></li><li><b>Görme Engel Oranı</b><span>Oran hesaplama</span></li></ul></details><details><summary><span>Rehber</span><small>1 araç</small></summary><ul class="arac"><li><b>Optik Mağazalar ve Göz Merkezleri</b><span>81 ilde 5.064 optik mağaza ve 1.141 göz merkezi; rehber ve harita</span></li></ul></details><details><summary><span>Oyunlar</span><small>14 araç</small></summary><ul class="arac"><li><b>Günün Vakası</b> <i class="pro yeni">1.2</i><span>Her gün yeni bir vaka; seriyi bozmayın</span></li><li><b>Hatayı Bul</b> <i class="pro yeni">1.2</i><span>Teslimden önce reçete ile ölçümü karşılaştırın</span></li><li><b>Fokometre Yarışı</b> <i class="pro yeni">1.2</i><span>Hedefi okuyun, reçeteyi süre dolmadan yazın</span></li><li><b>Transpozisyon Düellosu</b> <i class="pro yeni">1.2</i><span>Rakipten önce öteki silindir yazımına çevirin</span></li><li><b>Müşteri Geldi</b> <i class="pro yeni">1.2</i><span>Zor anlarda doğru cümleyi seçin, güveni koruyun</span></li><li><b>Çerçeve Ustası</b> <i class="pro yeni">1.2</i><span>Reçeteye ve yüze en uygun çerçeveyi seçin</span></li><li><b>Fundus Avcısı</b> <i class="pro yeni">1.2</i><span>Çizimdeki bulgudan tanıya gidin</span></li><li><b>Retinoskopi Refleksi</b> <i class="pro yeni">1.2</i><span>Refleksi izleyin, nötralize edin</span></li><li><b>Şaşılık Dedektifi</b> <i class="pro yeni">1.2</i><span>Işık refleksi ve örtme testinden kaymayı bulun</span></li><li><b>Pupilla Vakaları</b> <i class="pro yeni">1.2</i><span>Aydınlıkta, karanlıkta ve ışıkla: tanı hangisi?</span></li><li><b>Görme Alanı Eşleştirme</b> <i class="pro yeni">1.2</i><span>Defekti lezyon yeriyle eşleştirin</span></li><li><b>Bulguyu Kodla</b> <i class="pro yeni">1.2</i><span>Tanıdan ICD-10 koduna, koddan tanıya</span></li><li><b>Optik Düello</b> <i class="pro yeni">1.2</i><span>İki kişi, tek ekran: önce doğruya dokunan kazanır</span></li><li><b>Kelime Avı ve Terim Tabu</b> <i class="pro yeni">1.2</i><span>Sözlükteki terimlerle tek başına ya da takımla</span></li></ul></details></section></div></section>
@@ -279,6 +337,26 @@ html.en footer.kabuk-en{display:block}
 </footer>
 <script>//<![CDATA[
 (function(){
+  var vitrin=function(){
+  var v=document.querySelector('.vitrin');if(!v||v.getAttribute('data-hazir'))return;v.setAttribute('data-hazir','1');
+  var serit=v.querySelector('.v-serit'),dug=serit.querySelectorAll('button'),res=v.querySelectorAll('.v-telefon img'),don=v.querySelectorAll('.v-don span'),kap=v.querySelector('.v-don'),eksen=v.querySelector('.v-eksen');
+  var az=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,z=null;
+  var sec=function(n){
+    i=n;
+    for(var k=0;k<dug.length;k++){dug[k].setAttribute('aria-pressed',k===n?'true':'false');if(res[k])res[k].className=k===n?'acik':''}
+    var s=dug[n].getAttribute('data-soz').split('|');
+    kap.classList.add('bulanik');clearTimeout(z);
+    z=setTimeout(function(){don[0].textContent=s[0];don[1].textContent=s[1];kap.classList.remove('bulanik')},az?0:240);
+    if(eksen)eksen.style.transform='rotate('+(-dug[n].getAttribute('data-aci'))+'deg)';
+    if(serit.scrollWidth>serit.clientWidth)serit.scrollLeft=dug[n].offsetLeft-(serit.clientWidth-dug[n].offsetWidth)/2;
+  };
+  for(var k=0;k<dug.length;k++)(function(k){
+    dug[k].addEventListener('click',function(){v.classList.remove('oto');sec(k)});
+    dug[k].addEventListener('animationend',function(){if(v.classList.contains('oto')&&k===i)sec((k+1)%dug.length)});
+  })(k);
+  if(eksen)eksen.style.transform='rotate('+(-dug[0].getAttribute('data-aci'))+'deg)';
+  if(!az)v.classList.add('oto');
+};
   var sakla=function(d){try{localStorage.setItem('vizus-dil',d)}catch(e){}};
   var oku=function(){try{return localStorage.getItem('vizus-dil')}catch(e){return null}};
   var yol=location.pathname;
@@ -288,6 +366,7 @@ html.en footer.kabuk-en{display:block}
     a.addEventListener('click',function(){sakla(a.getAttribute('data-dil'))});
   });
   var bagla=function(){
+    vitrin();
     document.querySelectorAll('.kim-s, .icindekiler, .sss').forEach(function(kap){
       var d=kap.querySelectorAll('details');
       d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x)y.open=false})})});

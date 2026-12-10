@@ -65,6 +65,8 @@ T = {
   baslik='Vizus: Optisyen ve Göz Hekimi Araçları',
   ozet='Optisyenler ve göz hekimleri için %d araç tek uygulamada:' % N_TR + ' cam gösterimi, ölçüm, hesap, testler, klinik araçlar ve Optisyenlik 101 kitabı.',
   h1=['Mağazada', 've klinikte', 'gereken her araç', 'tek uygulamada.'],
+  vitrin=[('studyo-0', 'Cam gösterimi', 'Progresifi|gösterin.', 20), ('simulator-0', 'Cam kalınlığı', 'Kalınlığı|kıyaslayın.', 55), ('esel-0', 'Görme eşeli', 'Görmeyi|ölçün.', 90), ('iol-0', 'IOL simülatörü', 'Merceği|anlatın.', 125), ('kitap-9', 'Optisyenlik 101', 'Kitabı|açın.', 160), ('ana', 'Tüm araçlar', 'Hepsini|bulun.', 180)],
+  vitrin_ad='Uygulamadan bir araç seçin', h_sabit='Mağazada ve klinikte gereken her araç tek uygulamada.',
   h_alt='Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.',
   sayi=[(str(N_TR), 'araç'), ('2', 'dil: Türkçe ve İngilizce'), ('0', 'toplanan kişisel veri')],
   kim_b='Kimin için?', kim=[('o', 'Optisyenler', 'Müşteriye göstererek anlatın, ölçün, hesaplayın.'), ('h', 'Göz hekimleri', 'Muayene, hasta anlatımı ve kayıt için klinik araçlar.'), ('i', 'İkisi için', 'Eğitim, oyunlar, mevzuat ve rehber.')],
@@ -103,6 +105,8 @@ T = {
   baslik='Vizus: Optician & Eye Doctor Tools',
   ozet='%d tools for opticians and eye doctors in one app:' % N_EN + ' lens demos, measurement, calculators, tests, clinical tools and the Opticianry 101 book.',
   h1=['Every tool', 'the shop and', 'the clinic need,', 'in one app.'],
+  vitrin=[('studyo-0', 'Lens demo', 'Show the|progressive.', 20), ('simulator-0', 'Lens thickness', 'Compare|thickness.', 55), ('esel-0', 'Acuity chart', 'Measure|vision.', 90), ('iol-0', 'IOL simulator', 'Explain|the lens.', 125), ('kitap-9', 'Opticianry 101', 'Open|the book.', 160), ('ana', 'All tools', 'Find|every tool.', 180)],
+  vitrin_ad='Pick a tool from the app', h_sabit='Every tool the shop and the clinic need, in one app.',
   h_alt='Vizus brings lens demos, measurement, calculators, tests and patient-education tools together for opticians and eye doctors. No account, works offline.',
   sayi=[(str(N_EN), 'tools'), ('2', 'languages: English and Turkish'), ('0', 'personal data collected')],
   kim_b='Who is it for?', kim=[('o', 'Opticians', 'Show the customer, measure and calculate.'), ('h', 'Eye doctors', 'Clinical tools for examination, patient education and records.'), ('i', 'For both', 'Learning, games and reference.')],
@@ -216,6 +220,40 @@ def sayfa(t, anahtar, baslik, ozet, govde, yol, es_yol, sinif=''):
 </html>
 '''
 
+# Açılış: araç seçilince başlık, ekran görüntüsü ve eksen işareti birlikte değişir; kendiliğinden de ilerler.
+VITRIN_JS = """function(){
+  var v=document.querySelector('.vitrin');if(!v||v.getAttribute('data-hazir'))return;v.setAttribute('data-hazir','1');
+  var serit=v.querySelector('.v-serit'),dug=serit.querySelectorAll('button'),res=v.querySelectorAll('.v-telefon img'),don=v.querySelectorAll('.v-don span'),kap=v.querySelector('.v-don'),eksen=v.querySelector('.v-eksen');
+  var az=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,z=null;
+  var sec=function(n){
+    i=n;
+    for(var k=0;k<dug.length;k++){dug[k].setAttribute('aria-pressed',k===n?'true':'false');if(res[k])res[k].className=k===n?'acik':''}
+    var s=dug[n].getAttribute('data-soz').split('|');
+    kap.classList.add('bulanik');clearTimeout(z);
+    z=setTimeout(function(){don[0].textContent=s[0];don[1].textContent=s[1];kap.classList.remove('bulanik')},az?0:240);
+    if(eksen)eksen.style.transform='rotate('+(-dug[n].getAttribute('data-aci'))+'deg)';
+    if(serit.scrollWidth>serit.clientWidth)serit.scrollLeft=dug[n].offsetLeft-(serit.clientWidth-dug[n].offsetWidth)/2;
+  };
+  for(var k=0;k<dug.length;k++)(function(k){
+    dug[k].addEventListener('click',function(){v.classList.remove('oto');sec(k)});
+    dug[k].addEventListener('animationend',function(){if(v.classList.contains('oto')&&k===i)sec((k+1)%dug.length)});
+  })(k);
+  if(eksen)eksen.style.transform='rotate('+(-dug[0].getAttribute('data-aci'))+'deg)';
+  if(!az)v.classList.add('oto');
+}"""
+
+def halka():
+    # Deneme çerçevesindeki eksen cetveli: 5 derecede bir çentik, 30 derecede bir sayı (0-180, üst yarı).
+    import math
+    c = []
+    for a in range(0, 360, 5):
+        r2 = 277 if a % 30 == 0 else 270 if a % 10 == 0 else 264
+        x, y = math.cos(math.radians(a)), -math.sin(math.radians(a))
+        c.append('M%.1f %.1fL%.1f %.1f' % (256 * x, 256 * y, r2 * x, r2 * y))
+    n = ''.join('<text x="%.1f" y="%.1f">%d</text>' % (232 * math.cos(math.radians(a)), -232 * math.sin(math.radians(a)) + 5, a) for a in range(0, 181, 30))
+    return ('<svg class="v-halka" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false"><circle r="256" /><circle r="290" />'
+            '<path d="%s" /><g class="v-sayi">%s</g><g class="v-eksen"><path d="M-296 0L-240 0M240 0L296 0" /></g></svg>') % (''.join(c), n)
+
 def indir(t, buyuk=True):
     return f'<a class="dugme{" buyuk" if buyuk else ""}" href="{MAGAZA[t["dil"]]}">{ELMA}<span>{e(t["indir"])}</span></a>'
 
@@ -242,15 +280,21 @@ def ana(t):
     pro_ad = ', '.join(pro_ad[:-1]) + (' ve ' if d == 'tr' else ' and ') + pro_ad[-1]
     t = dict(t, pro_m=[m.replace('@@PRO@@', pro_ad) for m in t['pro_m']])
     haber = '' if SURUM12_YAYINDA else f'<p class="haber"><span class="rozet">{e(t["yeni12"])}</span> {e(t["haber12"])} <a href="{t["yol"]["yeni"]}">{e(t["haber_git"])}</a></p>'
-    g = f'''<section class="kahraman">
-  <div class="kahraman-yazi">
-    <h1 class="esel">{satir}</h1>
-    <p class="giris">{e(t['h_alt'])}</p>
-    {indir(t)}
-    <p class="not">{e(t['ucretsiz'])}</p>
-    {haber}
+    v = t['vitrin']
+    soz0 = v[0][2].split('|')
+    resim = ''.join(f'<img src="/img/{d}-{k}.jpg" alt="{e(a) if i == 0 else ""}" width="660" height="1434"{" class=\"acik\"" if i == 0 else " loading=\"lazy\""}>' for i, (k, a, _, _) in enumerate(v))
+    secici = ''.join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-soz="{e(soz)}" data-aci="{aci}">{e(a)}</button>' for i, (k, a, soz, aci) in enumerate(v))
+    g = f'''<section class="vitrin">
+  <div class="v-ic">
+    <div class="v-yazi">
+      <h1><span class="v-don"><span>{e(soz0[0])}</span><span>{e(soz0[1])}</span></span><span class="v-sabit">{e(t['h_sabit'])}</span></h1>
+      <p class="v-alt">{e(t['h_alt'])}</p>
+      <div class="v-indir">{indir(t)}<p class="not">{e(t['ucretsiz'])}</p></div>
+      {haber}
+    </div>
+    <div class="v-sahne">{halka()}<div class="v-telefon">{resim}</div></div>
   </div>
-  <div class="kahraman-gorsel"><img src="/img/{d}-ana.jpg" alt="{e(t['ekran'][0][1])}" width="660" height="1434"></div>
+  <div class="v-secici" role="group" aria-label="{e(t['vitrin_ad'])}"><div class="v-serit">{secici}</div></div>
 </section>
 <section class="sayilar" aria-label="{e(t['baslik'])}">{sayi}</section>
 <section class="kim"><h2>{e(t['kim_b'])}</h2><div class="kim-iz">{kim}</div></section>
@@ -430,6 +474,7 @@ html.en footer.kabuk-en{display:block}
 .dugme.kucuk::before,.dugme.buyuk::before{content:"\\2193";font-weight:800;margin-right:2px}
 """
     js = """(function(){
+  var vitrin=@@VITRIN@@;
   var sakla=function(d){try{localStorage.setItem('vizus-dil',d)}catch(e){}};
   var oku=function(){try{return localStorage.getItem('vizus-dil')}catch(e){return null}};
   var yol=location.pathname;
@@ -439,6 +484,7 @@ html.en footer.kabuk-en{display:block}
     a.addEventListener('click',function(){sakla(a.getAttribute('data-dil'))});
   });
   var bagla=function(){
+    vitrin();
     document.querySelectorAll('.kim-s, .icindekiler, .sss').forEach(function(kap){
       var d=kap.querySelectorAll('details');
       d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x)y.open=false})})});
@@ -455,6 +501,7 @@ html.en footer.kabuk-en{display:block}
     }).catch(bagla);
   }else{bagla()}
 })();"""
+    js = js.replace('@@VITRIN@@', VITRIN_JS)
     bas_js = "(function(){var en=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}if(!s&&(navigator.language||'tr').toLowerCase().indexOf('tr')!==0){location.replace('/p/en.html')}}}})();" % json.dumps(EN_ADRES)
     tema = f"""<?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
