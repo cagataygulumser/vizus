@@ -41,4 +41,6 @@
   if(eksen)eksen.style.transform='rotate('+(-dug[0].getAttribute('data-aci'))+'deg)';
   if(!az)v.classList.add('oto');
 })();
+  // Rozet görseli yüklenemezse yerine yazılı düğme gösterilir.
+  document.querySelectorAll('.as-rozet img').forEach(function(i){var y=function(){var a=i.parentNode;if(!a||/yedek/.test(a.className))return;a.className+=' yedek';a.textContent=i.alt};if(i.complete&&!i.naturalWidth)y();else i.addEventListener('error',y)});
 })();

@@ -229,3 +229,6 @@ summary:hover span{color:var(--mavi)}
 .arac.ikonlu li{grid-template-columns:38px 1fr;gap:12px;align-items:start}
 .arac.ikonlu li div{min-width:0;padding-top:1px}
 .arac.ikonlu li div span{display:block;margin-top:2px}
+
+.as-rozet.yedek{line-height:1;background:#000;color:#fff;font:700 15px/1 var(--baslik);padding:13px 18px;border:1px solid #a6a6a6;text-decoration:none;white-space:nowrap}
+.as-rozet.buyuk.yedek{font-size:18px;padding:19px 26px}

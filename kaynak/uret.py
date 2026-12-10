@@ -263,8 +263,10 @@ def halka():
     return ('<svg class="v-halka" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false"><circle r="256" /><circle r="290" />'
             '<path d="%s" /><g class="v-sayi">%s</g><g class="v-eksen"><path d="M-296 0L-240 0M240 0L296 0" /></g></svg>') % (''.join(c), n)
 
-# Apple'ın resmî "App Store'dan indirin" rozeti: çizim Apple'ın kendi adresinden gelir, elle yeniden çizilmez (rozet kuralları).
-AS_ROZET = 'https://tools.applemediaservices.com/api/badges/download-on-the-app-store/%s/%s?size=250x83'
+# Apple'ın resmî "App Store'dan indirin" rozeti: Apple'ın rozet hizmetinden indirilen özgün SVG'ler, değiştirilmeden
+# (tools.applemediaservices.com/api/badges/download-on-the-app-store/<black|white>/<tr-tr|en-us>). Bazı kurum ağları
+# Apple'ın o adresini engellediği için dosyalar sitenin kendi görselleriyle birlikte sunulur.
+AS_ROZET = '/img/rozet/%s-%s.svg'
 
 def indir(t, buyuk=True, renk='black'):
     d = t['dil']
@@ -498,6 +500,8 @@ html.en footer.kabuk-en{display:block}
   });
   var bagla=function(){
     vitrin();
+    // Rozet görseli yüklenemezse yerine yazılı düğme gösterilir.
+    document.querySelectorAll('.as-rozet img').forEach(function(i){var y=function(){var a=i.parentNode;if(!a||/yedek/.test(a.className))return;a.className+=' yedek';a.textContent=i.alt};if(i.complete&&!i.naturalWidth)y();else i.addEventListener('error',y)});
     document.querySelectorAll('.kim-s, .icindekiler, .sss').forEach(function(kap){
       var d=kap.querySelectorAll('details');
       d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)d.forEach(function(y){if(y!==x)y.open=false})})});
