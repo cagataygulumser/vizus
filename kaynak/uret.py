@@ -10,7 +10,7 @@ UYG = os.environ.get('VIZUS_KAYNAK', '/home/claude/Vizus/Vizus')
 ALAN = 'https://vizus.cagataygulumser.com'
 # Kitap satışa açılınca True yapın; sayfalardaki "yakında" notları kalkar.
 KITAP_YAYINDA = True
-E_POSTA = 'iletisim@cagataygulumser.com'
+E_POSTA = 'vizus@cagataygulumser.com'
 MAGAZA = {'tr': 'https://apps.apple.com/tr/app/id6839302205', 'en': 'https://apps.apple.com/app/id6839302205'}
 
 X = json.load(open(os.path.join(UYG, 'Localizable.xcstrings'), encoding='utf-8'))['strings']
@@ -92,7 +92,7 @@ T = {
   y=dict(baslik='Yenilikler', ozet='Vizus sürüm notları.', h1='Yenilikler', s11='Sürüm 1.1', s11_d='9 Aralık 2026', s11_m=['Optisyenlik 101 kitabı: 18 bölüm ve ekler; içindekiler, 1. bölüm ve her bölümün ilk başlığı ücretsiz', 'Bölüm sonu soruları, işaretlenebilir kontrol listeleri, arama ve yer imleri', 'Kitap Türkçe ve İngilizce; tek satın alma ikisini de açar', 'Çeşitli iyileştirmeler ve hata düzeltmeleri'], s10='Sürüm 1.0', s10_d='8 Aralık 2026'),
   g=dict(baslik='Gizlilik politikası', ozet='Vizus hesap istemez ve kişisel veri toplamaz.', h1='Gizlilik politikası'),
   s=dict(baslik='Kullanım koşulları', ozet='Vizus kullanım koşulları.', h1='Kullanım koşulları'),
-  guncel='Son güncelleme: 9 Aralık 2026',
+  guncel='Son güncelleme: 10 Aralık 2026',
   ek_giz=('Optisyenlik 101 kitabı', 'Kitap satın alması da Apple tarafından işlenir; ödeme bilgileriniz bize ulaşmaz. Okuma ilerlemeniz ve yer imleriniz yalnızca cihazınızda tutulur.'),
   ek_sart=('Optisyenlik 101 kitabı', 'Kitabın tamamı tek seferlik, yenilenmeyen bir uygulama içi satın almayla açılır ve aynı Apple hesabındaki cihazlarınızda geri yüklenebilir. Vizus PRO abonelerine indirimli fiyat sunulur; indirimli ve normal ürün aynı içeriği açar. İade talepleri Apple\'a yapılır. Kitabın içeriği kişisel kullanım içindir; kopyalanamaz ve dağıtılamaz.'),
   yok_b='Sayfa bulunamadı', yok='Aradığınız sayfa burada değil.', yok_git='Ana sayfaya dön',
@@ -132,7 +132,7 @@ T = {
   y=dict(baslik="What's new", ozet='Vizus release notes.', h1="What's new", s11='Version 1.1', s11_d='9 December 2026', s11_m=['The Opticianry 101 book: 18 chapters and appendices; the contents, Chapter 1 and the first section of every chapter are free', 'End-of-chapter questions, tick-off checklists, search and bookmarks', 'The book is in English and Turkish; one purchase unlocks both', 'Various improvements and bug fixes'], s10='Version 1.0', s10_d='8 December 2026'),
   g=dict(baslik='Privacy policy', ozet='Vizus needs no account and collects no personal data.', h1='Privacy policy'),
   s=dict(baslik='Terms of use', ozet='Vizus terms of use.', h1='Terms of use'),
-  guncel='Last updated: 9 December 2026',
+  guncel='Last updated: 10 December 2026',
   ek_giz=('The Opticianry 101 book', 'The book purchase is also handled by Apple; your payment details never reach us. Your reading progress and bookmarks are kept only on your device.'),
   ek_sart=('The Opticianry 101 book', 'The full book is unlocked with a one-time, non-renewing in-app purchase and can be restored on devices signed in with the same Apple account. Vizus PRO subscribers are offered a lower price; the discounted and the regular product unlock the same content. Refund requests are made to Apple. The book is for personal use and may not be copied or distributed.'),
   yok_b='Page not found', yok='The page you are looking for is not here.', yok_git='Back to home',
@@ -223,22 +223,17 @@ def sayfa(t, anahtar, baslik, ozet, govde, yol, es_yol, sinif=''):
 # Açılış: araç seçilince başlık, ekran görüntüsü ve eksen işareti birlikte değişir; kendiliğinden de ilerler.
 VITRIN_JS = """function(){
   var v=document.querySelector('.vitrin');if(!v||v.getAttribute('data-hazir'))return;v.setAttribute('data-hazir','1');
-  var serit=v.querySelector('.v-serit'),dug=serit.querySelectorAll('button'),res=v.querySelectorAll('.v-telefon img'),don=v.querySelectorAll('.v-don span'),kap=v.querySelector('.v-don'),eksen=v.querySelector('.v-eksen');
-  var az=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,z=null;
-  var sec=function(n){
-    i=n;
-    for(var k=0;k<dug.length;k++){dug[k].setAttribute('aria-pressed',k===n?'true':'false');if(res[k])res[k].className=k===n?'acik':''}
-    var s=dug[n].getAttribute('data-soz').split('|');
-    kap.classList.add('bulanik');clearTimeout(z);
-    z=setTimeout(function(){don[0].textContent=s[0];don[1].textContent=s[1];kap.classList.remove('bulanik')},az?0:240);
-    if(eksen)eksen.style.transform='rotate('+(-dug[n].getAttribute('data-aci'))+'deg)';
-    if(serit.scrollWidth>serit.clientWidth)serit.scrollLeft=dug[n].offsetLeft-(serit.clientWidth-dug[n].offsetWidth)/2;
+  var serit=v.querySelector('.v-serit'),dug=serit.querySelectorAll('button'),on=v.querySelectorAll('.v-on img'),arka=v.querySelectorAll('.v-arka img');
+  var az=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,n=dug.length;
+  var sec=function(k){
+    i=k;
+    for(var j=0;j<n;j++){dug[j].setAttribute('aria-pressed',j===k?'true':'false');if(on[j])on[j].className=j===k?'acik':'';if(arka[j])arka[j].className=j===(k+1)%n?'acik':''}
+    if(serit.scrollWidth>serit.clientWidth)serit.scrollLeft=dug[k].offsetLeft-(serit.clientWidth-dug[k].offsetWidth)/2;
   };
-  for(var k=0;k<dug.length;k++)(function(k){
+  for(var k=0;k<n;k++)(function(k){
     dug[k].addEventListener('click',function(){v.classList.remove('oto');sec(k)});
-    dug[k].addEventListener('animationend',function(){if(v.classList.contains('oto')&&k===i)sec((k+1)%dug.length)});
+    dug[k].addEventListener('animationend',function(){if(v.classList.contains('oto')&&k===i)sec((k+1)%n)});
   })(k);
-  if(eksen)eksen.style.transform='rotate('+(-dug[0].getAttribute('data-aci'))+'deg)';
   if(!az)v.classList.add('oto');
 }"""
 
@@ -250,18 +245,6 @@ MENU_IKON = {
 }
 def m_ikon(k):
     return '<svg class="mi" viewBox="0 0 24 24" aria-hidden="true" focusable="false">%s</svg>' % MENU_IKON[k]
-
-def halka():
-    # Deneme çerçevesindeki eksen cetveli: 5 derecede bir çentik, 30 derecede bir sayı (0-180, üst yarı).
-    import math
-    c = []
-    for a in range(0, 360, 5):
-        r2 = 277 if a % 30 == 0 else 270 if a % 10 == 0 else 264
-        x, y = math.cos(math.radians(a)), -math.sin(math.radians(a))
-        c.append('M%.1f %.1fL%.1f %.1f' % (256 * x, 256 * y, r2 * x, r2 * y))
-    n = ''.join('<text x="%.1f" y="%.1f">%d</text>' % (232 * math.cos(math.radians(a)), -232 * math.sin(math.radians(a)) + 5, a) for a in range(0, 181, 30))
-    return ('<svg class="v-halka" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false"><circle r="256" /><circle r="290" />'
-            '<path d="%s" /><g class="v-sayi">%s</g><g class="v-eksen"><path d="M-296 0L-240 0M240 0L296 0" /></g></svg>') % (''.join(c), n)
 
 # Apple'ın resmî "App Store'dan indirin" rozeti: Apple'ın rozet hizmetinden indirilen özgün SVG'ler, değiştirilmeden
 # (tools.applemediaservices.com/api/badges/download-on-the-app-store/<black|white>/<tr-tr|en-us>). Bazı kurum ağları
@@ -297,18 +280,18 @@ def ana(t):
     t = dict(t, pro_m=[m.replace('@@PRO@@', pro_ad) for m in t['pro_m']])
     haber = '' if SURUM12_YAYINDA else f'<p class="haber"><span class="rozet">{e(t["yeni12"])}</span> {e(t["haber12"])} <a href="{t["yol"]["yeni"]}">{e(t["haber_git"])}</a></p>'
     v = t['vitrin']
-    soz0 = v[0][2].split('|')
-    resim = ''.join(f'<img src="/img/{d}-{k}.jpg" alt="{e(a) if i == 0 else ""}" width="660" height="1434"{" class=\"acik\"" if i == 0 else " loading=\"lazy\""}>' for i, (k, a, _, _) in enumerate(v))
-    secici = ''.join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-soz="{e(soz)}" data-aci="{aci}">{e(a)}</button>' for i, (k, a, soz, aci) in enumerate(v))
+    def resimler(kay):
+        return ''.join(f'<img src="/img/{d}-{k}.jpg" alt="{e(a) if i == kay and kay == 0 else ""}" width="660" height="1434"{" class=\"acik\"" if i == kay else " loading=\"lazy\""}>' for i, (k, a, _, _) in enumerate(v))
+    secici = ''.join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}">{e(a)}</button>' for i, (k, a, soz, aci) in enumerate(v))
     g = f'''<section class="vitrin">
   <div class="v-ic">
     <div class="v-yazi">
-      <h1><span class="v-don"><span>{e(soz0[0])}</span><span>{e(soz0[1])}</span></span><span class="v-sabit">{e(t['h_sabit'])}</span></h1>
+      <h1>{e(t['h_sabit'])}</h1>
       <p class="v-alt">{e(t['h_alt'])}</p>
-      <div class="v-indir">{indir(t, renk='white')}<p class="not">{e(t['ucretsiz'])}</p></div>
+      <div class="v-indir">{indir(t)}<p class="not">{e(t['ucretsiz'])}</p></div>
       {haber}
     </div>
-    <div class="v-sahne">{halka()}<div class="v-telefon">{resim}</div></div>
+    <div class="v-sahne"><div class="v-telefon v-arka" aria-hidden="true">{resimler(1)}</div><div class="v-telefon v-on">{resimler(0)}</div></div>
   </div>
   <div class="v-secici" role="group" aria-label="{e(t['vitrin_ad'])}"><div class="v-serit">{secici}</div></div>
 </section>
@@ -484,7 +467,7 @@ def blogger():
 html.en .kabuk-tr{display:none}
 html.en header.kabuk-en{display:flex}
 html.en footer.kabuk-en{display:block}
-.ust nav a.secili{background:var(--lacivert);color:#fff}
+.ust nav a.secili{background:var(--mavi-zemin);color:var(--mavi)}
 #main{padding:0;max-width:none}
 #main>.widget{margin:0}
 """

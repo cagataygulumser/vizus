@@ -181,60 +181,6 @@ summary:hover span{color:var(--mavi)}
 .haber .rozet{margin:0 6px 0 0;vertical-align:1px}
 .haber a{font-weight:700;color:var(--lacivert);white-space:nowrap}
 
-/* Açılış (vitrin): koyu sahne. Araç seçilince başlık, ekran ve eksen işareti birlikte "odaklanır". */
-.vitrin{padding:0!important;max-width:none!important;background:#0b2a5c;color:#fff;position:relative;overflow:hidden;isolation:isolate}
-.v-ic{max-width:1180px;margin:0 auto;padding:clamp(40px,6vw,84px) clamp(16px,5vw,56px) 0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:start}
-.v-yazi{padding-bottom:clamp(36px,5vw,64px)}
-.vitrin h1{color:#fff;font-weight:800;letter-spacing:-.025em}
-.v-don{display:block;font-size:clamp(50px,7.4vw,102px);line-height:.96;transition:filter .24s ease,opacity .24s ease}
-.v-don span{display:block;white-space:nowrap}
-.v-don.bulanik{filter:blur(14px);opacity:.25}
-.v-sabit{display:block;font-size:clamp(19px,2.2vw,25px);line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#ffd400;margin-top:22px;max-width:19em;text-wrap:balance}
-.v-alt{font-size:clamp(16.5px,1.6vw,18.5px);line-height:1.55;color:#c9d8f3;max-width:33em;margin-top:14px}
-.v-indir{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:28px}
-.v-indir .not{color:#9db8ea;margin:0}
-.vitrin .haber{color:#c9d8f3;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14)}
-.vitrin .haber a{color:#fff}
-.vitrin :focus-visible{outline-color:#ffd400}
-.v-sahne{position:relative;align-self:stretch;min-height:520px;display:flex;justify-content:center;padding-left:clamp(0px,4vw,60px)}
-.v-halka{position:absolute;left:calc(50% + clamp(0px,2vw,30px));top:330px;width:700px;height:700px;margin:-350px 0 0 -350px;overflow:visible;pointer-events:none}
-.v-halka circle{fill:none;stroke:rgba(255,255,255,.2);stroke-width:1.2}
-.v-halka circle:first-child{fill:rgba(47,134,255,.13)}
-.v-halka>path{stroke:rgba(255,255,255,.42);stroke-width:1.2;fill:none}
-.v-sayi text{fill:#9db8ea;font:600 13px var(--baslik);text-anchor:middle}
-.v-eksen{transition:transform .9s cubic-bezier(.3,.9,.3,1)}
-.v-eksen path{stroke:#ffd400;stroke-width:5;stroke-linecap:round;fill:none}
-.v-telefon{position:relative;width:min(318px,70vw);aspect-ratio:660/1434;margin-bottom:-150px;border-radius:44px;border:9px solid #0d1626;background:#0d1626;box-shadow:0 50px 90px -30px rgba(2,10,30,.85),0 0 0 1.5px rgba(255,255,255,.16);overflow:hidden;align-self:flex-start}
-.v-telefon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;filter:blur(16px);transform:scale(1.04);transition:opacity .5s ease,filter .6s ease,transform .6s ease}
-.v-telefon img.acik{opacity:1;filter:none;transform:none}
-.v-secici{position:relative;z-index:2;background:#071d42;border-top:1px solid rgba(255,255,255,.12)}
-.v-serit{max-width:1180px;margin:0 auto;padding:0 clamp(16px,5vw,56px);display:grid;grid-template-columns:repeat(6,1fr);overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth}
-.v-serit::-webkit-scrollbar{display:none}
-.v-serit button{position:relative;appearance:none;background:none;border:0;margin:0;cursor:pointer;text-align:left;padding:20px 14px 22px 0;font:700 16px/1.2 var(--baslik);color:#9db8ea;white-space:nowrap;transition:color .2s}
-.v-serit button:hover{color:#fff}
-.v-serit button[aria-pressed=true]{color:#fff}
-.v-serit button::before,.v-serit button::after{content:"";position:absolute;left:0;right:14px;top:-1px;height:3px;border-radius:0 0 3px 3px}
-.v-serit button[aria-pressed=true]::before{background:rgba(255,255,255,.22)}
-.v-serit button[aria-pressed=true]::after{background:#ffd400;transform-origin:left}
-.oto .v-serit button[aria-pressed=true]::after{animation:v-sure 5.2s linear both}
-.oto .v-serit:hover button::after,.oto .v-serit:focus-within button::after{animation-play-state:paused}
-@keyframes v-sure{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes v-odak{from{filter:blur(18px);opacity:0}to{filter:none;opacity:1}}
-.v-don,.v-telefon{animation:v-odak .9s ease-out both}
-.v-telefon{animation-delay:.15s}
-@media (max-width:900px){
-  .vitrin{display:flex;flex-direction:column}
-  .v-ic{display:contents}
-  .v-yazi{padding:36px clamp(16px,5vw,56px) 30px;order:1}
-  .v-secici{order:2;border-bottom:1px solid rgba(255,255,255,.12)}
-  .v-sahne{min-height:0;height:360px;order:3;padding:34px 0 0;overflow:hidden}
-  .v-halka{left:50%;top:260px;width:600px;height:600px;margin:-300px 0 0 -300px}
-  .v-telefon{width:250px;margin-bottom:0}
-  .v-serit{display:flex;gap:6px}
-  .v-serit button{padding:18px 16px 20px 0;flex:none}
-}
-@media (prefers-reduced-motion:reduce){.v-don,.v-telefon{animation:none}.v-don,.v-telefon img,.v-eksen{transition:none}.v-serit{scroll-behavior:auto}}
-
 /* App Store rozeti (Apple'ın resmî çizimi; oranı ve rengi değiştirilmez) */
 .as-rozet{display:inline-block;line-height:0;border-radius:9px;transition:transform .15s}
 .as-rozet img{height:40px;width:auto;display:block}
@@ -261,12 +207,122 @@ summary:hover span{color:var(--mavi)}
 .as-rozet.yedek{line-height:1;background:#000;color:#fff;font:700 15px/1 var(--baslik);padding:13px 18px;border:1px solid #a6a6a6;text-decoration:none;white-space:nowrap}
 .as-rozet.buyuk.yedek{font-size:18px;padding:19px 26px}
 
+/* ===== Sade görünüm: açık zemin, ince çizgi, tek vurgu rengi (mavi), tek koyu an (PRO kartı) ===== */
+:root{--lacivert:#0f1b3d;--mavi:#004aad;--murekkep:#0f1b3d;--soluk:#5a6682;--zemin:#f5f7fb;--kart:#fff;--cizgi:#e2e7f1;--mavi-zemin:#eaf0fb}
+body{line-height:1.6;color:#2b3554}
+h1,h2,h3{color:var(--murekkep);letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.1vw,38px);font-weight:600}
+h3{font-size:19px;font-weight:600}
+.giris{color:#4a5673;font-size:clamp(17px,1.7vw,19px)}
+.not{font-size:14px}
+.rozet{background:var(--mavi-zemin);color:var(--mavi);font:600 13px/1 var(--govde);letter-spacing:0;text-transform:none;border-radius:999px;padding:6px 11px}
+.ok{border-bottom:0;padding-bottom:0;color:var(--mavi);font:600 16.5px/1.3 var(--govde)}
+.ok:hover{text-decoration:underline}
+.dugme{background:var(--murekkep);border-radius:10px;font-weight:600;box-shadow:none}
+
+/* Üst çubuk */
+.ust{background:rgba(255,255,255,.88);padding-block:12px}
+.marka{font-weight:700;font-size:21px;letter-spacing:-.02em}
+.marka svg{width:32px;height:32px;border-radius:8px}
+.ust nav a{font-weight:500;color:#33405f;padding:8px 11px;border-radius:9px}
+.ust nav a:hover{background:#eef2f9}
+.ust nav a[aria-current]{background:var(--mavi-zemin);color:var(--mavi)}
+.dil{font-weight:500}
+
+/* Açılış */
+.vitrin{padding:0!important;max-width:none!important;background:linear-gradient(180deg,#fff 0,var(--zemin) 100%);overflow:hidden}
+.v-ic{max-width:1180px;margin:0 auto;padding:clamp(36px,6vw,84px) clamp(16px,5vw,56px) 0;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(24px,5vw,72px);align-items:center}
+.v-yazi{padding-bottom:clamp(36px,6vw,84px)}
+.vitrin h1{font-size:clamp(34px,4.4vw,56px);line-height:1.08;font-weight:600;letter-spacing:-.03em;text-wrap:balance}
+.v-alt{font-size:clamp(17px,1.6vw,19.5px);line-height:1.6;color:#4a5673;max-width:31em;margin-top:20px}
+.v-indir{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:30px}
+.v-indir .not{margin:0}
+.vitrin .haber{margin-top:30px;font-size:15px;color:#4a5673;max-width:36em}
+.vitrin .haber a{color:var(--mavi);font-weight:600;text-decoration:none}
+.vitrin .haber a:hover{text-decoration:underline}
+.v-sahne{position:relative;align-self:end;height:clamp(430px,42vw,540px);display:flex;justify-content:center}
+.v-sahne::before{content:"";position:absolute;left:50%;top:6%;width:132%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#dbe6fa 0,rgba(219,230,250,0) 100%)}
+.v-telefon{position:relative;z-index:1;flex:none;width:min(290px,64vw);aspect-ratio:660/1434;align-self:flex-start;border-radius:42px;border:8px solid #10182e;background:#10182e;overflow:hidden;box-shadow:0 44px 80px -40px rgba(15,27,61,.5),0 14px 28px -16px rgba(15,27,61,.22)}
+.v-telefon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .55s ease}
+.v-telefon img.acik{opacity:1}
+.v-on{transform:translateX(-52px)}
+.v-arka{position:absolute;z-index:0;left:50%;top:54px;margin-left:-12px;width:min(256px,56vw);border-width:7px;border-radius:38px;opacity:.9;box-shadow:0 30px 60px -36px rgba(15,27,61,.4)}
+.v-arka::after{content:"";position:absolute;inset:0;background:rgba(245,247,251,.5)}
+.v-secici{position:relative;z-index:2;background:#fff;border-block:1px solid var(--cizgi)}
+.v-serit{max-width:1180px;margin:0 auto;padding:0 clamp(16px,5vw,56px);display:flex;gap:clamp(18px,3vw,40px);overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth}
+.v-serit::-webkit-scrollbar{display:none}
+.v-serit button{position:relative;flex:none;appearance:none;background:none;border:0;margin:0;cursor:pointer;padding:18px 0 17px;font:500 15.5px/1.2 var(--govde);color:var(--soluk);white-space:nowrap;transition:color .2s}
+.v-serit button:hover,.v-serit button[aria-pressed=true]{color:var(--murekkep)}
+.v-serit button::after{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--mavi);transform:scaleX(0);transform-origin:left}
+.v-serit button[aria-pressed=true]::after{transform:scaleX(1)}
+.oto .v-serit button[aria-pressed=true]::after{animation:v-sure 6s linear both}
+.oto .v-serit:hover button::after,.oto .v-serit:focus-within button::after{animation-play-state:paused}
+@keyframes v-sure{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* Sayılar: ince rakam, çizgiyle ayrılmış */
+.sayilar{background:none;gap:0;border:0;max-width:1180px!important;padding:clamp(30px,4.4vw,52px) clamp(16px,5vw,56px)!important}
+.sayilar div{background:none;display:block;padding:0 clamp(14px,3vw,40px);border-left:1px solid var(--cizgi)}
+.sayilar div:first-child{border-left:0;padding-left:0}
+.sayilar b{display:block;font:500 clamp(36px,4.4vw,54px)/1 var(--baslik);color:var(--murekkep);letter-spacing:-.03em}
+.sayilar span{display:block;margin-top:8px;font-weight:500;font-size:15px}
+
+/* Kartlar ve listeler */
+.kim{padding-top:clamp(20px,3vw,36px)!important}
+.kim-s{border-radius:16px;padding:24px;box-shadow:0 1px 2px rgba(15,27,61,.04)}
+.kim-s summary>span{font:600 16.5px/1.25 var(--govde);color:var(--murekkep)}
+summary small{font-weight:500}
+summary small::after{font-weight:500}
+.arac li b{font-weight:600;color:var(--murekkep)}
+.pro{background:#ffe9a6;color:#5c4500;font-weight:700}
+.pro.yeni{background:var(--mavi-zemin);color:var(--mavi)}
+.uclu>div,.ikili-i>div{border-radius:16px}
+.serit img{border-radius:22px;border:1px solid var(--cizgi);background:#fff;box-shadow:0 20px 40px -30px rgba(15,27,61,.4)}
+.serit figcaption{font-weight:500}
+
+/* PRO: sayfadaki tek koyu an */
+.pro-b{max-width:1180px!important;background:none;color:inherit;padding-block:clamp(20px,3vw,40px)!important}
+.pro-b>div{max-width:none;background:#0f1b3d;color:#fff;border-radius:24px;padding:clamp(28px,5vw,60px)}
+.pro-b h2{color:#fff}
+.pro-b .giris{color:#c4cfe8;max-width:34em}
+.pro-b .not{color:#9fb0d6}
+.tik li::before{border-color:#7fb0ff;border-width:2px}
+.fiyat{font-weight:600;font-size:19px}
+
+/* Kitap, metin sayfaları */
+.kitap-t img{transform:none;border:7px solid #10182e;border-radius:30px;box-shadow:0 36px 70px -40px rgba(15,27,61,.5)}
+.kitap-k h1{font-size:clamp(40px,5.6vw,68px);font-weight:600;letter-spacing:-.03em;color:var(--murekkep)}
+.kahraman-gorsel img{border-color:#10182e;box-shadow:0 40px 80px -44px rgba(15,27,61,.5)}
+.kahraman-gorsel::before{background:radial-gradient(closest-side,#dbe6fa,transparent)}
+.ust-yazi{font:600 13px/1 var(--govde);letter-spacing:.08em}
+.yazar{font-weight:600}
+.metin h1{font-weight:600;font-size:clamp(34px,4.6vw,52px);letter-spacing:-.03em;color:var(--murekkep)}
+.icindekiler summary,.sss summary{font-weight:600}
+.surum .arac li::before{background:var(--mavi)}
+.alt{margin-top:56px}
+
+@media (max-width:900px){
+  .vitrin{display:flex;flex-direction:column}
+  .v-ic{display:contents}
+  .v-yazi{padding:34px clamp(16px,5vw,56px) 30px;order:1}
+  .v-secici{order:3}
+  .v-sahne{order:2;align-self:stretch;height:380px;overflow:hidden}
+  .v-telefon{width:240px}
+  .v-on{transform:translateX(-36px)}
+  .v-arka{width:212px;top:40px;margin-left:-6px}
+  .sayilar{grid-template-columns:1fr}
+  .sayilar div{border-left:0;border-top:1px solid var(--cizgi);padding:16px 0;display:flex;align-items:baseline;gap:12px}
+  .sayilar div:first-child{border-top:0;padding-top:0}
+  .sayilar span{margin:0}
+  .pro-b>div{border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){.v-telefon img{transition:none}.v-serit{scroll-behavior:auto}}
+
 /* Blogger: iki dilin kabuğu temada birlikte durur; sayfanın diline göre biri gösterilir. */
 .kabuk-en{display:none}
 html.en .kabuk-tr{display:none}
 html.en header.kabuk-en{display:flex}
 html.en footer.kabuk-en{display:block}
-.ust nav a.secili{background:var(--lacivert);color:#fff}
+.ust nav a.secili{background:var(--mavi-zemin);color:var(--mavi)}
 #main{padding:0;max-width:none}
 #main>.widget{margin:0}
 
@@ -294,14 +350,14 @@ html.en footer.kabuk-en{display:block}
 <section class="vitrin">
   <div class="v-ic">
     <div class="v-yazi">
-      <h1><span class="v-don"><span>Progresifi</span><span>gösterin.</span></span><span class="v-sabit">Mağazada ve klinikte gereken her araç tek uygulamada.</span></h1>
+      <h1>Mağazada ve klinikte gereken her araç tek uygulamada.</h1>
       <p class="v-alt">Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.</p>
-      <div class="v-indir"><a class="as-rozet buyuk" href="https://apps.apple.com/tr/app/id6839302205"><img src="https://cagataygulumser.github.io/vizus/img/rozet/white-tr-tr.svg" alt="App Store&#x27;dan indirin" width="151" height="40" /></a><p class="not">Ücretsiz indirilir · iPhone ve iPad</p></div>
+      <div class="v-indir"><a class="as-rozet buyuk" href="https://apps.apple.com/tr/app/id6839302205"><img src="https://cagataygulumser.github.io/vizus/img/rozet/black-tr-tr.svg" alt="App Store&#x27;dan indirin" width="151" height="40" /></a><p class="not">Ücretsiz indirilir · iPhone ve iPad</p></div>
       <p class="haber"><span class="rozet">1.2 ile geliyor</span> 14 oyun, Ders Defteri, mevzuatın güncel metni ve yeni kitap okuyucu. <a href="/p/yenilikler.html">Neler geliyor?</a></p>
     </div>
-    <div class="v-sahne"><svg class="v-halka" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false"><circle r="256" /><circle r="290" /><path d="M256.0 -0.0L277.0 -0.0M255.0 -22.3L263.0 -23.0M252.1 -44.5L265.9 -46.9M247.3 -66.3L255.0 -68.3M240.6 -87.6L253.7 -92.3M232.0 -108.2L239.3 -111.6M221.7 -128.0L239.9 -138.5M209.7 -146.8L216.3 -151.4M196.1 -164.6L206.8 -173.6M181.0 -181.0L186.7 -186.7M164.6 -196.1L173.6 -206.8M146.8 -209.7L151.4 -216.3M128.0 -221.7L138.5 -239.9M108.2 -232.0L111.6 -239.3M87.6 -240.6L92.3 -253.7M66.3 -247.3L68.3 -255.0M44.5 -252.1L46.9 -265.9M22.3 -255.0L23.0 -263.0M0.0 -256.0L0.0 -277.0M-22.3 -255.0L-23.0 -263.0M-44.5 -252.1L-46.9 -265.9M-66.3 -247.3L-68.3 -255.0M-87.6 -240.6L-92.3 -253.7M-108.2 -232.0L-111.6 -239.3M-128.0 -221.7L-138.5 -239.9M-146.8 -209.7L-151.4 -216.3M-164.6 -196.1L-173.6 -206.8M-181.0 -181.0L-186.7 -186.7M-196.1 -164.6L-206.8 -173.6M-209.7 -146.8L-216.3 -151.4M-221.7 -128.0L-239.9 -138.5M-232.0 -108.2L-239.3 -111.6M-240.6 -87.6L-253.7 -92.3M-247.3 -66.3L-255.0 -68.3M-252.1 -44.5L-265.9 -46.9M-255.0 -22.3L-263.0 -23.0M-256.0 -0.0L-277.0 -0.0M-255.0 22.3L-263.0 23.0M-252.1 44.5L-265.9 46.9M-247.3 66.3L-255.0 68.3M-240.6 87.6L-253.7 92.3M-232.0 108.2L-239.3 111.6M-221.7 128.0L-239.9 138.5M-209.7 146.8L-216.3 151.4M-196.1 164.6L-206.8 173.6M-181.0 181.0L-186.7 186.7M-164.6 196.1L-173.6 206.8M-146.8 209.7L-151.4 216.3M-128.0 221.7L-138.5 239.9M-108.2 232.0L-111.6 239.3M-87.6 240.6L-92.3 253.7M-66.3 247.3L-68.3 255.0M-44.5 252.1L-46.9 265.9M-22.3 255.0L-23.0 263.0M-0.0 256.0L-0.0 277.0M22.3 255.0L23.0 263.0M44.5 252.1L46.9 265.9M66.3 247.3L68.3 255.0M87.6 240.6L92.3 253.7M108.2 232.0L111.6 239.3M128.0 221.7L138.5 239.9M146.8 209.7L151.4 216.3M164.6 196.1L173.6 206.8M181.0 181.0L186.7 186.7M196.1 164.6L206.8 173.6M209.7 146.8L216.3 151.4M221.7 128.0L239.9 138.5M232.0 108.2L239.3 111.6M240.6 87.6L253.7 92.3M247.3 66.3L255.0 68.3M252.1 44.5L265.9 46.9M255.0 22.3L263.0 23.0" /><g class="v-sayi"><text x="232.0" y="5.0">0</text><text x="200.9" y="-111.0">30</text><text x="116.0" y="-195.9">60</text><text x="0.0" y="-227.0">90</text><text x="-116.0" y="-195.9">120</text><text x="-200.9" y="-111.0">150</text><text x="-232.0" y="5.0">180</text></g><g class="v-eksen"><path d="M-296 0L-240 0M240 0L296 0" /></g></svg><div class="v-telefon"><img src="https://cagataygulumser.github.io/vizus/img/tr-studyo-0.jpg" alt="Cam gösterimi" width="660" height="1434" class="acik" /><img src="https://cagataygulumser.github.io/vizus/img/tr-simulator-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-esel-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-iol-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-kitap-9.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-ana.jpg" alt="" width="660" height="1434" loading="lazy" /></div></div>
+    <div class="v-sahne"><div class="v-telefon v-arka" aria-hidden="true"><img src="https://cagataygulumser.github.io/vizus/img/tr-studyo-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-simulator-0.jpg" alt="" width="660" height="1434" class="acik" /><img src="https://cagataygulumser.github.io/vizus/img/tr-esel-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-iol-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-kitap-9.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-ana.jpg" alt="" width="660" height="1434" loading="lazy" /></div><div class="v-telefon v-on"><img src="https://cagataygulumser.github.io/vizus/img/tr-studyo-0.jpg" alt="Cam gösterimi" width="660" height="1434" class="acik" /><img src="https://cagataygulumser.github.io/vizus/img/tr-simulator-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-esel-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-iol-0.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-kitap-9.jpg" alt="" width="660" height="1434" loading="lazy" /><img src="https://cagataygulumser.github.io/vizus/img/tr-ana.jpg" alt="" width="660" height="1434" loading="lazy" /></div></div>
   </div>
-  <div class="v-secici" role="group" aria-label="Uygulamadan bir araç seçin"><div class="v-serit"><button type="button" aria-pressed="true" data-soz="Progresifi|gösterin." data-aci="20">Cam gösterimi</button><button type="button" aria-pressed="false" data-soz="Kalınlığı|kıyaslayın." data-aci="55">Cam kalınlığı</button><button type="button" aria-pressed="false" data-soz="Görmeyi|ölçün." data-aci="90">Görme eşeli</button><button type="button" aria-pressed="false" data-soz="Merceği|anlatın." data-aci="125">IOL simülatörü</button><button type="button" aria-pressed="false" data-soz="Kitabı|açın." data-aci="160">Optisyenlik 101</button><button type="button" aria-pressed="false" data-soz="Hepsini|bulun." data-aci="180">Tüm araçlar</button></div></div>
+  <div class="v-secici" role="group" aria-label="Uygulamadan bir araç seçin"><div class="v-serit"><button type="button" aria-pressed="true">Cam gösterimi</button><button type="button" aria-pressed="false">Cam kalınlığı</button><button type="button" aria-pressed="false">Görme eşeli</button><button type="button" aria-pressed="false">IOL simülatörü</button><button type="button" aria-pressed="false">Optisyenlik 101</button><button type="button" aria-pressed="false">Tüm araçlar</button></div></div>
 </section>
 <section class="sayilar" aria-label="Vizus: Optisyen ve Göz Hekimi Araçları"><div><b>68</b><span>araç</span></div><div><b>2</b><span>dil: Türkçe ve İngilizce</span></div><div><b>0</b><span>toplanan kişisel veri</span></div></section>
 <section class="kim"><h2>Kimin için?</h2><div class="kim-iz"><section class="kim-s"><h3>Optisyenler</h3><p>Müşteriye göstererek anlatın, ölçün, hesaplayın.</p><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/studyo.webp" alt="" width="44" height="44" loading="lazy" /><span>Mağazada göster</span><small>11 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/studyo.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Cam Gösterim Stüdyosu</b> <i class="pro">PRO</i><span>Kaplama, kalınlık, progresif ve renkli camı canlı gösterin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/simulator.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Gözlük Camı Simülatörü</b> <i class="pro">PRO</i><span>PD, montaj yüksekliği, prizmatik etki ve kenar kalınlığı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/pdolcer.webp" alt="" width="38" height="38" loading="lazy" /><div><b>PD ve Montaj Yüksekliği Ölçer</b><span>Kamerayla, gözlük yüzdeyken ölçüm</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/tarayici.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Çerçeve Tarayıcı</b><span>Fotoğraftan cam şekli ve 3B kalınlık önizlemesi</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/deneme.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Sanal Gözlük Deneme</b><span>Kamerada gerçek ölçekli çerçeve</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/gorus.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Böyle Görüyor</b><span>Miyopi, astigmat, katarakt… nasıl görünür?</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/miyopikontrol.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Miyopi Kontrol Camları</b> <i class="pro yeni">1.2</i><span>DIMS, HALT, CARE, DOT: teknolojiler yan yana</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/mavi.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Mavi Işık Simülatörü</b><span>Filtreli camın görsel farkı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/surucu.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Sürücü Camı Simülatörü</b><span>Gece sürüşünde parlama ve kontrast</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/polarize.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Polarize Testi</b><span>Camın polarize olup olmadığını gösterin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/yuzsekli.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Yüz Şekli Testi</b><span>Yüz şekline göre çerçeve formu</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/formuller.webp" alt="" width="44" height="44" loading="lazy" /><span>Ölçü ve hesap</span><small>10 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/formuller.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Optik Hesaplayıcı</b><span>Transpoze, verteks, desantrasyon, kalınlık ve prizma tek ekranda</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/atolye.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Atölye Simülatörü</b><span>Merkezleme ve ham cam çapı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/foko.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Fokometre Simülatörü</b><span>Lensmetre okuma alıştırması</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/cerceve.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Çerçeve Ölçüsü Okuyucu</b><span>52□18-140 ne demek?</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/receteoku.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Reçete: Oku ve Alıştır</b><span>Reçete değerlerinin açıklaması ve yazma alıştırması</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/lenskutu.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Lens Kutusu Okuyucu</b><span>BC, DIA, PWR, CYL, AX</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/guneskat.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Güneş Gözlüğü Kategorisi</b><span>Kategori 0–4 ve işaretler</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/sgk.webp" alt="" width="38" height="38" loading="lazy" /><div><b>SGK Katkı Payı Hesaplayıcı</b><span>Çerçeve ve cam katkı tutarı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/mesafe.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Ekran Mesafesi Ölçer</b><span>Kamerayla çalışma mesafesi</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/anizo.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Anizometropi Hesaplayıcı</b><span>Görüntü boyutu farkı ve okurken dikey prizma</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-renk.webp" alt="" width="44" height="44" loading="lazy" /><span>Müşteriyle testler</span><small>12 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-renk.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Renk Körlüğü Testi</b><span>Sayı ve şekil plakaları, D-15 renk dizme</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-astigmat.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Astigmat Testi</b><span>Saat kadranı çizgileriyle astigmat taraması</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-amsler.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Amsler (Sarı Nokta) Testi</b><span>Sarı nokta için ızgara; bozulan kareleri işaretleyin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-keskinlik.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Görme Keskinliği Testi</b><span>E harfiyle uzak görme taraması</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-yakin.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Yakın Okuma Kartı</b><span>Mesafeye göre kendini ayarlayan okuma kartı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-kontrast.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Kontrast Duyarlılığı Testi</b><span>Soluklaşan harflerle kontrast duyarlılığı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-duokrom.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Kırmızı-Yeşil (Duokrom) Testi</b><span>Kırmızı-yeşil zeminle numara dengesi</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-kornokta.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Kör Nokta Testi</b><span>Kör noktanızı kendiniz bulun</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-baskin.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Baskın Göz Testi</b><span>Hangi gözünüzün baskın olduğunu bulun</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-ardil.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Ardıl Görüntü Testi</b><span>Karşıt renklerde ardıl görüntü deneyi</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-siralama.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Renk Tonu Sıralama Oyunu</b><span>Renkleri tonuna göre dizin; klinik puanlama için D-15</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-yarisma.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Göz Sağlığı Bilgi Yarışması</b><span>Göz sağlığı üzerine 10 soruluk yarışma</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-kuru.webp" alt="" width="44" height="44" loading="lazy" /><span>Kısa anketler</span><small>5 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-kuru.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Kuru Göz Testi</b><span>Belirtilere göre kuru göz puanı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-yorgunluk.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Dijital Göz Yorgunluğu Testi</b><span>Ekran kullanımı ve belirtilere göre puan</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-miyopi.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Çocuk Miyopi Risk Testi</b><span>Çocuğun alışkanlıklarına göre risk düzeyi</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-glokom.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Glokom Risk Testi</b><span>Bilinen risk etkenlerini yoklar</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/t-muayene.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Ne Zaman Göz Muayenesi?</b><span>Yaşa ve riske göre önerilen muayene aralığı</span></div></li></ul></details></section><section class="kim-s"><h3>Göz hekimleri</h3><p>Muayene, hasta anlatımı ve kayıt için klinik araçlar.</p><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/esel.webp" alt="" width="44" height="44" loading="lazy" /><span>Muayene</span><small>4 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/esel.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Görme Eşeli</b><span>Ayarlanabilir mesafe, kalibre optotip</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/fiks.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Fiksasyon Hedefi</b><span>Çocuklar için dikkat çekici hedefler</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/pupil.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Pupilla Cetveli ve Işık</b><span>Muayene ışığı ve çap cetveli</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/alan.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Görme Alanı Taraması</b><span>Eşik üstü tarama</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/okn.webp" alt="" width="44" height="44" loading="lazy" /><span>Şaşılık ve nöro-oftalmoloji</span><small>5 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/okn.webp" alt="" width="38" height="38" loading="lazy" /><div><b>OKN Tamburu</b><span>Optokinetik nistagmus şeritleri</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/worth.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Worth 4 Nokta</b><span>Füzyon ve supresyon</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/parks.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Parks Üç Adım Testi</b><span>Parks-Bielschowsky karar yardımcısı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/sasilik.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Örtme Testi Simülatörü</b><span>Şaşılık ve örtme-açma eğitimi</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/desat.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Kırmızı Desatürasyon</b><span>Optik sinir için renk doygunluğu karşılaştırması</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/iol.webp" alt="" width="44" height="44" loading="lazy" /><span>Cerrahi ve hasta anlatımı</span><small>4 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/iol.webp" alt="" width="38" height="38" loading="lazy" /><div><b>IOL Simülatörü</b> <i class="pro">PRO</i><span>Göz içi mercek görüşünü hastaya gösterin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/defokus.webp" alt="" width="38" height="38" loading="lazy" /><div><b>GİL Defokus Eşeli</b><span>Mercek defokus eğrisini mesafeye göre eşelde gösterin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/reksis.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Kapsüloreksis Alıştırması</b><span>El becerisi alıştırması</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/indirekt.webp" alt="" width="38" height="38" loading="lazy" /><div><b>İndirekt Oftalmoskopi</b><span>Ters görüntü alıştırması</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/kamera.webp" alt="" width="44" height="44" loading="lazy" /><span>Kayıt ve çizim</span><small>3 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/kamera.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Biyomikroskop Kamera</b> <i class="pro">PRO</i><span>Slit lamba fotoğraf yardımcısı</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/cizim.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Kornea ve Retina Çizimi</b> <i class="pro">PRO</i><span>Şema üstüne bulgu çizin, paylaşın</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/icd.webp" alt="" width="38" height="38" loading="lazy" /><div><b>ICD-10 Göz Kodları</b><span>Tanı kodu arama</span></div></li></ul></details></section><section class="kim-s"><h3>İkisi için</h3><p>Eğitim, oyunlar, mevzuat ve rehber.</p><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/kitap.webp" alt="" width="44" height="44" loading="lazy" /><span>Eğitim</span><small>11 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/kitap.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Optisyenlik 101</b><span>Saha rehberi kitabı: 18 bölüm, sorular ve kontrol listeleri</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/anatomi.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Göz Anatomisi Bulmacası</b><span>Parçaları yerine koyun</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/torik.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Torik Lens Rotasyonu</b><span>LARS kuralı alıştırması</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/isin.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Işın Laboratuvarı</b><span>Mercek, prizma ve göz modeli</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/formulkart.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Formül Kartları</b><span>En çok kullanılan 26 optik formül; çevirin, tekrar edin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/sinav.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Akademi ve Sınav Merkezi</b><span>Kısa dersler ve 12 dersin 1.600 soruluk sınavları</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/defter.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Ders Defteri</b> <i class="pro yeni">1.2</i><span>Notlar, yanlışlarım, terimlerim; tekrar kartları ve PDF</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/sozluk.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Optik Sözlük</b><span>Terimler, sade açıklamalar</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/atlas.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Canlı Göz Atlası</b><span>Kamerada kendi gözünüz üstünde anatomi</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/tarih.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Optik ve Göz Sağlığı Tarihi</b><span>Zaman çizelgesi</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/gunler.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Önemli Günler</b><span>Göz sağlığı takvimi ve hatırlatma bildirimleri</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/kanun.webp" alt="" width="44" height="44" loading="lazy" /><span>Mevzuat</span><small>4 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/kanun.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Mevzuat Kütüphanesi</b><span>Kanun, yönetmelik ve tebliğler: özet ve güncel metin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/ehliyet.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Ehliyet Göz Şartı ve Kodları</b><span>Görme şartı kontrolü ve göz kodları</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/meslek.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Meslek Göz Şartı</b><span>Mesleklere göre görme koşulları</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/engel.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Görme Engel Oranı</b><span>Oran hesaplama</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/yakin.webp" alt="" width="44" height="44" loading="lazy" /><span>Rehber</span><small>1 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/yakin.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Optik Mağazalar ve Göz Merkezleri</b><span>81 ilde 5.064 optik mağaza ve 1.141 göz merkezi; rehber ve harita</span></div></li></ul></details><details><summary><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/gunvaka.webp" alt="" width="44" height="44" loading="lazy" /><span>Oyunlar</span><small>14 araç</small></summary><ul class="arac ikonlu"><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/gunvaka.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Günün Vakası</b> <i class="pro yeni">1.2</i><span>Her gün yeni bir vaka; seriyi bozmayın</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/hatabul.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Hatayı Bul</b> <i class="pro yeni">1.2</i><span>Teslimden önce reçete ile ölçümü karşılaştırın</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/fokoyaris.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Fokometre Yarışı</b> <i class="pro yeni">1.2</i><span>Hedefi okuyun, reçeteyi süre dolmadan yazın</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/transpoze.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Transpozisyon Düellosu</b> <i class="pro yeni">1.2</i><span>Rakipten önce öteki silindir yazımına çevirin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/musteri.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Müşteri Geldi</b> <i class="pro yeni">1.2</i><span>Zor anlarda doğru cümleyi seçin, güveni koruyun</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/cerceveusta.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Çerçeve Ustası</b> <i class="pro yeni">1.2</i><span>Reçeteye ve yüze en uygun çerçeveyi seçin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/fundusavci.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Fundus Avcısı</b> <i class="pro yeni">1.2</i><span>Çizimdeki bulgudan tanıya gidin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/retino.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Retinoskopi Refleksi</b> <i class="pro yeni">1.2</i><span>Refleksi izleyin, nötralize edin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/sasidedektif.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Şaşılık Dedektifi</b> <i class="pro yeni">1.2</i><span>Işık refleksi ve örtme testinden kaymayı bulun</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/pupilvaka.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Pupilla Vakaları</b> <i class="pro yeni">1.2</i><span>Aydınlıkta, karanlıkta ve ışıkla: tanı hangisi?</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/alanesle.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Görme Alanı Eşleştirme</b> <i class="pro yeni">1.2</i><span>Defekti lezyon yeriyle eşleştirin</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/icdkod.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Bulguyu Kodla</b> <i class="pro yeni">1.2</i><span>Tanıdan ICD-10 koduna, koddan tanıya</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/duello.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Optik Düello</b> <i class="pro yeni">1.2</i><span>İki kişi, tek ekran: önce doğruya dokunan kazanır</span></div></li><li><img class="ai" src="https://cagataygulumser.github.io/vizus/img/ikon/kelime.webp" alt="" width="38" height="38" loading="lazy" /><div><b>Kelime Avı ve Terim Tabu</b> <i class="pro yeni">1.2</i><span>Sözlükteki terimlerle tek başına ya da takımla</span></div></li></ul></details></section></div></section>
@@ -345,7 +401,7 @@ html.en footer.kabuk-en{display:block}
     <a class="marka" href="/"><svg viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60 61) scale(.98) translate(-60 -59)"><g fill="currentColor"><rect x="14" y="22" width="28" height="14" rx="3"/><rect x="78" y="22" width="28" height="14" rx="3"/><rect x="25" y="42" width="23" height="12" rx="3"/><rect x="72" y="42" width="23" height="12" rx="3"/><rect x="35" y="60" width="18" height="10" rx="2.5"/><rect x="67" y="60" width="18" height="10" rx="2.5"/><rect x="43.5" y="76" width="13" height="8" rx="2"/><rect x="63.5" y="76" width="13" height="8" rx="2"/></g><circle cx="60" cy="96" r="5.5" fill="#ffd400"/></g></svg><span>Vizus</span></a>
     <p class="alt-bag"><a href="/p/kitap.html">Optisyenlik 101</a> · <a href="/p/yenilikler.html">Yenilikler</a> · <a href="/p/destek.html">Destek</a> · <a href="/p/gizlilik.html">Gizlilik</a> · <a href="/p/kosullar.html">Kullanım koşulları</a></p>
     <p>Vizus tıbbi cihaz değildir; tanı koymaz, tedavi ya da reçete önermez.</p>
-    <p>Satıcı: Seviye Gülümser · <a href="mailto:iletisim@cagataygulumser.com">iletisim@cagataygulumser.com</a> · <a href="https://www.cagataygulumser.com">Optisyen Çağatay Gülümser</a></p>
+    <p>Satıcı: Seviye Gülümser · <a href="mailto:vizus@cagataygulumser.com">vizus@cagataygulumser.com</a> · <a href="https://www.cagataygulumser.com">Optisyen Çağatay Gülümser</a></p>
     <p class="kucuk-yazi">© 2026 Çağatay Gülümser. Apple, App Store, iPhone ve iPad, Apple Inc. şirketinin ticari markalarıdır.</p>
   </div>
 </footer>
@@ -354,7 +410,7 @@ html.en footer.kabuk-en{display:block}
     <a class="marka" href="/p/en.html"><svg viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60 61) scale(.98) translate(-60 -59)"><g fill="currentColor"><rect x="14" y="22" width="28" height="14" rx="3"/><rect x="78" y="22" width="28" height="14" rx="3"/><rect x="25" y="42" width="23" height="12" rx="3"/><rect x="72" y="42" width="23" height="12" rx="3"/><rect x="35" y="60" width="18" height="10" rx="2.5"/><rect x="67" y="60" width="18" height="10" rx="2.5"/><rect x="43.5" y="76" width="13" height="8" rx="2"/><rect x="63.5" y="76" width="13" height="8" rx="2"/></g><circle cx="60" cy="96" r="5.5" fill="#ffd400"/></g></svg><span>Vizus</span></a>
     <p class="alt-bag"><a href="/p/book.html">Opticianry 101</a> · <a href="/p/whats-new.html">What&#x27;s new</a> · <a href="/p/support.html">Support</a> · <a href="/p/privacy.html">Privacy</a> · <a href="/p/terms.html">Terms of use</a></p>
     <p>Vizus is not a medical device; it does not diagnose or recommend treatment or prescriptions.</p>
-    <p>Seller: Seviye Gülümser · <a href="mailto:iletisim@cagataygulumser.com">iletisim@cagataygulumser.com</a> · <a href="https://www.cagataygulumser.com">Optisyen Çağatay Gülümser</a></p>
+    <p>Seller: Seviye Gülümser · <a href="mailto:vizus@cagataygulumser.com">vizus@cagataygulumser.com</a> · <a href="https://www.cagataygulumser.com">Optisyen Çağatay Gülümser</a></p>
     <p class="kucuk-yazi">© 2026 Çağatay Gülümser. Apple, App Store, iPhone and iPad, Apple Inc. trademarks.</p>
   </div>
 </footer>
@@ -362,22 +418,17 @@ html.en footer.kabuk-en{display:block}
 (function(){
   var vitrin=function(){
   var v=document.querySelector('.vitrin');if(!v||v.getAttribute('data-hazir'))return;v.setAttribute('data-hazir','1');
-  var serit=v.querySelector('.v-serit'),dug=serit.querySelectorAll('button'),res=v.querySelectorAll('.v-telefon img'),don=v.querySelectorAll('.v-don span'),kap=v.querySelector('.v-don'),eksen=v.querySelector('.v-eksen');
-  var az=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,z=null;
-  var sec=function(n){
-    i=n;
-    for(var k=0;k<dug.length;k++){dug[k].setAttribute('aria-pressed',k===n?'true':'false');if(res[k])res[k].className=k===n?'acik':''}
-    var s=dug[n].getAttribute('data-soz').split('|');
-    kap.classList.add('bulanik');clearTimeout(z);
-    z=setTimeout(function(){don[0].textContent=s[0];don[1].textContent=s[1];kap.classList.remove('bulanik')},az?0:240);
-    if(eksen)eksen.style.transform='rotate('+(-dug[n].getAttribute('data-aci'))+'deg)';
-    if(serit.scrollWidth>serit.clientWidth)serit.scrollLeft=dug[n].offsetLeft-(serit.clientWidth-dug[n].offsetWidth)/2;
+  var serit=v.querySelector('.v-serit'),dug=serit.querySelectorAll('button'),on=v.querySelectorAll('.v-on img'),arka=v.querySelectorAll('.v-arka img');
+  var az=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,n=dug.length;
+  var sec=function(k){
+    i=k;
+    for(var j=0;j<n;j++){dug[j].setAttribute('aria-pressed',j===k?'true':'false');if(on[j])on[j].className=j===k?'acik':'';if(arka[j])arka[j].className=j===(k+1)%n?'acik':''}
+    if(serit.scrollWidth>serit.clientWidth)serit.scrollLeft=dug[k].offsetLeft-(serit.clientWidth-dug[k].offsetWidth)/2;
   };
-  for(var k=0;k<dug.length;k++)(function(k){
+  for(var k=0;k<n;k++)(function(k){
     dug[k].addEventListener('click',function(){v.classList.remove('oto');sec(k)});
-    dug[k].addEventListener('animationend',function(){if(v.classList.contains('oto')&&k===i)sec((k+1)%dug.length)});
+    dug[k].addEventListener('animationend',function(){if(v.classList.contains('oto')&&k===i)sec((k+1)%n)});
   })(k);
-  if(eksen)eksen.style.transform='rotate('+(-dug[0].getAttribute('data-aci'))+'deg)';
   if(!az)v.classList.add('oto');
 };
   var sakla=function(d){try{localStorage.setItem('vizus-dil',d)}catch(e){}};
