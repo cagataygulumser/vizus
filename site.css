@@ -164,8 +164,6 @@ summary:hover span{color:var(--mavi)}
 .v-sabit{display:block;font-size:clamp(19px,2.2vw,25px);line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#ffd400;margin-top:22px;max-width:19em;text-wrap:balance}
 .v-alt{font-size:clamp(16.5px,1.6vw,18.5px);line-height:1.55;color:#c9d8f3;max-width:33em;margin-top:14px}
 .v-indir{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:28px}
-.v-indir .dugme{background:#ffd400;color:#0b2a5c;box-shadow:0 14px 30px -16px rgba(0,0,0,.7)}
-.v-indir .dugme:hover{background:#fff}
 .v-indir .not{color:#9db8ea;margin:0}
 .vitrin .haber{color:#c9d8f3;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14)}
 .vitrin .haber a{color:#fff}
@@ -208,3 +206,26 @@ summary:hover span{color:var(--mavi)}
   .v-serit button{padding:18px 16px 20px 0;flex:none}
 }
 @media (prefers-reduced-motion:reduce){.v-don,.v-telefon{animation:none}.v-don,.v-telefon img,.v-eksen{transition:none}.v-serit{scroll-behavior:auto}}
+
+/* App Store rozeti (Apple'ın resmî çizimi; oranı ve rengi değiştirilmez) */
+.as-rozet{display:inline-block;line-height:0;border-radius:9px;transition:transform .15s}
+.as-rozet img{height:40px;width:auto;display:block}
+.as-rozet.buyuk img{height:58px}
+.as-rozet:hover{transform:translateY(-1px)}
+.son .as-rozet{margin-inline:auto}
+@media (max-width:372px){.ust .as-rozet{display:none}}
+@media (prefers-reduced-motion:reduce){.as-rozet{transition:none}}
+
+/* Menü simgeleri */
+.ust nav a{display:inline-flex;align-items:center;gap:7px}
+.mi{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round;opacity:.85}
+
+/* Araç ve kategori simgeleri: uygulamadaki beyaz karolar */
+.ai{flex:none;width:38px;height:38px;background:#fff;border:1px solid var(--cizgi);border-radius:11px;padding:5px;box-sizing:border-box;object-fit:contain}
+.kim-s summary .ai{width:44px;height:44px;border-radius:13px;padding:6px}
+.kim-s summary{justify-content:flex-start;padding:10px 2px}
+.kim-s summary>span{flex:1;font:700 17.5px/1.2 var(--baslik)}
+.arac.ikonlu{gap:12px;margin-top:4px}
+.arac.ikonlu li{grid-template-columns:38px 1fr;gap:12px;align-items:start}
+.arac.ikonlu li div{min-width:0;padding-top:1px}
+.arac.ikonlu li div span{display:block;margin-top:2px}

@@ -61,7 +61,7 @@ T = {
   dil='tr', kok='/', diger='/en/', diger_ad='English',
   yol=dict(ana='/', kitap='/kitap/', giz='/gizlilik/', sart='/kosullar/', destek='/destek/', yeni='/yenilikler/'),
   menu=[('ana', 'Vizus'), ('kitap', 'Optisyenlik 101'), ('yeni', 'Yenilikler'), ('destek', 'Destek')],
-  indir='App Store\'dan indir', indir_k='İndir', ucretsiz='Ücretsiz indirilir · iPhone ve iPad',
+  indir='App Store\'dan indirin', indir_k='İndir', ucretsiz='Ücretsiz indirilir · iPhone ve iPad',
   baslik='Vizus: Optisyen ve Göz Hekimi Araçları',
   ozet='Optisyenler ve göz hekimleri için %d araç tek uygulamada:' % N_TR + ' cam gösterimi, ölçüm, hesap, testler, klinik araçlar ve Optisyenlik 101 kitabı.',
   h1=['Mağazada', 've klinikte', 'gereken her araç', 'tek uygulamada.'],
@@ -164,7 +164,7 @@ ELMA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="cu
 def sayfa(t, anahtar, baslik, ozet, govde, yol, es_yol, sinif=''):
     """Ortak kabuk. es_yol: diğer dildeki karşılık."""
     y = t['yol']
-    menu = ''.join('<a href="%s"%s>%s</a>' % (y[k], ' aria-current="page"' if k == anahtar else '', e(ad)) for k, ad in t['menu'])
+    menu = ''.join('<a href="%s"%s>%s<span>%s</span></a>' % (y[k], ' aria-current="page"' if k == anahtar else '', m_ikon(k), e(ad)) for k, ad in t['menu'])
     tr_yol, en_yol = (yol, es_yol) if t['dil'] == 'tr' else (es_yol, yol)
     alt = ' · '.join('<a href="%s">%s</a>' % (y[k], e(t['alt'][k])) for k in ('kitap', 'yeni', 'destek', 'giz', 'sart'))
     return f'''<!DOCTYPE html>
@@ -200,7 +200,7 @@ def sayfa(t, anahtar, baslik, ozet, govde, yol, es_yol, sinif=''):
   <nav aria-label="{'Ana menü' if t['dil']=='tr' else 'Main'}">{menu}</nav>
   <div class="ust-sag">
     <a class="dil" href="{es_yol}" lang="{'en' if t['dil']=='tr' else 'tr'}" data-dil="{'en' if t['dil']=='tr' else 'tr'}">{t['diger_ad']}</a>
-    <a class="dugme kucuk" href="{MAGAZA[t['dil']]}">{ELMA}{e(t['indir_k'])}</a>
+    {indir(t, False)}
   </div>
 </header>
 <main id="icerik">
@@ -242,6 +242,15 @@ VITRIN_JS = """function(){
   if(!az)v.classList.add('oto');
 }"""
 
+MENU_IKON = {
+ 'ana': '<path d="M4 4h6.5v6.5H4zM13.5 4H20v6.5h-6.5zM4 13.5h6.5V20H4zM13.5 13.5H20V20h-6.5z"/>',
+ 'kitap': '<path d="M12 6.5C10 5 7.5 4.5 4 4.5v13c3.5 0 6 .5 8 2 2-1.500 4.500-2 8-2v-13c-3.500 0-6 .5-8 2zM12 6.500v13"/>',
+ 'yeni': '<path d="M12 3.500l1.900 5.100 5.100 1.900-5.100 1.900L12 17.500l-1.900-5.100L5 10.500l5.100-1.900zM18.500 15.500l.8 2.200 2.200.8-2.200.8-.8 2.200-.8-2.200-2.200-.8 2.200-.8z"/>',
+ 'destek': '<path d="M4.500 5.500h15v10.500h-8l-4.500 3.500v-3.500h-2.500zM9 9.500h6M9 12.500h4"/>',
+}
+def m_ikon(k):
+    return '<svg class="mi" viewBox="0 0 24 24" aria-hidden="true" focusable="false">%s</svg>' % MENU_IKON[k]
+
 def halka():
     # Deneme çerçevesindeki eksen cetveli: 5 derecede bir çentik, 30 derecede bir sayı (0-180, üst yarı).
     import math
@@ -254,8 +263,12 @@ def halka():
     return ('<svg class="v-halka" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false"><circle r="256" /><circle r="290" />'
             '<path d="%s" /><g class="v-sayi">%s</g><g class="v-eksen"><path d="M-296 0L-240 0M240 0L296 0" /></g></svg>') % (''.join(c), n)
 
-def indir(t, buyuk=True):
-    return f'<a class="dugme{" buyuk" if buyuk else ""}" href="{MAGAZA[t["dil"]]}">{ELMA}<span>{e(t["indir"])}</span></a>'
+# Apple'ın resmî "App Store'dan indirin" rozeti: çizim Apple'ın kendi adresinden gelir, elle yeniden çizilmez (rozet kuralları).
+AS_ROZET = 'https://tools.applemediaservices.com/api/badges/download-on-the-app-store/%s/%s?size=250x83'
+
+def indir(t, buyuk=True, renk='black'):
+    d = t['dil']
+    return f'<a class="as-rozet{" buyuk" if buyuk else ""}" href="{MAGAZA[d]}"><img src="{AS_ROZET % (renk, "tr-tr" if d == "tr" else "en-us")}" alt="{e(t["indir"])}" width="{151 if d == "tr" else 120}" height="40"></a>'
 
 def ana(t):
     d = t['dil']
@@ -269,8 +282,9 @@ def ana(t):
             if kitle != kod: continue
             liste = [a for a in araclar if a[4] == gid]
             if not liste: continue
-            ogeler = ''.join('<li><b>%s</b>%s%s<span>%s</span></li>' % (e(ad(a)), ' <i class="pro">PRO</i>' if a[0] in PRO_ARAC else '', ' <i class="pro yeni">1.2</i>' if a[0] in YENI12 or (d == 'en' and a[0] in EN_YENI12) else '', e(kisa(a))) for a in liste)
-            gr += f'<details><summary><span>{e(gtr if d=="tr" else gen)}</span><small>{t["arac_say"].format(len(liste))}</small></summary><ul class="arac">{ogeler}</ul></details>'
+            sim = lambda a, b: '<img class="ai" src="/img/ikon/%s.webp" alt="" width="%d" height="%d" loading="lazy">' % (a[0], b, b)
+            ogeler = ''.join('<li>%s<div><b>%s</b>%s%s<span>%s</span></div></li>' % (sim(a, 38), e(ad(a)), ' <i class="pro">PRO</i>' if a[0] in PRO_ARAC else '', ' <i class="pro yeni">1.2</i>' if a[0] in YENI12 or (d == 'en' and a[0] in EN_YENI12) else '', e(kisa(a))) for a in liste)
+            gr += f'<details><summary>{sim(liste[0], 44)}<span>{e(gtr if d=="tr" else gen)}</span><small>{t["arac_say"].format(len(liste))}</small></summary><ul class="arac ikonlu">{ogeler}</ul></details>'
         kim += f'<section class="kim-s"><h3>{e(kb)}</h3><p>{e(ka)}</p>{gr}</section>'
     ekran = ''.join(f'<figure><img src="/img/{d}-{k}.jpg" alt="{e(a)}" width="660" height="1434" loading="lazy"><figcaption>{e(a)}</figcaption></figure>' for k, a in t['ekran'])
     sayi = ''.join(f'<div><b>{s}</b><span>{e(a)}</span></div>' for s, a in t['sayi'])
@@ -289,7 +303,7 @@ def ana(t):
     <div class="v-yazi">
       <h1><span class="v-don"><span>{e(soz0[0])}</span><span>{e(soz0[1])}</span></span><span class="v-sabit">{e(t['h_sabit'])}</span></h1>
       <p class="v-alt">{e(t['h_alt'])}</p>
-      <div class="v-indir">{indir(t)}<p class="not">{e(t['ucretsiz'])}</p></div>
+      <div class="v-indir">{indir(t, renk='white')}<p class="not">{e(t['ucretsiz'])}</p></div>
       {haber}
     </div>
     <div class="v-sahne">{halka()}<div class="v-telefon">{resim}</div></div>
@@ -438,7 +452,7 @@ def blogger():
     cik = os.path.join(KOK, 'blogger'); os.makedirs(os.path.join(cik, 'sayfalar'), exist_ok=True)
     def kabuk(t, o):
         y = t['yol']; d = t['dil']
-        menu = ''.join('<a href="%s" data-yol="%s">%s</a>' % (y[k], y[k], e(ad)) for k, ad in t['menu'])
+        menu = ''.join('<a href="%s" data-yol="%s">%s<span>%s</span></a>' % (y[k], y[k], m_ikon(k), e(ad)) for k, ad in t['menu'])
         es = json.dumps({y[k]: o['yol'][k] for k in y})
         alt = ' · '.join('<a href="%s">%s</a>' % (y[k], e(t['alt'][k])) for k in ('kitap', 'yeni', 'destek', 'giz', 'sart'))
         ust = f"""<header class="ust kabuk-{d}">
@@ -446,7 +460,7 @@ def blogger():
   <nav>{menu}</nav>
   <div class="ust-sag">
     <a class="dil" href="{o['yol']['ana']}" data-dil="{o['dil']}" data-es='{e(es)}'>{t['diger_ad']}</a>
-    <a class="dugme kucuk" href="{MAGAZA[d]}">{e(t['indir_k'])}</a>
+    {indir(t, False)}
   </div>
 </header>"""
         altb = f"""<footer class="alt kabuk-{d}">
@@ -471,7 +485,6 @@ html.en footer.kabuk-en{display:block}
 .ust nav a.secili{background:var(--lacivert);color:#fff}
 #main{padding:0;max-width:none}
 #main>.widget{margin:0}
-.dugme.kucuk::before,.dugme.buyuk::before{content:"\\2193";font-weight:800;margin-right:2px}
 """
     js = """(function(){
   var vitrin=@@VITRIN@@;
