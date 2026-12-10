@@ -27,9 +27,11 @@ SURUM12_YAYINDA = False
 PRO_ARAC = set(re.findall(r'"([^"]+)"', re.search(r'proAraclar: Set<String> = \[([^\]]+)\]', open(os.path.join(UYG, 'Model/ProMagaza.swift'), encoding='utf-8').read()).group(1))) if SURUM12_YAYINDA else {'studyo', 'simulator', 'iol', 'cizim', 'kamera'}
 SURUM12_TARIH = ('10 Aralık 2026', '10 December 2026')
 YENI12 = {'miyopikontrol', 'defter'} | {a[0] for a in ARAC if a[4] == 'oyun'}
-if SURUM12_YAYINDA: YENI12 = set()
+# 1.1'in İngilizce arayüzünde gizli olup 1.2'de açılan araçlar.
+EN_YENI12 = {'icd', 'sinav', 'sozluk', 'tarih'}
+if SURUM12_YAYINDA: YENI12, EN_YENI12 = set(), set()
 YAYINDA = [a for a in ARAC if a[0] not in YENI12]
-N_TR, N_EN = len(YAYINDA), len([a for a in YAYINDA if a[0] not in YALNIZ_TR])
+N_TR, N_EN = len(YAYINDA), len([a for a in YAYINDA if a[0] not in YALNIZ_TR and a[0] not in EN_YENI12])
 N_OYUN = len([a for a in ARAC if a[4] == 'oyun'])
 GRUP = [  # (kimlik, TR, EN, kitle)
     ('magaza', 'Mağazada göster', 'Show in the shop', 'o'),
@@ -229,7 +231,7 @@ def ana(t):
             if kitle != kod: continue
             liste = [a for a in araclar if a[4] == gid]
             if not liste: continue
-            ogeler = ''.join('<li><b>%s</b>%s%s<span>%s</span></li>' % (e(ad(a)), ' <i class="pro">PRO</i>' if a[0] in PRO_ARAC else '', ' <i class="pro yeni">1.2</i>' if a[0] in YENI12 else '', e(kisa(a))) for a in liste)
+            ogeler = ''.join('<li><b>%s</b>%s%s<span>%s</span></li>' % (e(ad(a)), ' <i class="pro">PRO</i>' if a[0] in PRO_ARAC else '', ' <i class="pro yeni">1.2</i>' if a[0] in YENI12 or (d == 'en' and a[0] in EN_YENI12) else '', e(kisa(a))) for a in liste)
             gr += f'<details><summary><span>{e(gtr if d=="tr" else gen)}</span><small>{t["arac_say"].format(len(liste))}</small></summary><ul class="arac">{ogeler}</ul></details>'
         kim += f'<section class="kim-s"><h3>{e(kb)}</h3><p>{e(ka)}</p>{gr}</section>'
     ekran = ''.join(f'<figure><img src="/img/{d}-{k}.jpg" alt="{e(a)}" width="660" height="1434" loading="lazy"><figcaption>{e(a)}</figcaption></figure>' for k, a in t['ekran'])
