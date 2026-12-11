@@ -5,7 +5,7 @@
 import json, re, os, html, datetime
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CIKTI = os.path.join(KOK, 'cikti')
+CIKTI = os.environ.get('VIZUS_CIKTI', os.path.join(KOK, 'cikti'))
 UYG = os.environ.get('VIZUS_KAYNAK', '/home/claude/Vizus/Vizus')
 ALAN = 'https://vizus.cagataygulumser.com'
 # Kitap satışa açılınca True yapın; sayfalardaki "yakında" notları kalkar.
@@ -23,9 +23,9 @@ kat = open(os.path.join(UYG, 'Model/Katalog.swift'), encoding='utf-8').read()
 ARAC = re.findall(r'Arac\(id: "([^"]+)", ad: "([^"]+)", kisa: "([^"]+)", kitle: \.(\w+), grup: "([^"]+)"', kat)
 YALNIZ_TR = set(re.findall(r'"([^"]+)"', re.search(r'yalnizTR: Set<String> = \[([^\]]+)\]', kat).group(1)))
 # 1.2 App Store'da yayına girince True yapıp yeniden üretin: "1.2 ile geliyor" rozetleri kalkar, sayılar ve PRO listesi büyür.
-SURUM12_YAYINDA = False
+SURUM12_YAYINDA = True
 PRO_ARAC = set(re.findall(r'"([^"]+)"', re.search(r'proAraclar: Set<String> = \[([^\]]+)\]', open(os.path.join(UYG, 'Model/ProMagaza.swift'), encoding='utf-8').read()).group(1))) if SURUM12_YAYINDA else {'studyo', 'simulator', 'iol', 'cizim', 'kamera'}
-SURUM12_TARIH = ('10 Aralık 2026', '10 December 2026')
+SURUM12_TARIH = ('11 Aralık 2026', '11 December 2026')
 YENI12 = {'miyopikontrol', 'defter'} | {a[0] for a in ARAC if a[4] == 'oyun'}
 # 1.1'in İngilizce arayüzünde gizli olup 1.2'de açılan araçlar.
 EN_YENI12 = {'icd', 'sinav', 'sozluk', 'tarih'}
@@ -92,7 +92,9 @@ T = {
   y=dict(baslik='Yenilikler', ozet='Vizus sürüm notları.', h1='Yenilikler', s11='Sürüm 1.1', s11_d='9 Aralık 2026', s11_m=['Optisyenlik 101 kitabı: 18 bölüm ve ekler; içindekiler, 1. bölüm ve her bölümün ilk başlığı ücretsiz', 'Bölüm sonu soruları, işaretlenebilir kontrol listeleri, arama ve yer imleri', 'Kitap Türkçe ve İngilizce; tek satın alma ikisini de açar', 'Çeşitli iyileştirmeler ve hata düzeltmeleri'], s10='Sürüm 1.0', s10_d='8 Aralık 2026'),
   g=dict(baslik='Gizlilik politikası', ozet='Vizus hesap istemez ve kişisel veri toplamaz.', h1='Gizlilik politikası'),
   s=dict(baslik='Kullanım koşulları', ozet='Vizus kullanım koşulları.', h1='Kullanım koşulları'),
-  guncel='Son güncelleme: 10 Aralık 2026',
+  guncel='Son güncelleme: 11 Aralık 2026',
+  ek_giz_and=[('Android sürümü: konum', 'Android sürümünde konum yalnızca rehberde “Bulunduğum il” düğmesine bastığınızda, bulunduğunuz ili seçmek için yaklaşık olarak kullanılır. Bir yeri haritada açtığınızda arama telefonunuzdaki harita uygulamasında yapılır; konumunuz tarafımızca saklanmaz.'), ('Android sürümü: yakındaki cihazlar', 'Görme eşelinin uzaktan kumandası, yakındaki iki cihazınızı Bluetooth ve Wi-Fi ile doğrudan birbirine bağlar. Aktarılan yalnızca eşel ayarlarıdır; internete ya da bize hiçbir şey gönderilmez. Android 12 ve önceki sürümlerde sistem, yakındaki cihazları bulabilmek için konum izni ister; konumunuz kullanılmaz ve saklanmaz.'), ('Android sürümü: satın alma ve teşhis verisi', 'Android sürümünde Vizus PRO aboneliği ve Optisyenlik 101 satın alımı Google Play tarafından işlenir; ödeme bilgileriniz bize ulaşmaz. Yüz ölçümü yapan araçlarda kullanılan Google ML Kit kitaplığı, görüntüyü cihazda işler; kitaplık Google\'a yalnızca cihaz modeli, uygulama sürümü ve performans gibi teşhis bilgileri gönderir.')],
+  ek_sart_and=[('Android sürümü', 'Android sürümünde ödeme Google Play hesabınızdan alınır; abonelik, dönem bitmeden iptal edilmedikçe aynı fiyattan yenilenir. Aboneliği Google Play\'deki Abonelikler bölümünden yönetir ve iptal edersiniz. Kitap tek seferlik satın alınır ve aynı Google hesabındaki cihazlarınızda geri yüklenebilir. İade talepleri Google Play\'e yapılır.')],
   ek_giz=('Optisyenlik 101 kitabı', 'Kitap satın alması da Apple tarafından işlenir; ödeme bilgileriniz bize ulaşmaz. Okuma ilerlemeniz ve yer imleriniz yalnızca cihazınızda tutulur.'),
   ek_sart=('Optisyenlik 101 kitabı', 'Kitabın tamamı tek seferlik, yenilenmeyen bir uygulama içi satın almayla açılır ve aynı Apple hesabındaki cihazlarınızda geri yüklenebilir. Vizus PRO abonelerine indirimli fiyat sunulur; indirimli ve normal ürün aynı içeriği açar. İade talepleri Apple\'a yapılır. Kitabın içeriği kişisel kullanım içindir; kopyalanamaz ve dağıtılamaz.'),
   yok_b='Sayfa bulunamadı', yok='Aradığınız sayfa burada değil.', yok_git='Ana sayfaya dön',
@@ -132,7 +134,9 @@ T = {
   y=dict(baslik="What's new", ozet='Vizus release notes.', h1="What's new", s11='Version 1.1', s11_d='9 December 2026', s11_m=['The Opticianry 101 book: 18 chapters and appendices; the contents, Chapter 1 and the first section of every chapter are free', 'End-of-chapter questions, tick-off checklists, search and bookmarks', 'The book is in English and Turkish; one purchase unlocks both', 'Various improvements and bug fixes'], s10='Version 1.0', s10_d='8 December 2026'),
   g=dict(baslik='Privacy policy', ozet='Vizus needs no account and collects no personal data.', h1='Privacy policy'),
   s=dict(baslik='Terms of use', ozet='Vizus terms of use.', h1='Terms of use'),
-  guncel='Last updated: 10 December 2026',
+  guncel='Last updated: 11 December 2026',
+  ek_giz_and=[('Android version: location', 'On Android, location is used only when you tap “My province” in the directory, to pick your province approximately. When you open a place on the map, the search runs in your phone\'s map app; we do not store your location.'), ('Android version: nearby devices', 'The eye chart remote connects two of your nearby devices directly over Bluetooth and Wi-Fi. Only the chart settings are transferred; nothing is sent to the internet or to us. On Android 12 and earlier the system asks for location permission to find nearby devices; your location is not used or stored.'), ('Android version: purchases and diagnostics', 'On Android, the Vizus PRO subscription and the Opticianry 101 purchase are processed by Google Play; your payment details never reach us. The Google ML Kit library used by the face measuring tools processes images on the device; it sends Google only diagnostic data such as device model, app version and performance.')],
+  ek_sart_and=[('Android version', 'On Android, payment is taken from your Google Play account; the subscription renews at the same price unless cancelled before the period ends. You manage and cancel it under Subscriptions in Google Play. The book is a one-time purchase and can be restored on devices signed in with the same Google account. Refund requests are made to Google Play.')],
   ek_giz=('The Opticianry 101 book', 'The book purchase is also handled by Apple; your payment details never reach us. Your reading progress and bookmarks are kept only on your device.'),
   ek_sart=('The Opticianry 101 book', 'The full book is unlocked with a one-time, non-renewing in-app purchase and can be restored on devices signed in with the same Apple account. Vizus PRO subscribers are offered a lower price; the discounted and the regular product unlock the same content. Refund requests are made to Apple. The book is for personal use and may not be copied or distributed.'),
   yok_b='Page not found', yok='The page you are looking for is not here.', yok_git='Back to home',
@@ -361,7 +365,7 @@ def yasal_sayfa(t, bolum, liste, ek):
     # iletişim maddesi sonda kalsın, kitap maddesi ondan önce
     son = ogeler[-1:] if bolum == 'g' else []
     govde = ogeler[:-1] if bolum == 'g' else ogeler
-    govde = govde + [ek] + son
+    govde = govde + (ek if isinstance(ek, list) else [ek]) + son
     h = ''.join(f'<section><h2>{e(a)}</h2><p>{e(b)}</p></section>' for a, b in govde)
     h = h.replace(E_POSTA, f'<a href="mailto:{E_POSTA}">{E_POSTA}</a>')
     return f'<article class="metin"><h1>{e(t[bolum]["h1"])}</h1><p class="not">{e(t["guncel"])}</p>{h}</article>'
@@ -400,8 +404,8 @@ for t, o in ((tr, en), (en, tr)):
     y, oy = t['yol'], o['yol']
     yaz(y['ana'], sayfa(t, 'ana', t['baslik'], t['ozet'], ana(t), y['ana'], oy['ana'], 'ana'))
     yaz(y['kitap'], sayfa(t, 'kitap', t['k']['baslik'], t['k']['ozet'], kitap(t), y['kitap'], oy['kitap'], 'kitap-s'))
-    yaz(y['giz'], sayfa(t, 'giz', t['g']['baslik'] + ' · Vizus', t['g']['ozet'], yasal_sayfa(t, 'g', GIZ, t['ek_giz']), y['giz'], oy['giz']))
-    yaz(y['sart'], sayfa(t, 'sart', t['s']['baslik'] + ' · Vizus', t['s']['ozet'], yasal_sayfa(t, 's', SART, t['ek_sart']), y['sart'], oy['sart']))
+    yaz(y['giz'], sayfa(t, 'giz', t['g']['baslik'] + ' · Vizus', t['g']['ozet'], yasal_sayfa(t, 'g', GIZ, [t['ek_giz']] + t['ek_giz_and']), y['giz'], oy['giz']))
+    yaz(y['sart'], sayfa(t, 'sart', t['s']['baslik'] + ' · Vizus', t['s']['ozet'], yasal_sayfa(t, 's', SART, [t['ek_sart']] + t['ek_sart_and']), y['sart'], oy['sart']))
     yaz(y['destek'], sayfa(t, 'destek', t['d']['baslik'] + ' · Vizus', t['d']['ozet'], destek(t), y['destek'], oy['destek']))
     yaz(y['yeni'], sayfa(t, 'yeni', t['y']['baslik'] + ' · Vizus', t['y']['ozet'], yenilik(t), y['yeni'], oy['yeni']))
     yollar += list(y.values())
@@ -409,7 +413,7 @@ yok = f'<article class="metin"><h1>{e(tr["yok_b"])} / {e(en["yok_b"])}</h1><p cl
 yaz('/404.html', sayfa(tr, '', tr['yok_b'] + ' · Vizus', tr['yok'], yok, '/404.html', '/en/'))
 yaz('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{ALAN}{y}</loc></url>\n' for y in yollar) + '</urlset>\n')
 yaz('/robots.txt', f'User-agent: *\nAllow: /\nSitemap: {ALAN}/sitemap.xml\n')
-yaz('/CNAME', 'vizus.cagataygulumser.com\n')
+if 'VIZUS_CIKTI' not in os.environ: yaz('/CNAME', 'vizus.cagataygulumser.com\n')
 yaz('/.nojekyll', '')
 print('sayfa:', len(yollar) + 1, '· araç TR:', len(ARAC), '· araç EN:', len([a for a in ARAC if a[0] not in YALNIZ_TR]))
 
@@ -561,9 +565,9 @@ html.en footer.kabuk-en{display:block}
     open(os.path.join(cik, 'tema.xml'), 'w', encoding='utf-8').write(tema)
     sayfalar = {
      'kitap': (tr['k']['h1'], kitap(tr)), 'yenilikler': (tr['y']['baslik'], yenilik(tr)), 'destek': (tr['d']['baslik'], destek(tr)),
-     'gizlilik': (tr['g']['baslik'], yasal_sayfa(tr, 'g', GIZ, tr['ek_giz'])), 'kosullar': (tr['s']['baslik'], yasal_sayfa(tr, 's', SART, tr['ek_sart'])),
+     'gizlilik': (tr['g']['baslik'], yasal_sayfa(tr, 'g', GIZ, [tr['ek_giz']] + tr['ek_giz_and'])), 'kosullar': (tr['s']['baslik'], yasal_sayfa(tr, 's', SART, [tr['ek_sart']] + tr['ek_sart_and'])),
      'en': ('Vizus: Optician & Eye Doctor Tools', ana(en)), 'book': (en['k']['h1'], kitap(en)), 'whats-new': (en['y']['baslik'], yenilik(en)), 'support': (en['d']['baslik'], destek(en)),
-     'privacy': (en['g']['baslik'], yasal_sayfa(en, 'g', GIZ, en['ek_giz'])), 'terms': (en['s']['baslik'], yasal_sayfa(en, 's', SART, en['ek_sart'])),
+     'privacy': (en['g']['baslik'], yasal_sayfa(en, 'g', GIZ, [en['ek_giz']] + en['ek_giz_and'])), 'terms': (en['s']['baslik'], yasal_sayfa(en, 's', SART, [en['ek_sart']] + en['ek_sart_and'])),
     }
     zincir = ''
     for i, (adres, (baslik, govde)) in enumerate(sayfalar.items()):
