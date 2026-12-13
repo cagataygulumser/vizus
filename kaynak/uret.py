@@ -457,6 +457,9 @@ B_YOL = {
 for _d in DILLER: B_YOL[_d] = dict(B_YOL['tr' if _d == 'az' else 'en'], ana='/p/%s.html' % _d)
 EN_ADRES = ['en', 'book', 'privacy', 'terms', 'support', 'whats-new']
 DIL_SIRA = ['tr', 'en', 'es', 'de', 'pt', 'it', 'ar', 'az']
+# Bayraklar uygulamadaki dil seçimiyle aynı (flag-icons, MIT); Windows emoji bayrak göstermediği için SVG.
+BAYRAK = {'tr': 'tr', 'en': 'us', 'es': 'es', 'de': 'de', 'pt': 'br', 'it': 'it', 'ar': 'sa', 'az': 'az'}
+def bayrak(l): return '<img class="bayrak" src="%simg/bayrak/%s.svg" alt="" width="20" height="15" />' % (VARLIK, BAYRAK[l])
 DUNYA = '<svg class="mi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM3.500 12h17M12 3c2.500 2.500 3.700 5.500 3.700 9s-1.200 6.500-3.700 9c-2.500-2.500-3.700-5.500-3.700-9S9.500 5.500 12 3z"/></svg>'
 
 def xhtml(h):
@@ -477,12 +480,12 @@ def blogger():
         menu = ''.join('<a href="%s" data-yol="%s">%s<span>%s</span></a>' % (y[k], y[k], m_ikon(k), e(ad)) for k, ad in t['menu'])
         es = json.dumps({y[k]: o['yol'][k] for k in y})
         alt = ' · '.join('<a href="%s">%s</a>' % (y[k], e(t['alt'][k])) for k in ('kitap', 'yeni', 'destek', 'giz', 'sart'))
-        secenek = ''.join('<a class="dil" href="%s" lang="%s" data-dil="%s" data-es=\'%s\'>%s</a>' % (B_YOL[l]['ana'], l, l, e(json.dumps({y[k]: B_YOL[l][k] for k in y})), e(T[l]['dil_ad'])) for l in DIL_SIRA)
+        secenek = ''.join('<a class="dil" href="%s" lang="%s" data-dil="%s" data-es=\'%s\'>%s<span>%s</span></a>' % (B_YOL[l]['ana'], l, l, e(json.dumps({y[k]: B_YOL[l][k] for k in y})), bayrak(l), e(T[l]['dil_ad'])) for l in DIL_SIRA)
         ust = f"""<header class="ust kabuk-{d}">
   <a class="marka" href="{y['ana']}">{LOGO}<span>Vizus</span></a>
   <nav>{menu}</nav>
   <div class="ust-sag">
-    <details class="dil-sec"><summary aria-label="Language / Dil">{DUNYA}<span class="dil-ad">{e(t['dil_ad'])}</span></summary><div class="dil-liste">{secenek}</div></details>
+    <details class="dil-sec"><summary aria-label="Language / Dil">{DUNYA}{bayrak(d)}<span class="dil-ad">{e(t['dil_ad'])}</span></summary><div class="dil-liste">{secenek}</div></details>
     {indir(t, False)}
   </div>
 </header>"""
@@ -513,7 +516,11 @@ html.en footer.kabuk-en{display:block}
 .dil-sec>summary:hover,.dil-sec[open]>summary{color:var(--mavi)}
 .dil-sec>summary .mi{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}
 .dil-liste{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:60;display:grid;min-width:180px;padding:6px;background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;box-shadow:0 12px 32px rgba(15,27,61,.14)}
-.dil-liste .dil{display:block;padding:9px 12px;border-radius:9px;color:var(--murekkep);font-weight:500}
+.dil-liste .dil{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:9px;color:var(--murekkep);font-weight:500}
+.bayrak{width:20px;height:15px;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px rgba(15,27,61,.12);flex:none}
+.dil-sec>summary .bayrak{display:none}
+.dil-sec.hazir>summary .mi{display:none}
+.dil-sec.hazir>summary .bayrak{display:block}
 .dil-liste .dil:hover{background:var(--mavi-zemin);color:var(--mavi)}
 .dil-liste .dil.su{color:var(--mavi);font-weight:700}
 @media (max-width:560px){.dil-sec .dil-ad{display:none}}
@@ -528,7 +535,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   var yol=location.pathname;
   document.querySelectorAll('.ust nav a').forEach(function(a){if(a.getAttribute('data-yol')===yol)a.classList.add('secili')});
   var dl=document.documentElement.lang;
-  document.querySelectorAll('.dil-sec').forEach(function(s){var c=s.querySelector('.dil[data-dil="'+dl+'"]');if(c){c.classList.add('su');s.querySelector('.dil-ad').textContent=c.textContent}});
+  document.querySelectorAll('.dil-sec').forEach(function(s){var c=s.querySelector('.dil[data-dil="'+dl+'"]');if(c){c.classList.add('su');s.querySelector('.dil-ad').textContent=c.textContent;var b=c.querySelector('.bayrak'),o=s.querySelector('summary .bayrak');if(b&&o){o.src=b.src;s.classList.add('hazir')}}});
   document.addEventListener('click',function(ev){document.querySelectorAll('.dil-sec[open]').forEach(function(s){if(!s.contains(ev.target))s.removeAttribute('open')})});
   document.querySelectorAll('a.dil').forEach(function(a){
     try{var es=JSON.parse(a.getAttribute('data-es'));if(es[yol])a.setAttribute('href',es[yol])}catch(e){}
