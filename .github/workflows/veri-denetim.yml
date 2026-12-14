@@ -1,0 +1,21 @@
+name: Rehber verisi denetimi
+on:
+  push:
+    paths: ["veri/**"]
+  pull_request:
+    paths: ["veri/**"]
+jobs:
+  denetle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Önceki sürümü çıkar
+        run: |
+          mkdir -p /tmp/onceki
+          for f in rehberverisi-hamoptik.txt rehberverisi-hamgoz.txt; do
+            git show HEAD~1:veri/$f > /tmp/onceki/$f 2>/dev/null || true
+          done
+      - name: Denetle
+        run: python3 veri/denetle.py /tmp/onceki
