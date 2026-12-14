@@ -1,0 +1,1222 @@
+@Adana¦1¦35.595¦37.461
+Acıbadem Adana Hastanesi¦Seyhan¦Hastane¦Döşeme Mah. Cumhuriyet Cad. No:66¦¦
+Adana Ceyhan Devlet Hastanesi¦Ceyhan¦Devlet Hastanesi¦Cumhuriyet Mah. Prof. Dr. Kemal Dal Sok. No:87¦0322 613 33 62¦https://ceyhandh.saglik.gov.tr
+Adana Çukurova Göz Hastanesi¦Seyhan¦Göz Hastanesi¦Yenibaraj Mah. 68025. Sok. No:15¦¦
+Adana Kozan Devlet Hastanesi¦Kozan¦Devlet Hastanesi¦Karacaoğlan Mah. Feke Cad. No:1/150¦0322 515 83 06¦https://kozandh.saglik.gov.tr
+Adana Seyhan Devlet Hastanesi¦Seyhan¦Devlet Hastanesi¦Yenibaraj Mah. Hacı Ömer Sabancı Cad.¦¦https://seyhandh.saglik.gov.tr
+Adana Şehir Eğitim ve Araştırma Hastanesi¦Yüreğir¦Devlet Hastanesi¦Kışla Mah. 4522. Sok. No:1¦¦
+Akdeniz Lazer Göz Merkezi¦Seyhan¦Göz Merkezi¦Sümer Mah. 69164 Sok. No:3¦¦
+Başkent Üniversitesi Adana Dr. Turgut Noyan Uygulama ve Araştırma Merkezi¦Yüreğir¦Üniversite Hastanesi¦Dadaloğlu Mah. 2591 Sok. No:4/A¦¦
+Çukurova Üniversitesi Tıp Fakültesi Balcalı Hastanesi¦Sarıçam¦Üniversite Hastanesi¦Balcalı¦0322 338 60 60¦
+Doç. Dr. Emine Sukgen – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Çınarlı Mah. Sunar Nuri Çomu İş Merkezi A Blok No:18¦¦
+Dr. Aysel Pelit – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Gürselpaşa Mah. Şehit Polis Şahin Polat Aydın Cad. Merkez Plaza Kat:11 No:50¦¦
+Dr. Cengiz Barslan – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Reşatbey Mah. Cumhuriyet Cad. Onlar Apt. Asma Kat¦¦
+Dr. Göksu Hande Naz Şimdivar – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Kurtuluş Mah. 64019 Sok. Pakyürek İş Merkezi No:32¦¦
+Dr. Merih Soylu – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Kurtuluş Mah. 64010 Sok. No:23¦¦
+Dr. Yetkin Özgan – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Ziyapaşa Bulvarı Kat:1¦¦
+Medical Park Seyhan Hastanesi¦Seyhan¦Hastane¦Mustafa Kemal Paşa Bulvarı No:15¦¦
+Medline Adana Hastanesi¦Çukurova¦Hastane¦Belediye Evleri Mah. Turgut Özal Bulvarı No:234¦¦
+Nivgöz Barajyolu¦Seyhan¦Göz Merkezi¦Sümer Mah. 69023 Sok. No:2/A¦444 86 48¦https://www.nivgoz.com
+Nivgöz Çukurova¦Çukurova¦Göz Merkezi¦Yüzüncüyıl Mah. 85122. Sok. No:18/1¦444 86 48¦https://www.nivgoz.com
+Op. Dr. Evrim Tarkan – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Kurtuluş Mah. Cumhuriyet Cad. MNS Plaza K:2 D:8¦¦
+Op. Dr. Gönül Altun – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Gürselpaşa Mah. Aliya İzzetbegoviç Bulvarı Dilek Sitesi C Blok No:39¦¦
+Özel Adana Ortadoğu Hastanesi¦Seyhan¦Hastane¦Ziyapaşa Mah. 67055. Sok. No:1¦¦
+Özel Algomed Hastanesi¦Yüreğir¦Hastane¦Sarıçam Mah. Kozan Yolu Üzeri No:136 (Yüreğir Otogar karşısı)¦¦
+Özel Altınkoza Hastanesi¦Yüreğir¦Hastane¦Tahsilli Mah. Kozan Cad. No:321¦¦
+Özel Çınar Hastanesi¦Ceyhan¦Hastane¦Cumhuriyet Mah. Ebulfeyz Elçibey Cad. No:64¦¦
+Özel Dünyagöz Hastanesi Adana¦Seyhan¦Göz Hastanesi¦Çınarlı Mah. Atatürk Cad. No:37/A¦444 44 69¦https://www.dunyagoz.com
+Özel Güney Adana Hastanesi¦Seyhan¦Hastane¦Dağlıoğlu Mah. 14204. Sok. No:10¦¦
+Özel Kalepark Hastanesi¦Kozan¦Hastane¦Şevkiye Mah. Adana Cad. No:3/A¦¦
+Özel Özülkü Tıp Merkezi¦Yüreğir¦Tıp Merkezi¦Seyhan Mah. Karataş Bulvarı No:16/A¦¦
+Özel Sevgi Göz Merkezi¦Seyhan¦Göz Merkezi¦Gazipaşa Mah. Mustafa Kemal Paşa Bulvarı No:25/1¦¦
+Özel Sezar Hospital¦Çukurova¦Hastane¦Toros Mah. Kasım Ener Bulvarı No:25¦¦
+Prof. Dr. Altan Atakan Özcan – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Cumhuriyet Cad. No:48 MNS Plaza B1 Blok Kat:2 D:10¦¦
+Prof. Dr. Özay Öz – Göz Hastalıkları Muayenehanesi (Adana Retina)¦Seyhan¦Muayenehane¦Cemalpaşa Mah. Atatürk Cad. Sapmaz İş Merkezi Kat:6¦¦
+Prof. Dr. V. Nusret Özdemir – Göz Hastalıkları Muayenehanesi¦Seyhan¦Muayenehane¦Kurtuluş Mah. Cumhuriyet Cad. MNS Plaza No:50 Kat:2¦¦
+@Adıyaman¦2¦38.336¦37.805
+Adıyaman Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Yunus Emre Mah. 1164. Sok. No:13¦0416 216 10 15¦https://adiyamaneah.saglik.gov.tr
+Adıyaman Gölbaşı Devlet Hastanesi¦Gölbaşı¦Devlet Hastanesi¦Yenikent Mah. Hastane Cad. No:14¦0416 781 61 33¦https://adiyamangolbasidh.saglik.gov.tr
+Adıyaman Üniversitesi Eğitim ve Araştırma Hastanesi¦Merkez¦Üniversite Hastanesi¦Turgut Reis Mah. Hastane Cad.¦¦
+Besni Devlet Hastanesi¦Besni¦Devlet Hastanesi¦Atatürk Cad.¦0416 318 10 67¦https://besnidh.saglik.gov.tr
+Özel Gözde Hastanesi Adıyaman¦Merkez¦Hastane¦Eskisaray Mah. 702. Sok. No:8¦¦
+Özel Sevgi Tıp Merkezi¦Merkez¦Tıp Merkezi¦Turgutreis Mah. Sakarya Cad. No:2¦¦
+@Afyonkarahisar¦3¦30.656¦38.622
+Afyonkarahisar Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Orhangazi Mah. Nedim Helvacıoğlu Cad. No:4¦444 42 34¦https://afyonkarahisardh.saglik.gov.tr
+Afyonkarahisar Sağlık Bilimleri Üniversitesi Hastanesi¦Merkez¦Üniversite Hastanesi¦Ali Çetinkaya Kampüsü, Dörtyol Mah. 2078 Sok. No:3/4¦0272 606 02 72¦https://hastane.afsu.edu.tr
+Dr. Halil İbrahim Özsoy Bolvadin Devlet Hastanesi¦Bolvadin¦Devlet Hastanesi¦Erkmen Mah. Şehitler Cad. No:153¦0272 612 91 01¦https://bolvadindh.saglik.gov.tr
+Emirdağ Devlet Hastanesi¦Emirdağ¦Devlet Hastanesi¦Adaçal Mah. 2202 Sok. No:12¦0272 442 67 62¦https://emirdagdh.saglik.gov.tr
+Özel Afyon Fuar Hastanesi¦Merkez¦Hastane¦Kültür Park Fuar Alanı, Yenice Mah.¦0272 223 44 44¦https://www.fuarhastanesi.com
+Özel Parkhayat Afyon Hastanesi¦Merkez¦Hastane¦Hasan Karaağaç Mah. Turgut Özal Cad. No:37¦0272 213 87 87¦https://www.parkhayat.com
+Sandıklı Devlet Hastanesi¦Sandıklı¦Devlet Hastanesi¦Ece Mah. İstasyon Cad. No:58¦0272 512 51 77¦https://sandiklidh.saglik.gov.tr
+Şuhut Devlet Hastanesi¦Şuhut¦Devlet Hastanesi¦Altıgöz Mah. Oynağanlı Cad. No:90¦0272 718 10 01¦https://suhutdh.saglik.gov.tr
+@Ağrı¦4¦43.269¦39.575
+Ağrı Eğitim ve Araştırma Hastanesi – Göz Hastalıkları Kliniği¦Merkez¦Devlet Hastanesi¦Fırat Mah. Çevre Yolu Caddesi No:452¦0472 215 63 63¦https://agrieah.saglik.gov.tr
+Doğubayazıt Doç. Dr. Yaşar Eryılmaz Devlet Hastanesi¦Doğubayazıt¦Devlet Hastanesi¦Ağrı Çevre Yolu Üzeri 5. km¦0472 312 60 47¦https://dogubayazitdh.saglik.gov.tr
+Özel Ağrı Yaşam Hastanesi¦Merkez¦Hastane¦Abide Mah. Erzurum Yolu Üzeri Özel İdare Karşısı No:252¦¦
+Patnos Devlet Hastanesi¦Patnos¦Devlet Hastanesi¦¦0472 616 77 85¦https://patnosdh.saglik.gov.tr
+@Aksaray¦68¦33.842¦38.371
+Aksaray Özel Lazer Umut Göz Merkezi¦Merkez¦Göz Merkezi¦Coğlaki Mah. Atatürk Bulvarı 1235 Sok. No:1¦¦
+Aksaray Üniversitesi Aksaray Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Zafer Mah. Nevşehir Cad. No:120¦0382 502 20 00¦https://aksarayeah.saglik.gov.tr
+Eskil Devlet Hastanesi¦Eskil¦Devlet Hastanesi¦¦0382 411 52 94¦https://eskildh.saglik.gov.tr
+Ortaköy Devlet Hastanesi¦Ortaköy¦Devlet Hastanesi¦Kırşehir Yolu 4. Km Yeni Sanayi Sitesi Karşısı¦0382 351 81 66¦https://ortakoydh.saglik.gov.tr
+Özel Aksaray Hastanesi¦Merkez¦Hastane¦Hacılarharmanı Mah. E-90 Karayolu Üzeri¦¦
+Özel Aksaray Tıp Merkezi¦Merkez¦Tıp Merkezi¦Meydan Mah. N. Fazıl Kısakürek Cad.¦¦
+@Amasya¦5¦35.721¦40.691
+Amasya Üniversitesi Sabuncuoğlu Şerefeddin Eğitim ve Araştırma Hastanesi¦Merkez¦Üniversite Hastanesi¦Kirazlıdere Mah. Turgut Özal Cad.¦0358 218 40 00¦https://amasyaeah.saglik.gov.tr
+Merzifon Kara Mustafa Paşa Devlet Hastanesi¦Merzifon¦Devlet Hastanesi¦Bahçelievler Mah. İbni Sina Cad. No:2¦0358 513 44 44¦https://merzifondh.saglik.gov.tr
+Özel Amasya Şifa Tıp Merkezi¦Merkez¦Tıp Merkezi¦Dere Mah. Mustafa Kemal Paşa Cad. No:4¦¦
+Özel Kolmed Hastanesi¦Merkez¦Hastane¦Ellibeşevler Mah. Alparslan Türkeş Cad. Bekir Samibey Sk. No:2¦0850 242 95 87¦
+@Ankara¦6¦32.618¦39.795
+A Life Hospital Ankara¦Etimesgut¦Hastane¦Elvan Mah. 1935. Sok. No:5¦¦
+A Life Hospital Kuzey Ankara¦Pursaklar¦Hastane¦Fatih Mah. Yavuz Bulvarı No:15¦¦
+Ankara Beştepe Devlet Hastanesi¦Yenimahalle¦Devlet Hastanesi¦Beştepeler Mah. Alparslan Türkeş Cad. No:57¦0312 412 30 00¦https://bestepedh.saglik.gov.tr
+Ankara Bilkent Şehir Hastanesi¦Çankaya¦Devlet Hastanesi¦Üniversiteler Mah. 1604. Cad. No:9¦0312 552 60 00¦https://ankarasehir.saglik.gov.tr
+Ankara Eğitim ve Araştırma Hastanesi¦Altındağ¦Devlet Hastanesi¦Hacettepe Mah. Ulucanlar Cad. No:89¦0312 595 30 00¦https://ankaraeah.saglik.gov.tr
+Ankara Etlik Şehir Hastanesi¦Yenimahalle¦Devlet Hastanesi¦Varlık Mah. Halil Sezai Erkut Cad.¦0312 797 00 00¦https://etliksehir.saglik.gov.tr
+Ankara Özel Akpol Tıp Merkezi¦Çankaya¦Tıp Merkezi¦Balgat Mah. Ziyabey Cad. 1419. Sok. No:15¦¦
+Ankara Özel Bilgi Hastanesi¦Yenimahalle¦Hastane¦İnönü Mah. Batı Bulvarı No:99 Batıkent¦0312 278 37 37¦
+Ankara Özel Güven Hastanesi¦Çankaya¦Hastane¦Remzi Oğuz Arık Mah. Şimşek Sok. No:29 Kavaklıdere¦0312 457 25 25¦
+Ankara Özel Ortadoğu Hastanesi¦Yenimahalle¦Hastane¦Gayret Mah. İvedik Cad. No:41¦¦
+Ankara Özel Şifa Polikliniği¦Çankaya¦Tıp Merkezi¦Dikmen Cad. No:221/2 Dikmen¦¦
+Ankara Ulucanlar Göz Eğitim ve Araştırma Hastanesi¦Altındağ¦Devlet Hastanesi¦Kale Mah. Ulucanlar Cad. No:59¦0312 312 62 61¦https://ulucanlargozeah.saglik.gov.tr
+Ankara Üniversitesi Tıp Fakültesi Cebeci Hastanesi¦Mamak¦Üniversite Hastanesi¦Tıp Fakültesi Cad. Abidinpaşa¦¦
+Ankara Yıldırım Beyazıt Üniversitesi Yenimahalle Eğitim ve Araştırma Hastanesi¦Yenimahalle¦Devlet Hastanesi¦Yeni Batı Mah. 2026. Cad. 2267. Sok. No:4 Batıkent¦0312 587 20 00¦https://yenimahalleeah.saglik.gov.tr
+Ankara 29 Mayıs Devlet Hastanesi¦Çankaya¦Devlet Hastanesi¦Aydınlar Mah. Dikmen Cad. No:312¦0312 593 29 29¦https://29mayisdh.saglik.gov.tr
+Ayaş Şehit Mehmet Çifci Devlet Hastanesi¦Ayaş¦Devlet Hastanesi¦Hacı Recep Mah. Ayaş Ankara Bulvarı No:1¦0312 712 28 25¦https://ayasmehmetcifcidh.saglik.gov.tr
+Başkent Üniversitesi Ankara Hastanesi¦Çankaya¦Üniversite Hastanesi¦Fevzi Çakmak Cad. 53. Sok. No:48 Bahçelievler¦¦
+Beypazarı Devlet Hastanesi¦Beypazarı¦Devlet Hastanesi¦Ayvaşık Mah. Dr. Hamdi Soysal Sok. No:1¦0312 763 07 75¦https://beypazaridh.saglik.gov.tr
+Beytepe Şehit Murat Erdi Eker Devlet Hastanesi¦Çankaya¦Devlet Hastanesi¦Ahlatlıbel Mah. 1746. Sok. Beytepe¦0312 906 06 70¦https://beytepedh.saglik.gov.tr
+Çubuk Halil Şıvgın Devlet Hastanesi¦Çubuk¦Devlet Hastanesi¦Ankara Bulvarı No:54¦0312 837 81 10¦https://cubukdh.saglik.gov.tr
+Doç. Dr. Altuğ Çetinkaya – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Mustafa Kemal Mah. Maidan İş ve Yaşam Merkezi B Blok Kat:13 No:145¦¦
+Doç. Dr. Gölge Acaroğlu – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦İran Cad. No:45/2¦¦
+Doç. Dr. Hülya Kocaoğlan – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Ziya Gökalp Cad. No:20/14 Kızılay¦¦
+Doç. Dr. Mustafa Köşker – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Kızılırmak Mah. 1443. Cad. 1071 Usta Plaza C Blok No:25/106¦¦
+Doç. Dr. Yasin Şakir Göker – Göz Hastalıkları Muayenehanesi¦Yenimahalle¦Muayenehane¦Beştepe Mah. Yaşam Cad. Neorama Plaza No:13/A Kat:22 Daire:90¦¦
+Dünyagöz Ankara Sincan¦Sincan¦Göz Hastanesi¦Mareşal Çakmak Mah. 24. Sok. No:7¦444 4 469¦https://www.dunyagoz.com
+Dünyagöz Ankara Tunus¦Çankaya¦Göz Hastanesi¦Tunus Cad. No:28 Kavaklıdere¦444 4 469¦https://www.dunyagoz.com
+Elmadağ Dr. Hulusi Alataş Devlet Hastanesi¦Elmadağ¦Devlet Hastanesi¦Yenice Mah. Soğukpınar Sok. No:3¦0312 863 10 41¦https://elmadagdh.saglik.gov.tr
+Etimesgut Şehit Sait Ertürk Devlet Hastanesi¦Etimesgut¦Devlet Hastanesi¦İstasyon Mah. Leylak Sok. No:5¦0312 552 55 00¦https://etimesgutdh.saglik.gov.tr
+Gazi Üniversitesi Tıp Fakültesi Hastanesi¦Çankaya¦Üniversite Hastanesi¦Emniyet Mah. Mevlana Bulvarı No:29¦¦
+Gölbaşı Şehit Ahmet Özsoy Devlet Hastanesi¦Gölbaşı¦Devlet Hastanesi¦Seğmenler Cumhuriyet Cad. No:134¦0312 484 03 22¦https://ahmetozsoydh.saglik.gov.tr
+Gülhane Eğitim ve Araştırma Hastanesi¦Keçiören¦Devlet Hastanesi¦General Dr. Tevfik Sağlam Cad. No:1 Etlik¦0312 304 40 00¦https://gulhaneeah.saglik.gov.tr
+Hacettepe Üniversitesi Tıp Fakültesi Hastanesi¦Altındağ¦Üniversite Hastanesi¦Samanpazarı Mah. Sıhhiye¦¦
+Haymana Devlet Hastanesi¦Haymana¦Devlet Hastanesi¦Seyran Mah. Hastane Cad. No:14¦0312 658 30 41¦https://haymanadh.saglik.gov.tr
+Işık Göz Kliniği¦Çankaya¦Göz Merkezi¦Atatürk Bulvarı No:169/6 Bakanlıklar¦¦
+Kahramankazan Devlet Hastanesi¦Kahramankazan¦Devlet Hastanesi¦Atatürk Mah. Osmanlı Cad. No:34¦0312 814 14 14¦https://kahramankazandh.saglik.gov.tr
+Kızılcahamam Devlet Hastanesi¦Kızılcahamam¦Devlet Hastanesi¦İsmetpaşa Mah. Akyüzler Cad. No:1¦0312 736 10 08¦https://kizilcahamamdh.saglik.gov.tr
+Kudret International Hospital¦Çankaya¦Hastane¦Gazi Mustafa Kemal Bulvarı No:81 Maltepe¦¦
+Lokman Hekim Demet Tıp Merkezi¦Yenimahalle¦Tıp Merkezi¦Demetevler Mah. Vatan Cad. No:81¦¦
+Lokman Hekim Üniversitesi Ankara Hastanesi¦Sincan¦Üniversite Hastanesi¦Andiçen Mah. Güzelevler Sok. No:2¦0312 444 99 11¦https://lokmanhekim.com.tr
+Mamak Devlet Hastanesi¦Mamak¦Devlet Hastanesi¦Üreğil Mah. 11665. Sok. No:13¦0312 552 30 00¦https://mamakdh.saglik.gov.tr
+Medicana International Ankara Hastanesi¦Çankaya¦Hastane¦Söğütözü Mah. 2176. Sok. No:3¦¦
+Memorial Ankara Hastanesi¦Çankaya¦Hastane¦Balgat Mah. Mevlana Bulvarı 1422. Sok. No:4¦¦
+Optimed Göz Kliniği¦Çankaya¦Göz Merkezi¦Kültür Mah. Dr. Mediha Eldem Sok. No:73/1-4 Kocatepe¦¦
+Op. Dr. Ayşe Hülya Okçu – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Tunalı Hilmi Cad. No:94/21 Kavaklıdere¦¦
+Op. Dr. Hakan Yüzer – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Çukurambar Mah. Öğretmenler Cad. No:5/6¦¦
+Özel Acıbadem Ankara Hastanesi¦Çankaya¦Hastane¦Turan Güneş Bulvarı 630. Sok. No:6 Or-An¦¦
+Özel Ankara Cerrahi Tıp Merkezi¦Çankaya¦Tıp Merkezi¦Aşağı Öveçler Mah. 1332. Sok. No:15¦¦
+Özel Ankara Med-Art Tıp Merkezi¦Çankaya¦Tıp Merkezi¦Konya Yolu No:84 Balgat¦¦
+Özel Ankasu Göz Hastalıkları Merkezi¦Keçiören¦Göz Merkezi¦Kalaba Mah. Atatürk Cad. No:19¦¦
+Özel Bayındır Hastanesi Söğütözü¦Çankaya¦Hastane¦Kızılırmak Mah. 1443. Cad. No:17 Söğütözü¦¦
+Özel Cihan Göz Merkezi¦Yenimahalle¦Göz Merkezi¦Bağdat Cad. 1153. Sok. No:52 Serhat OSB¦¦
+Özel Çağdaş Tıp Merkezi¦Keçiören¦Tıp Merkezi¦Çevreli Cad. Çaba Sok. No:3/1 Aydınlıkevler¦¦
+Özel Çınar Tıp Merkezi¦Altındağ¦Tıp Merkezi¦Altınay Cad. No:35/3 Siteler¦¦
+Özel Deva Tıp Merkezi¦Keçiören¦Tıp Merkezi¦Ayvalı Mah. Ayvalı Cad. No:113/B Etlik¦¦
+Özel Duru Tıp Merkezi¦Pursaklar¦Tıp Merkezi¦Mimar Sinan Mah. Uzayan Sok. No:3¦¦
+Özel Era Göz Hastalıkları Merkezi Keçiören¦Keçiören¦Göz Merkezi¦Yayla Mah. Şehit Mustafa Ercigez Cad. No:21¦¦
+Özel Era Göz Hastalıkları Merkezi Sincan¦Sincan¦Göz Merkezi¦Ahi Evran Mah. Ayaş Cad. No:47-B¦¦
+Özel Eryaman ASG Tıp Merkezi¦Etimesgut¦Tıp Merkezi¦Eryaman Mah. Dil Devrimi Cad. 282. Sok. No:4¦¦
+Özel Gizze Tıp Merkezi¦Keçiören¦Tıp Merkezi¦Tepebaşı Mah. Fatih Cad. No:135¦¦
+Özel Güven Çayyolu Sağlıklı Yaşam Kampüsü¦Çankaya¦Tıp Merkezi¦Prof. Dr. Ahmet Taner Kışlalı Mah. Alacaatlı Cad. No:15 Çayyolu¦0312 444 94 94¦
+Özel Keçiören Hastanesi¦Keçiören¦Hastane¦Köşk Mah. Anavatan Cad. No:20 Dutluk¦0312 381 99 99¦
+Özel Koru Ankara Hastanesi¦Çankaya¦Hastane¦Kızılırmak Mah. 1450. Sok. No:13 Çukurambar¦¦
+Özel Koru Sincan Hastanesi¦Sincan¦Hastane¦Akşemsettin Mah. Huzur Sok. No:1¦¦
+Özel Kudret Göz Hastanesi¦Çankaya¦Göz Hastanesi¦Kennedy Cad. No:71 Kavaklıdere¦¦
+Özel Liv Hospital Ankara¦Çankaya¦Hastane¦Kavaklıdere Mah. Tunus Cad. No:11¦0312 666 40 00¦
+Özel Lokman Hekim Akay Hastanesi¦Çankaya¦Hastane¦Kavaklıdere Mah. Büklüm Sok. No:4¦¦
+Özel Lokman Hekim Etlik Hastanesi¦Keçiören¦Hastane¦Gn. Dr. Tevfik Sağlam Cad. No:119 Etlik¦¦
+Özel Mayagöz Çankaya¦Çankaya¦Göz Merkezi¦Eti Mah. Celal Bayar Bul. Tok Sok. No:7 Maltepe¦444 62 92¦
+Özel Mayagöz Etimesgut¦Etimesgut¦Göz Merkezi¦İstasyon Mah. Alparslan Türkeş Cad. No:33¦¦
+Özel Mayagöz Keçiören¦Keçiören¦Göz Merkezi¦Güçlükaya Mah. Kızlar Pınarı Cad. No:7¦¦
+Özel Medical Park Ankara Hastanesi¦Yenimahalle¦Hastane¦Kent Koop Mah. 1868. Sok. No:15¦0312 666 80 00¦
+Özel Natomed Hastanesi¦Mamak¦Hastane¦Tuzluçayır Mah. Natoyolu Cad. No:55¦¦
+Özel Ortadoğu 19 Mayıs Hastanesi¦Çankaya¦Hastane¦Naci Çakır Mah. 761. Sok. No:2 Dikmen¦0312 478 28 28¦
+Özel Özkaya Tıp Merkezi¦Çankaya¦Tıp Merkezi¦Milli Müdafaa Cad. No:16 Kızılay¦¦
+Özel Polatlı Şifa Tıp Merkezi¦Polatlı¦Tıp Merkezi¦Şehitlik Mah. Ulubatlı Hasan Cad. No:30¦0312 623 77 00¦
+Özel Sanatoryum Tıp Merkezi¦Keçiören¦Tıp Merkezi¦Çiçekli Mah. Sanatoryum Cad. No:119¦¦
+Özel Şifacı Tıp Merkezi¦Yenimahalle¦Tıp Merkezi¦8. Cad. No:2 Demetevler¦¦
+Özel Tandoğan Magnet Tıp Merkezi¦Çankaya¦Tıp Merkezi¦Mebusevleri Mah. Anıt Cad. No:12 Tandoğan¦¦
+Özel TOBB ETÜ Hastanesi¦Yenimahalle¦Üniversite Hastanesi¦Yaşam Cad. No:5 Söğütözü¦¦
+Özel Turkuaz Göz Sağlığı Merkezi¦Çankaya¦Göz Merkezi¦Nenehatun Cad. No:61 Gaziosmanpaşa¦¦
+Özel Yeni Ortadoğu Cerrahi Tıp Merkezi¦Yenimahalle¦Tıp Merkezi¦İvedik Cad. No:22¦¦
+Özel Yeni Vizyon Tıp Merkezi¦Yenimahalle¦Tıp Merkezi¦Barış Mah. Suadiye Cad. No:148-A¦¦
+Özel 100. Yıl Hastanesi¦Çankaya¦Hastane¦Muhsin Yazıcıoğlu Cad. No:54 Balgat¦¦
+Polatlı Duatepe Devlet Hastanesi¦Polatlı¦Devlet Hastanesi¦İstiklal Mah. Abdulaziz Cad. No:2¦0312 630 30 30¦https://polatliduatepedh.saglik.gov.tr
+Prof. Dr. Ahmet Akman – Göz Hastalıkları Muayenehanesi¦Yenimahalle¦Muayenehane¦Beştepe Mah. Nergiz Sok. No:7-A/57 Via Tower Plaza Kat:25¦¦
+Prof. Dr. Emine Şen – Göz Hastalıkları Muayenehanesi¦Yenimahalle¦Muayenehane¦Beştepe Mah. 32. Cad. Moment Beştepe Ofis No:1/66¦¦
+Prof. Dr. E. Cumhur Şener – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Cinnah Cad. No:96/4¦0312 440 55 66¦
+Prof. Dr. Fatih Mehmet Mutlu – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Meşrutiyet Cad. No:32/9 Özer Apt. Kat:5¦¦
+Prof. Dr. Güngör Sobacı – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Çukurambar Mah. Muhsin Yazıcıoğlu Cad. 1480. Sok. Besakule İş Merkezi B Blok No:48¦¦
+Prof. Dr. Hayyam Kıratlı – Göz Hastalıkları Muayenehanesi¦Yenimahalle¦Muayenehane¦Beştepe Mah. 31. Sok. No:2/B Çakıroğlu Plaza¦0312 443 08 88¦
+Prof. Dr. Mehmet Orhan – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Uğur Mumcu Cad. Kemer Sok. No:13/5 Gaziosmanpaşa¦¦
+Prof. Dr. Murat Tunç – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Kavaklıdere Tunus Cad. No:9 Kat:3 Daire:13¦¦
+Prof. Dr. Nilüfer Berker – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Kızılırmak Mah. 1450. Sok. ATM Plaza B Blok No:1/75¦¦
+Prof. Dr. Özlem Budakoğlu – Göz Hastalıkları Muayenehanesi¦Yenimahalle¦Muayenehane¦Beştepe Mah. 32. Cad. Moment Beştepe Ofis No:1/66¦¦
+Prof. Dr. Pelin Yılmazbaş – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Kızılırmak Mah. 1445. Sok. No:2/1 Paragon Tower Kat:10 İç Kapı No:46¦¦
+Prof. Dr. Pınar Altıaylık Özer – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Kızılırmak Mah. 1443. Cad. 1071 Ankara Plaza B Blok Kat:6 No:25/52 Çukurambar¦¦
+Prof. Dr. Pınar Çakar Özdal – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Kızılırmak Mah. 1450. Sok. ATM Plaza A Blok No:16¦¦
+Prof. Dr. Sirel Gür Güngör – Göz Hastalıkları Muayenehanesi¦Yenimahalle¦Muayenehane¦Beştepe Mah. Nergiz Sok. No:7/A Via Tower Daire:57¦¦
+Prof. Dr. Şengül Özdek – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Kızılırmak Mah. Dumlupınar Bulvarı No:3/19 Next Level Ofis Kat:5 Söğütözü¦¦
+Prof. Dr. Uğur Emrah Altıparmak – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Mustafa Kemal Mah. 2156. Sok. No:20¦¦
+Prof. Dr. Yonca Aydın Akova – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Maidan İş ve Yaşam Merkezi C Blok Kat:10 Daire:116 Bilkent¦¦
+Prof. Dr. Yüksel Totan – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Kızılırmak Mah. 1443. Cad. 1071 Usta Plaza B Blok Kat:16 No:120¦¦
+Prof. Dr. Zeynep Aktaş – Göz Hastalıkları Muayenehanesi¦Yenimahalle¦Muayenehane¦Beştepe Mah. 32. Cad. Moment Beştepe Ofis No:1/66¦¦
+Pursaklar Devlet Hastanesi¦Pursaklar¦Devlet Hastanesi¦Mimar Sinan Mah. Çağatay Sok. No:39¦0312 509 70 00¦https://pursaklardh.saglik.gov.tr
+Sincan Eğitim ve Araştırma Hastanesi¦Sincan¦Devlet Hastanesi¦Gökçek Mah. 250. Cad. No:2/A¦0312 272 62 40¦https://sincaneah.saglik.gov.tr
+Şereflikoçhisar Devlet Hastanesi¦Şereflikoçhisar¦Devlet Hastanesi¦Mehmet Akif Ersoy Mah. E-90 Karayolu Üzeri No:1¦0312 687 17 54¦https://sereflikochisardh.saglik.gov.tr
+Ufuk Üniversitesi Dr. Rıdvan Ege Hastanesi¦Çankaya¦Üniversite Hastanesi¦Mevlana Bulvarı No:86/88 Balgat¦0312 204 40 53¦
+Uzm. Dr. Hilmi Çuhadaroğlu – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Tunalı Hilmi Cad. No:96/10 Kavaklıdere¦¦
+Uzm. Dr. Zerrin Ateş – Göz Hastalıkları Muayenehanesi¦Çankaya¦Muayenehane¦Remzi Oğuz Arık Mah. Tunus Cad. No:48/5 Kavaklıdere¦¦
+Veni Vidi Göz Merkezi Balgat¦Çankaya¦Göz Merkezi¦Balgat Mah. Ziyabey Cad. 1421. Sok. No:9¦¦
+Veni Vidi Göz Merkezi Kocatepe¦Çankaya¦Göz Merkezi¦Meşrutiyet Mah. Kızılırmak Cad. No:25¦¦
+Veni Vidi Göz Merkezi Ümitköy¦Çankaya¦Göz Merkezi¦Mutlukent Mah. 1968. Sok. No:18¦¦
+Yeni Hayat Göz Merkezi¦Yenimahalle¦Göz Merkezi¦İvedik Cad. No:129 Kat:1-2¦¦
+@Antalya¦7¦30.922¦36.799
+Akdeniz Üniversitesi Hastanesi¦Konyaaltı¦Üniversite Hastanesi¦Pınarbaşı Mah. Dumlupınar Bulvarı, Kampüs¦0242 249 69 69¦https://hastane.akdeniz.edu.tr
+Alanya Eğitim ve Araştırma Hastanesi¦Alanya¦Devlet Hastanesi¦Oba Mah. Alkü Hastane Cad. No:13¦0242 513 48 41¦https://alanyaeah.saglik.gov.tr
+Alanya EsteGÖZ Klinik¦Alanya¦Göz Merkezi¦Saray Mah. Macaroğlu Sok. No:1 D:7¦¦
+Antalya Atatürk Devlet Hastanesi¦Muratpaşa¦Devlet Hastanesi¦Üçgen Mah. Güllük Cad. No:100¦0242 345 45 50¦https://antalyaataturkdh.saglik.gov.tr
+Antalya Eğitim ve Araştırma Hastanesi¦Muratpaşa¦Devlet Hastanesi¦Varlık Mah. Kazım Karabekir Cad.¦0242 249 44 00¦https://antalyaeah.saglik.gov.tr
+Antalya Lazer Göz Merkezi¦Alanya¦Göz Merkezi¦Oba Mah. Eski Gazipaşa Cad. No:30¦¦
+Antalya Şehir Hastanesi¦Kepez¦Devlet Hastanesi¦Göçerler Mah. 5379. Sok.¦0242 455 53 53¦https://antalyasehir.saglik.gov.tr
+Başkent Üniversitesi Alanya Uygulama ve Araştırma Hastanesi¦Alanya¦Üniversite Hastanesi¦Saray Mah. Yunus Emre Cad. No:1¦¦
+Doç. Dr. Fatih Aslan Göz Kliniği¦Alanya¦Muayenehane¦Oba Mah. Eski Gazipaşa Cad. Oba Prime Center No:3A İç Kapı No:4¦¦
+Elmalı Devlet Hastanesi¦Elmalı¦Devlet Hastanesi¦Yeni Mah. 9280. Sok. No:4¦0242 618 83 00¦https://elmalidh.saglik.gov.tr
+Era Göz Hastalıkları Antalya¦Muratpaşa¦Göz Merkezi¦Varlık Mah. 172. Sok. No:11¦0242 244 35 00¦https://eragoz.com.tr
+Finike Devlet Hastanesi¦Finike¦Devlet Hastanesi¦Kum Mah. Akdeniz Bulvarı No:302¦0242 855 20 00¦https://finikedh.saglik.gov.tr
+Gazipaşa Devlet Hastanesi¦Gazipaşa¦Devlet Hastanesi¦Cumhuriyet Mah. İpek Sok. 2 No:21/1¦0242 572 15 62¦https://gazipasadh.saglik.gov.tr
+Kaş Devlet Hastanesi¦Kaş¦Devlet Hastanesi¦Gökseki Mah. Antalya-Kalkan Yolu Üzeri¦0242 836 11 85¦https://kasdh.saglik.gov.tr
+Kemer Devlet Hastanesi¦Kemer¦Devlet Hastanesi¦Yeni Mah. Dedeler Mevkii No:31¦0242 814 15 50¦https://kemerdh.saglik.gov.tr
+Kepez Devlet Hastanesi¦Kepez¦Devlet Hastanesi¦Hüsnü Karakaş Mah. 15 Temmuz Şehitleri Cad. No:124/1¦0242 339 11 00¦https://kepezdh.saglik.gov.tr
+Korkuteli Devlet Hastanesi¦Korkuteli¦Devlet Hastanesi¦Uzunoluk Mah. Mehmet Akif Ersoy Bulvarı No:125¦0242 643 60 52¦https://korkutelidh.saglik.gov.tr
+Kumluca Devlet Hastanesi¦Kumluca¦Devlet Hastanesi¦Kasapçayırı Mah. Kanuni Sok. No:19¦0242 887 14 80¦https://kumlucadh.saglik.gov.tr
+Manavgat Devlet Hastanesi¦Manavgat¦Devlet Hastanesi¦Çağlayan Mah. Sarılar Cad. No:8/1 Şelale Yolu Üzeri¦0242 746 11 17¦https://manavgatdh.saglik.gov.tr
+Medical Park Antalya Hastanesi¦Muratpaşa¦Hastane¦Fener Mah. Tekelioğlu Cad. No:7¦444 44 84¦https://www.medicalpark.com.tr
+Op. Dr. Lütfiye Yaprak – Göz Hastalıkları Muayenehanesi¦Konyaaltı¦Muayenehane¦Arapsuyu Mah. Atatürk Bulvarı No:25/14¦¦
+Özel Akdeniz Şifa Hastanesi¦Kepez¦Hastane¦Kuzey Yaka Mah. Yeşilırmak Cad. No:367 Varsak Köprüsü¦¦
+Özel Akdeniz Şifa Konyaaltı Tıp Merkezi¦Konyaaltı¦Tıp Merkezi¦Kuşkavağı Mah. Atatürk Bulvarı No:81¦¦
+Özel Alanya Anadolu Hastanesi¦Alanya¦Hastane¦Kadıpaşa Mah. Stad Cad. No:28/A¦¦
+Özel Alanya Şifa Tıp Merkezi¦Alanya¦Tıp Merkezi¦Kadıpaşa Mah. Sugözü Cad. No:46/B Zekiemmi Apt.¦¦
+Özel Antalya Yaşam Hastanesi¦Muratpaşa¦Hastane¦Şirinyalı Mah. 1487. Sok. No:4 Lara¦¦
+Özel Aspendos Anadolu Hastanesi¦Serik¦Hastane¦Orta Mah. 14. Sok. No:6 Eminceler¦¦
+Özel Dünyagöz Hastanesi Antalya¦Kepez¦Göz Hastanesi¦Zafer Mah. Yıldırım Beyazıt Cad. No:93¦444 44 69¦https://www.dunyagoz.com
+Özel İlgim Tıp Merkezi¦Muratpaşa¦Tıp Merkezi¦Altındağ Mah. 100. Yıl Bulvarı No:10/C¦¦
+Özel Kaya Göz Merkezi¦Muratpaşa¦Göz Merkezi¦Şirinyalı Mah. İsmet Gökşen Cad. No:70/1¦¦
+Özel Kepez Tıp Merkezi¦Kepez¦Tıp Merkezi¦Kanal Mah. Halide Edip Cad. No:9¦¦
+Özel Manavgat Yaşam Hastanesi¦Manavgat¦Hastane¦Hasan Fehmi Boztepe Cad. No:176¦¦
+Özel Medstar Antalya Hastanesi¦Muratpaşa¦Hastane¦Yıldız Mah. Yıldız Cad. 220. Sok. No:19¦¦
+Özel Medstar Dokuma Tıp Merkezi¦Kepez¦Tıp Merkezi¦Özgürlük Mah. Mithatpaşa Cad. No:111¦¦
+Özel Meydan Tıp Merkezi¦Muratpaşa¦Tıp Merkezi¦Kızıltoprak Mah. Ali Çetinkaya Cad. Hacı Derviş Apt. No:129/B¦¦
+Özel Muratpaşa Tıp Merkezi¦Muratpaşa¦Tıp Merkezi¦Tahılpazarı Mah. 467. Sok. No:5¦¦
+Özel OFM Antalya Hastanesi¦Kepez¦Hastane¦Yükseliş Mah. Mehmet Akif Cad. No:96¦¦
+Özel Olimpos Hastanesi¦Konyaaltı¦Hastane¦Öğretmenevleri Mah. 460. Sok. No:48¦¦
+Özel Opera Yaşam Hastanesi¦Muratpaşa¦Hastane¦Cumhuriyet Mah. 629. Sok. No:16¦¦
+Özel Orbit Tıp Merkezi¦Muratpaşa¦Tıp Merkezi¦Etiler Mah. 882. Sok. No:5¦¦
+Özel Talya Tıp Merkezi¦Konyaaltı¦Tıp Merkezi¦Öğretmenevleri Mah. Atatürk Bulvarı No:74/A¦¦
+Özel Termessos Hastanesi¦Döşemealtı¦Hastane¦Yeniköy Mah. 106. Sok. No:11¦¦
+Özel Uncalı Meydan Hastanesi¦Konyaaltı¦Hastane¦Mollayusuf Mah. 1425. Sok. No:9¦¦
+Özel Vizyon Göz Tıp Merkezi¦Manavgat¦Göz Merkezi¦Örnek Mah. 1553. Sok. No:3¦¦
+Prof. Dr. Deniz Turgut Çoban – Göz Hastalıkları Muayenehanesi¦Konyaaltı¦Muayenehane¦Arapsuyu Mah. Atatürk Cad. M. Gökay Plaza No:23 Kat:1 D:2¦¦
+Prof. Dr. Elif Betül Türkoğlu – Göz Hastalıkları Muayenehanesi¦Muratpaşa¦Muayenehane¦Fener Mah. Bülent Ecevit Bulvarı Özdemir Plaza No:42¦¦
+Prof. Dr. Mustafa Ünal – Göz Hastalıkları Muayenehanesi¦Konyaaltı¦Muayenehane¦Kuşkavağı Mah. 563. Sok. Arden Plaza No:2/2 Kat:1¦¦
+Serik Devlet Hastanesi¦Serik¦Devlet Hastanesi¦Merkez Mah. 2026. Sok. No:10¦0242 722 13 40¦https://serikdh.saglik.gov.tr
+Veni Vidi Göz Merkezi Antalya¦Muratpaşa¦Göz Merkezi¦Şirinyalı Mah. Sinanoğlu Cad. No:88 B Blok¦¦https://www.venividi.com.tr
+@Ardahan¦75¦42.762¦41.116
+Ardahan Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦İnönü Mah., Sugöze Mevkii, Göle Yolu Üzeri¦0478 211 30 44¦https://ardahandh.saglik.gov.tr
+@Artvin¦8¦41.817¦41.11
+Arhavi Devlet Hastanesi¦Arhavi¦Devlet Hastanesi¦Boğaziçi Mah. Atatürk Bulvarı¦0466 312 40 71¦https://arhavidh.saglik.gov.tr
+Artvin Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Çarşı Mah. Hastane Cad. No:5¦0466 212 10 40¦https://artvindh.saglik.gov.tr
+Hopa Devlet Hastanesi¦Hopa¦Devlet Hastanesi¦Cumhuriyet Mah. Yeniyol üzeri, Yeni Sanayi yanı¦0466 351 40 17¦https://hopadh.saglik.gov.tr
+@Aydın¦9¦28.018¦37.753
+Aydın Adnan Menderes Üniversitesi Uygulama ve Araştırma Hastanesi¦Efeler¦Üniversite Hastanesi¦Zafer Mah. Merkez Kampüs, Kepez Mevkii¦444 12 56¦https://hastane.adu.edu.tr
+Aydın Çine Devlet Hastanesi¦Çine¦Devlet Hastanesi¦Şevketiye Mah. Mehmet Yavaş Cad.¦¦
+Aydın Kuşadası Devlet Hastanesi¦Kuşadası¦Devlet Hastanesi¦Türkmen Mah. Bayraklı Dede Mevkii Hülya Koçyiğit Bulvarı No:13¦0256 618 24 14¦https://kusadasidh.saglik.gov.tr
+Aydın Nazilli Devlet Hastanesi¦Nazilli¦Devlet Hastanesi¦Yeşil Mah. 622. Sok. No:2¦¦
+Aydın Söke Fehime Faik Kocagöz Devlet Hastanesi¦Söke¦Devlet Hastanesi¦Fevzipaşa Mah. Faik Kocagöz Cad.¦¦
+Aydın Şehir Hastanesi¦Efeler¦Devlet Hastanesi¦Şevketiye Sok.¦¦
+Doç. Dr. Ayşe İpek Akyüz Ünsal – Göz Hastalıkları Muayenehanesi¦Efeler¦Muayenehane¦Evliya Çelebi Cad. Fuat Bey Apt. No:1¦¦
+Op. Dr. Melih Duman – Göz Hastalıkları Muayenehanesi¦Efeler¦Muayenehane¦Türkocağı Cad.¦¦
+Op. Dr. Yıldız Hatipoğlu Lonneville – Göz Hastalıkları Muayenehanesi¦Didim¦Muayenehane¦Atatürk Bulvarı, Egemenlik Cad. No:133/6 (Carrefour karşısı)¦¦
+Özel Adagöz Tıp Merkezi¦Kuşadası¦Tıp Merkezi¦Hacıfeyzullah Mah. Koçtaş Yolu Sok. No:8¦0256 614 65 65¦https://www.adagoz.com.tr
+Özel Aydın Göz Hastanesi¦Efeler¦Göz Hastanesi¦İstiklal Mah. Muğla Bulvarı No:40¦0256 226 86 86¦https://www.aydingoz.com.tr
+Özel Aydın Göz Söke Tıp Merkezi¦Söke¦Göz Merkezi¦Konak Mah. Faik Kocagöz Cad. Seçkin Sitesi No:27/1¦0256 511 06 06¦
+Özel Egemed Söke Hastanesi¦Söke¦Hastane¦Yenicami Mah. Nihat Aşkın Cad. No:7¦¦
+Özel Medinova Hastanesi¦Efeler¦Hastane¦Efeler Mah. İzmir Bulvarı No:82¦0256 212 00 12¦https://www.medinova.com.tr
+Özel Nazilli Göz Cerrahi Dal Merkezi¦Nazilli¦Göz Merkezi¦Altıntaş Mah. Kıbrıs Cad. No:60¦¦
+Özel Referans Hastanesi¦Nazilli¦Hastane¦Yeni Mah. Aydın Cad.¦¦
+Prof. Dr. Sema Dündar – Göz Hastalıkları Muayenehanesi¦Efeler¦Muayenehane¦Girne Mah. Serkent Sitesi E Blok Kat:1 D:1¦¦
+Prof. Dr. Seyhan Bahar Özkan – Göz Hastalıkları Muayenehanesi¦Efeler¦Muayenehane¦Güzelhisar Mah. 35. Sok. No:8/A¦¦
+@Balıkesir¦10¦27.872¦39.665
+Balıkesir Atatürk Şehir Hastanesi¦Altıeylül¦Devlet Hastanesi¦Gaziosmanpaşa Mah. 209. Sok. No:26¦0266 460 40 00¦https://balikesirataturkdh.saglik.gov.tr
+Balıkesir Ayvalık Devlet Hastanesi¦Ayvalık¦Devlet Hastanesi¦Ahmet Taner Kışlalı Cad. No:80¦¦https://ayvalikdh.saglik.gov.tr
+Balıkesir Bigadiç Devlet Hastanesi¦Bigadiç¦Devlet Hastanesi¦Fethibey Mah. Karlıca Tepesi¦¦https://bigadicdh.saglik.gov.tr
+Balıkesir Burhaniye Devlet Hastanesi¦Burhaniye¦Devlet Hastanesi¦Aliçetinkaya Cad.¦¦https://burhaniyedh.saglik.gov.tr
+Balıkesir Edremit Devlet Hastanesi¦Edremit¦Devlet Hastanesi¦Cennetayağı Mah. Küme Evler Ağılı Patlak Mevki No:1¦0266 373 13 13¦https://edremitdh.saglik.gov.tr
+Balıkesir Üniversitesi Sağlık Uygulama ve Araştırma Hastanesi¦Altıeylül¦Üniversite Hastanesi¦Çağış Yerleşkesi, Bigadiç Yolu Üzeri 17. Km¦0266 612 10 10¦https://hastane.balikesir.edu.tr
+Bandırma Eğitim ve Araştırma Hastanesi¦Bandırma¦Devlet Hastanesi¦Yeni Mah. Şehit Astsubay Mustafa Soner Varlık Cad. No:75¦0266 738 00 22¦https://bandirmaeah.saglik.gov.tr
+Doç. Dr. Hasan Ali Tufan – Göz Hastalıkları Muayenehanesi¦Karesi¦Muayenehane¦Cennetayağı Mah. İstasyon Cad. No:8 A Blok D:11¦¦
+Op. Dr. Ebru Yılmaz – Göz Hastalıkları Muayenehanesi¦Bandırma¦Muayenehane¦Paşakent Mah. Şehit Karabıyık Cad. 1086 Sok. No:41/A Karacan Evleri¦¦
+Op. Dr. Esma Norman Özdamar – Göz Hastalıkları Muayenehanesi¦Karesi¦Muayenehane¦Cennetayağı Mah. 788 Sok. Koza Cennet Evleri D Blok No:15 D:16¦¦
+Op. Dr. Mehmet Vural – Göz Hastalıkları Muayenehanesi¦Karesi¦Muayenehane¦Plevne Mah. Savaştepe Cad. Gülşah Apt. No:15 Kat:1 D:3¦¦
+Op. Dr. Mehmet Yıldız – Göz Hastalıkları Muayenehanesi¦Altıeylül¦Muayenehane¦Gaziosmanpaşa Mah. 209. Sok. No:24 Kat:1 D:5¦¦
+Op. Dr. Seher Kırar Poçan – Göz Hastalıkları Muayenehanesi¦Bandırma¦Muayenehane¦Paşakent Mah. Şehit Hakan Palabıyık Cad. 1061 Sok. Saltanatlı Konakları İşyeri¦¦
+Özel Balıkesir Sevgi Hastanesi¦Karesi¦Hastane¦Paşaalanı Mah. 128. Sok. No:11/A¦0266 246 33 10¦https://www.ozelsevgihastanesi.com
+Özel Bandırma Royal Hastanesi¦Bandırma¦Hastane¦Paşakonak Mah. Sağlık Cad. No:16¦¦
+Özel Edremit Körfez Hastanesi¦Edremit¦Hastane¦Eroğlan Mah. Mehmet Akif Ersoy Cad. No:1¦¦
+Özel Esen Tıp Merkezi¦Bandırma¦Tıp Merkezi¦İhsaniye Mah. Şehit Mehmet Gönenç Sok. No:2¦¦
+Özel Koza Altıeylül Hastanesi¦Altıeylül¦Hastane¦Gaziosmanpaşa Mah. Yeni İzmir Yolu No:180/A¦¦
+Özel Nev Bandırma Tıp Merkezi¦Bandırma¦Tıp Merkezi¦600 Evler, Atatürk Cad. No:8¦444 33 32¦https://www.nevsaglikgrubu.com
+Prof. Dr. Eyyüp Karahan – Göz Hastalıkları Muayenehanesi¦Altıeylül¦Muayenehane¦Gaziosmanpaşa Mah. 207. Sok. No:36/6¦¦
+@Bartın¦74¦32.469¦41.549
+Bartın Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Tuna Mah. Ömer Tepesi Mevkii¦0378 227 76 20¦
+Özel Aktıp Hastanesi¦Merkez¦Hastane¦Kemer Köprü Mah. Kadıoğlu Sk. No:30¦444 0 384¦https://aktip.com.tr
+Özel Bartın Yaşam Tıp Merkezi¦Merkez¦Tıp Merkezi¦Kırtepe Mah. 168. Cad. No:15¦0378 228 80 80¦https://bartinyasamtipmerkezi.com.tr
+@Batman¦72¦41.408¦38.001
+Batman Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Belde Mah., Kozluk Yolu¦¦https://batmaneah.saglik.gov.tr
+Medical Point Batman Hastanesi¦Merkez¦Hastane¦Ziyagökalp Mah., Atatürk Blv. No:141¦0850 333 99 49¦
+Özel Batıgöz Batman Cerrahi Tıp Merkezi¦Merkez¦Göz Merkezi¦Gültepe Mah., Beşikçi Cd. No:44¦¦
+Özel Batman Dünya Hastanesi¦Merkez¦Hastane¦Çamlıtepe Mah., TPAO Blv. No:265¦¦
+Özel Batman Yaşam Hastanesi¦Merkez¦Hastane¦Pınarbaşı Mah., 2204. Sk. No:9¦0488 214 30 30¦
+Özel Zilan Hastanesi¦Merkez¦Hastane¦Pınarbaşı Mah., Mahatma Gandi Blv., Aydın Arslan Cd. No:27¦¦
+@Bayburt¦69¦40.231¦40.237
+Bayburt Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Tuzcuzade Mah. Barbaros Cad. No:11/K¦0458 211 91 91¦https://bayburtdh.saglik.gov.tr
+@Bilecik¦11¦30.12¦40.116
+Bilecik Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Pelitözü Mah. Fatih Sultan Mehmet Bulvarı No:25/A¦0228 202 20 11¦https://bilecikeah.saglik.gov.tr
+Bozüyük Devlet Hastanesi¦Bozüyük¦Devlet Hastanesi¦Yeşilkent Mah. Osmancık Sok. No:82¦0228 314 00 85¦https://bozuyukdh.saglik.gov.tr
+@Bingöl¦12¦40.722¦39.046
+Bingöl Eğitim ve Araştırma Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Saray Mahallesi Hasan Basri Caddesi No:66¦0426 214 22 17¦https://bingoleah.saglik.gov.tr
+@Bitlis¦13¦42.403¦38.551
+Bitlis Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Beşminare Mah. 160 Evler Mevkii¦0434 246 84 25¦https://bitlisdh.saglik.gov.tr
+Tatvan Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Tatvan¦Devlet Hastanesi¦Karşıyaka Mah. Hastane Cad. No:1¦0434 827 63 25¦https://tatvandh.saglik.gov.tr
+@Bolu¦14¦31.667¦40.601
+AİBÜ İzzet Baysal Eğitim ve Araştırma Hastanesi – Göz Hastalıkları (Gölköy)¦Merkez¦Üniversite Hastanesi¦Karaköy Mah. 15 Temmuz Demokrasi Bulvarı No:96, Gölköy¦0374 253 46 56¦https://izzetbaysaleah.saglik.gov.tr
+Bolu İzzet Baysal Devlet Hastanesi (Eğitim ve Araştırma Hastanesi) – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Sağlık Mah. Şehitler Cad. No:38¦0374 270 45 75¦https://izzetbaysaldh.saglik.gov.tr
+Gerede Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Gerede¦Devlet Hastanesi¦Seviller Mah. Atatürk Bulvarı No:43¦0374 311 20 21¦https://gerededh.saglik.gov.tr
+Özel Bolu Çağsu Hastanesi¦Merkez¦Hastane¦Sağlık Mah. Dodurga Cad. No:62¦¦
+@Burdur¦15¦30.091¦37.423
+Bucak Devlet Hastanesi¦Bucak¦Devlet Hastanesi¦70 Evler Mahallesi 2919 Sokak No: 2¦0248 325 22 98¦https://bucakdh.saglik.gov.tr
+Burdur Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Atatürk Mahallesi, Zeynel Abidin Tonguç Caddesi No: 4¦0248 242 15 15¦https://burdurdh.saglik.gov.tr
+@Bursa¦16¦29.027¦40.114
+Bursa Çekirge Devlet Hastanesi¦Osmangazi¦Devlet Hastanesi¦Hüdavendigar Mah. 2. Nazlı Cad. Hastane Blok No:30¦0224 294 81 00¦https://cekirgedh.saglik.gov.tr
+Bursa Uludağ Üniversitesi Tıp Fakültesi Hastanesi¦Nilüfer¦Üniversite Hastanesi¦İzmir Yolu Görükle Kampüsü¦0224 295 00 00¦https://hastane.uludag.edu.tr
+Fokus Lazer Göz Sağlığı Merkezi¦Osmangazi¦Göz Merkezi¦Çekirge, Zübeyde Hanım Cad. Cevat Demir Apt. No:7¦¦https://www.fokuslazer.com
+Gemlik Muammer Ağım Devlet Hastanesi¦Gemlik¦Devlet Hastanesi¦Cumhuriyet Cad. Çevre Yolu Üzeri¦¦
+Göz Vakfı Nilüfer Göz Merkezi¦Nilüfer¦Göz Merkezi¦Çamlıca Mah. Lefkoşa Cad. No:62¦0224 364 91 00¦https://www.gozvakfi.com
+İnegöl Devlet Hastanesi¦İnegöl¦Devlet Hastanesi¦Kemalpaşa Mah. Ahmet Ufuktopcan Cad.¦¦https://inegoldh.saglik.gov.tr
+Mudanya Şaziye Rüştü Devlet Hastanesi¦Mudanya¦Devlet Hastanesi¦Ömerbey Mah. Halitpaşa Cad.¦0224 280 16 00¦https://mudanyadh.saglik.gov.tr
+Mustafakemalpaşa Devlet Hastanesi¦Mustafakemalpaşa¦Devlet Hastanesi¦Çırpan Mah. Sağlık Sk.¦¦
+Op. Dr. A. Canan Altun Kahraman – Göz Hastalıkları Muayenehanesi¦Osmangazi¦Muayenehane¦Emek Mah. Mudanya Yolu Evke Plaza No:646¦¦
+Op. Dr. Murat Gül – Göz Hastalıkları Muayenehanesi¦Nilüfer¦Muayenehane¦Odunluk Mah. Lefkoşe Cad. Mihraplı Plaza B Blok Kat:8 No:29¦¦
+Op. Dr. Murat Moray – Göz Hastalıkları Muayenehanesi¦Nilüfer¦Muayenehane¦Fatih Sultan Mehmet Blv. Yasemin Gültekin Apt. No:58 D:5 Kat:3¦¦
+Orhangazi Devlet Hastanesi¦Orhangazi¦Devlet Hastanesi¦Arapzade Mah. Erenler Cad.¦¦
+Osmangazi Göz Hastanesi¦Osmangazi¦Göz Hastanesi¦Ulu Mah. Ulubatlı Hasan Blv. No:48/62¦444 0 469¦https://www.osmangazigoz.com
+Özel Acıbadem Bursa Hastanesi¦Nilüfer¦Hastane¦FSM Bulvarı Sümer Sk. No:1¦0224 270 44 44¦https://www.acibadem.com.tr
+Özel Atakent Gemlik Tıp Merkezi¦Gemlik¦Tıp Merkezi¦Dr. Ziya Kaya Mah. Hürriyet Cad. No:45¦¦
+Özel Bursa Göz Merkezi¦Yıldırım¦Göz Merkezi¦Duaçınarı Mah. 3. Barış Sk. No:3¦0224 367 07 77¦https://www.bursagoz.com
+Özel Bursa Göz Merkezi Fomara Şubesi¦Osmangazi¦Göz Merkezi¦Doğanbey Mah. Haşimişcan Cad. No:3¦¦https://www.bursagoz.com
+Özel Doruk Nilüfer Hastanesi¦Nilüfer¦Hastane¦Konak Mah. Lefkoşe Cad. No:22¦444 04 55¦https://doruktip.com
+Özel Doruk Yıldırım Hastanesi¦Yıldırım¦Hastane¦Duaçınarı Mah. Ankara Yolu Cad. No:221¦444 04 55¦https://doruktip.com
+Özel Dünyagöz Bursa Hastanesi¦Osmangazi¦Göz Hastanesi¦Kükürtlü Mah. Emir Abdülkadir Cad. No:58¦444 4 469¦https://www.dunyagoz.com.tr
+Özel Grup Medika Tıp Merkezi¦Nilüfer¦Tıp Merkezi¦Ahmet Yesevi Mah. Hasat Sk. No:2 Üründül Plaza¦0224 234 05 00¦https://www.grupmedika.com.tr
+Özel Jimer Hastanesi¦Nilüfer¦Hastane¦Odunluk Mah. Mihraplı Cad. No:6¦0224 444 45 67¦https://www.jimer.com.tr
+Özel Medicabil Yıldırım Cerrahi Tıp Merkezi¦Yıldırım¦Tıp Merkezi¦Ankara Yolu Cad. No:326¦444 81 12¦https://www.medicabil.com
+Özel Medicana Bursa Hastanesi¦Nilüfer¦Hastane¦Odunluk Mah. İzmir Yolu Cad. No:41¦0224 970 01 01¦https://www.medicana.com.tr
+Özel Nev Anadolu Hastanesi¦Nilüfer¦Hastane¦Beşevler Mah. İzmir Yolu Cad. No:105¦444 33 32¦https://www.nevsaglikgrubu.com
+Özel Nev Esentepe Hastanesi¦Nilüfer¦Hastane¦Esentepe Mah. Mudanya Yolu Cad. No:169¦444 33 32¦https://www.nevsaglikgrubu.com
+Özel Nev FSM Hastanesi¦Nilüfer¦Hastane¦Fethiye Mah. Fatih Sultan Mehmet Blv. No:167¦444 33 32¦https://www.nevsaglikgrubu.com
+Özel Pedmer Tıp Merkezi¦Nilüfer¦Tıp Merkezi¦Ataevler Mah. İzmir Yolu Cad. No:220¦0224 441 17 17¦https://www.pedmer.com.tr
+Özel Retina Göz Hastanesi¦Nilüfer¦Göz Hastanesi¦Esentepe Mah. Mudanya Yolu No:171¦0224 240 24 00¦https://www.bursaretina.com
+Özel Selenay Tıp Merkezi¦İnegöl¦Tıp Merkezi¦Kemalpaşa Mah. Adnan Menderes Blv. No:32¦¦
+Özel Veni Vidi Bursa Göz Merkezi¦Nilüfer¦Göz Merkezi¦Esentepe Mah. FSM Bulvarı, Gürler Cad. No:6¦0850 474 50 29¦https://venividigoz.com
+Özel VM Medical Park Bursa Hastanesi¦Osmangazi¦Hastane¦Kırcaali Mah. Fevzi Çakmak Cad. No:76¦0224 270 60 00¦https://www.medicalpark.com.tr
+Özel Zeytin Tıp Merkezi¦Orhangazi¦Tıp Merkezi¦Muradiye Mah. Turist Yolu Altı Cad. No:104¦¦
+Prof. Dr. Bülent Yazıcı – Göz Hastalıkları Muayenehanesi¦Osmangazi¦Muayenehane¦Kükürtlü Mah. 9. Manolya Sk. AKA Plaza No:1 Kat:2¦¦
+Prof. Dr. Hikmet Özçetin – Göz Hastalıkları Muayenehanesi¦Osmangazi¦Muayenehane¦Mudanya Yolu No:150 Umi Plaza D:39-40¦¦
+Prof. Dr. Mehmet Baykara – Göz Hastalıkları Muayenehanesi¦Osmangazi¦Muayenehane¦Yenikaraman Mah. 4. Kantar Sk. No:209¦¦
+SBÜ Bursa Yüksek İhtisas Eğitim ve Araştırma Hastanesi¦Yıldırım¦Devlet Hastanesi¦Mimar Sinan Mah. Emniyet Cad. No:35¦0224 295 50 00¦https://bursayuksekihtisaseah.saglik.gov.tr
+T.C. Sağlık Bakanlığı Bursa Şehir Hastanesi¦Nilüfer¦Devlet Hastanesi¦Doğanköy¦0224 975 00 00¦https://bursasehir.saglik.gov.tr
+Uzm. Dr. Kemal Mataracı – Göz Hastalıkları Muayenehanesi¦Osmangazi¦Muayenehane¦Çekirge Cad. Mutlu Sk. 6/27¦¦
+Uzm. Dr. Sezgin Çetinkaya – Göz Hastalıkları Muayenehanesi¦Osmangazi¦Muayenehane¦Yeni Karaman Mah. Sanayi Cad. No:150/21 Umi Plaza¦¦
+Yenişehir Devlet Hastanesi¦Yenişehir¦Devlet Hastanesi¦Kurtuluş Mah. Atatürk Cad. No:60, İznik Yolu¦¦
+@Çanakkale¦17¦26.81¦39.984
+Çanakkale Biga Devlet Hastanesi¦Biga¦Devlet Hastanesi¦Şirintepe Mah. Kıbrıs Şehitleri Cad. No:146¦0286 316 10 06¦https://bigadh.saglik.gov.tr
+Çanakkale Mehmet Akif Ersoy Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Kepez Hamidiye Mah. Rauf Denktaş Cad. No:17-A¦0286 217 10 98¦https://canakkaledh.saglik.gov.tr
+Çanakkale Onsekiz Mart Üniversitesi Araştırma ve Uygulama Hastanesi¦Merkez¦Üniversite Hastanesi¦Barbaros Mah. Prof. Dr. Sevim Buluç Sok. Terzioğlu Yerleşkesi A Blok No:2¦0286 263 59 50¦https://hastane.comu.edu.tr
+Ezine Devlet Hastanesi¦Ezine¦Devlet Hastanesi¦Camikebir Mah. Bayramiç Asfaltı Sok. No:4/10¦0286 618 28 92¦https://ezinedh.saglik.gov.tr
+Gelibolu Şehit Koray Onay Devlet Hastanesi¦Gelibolu¦Devlet Hastanesi¦Yazıcızade Mah. Celal İleri Cad. No:22 Kaynarca Mevkii¦0286 566 10 35¦https://geliboludh.saglik.gov.tr
+Op. Dr. Hülya Özcan – Göz Hastalıkları Muayenehanesi¦Merkez¦Muayenehane¦Nusret Kutlu İş Hanı Kat:2 No:55¦¦
+Özel Anadolu Hastanesi Çanakkale¦Merkez¦Hastane¦Barbaros Mah. Troya Cad. No:8 Kayrakkuyu Sok.¦¦
+Özel Atlas Göz Merkezi¦Merkez¦Göz Merkezi¦İsmetpaşa Mah. Demircioğlu Cad. No:22/1¦¦
+Özel Biga Can Hastanesi¦Biga¦Hastane¦Şirintepe Mah. Şehit Uzman Onbaşı Ulaş Açıkgöz Cad. No:3¦¦
+Özel Çanakkale Göz Merkezi¦Merkez¦Göz Merkezi¦İsmetpaşa Mah. Aynalı Çeşme Sok. No:41¦¦
+Özel Özgen Tıp Merkezi¦Merkez¦Tıp Merkezi¦Sakarya Mah. Çan Cad. No:61¦¦
+@Çankırı¦18¦33.427¦40.69
+Çankırı Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Kırkevler Mah. Kastamonu Cad. No:260¦¦https://cankiridh.saglik.gov.tr
+Özel Karatekin Hastanesi¦Merkez¦Hastane¦Cumhuriyet Mah. Atatürk Bulvarı No:5¦0376 213 30 10¦https://www.karatekinhastanesi.com
+@Çorum¦19¦34.662¦40.566
+Alaca Devlet Hastanesi¦Alaca¦Devlet Hastanesi¦Yıldızhan Mah. Cengiz Topel Cad. No:124¦0364 411 10 10¦https://alacadh.saglik.gov.tr
+Çorum Hasanpaşa Devlet Hastanesi Semt Polikliniği¦Merkez¦Devlet Hastanesi¦Gülabibey Mah. Cemilbey Cad. No:81¦¦
+Hitit Üniversitesi Çorum Erol Olçok Eğitim ve Araştırma Hastanesi¦Merkez¦Üniversite Hastanesi¦Çepni Mah. İnönü Cad. No:176¦0364 219 30 00¦https://corumeah.saglik.gov.tr
+Osmancık Devlet Hastanesi¦Osmancık¦Devlet Hastanesi¦Esentepe Mah. Ömer Derindere Bulvarı No:105¦0364 611 40 33¦https://osmancikdh.saglik.gov.tr
+Özel Çorum Hastanesi¦Merkez¦Hastane¦Buharaevler Mah. Buhara 1. Sk. No:2¦¦
+Özel Elitpark Hastanesi¦Merkez¦Hastane¦Bahçelievler Mah. Dumlupınar 7. Sk.¦¦
+Özel Işın Göz Hastalıkları Merkezi¦Merkez¦Göz Merkezi¦Yeniyol Mah. Azap Ahmet Sok. No:12¦¦
+Sungurlu Devlet Hastanesi¦Sungurlu¦Devlet Hastanesi¦Yenihayat Mah. 9. Cad. No:4¦0364 310 10 10¦https://sungurludh.saglik.gov.tr
+@Denizli¦20¦29.263¦37.734
+Acıpayam Devlet Hastanesi¦Acıpayam¦Devlet Hastanesi¦Çamlık Mah. Sağlık Cad.¦0258 518 10 64¦https://acipayamdh.saglik.gov.tr
+Çivril Devlet Hastanesi¦Çivril¦Devlet Hastanesi¦Yukarı Mah. Cumhuriyet 6 Cad. No:383¦0258 713 10 22¦https://civrildh.saglik.gov.tr
+Denizli Devlet Hastanesi¦Merkezefendi¦Devlet Hastanesi¦Sırakapılar Mah. Şehit Albay Karaoğlanoğlu Cad. No:3¦0258 263 93 11¦https://denizlidh.saglik.gov.tr
+Denizli Özel Denipol Hastanesi¦Merkezefendi¦Hastane¦Merkezefendi Mah. 29 Ekim Bulvarı No:102¦0258 263 69 69¦https://denipol.com.tr
+Denizli Özel Egekent Hastanesi¦Merkezefendi¦Hastane¦Sırakapılar Mah. 495. Sok. No:27¦¦
+Denizli Özel Gülhan Tıp Merkezi¦Merkezefendi¦Tıp Merkezi¦Doktorlar Cad. No:27¦¦
+Denizli Özel Mediklinik Hastanesi¦Merkezefendi¦Hastane¦Sırakapılar Mah. Prof. Dr. Nusret H. Fişek Sok. No:11¦¦
+Denizli Özel Sağlık Hastanesi¦Merkezefendi¦Hastane¦Bahçelievler Mah. 3007. Sok. No:23¦¦
+Denizli Özel Vizyongöz Hastanesi¦Merkezefendi¦Göz Hastanesi¦Sırakapılar Mah. 495 Sok. No:7¦¦
+Denizli Özel Yaylalı Göz Hastanesi¦Merkezefendi¦Göz Hastanesi¦Sırakapılar Mah. 495. Sok. No:21¦¦
+Denizli Servergazi Devlet Hastanesi¦Merkezefendi¦Devlet Hastanesi¦Bereketler Mah. Bereket Cad. No:1¦0258 361 32 32¦https://servergazidh.saglik.gov.tr
+Denizli Tavas Devlet Hastanesi¦Tavas¦Devlet Hastanesi¦Samanlık Mah. Muğla Yolu Üzeri 3010 Sok. No:9¦0258 613 10 24¦https://tavasdh.saglik.gov.tr
+Ebru Nevin Çetin – Göz Hastalıkları Muayenehanesi¦Merkezefendi¦Muayenehane¦Sırakapılar Mah. Saltak Cad. Akan Apt. No:36 K:1 D:1¦¦
+Gözmer Göz Merkezi¦Merkezefendi¦Göz Merkezi¦Doktorlar Cad. Kayalar Apt. No:19/1¦¦
+Op. Dr. Şefik Can İpek – Göz Hastalıkları Muayenehanesi¦Merkezefendi¦Muayenehane¦Şehit Öğretmen Yusuf Batur Cad. No:33 Kat:1 (Yürüyüş Yolu)¦¦
+Özel Denipollife Hastanesi¦Merkezefendi¦Hastane¦Merkezefendi Mah. 226. Sok. No:156¦¦
+Özel Denizli Tekden Hastanesi¦Merkezefendi¦Hastane¦Murat Dede Mah. Karcı Yolu Cad. 29 Ekim Bul. No:57¦¦
+Özel Gözakademi Hastanesi¦Merkezefendi¦Göz Hastanesi¦Merkezefendi Mah. 29 Ekim Bulvarı 438 Sok. No:15¦¦
+Özel Odak Hastanesi¦Merkezefendi¦Hastane¦Sümer Mah. İzmir Bulvarı No:18 (Yeni Otogar karşısı)¦¦
+Pamukkale Üniversitesi Hastaneleri¦Pamukkale¦Üniversite Hastanesi¦Çamlaraltı Mah. Kalp Merkezi No:7 Kınıklı¦444 47 47¦https://hastane.pau.edu.tr
+Prof. Dr. Cem Yıldırım – Göz Hastalıkları Muayenehanesi¦Merkezefendi¦Muayenehane¦Şehit Öğretmen Yusuf Batur Cad. No:33 Kat:1 (Yürüyüş Yolu)¦¦
+@Diyarbakır¦21¦40.347¦38.136
+Dağkapı Devlet Hastanesi – Göz Hastalıkları¦Yenişehir¦Devlet Hastanesi¦Yenişehir Mah. Dr. Şeref İnal Öz Cad. (Eski Asker Hastanesi)¦0412 223 10 59¦https://dagkapidh.saglik.gov.tr
+Dicle Üniversitesi Tıp Fakültesi Hastanesi – Göz Hastalıkları¦Sur¦Üniversite Hastanesi¦Dicle Üniversitesi Kampüsü, Kıtılbıl Mah.¦0850 480 21 00¦https://hastane.dicle.edu.tr
+Diyarbakır Özel Güneydoğu Tıp Merkezi¦Sur¦Tıp Merkezi¦Cami Nebi Mah. Gazi Cad. No:27¦¦
+Diyarbakır Özel Sultan Hastanesi¦Bağlar¦Hastane¦Selahattin Eyyübi Mah. Aydın Aslan Bulvarı No:50¦¦
+Diyarbakır Selahaddin Eyyübi Devlet Hastanesi – Göz Hastalıkları¦Yenişehir¦Devlet Hastanesi¦Yenişehir Mah. Dr. Şeref İnal Öz Cad.¦0412 228 54 30¦https://diyarbakirdh.saglik.gov.tr
+Doç. Dr. Selahattin Balsak – Göz Hastalıkları Muayenehanesi¦Kayapınar¦Muayenehane¦Medya Mah. 629. Sk. HMT 21 Plaza B Blok No:37¦¦
+Ergani Devlet Hastanesi – Göz Sağlığı ve Hastalıkları¦Ergani¦Devlet Hastanesi¦Adnan Menderes Mah. Kıralan Dink Mevkii¦0412 611 50 20¦https://erganidh.saglik.gov.tr
+Memorial Dicle Hastanesi¦Kayapınar¦Hastane¦Urfa Yolu 3. Km No:150¦0412 315 66 66¦https://www.memorial.com.tr/hastane-ve-tip-merkezleri/dicle/
+Memorial Diyarbakır Hastanesi¦Kayapınar¦Hastane¦Peyas Mah. Fırat Blv. No:12, Diclekent¦0412 314 66 66¦https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/diyarbakir
+Özel Batı Hastanesi¦Kayapınar¦Hastane¦Diclekent Mah. Kayapınar Cad. No:80¦¦
+Özel Bower Hospital¦Yenişehir¦Hastane¦Yenişehir Mah. Elazığ Cad. No:2/9¦¦
+Özel Diyarbakır Hastanesi¦Yenişehir¦Hastane¦Yenişehir Mah. Ali Emir Cad. 5. Sok. No:18¦¦
+Özel DiyarLife Dağkapı Hastanesi¦Yenişehir¦Hastane¦Yenişehir Mah. Ali Emiri Cad. No:1¦¦
+Özel Genesis Hospital¦Kayapınar¦Hastane¦Huzurevleri Mah. Seyrantepe Bulv. No:18¦¦
+Özel Mesamed Tıp Merkezi¦Bismil¦Tıp Merkezi¦Altıok Mah. Aydınlık Cad.¦¦
+SBÜ Gazi Yaşargil Eğitim ve Araştırma Hastanesi – Göz Hastalıkları¦Kayapınar¦Devlet Hastanesi¦Elazığ Yolu 10. Km Üçkuyular Mevkii¦0412 258 00 60¦https://diyarbakireah.saglik.gov.tr
+Silvan Dr. Yusuf Azizoğlu Devlet Hastanesi – Göz Polikliniği¦Silvan¦Devlet Hastanesi¦Yenişehir Mah. Esenlik Cad.¦0412 711 50 05¦https://silvandh.saglik.gov.tr
+@Düzce¦81¦31.268¦40.894
+Akçakoca Devlet Hastanesi¦Akçakoca¦Devlet Hastanesi¦Yeni Mah. Ketmenli Cad. No:89¦0380 611 40 05¦https://akcakocadh.saglik.gov.tr
+Düzce Atatürk Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Aziziye Mah. Şehit Ramazan Gel Cad. No:7¦0380 529 13 00¦https://duzceadh.saglik.gov.tr
+Düzce Üniversitesi Araştırma ve Uygulama Hastanesi¦Merkez¦Üniversite Hastanesi¦Konuralp Yerleşkesi, Beçiyörükler Mevkii¦0850 259 81 81¦https://hastane.duzce.edu.tr
+Özel Düzce Çağsu Hastanesi¦Merkez¦Hastane¦Cumhuriyet Mah. D-100 Karayolu¦0850 474 50 07¦
+Özel Düzce Göz Tıp Merkezi¦Merkez¦Göz Merkezi¦Kültür Mah. 718. Sok. No:22 D:5 (Yunus Market arkası)¦¦
+@Edirne¦22¦26.603¦41.246
+Edirne Sultan 1. Murat Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Hadımağa Mevkii, Helvacısakaoğlu Sk.¦0284 214 55 10¦https://edirnedh.saglik.gov.tr
+Edirne Sultan 1. Murat Devlet Hastanesi Havsa Ünitesi¦Havsa¦Devlet Hastanesi¦Yeni Mah. Fatih Cad. No:289/2¦0284 336 10 24¦
+Enez İlçe Devlet Hastanesi¦Enez¦Devlet Hastanesi¦Gaziömerbey Mah. Milli Egemenlik Cad. No:8¦0284 811 66 56¦
+İpsala Devlet Hastanesi¦İpsala¦Devlet Hastanesi¦Bayrambey Mah. Enez Cad. No:98¦0284 616 13 81¦https://ipsaladh.saglik.gov.tr
+Keşan Devlet Hastanesi¦Keşan¦Devlet Hastanesi¦Yukarı Zaferiye Mah.¦0284 714 34 34¦https://kesandh.saglik.gov.tr
+Lalapaşa İlçe Devlet Hastanesi¦Lalapaşa¦Devlet Hastanesi¦Merkez Mah. Sağlık Sk. No:2¦0284 321 42 52¦
+Meriç İlçe Devlet Hastanesi¦Meriç¦Devlet Hastanesi¦Büyükdoğanca Mah. Ahmet Tosun Cad. No:60¦0284 415 13 76¦
+Op. Dr. Emre Ersoy – Göz Hastalıkları Muayenehanesi¦Uzunköprü¦Muayenehane¦Muradiye Mah. 19 Mayıs Cad. No:55/A¦¦
+Özel Ekol Hastanesi¦Merkez¦Hastane¦Kocasinan Mah. Muammer Aksoy Cad. 21. Sk. No:1¦0284 236 10 10¦https://www.ekolhastanesi.com.tr
+Özel Keşan Hastanesi¦Keşan¦Hastane¦Büyük Cami Mah. Zanaatkarlar Cad. No:2¦0284 715 01 02¦https://www.kesanhastanesi.com
+Özel Trakya Hastanesi¦Merkez¦Hastane¦Sarıcapaşa Mah. Talat Paşa Cad. No:168¦0284 225 00 00¦https://www.ozeltrakyahastanesi.com.tr
+Süloğlu İlçe Devlet Hastanesi¦Süloğlu¦Devlet Hastanesi¦Şafak Mah. Edirne Cad. No:33¦0284 311 30 18¦
+Trakya Üniversitesi Tıp Fakültesi Hastanesi¦Merkez¦Üniversite Hastanesi¦Balkan Yerleşkesi, Edirne Girişi Mevkii¦0284 236 20 77¦https://tuh.trakya.edu.tr
+Uzm. Dr. Osman Kaplaner – Göz Hastalıkları Muayenehanesi¦Keşan¦Muayenehane¦Rızaefendi Mah. Atalar Cad. Özgenç Apt.¦¦
+Uzunköprü Devlet Hastanesi¦Uzunköprü¦Devlet Hastanesi¦Muradiye Mah. Keşan Cad. 19 Mayıs Sk.¦0284 513 10 88¦https://uzunkoprudh.saglik.gov.tr
+@Elazığ¦23¦39.427¦38.676
+Elazığ Fethi Sekin Şehir Hastanesi – Göz Hastalıkları Kliniği¦Merkez¦Devlet Hastanesi¦Ulukent Mah. Prof. Dr. Naci Görür Bulvarı No:15/1¦0424 606 60 00¦https://elazigsehir.saglik.gov.tr
+Fırat Üniversitesi Hastanesi – Göz Hastalıkları¦Merkez¦Üniversite Hastanesi¦Üniversite Mah.¦¦
+Karakoçan Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Karakoçan¦Devlet Hastanesi¦¦0424 711 25 02¦https://karakocandh.saglik.gov.tr
+Medical Park Elazığ Hastanesi¦Merkez¦Hastane¦Olgunlar Mah. Atatürk Bulvarı No:5¦444 44 84¦https://www.medicalpark.com.tr
+Özel Doğu Anadolu Hastanesi¦Merkez¦Hastane¦Ataşehir Mah. Malatya Cad. No:103¦0424 248 50 50¦https://www.anadoluhastanesi.com.tr
+Özel Universal Göz Tıp Merkezi¦Merkez¦Göz Merkezi¦Sürsürü Mah. Malatya Cad. No:1¦0424 247 91 91¦
+@Erzincan¦24¦39.316¦39.666
+Erzincan Binali Yıldırım Üniversitesi Mengücek Gazi Eğitim ve Araştırma Hastanesi¦Merkez¦Üniversite Hastanesi¦Karaağaç Mah. 13 Şubat Cad. No:26/11¦0446 212 22 22¦https://mengucekgazieah.saglik.gov.tr
+@Erzurum¦25¦41.563¦40.055
+Atatürk Üniversitesi Araştırma Hastanesi – Göz Hastalıkları¦Yakutiye¦Üniversite Hastanesi¦Atatürk Üniversitesi Kampüsü¦0442 344 66 66¦https://atauni.edu.tr/en/saglik/arastirma-hastanesi
+Erzurum Oltu Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Oltu¦Devlet Hastanesi¦Yasin Haşimoğlu Mah. Narman Cad. No:8¦0442 816 15 54¦
+Erzurum Palandöken Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Yakutiye¦Devlet Hastanesi¦Paşalar Cad. No:1¦¦
+Erzurum Şehir Hastanesi – Göz Hastalıkları Polikliniği¦Yakutiye¦Devlet Hastanesi¦Üniversite, Çat Yolu Cd.¦0442 232 55 55¦https://erzurumsehir.saglik.gov.tr
+Op. Dr. Sadık Yalçın – Göz Hastalıkları Muayenehanesi¦Yakutiye¦Muayenehane¦Aşağı Mumcu Cad. No:53 Kat:1¦¦
+Özel Buhara Hastanesi¦Palandöken¦Hastane¦Atatürk Bulvarı No:3¦¦
+@Eskişehir¦26¦31.079¦39.599
+Acıbadem Eskişehir Hastanesi¦Tepebaşı¦Hastane¦Hoşnudiye Mahallesi Acıbadem Sokak No:19¦¦
+Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Hastanesi¦Odunpazarı¦Üniversite Hastanesi¦Büyükdere Mahallesi, Meşelik Kampüsü¦¦
+Eskişehir Şehir Hastanesi¦Odunpazarı¦Devlet Hastanesi¦71 Evler Mahallesi, Çavdarlar Sokak¦0222 611 40 00¦https://eskisehirsehir.saglik.gov.tr
+Eskişehir Yunus Emre Devlet Hastanesi¦Tepebaşı¦Devlet Hastanesi¦Uluönder Mahallesi Fevzi Çakmak Caddesi No:1¦0222 211 95 95¦https://yunusemredh.saglik.gov.tr
+Op. Dr. Ayşe Karabıçak Acer – Göz Hastalıkları Muayenehanesi¦Tepebaşı¦Muayenehane¦Hoşnudiye Mahallesi 770. Sokak Casaba Modern B Blok Kat:2 Daire:207¦¦
+Op. Dr. Ela Köybaşı Gündüz – Göz Hastalıkları Muayenehanesi¦Tepebaşı¦Muayenehane¦Yenibağlar Mahallesi İsmet İnönü 1 Bulvarı No:140, İba Deluxe Plaza Kat:5 D:545¦¦
+Op. Dr. Gülter Çetingüç – Göz Hastalıkları Muayenehanesi¦Tepebaşı¦Muayenehane¦Hoşnudiye Mahallesi İsmet İnönü Caddesi Gürel İşhanı No:14/17¦¦
+Op. Dr. Mehmet Hanifi Özkan – Göz Hastalıkları Muayenehanesi¦Tepebaşı¦Muayenehane¦Hoşnudiye Mahallesi İsmet İnönü 1 Caddesi Kılıçoğlu Plaza Kat:2 Ofis No:10¦¦
+Op. Dr. Seda Durgut – Göz Hastalıkları Muayenehanesi¦Tepebaşı¦Muayenehane¦Hoşnudiye Mahallesi Ayşen Sokak, Dorya Rezidans A Blok No:95¦¦
+Op. Dr. Şeniz Engür Göktaş – Göz Hastalıkları Muayenehanesi¦Tepebaşı¦Muayenehane¦Hoşnudiye Mahallesi 746. Sokak No:13, Soho İş Merkezi Kat:2 Daire:17¦¦
+Özel Eskişehir Anadolu Hastanesi¦Odunpazarı¦Hastane¦Akarbaşı Mahallesi Kıbrıs Şehitleri Caddesi No:55¦¦
+Özel Eskişehir Göz Sağlığı ve Hastalıkları Dal Merkezi (Eskişehir Göz Merkezi)¦Odunpazarı¦Göz Merkezi¦İstiklal Mahallesi Çınar Sokak No:6/1¦¦
+Özel Gürlife Hospital Hastanesi¦Tepebaşı¦Hastane¦Fevziçakmak Mahallesi Akınsel Sokak No:1¦¦
+Özel Maviay Göz Merkezi¦Odunpazarı¦Göz Merkezi¦Kurtuluş Mahallesi Vatan Caddesi No:46/B¦¦
+Özel Ümit Hastanesi¦Tepebaşı¦Hastane¦Batıkent Mahallesi Gerekli Sokak No:13¦¦
+Özel Ümit Vişnelik Hastanesi¦Odunpazarı¦Hastane¦Vişnelik Mahallesi Şehit Yusuf Turgut Sokak No:3¦¦
+Prof. Dr. Hüsnü Hikmet Başmak – Göz Hastalıkları Muayenehanesi¦Odunpazarı¦Muayenehane¦Atatürk Bulvarı No:259/3 (Tıp Fakültesi Shell karşısı)¦¦
+Prof. Dr. Nilgün Yıldırım – Göz Hastalıkları Muayenehanesi¦Tepebaşı¦Muayenehane¦Hoşnudiye Mahallesi Kadife Çiçeği Sokak No:1/11¦¦
+Uzm. Dr. Hasan Şen – Göz Hastalıkları Muayenehanesi¦Tepebaşı¦Muayenehane¦Hoşnudiye Mahallesi İsmet İnönü Caddesi No:43¦¦
+@Gaziantep¦27¦37.344¦37.092
+Dünyagöz Gaziantep Hastanesi¦Şehitkamil¦Göz Hastanesi¦Mücahitler Mah. Sani Konukoğlu Bulvarı No:86¦0850 222 44 69¦https://www.dunyagoz.com
+Gaziantep Büyükşehir Belediyesi İnayet Topçuoğlu Hastanesi¦Şehitkamil¦Hastane¦Göllüce Mah. 25057 Sok.¦¦
+Gaziantep Dr. Ersin Arslan Eğitim ve Araştırma Hastanesi¦Şahinbey¦Devlet Hastanesi¦Eyüpoğlu Mah. Hürriyet Cad. No:40¦0342 221 07 00¦
+Gaziantep Şehir Hastanesi¦Şahinbey¦Devlet Hastanesi¦İbn-i Sina Mah.¦0342 310 09 99¦https://gaziantepsehir.saglik.gov.tr
+Gaziantep Şehitkamil Devlet Hastanesi¦Şehitkamil¦Devlet Hastanesi¦Pirsultan Mah. Çetin Emeç Cad. No:79-1¦0342 324 67 67¦https://sehitkamildh.saglik.gov.tr
+Gaziantep Üniversitesi Şahinbey Araştırma ve Uygulama Hastanesi¦Şehitkamil¦Üniversite Hastanesi¦Üniversite Bulvarı¦0342 360 60 60¦https://hastanetip.gaziantep.edu.tr
+Gaziantep 25 Aralık Devlet Hastanesi¦Şehitkamil¦Devlet Hastanesi¦Sarıgüllük Mah. Fevzi Çakmak Bulvarı¦0342 338 25 25¦https://gaziantep25aralikdh.saglik.gov.tr
+İslahiye Devlet Hastanesi¦İslahiye¦Devlet Hastanesi¦Erenler Mah. Hükümet Cad.¦0342 862 10 26¦https://islahiyedh.saglik.gov.tr
+Liv Hospital Gaziantep¦Şehitkamil¦Hastane¦Seyrantepe Mah. Abdulkadir Konukoğlu Cad. No:1¦0342 211 50 00¦
+Medical Point Gaziantep Hastanesi¦Şehitkamil¦Hastane¦Mücahitler Mah. 52063. Sok. No:2¦0342 211 16 63¦
+MMT Amerikan Hastanesi¦Şahinbey¦Hastane¦Tepebaşı Mah. Yüksek Sok. No:3/A¦0850 222 22 24¦
+Nizip Devlet Hastanesi¦Nizip¦Devlet Hastanesi¦Dutlu Mah. Dutlu Köyü Küme Evleri No:155¦0342 517 54 00¦https://nizipdh.saglik.gov.tr
+Op. Dr. Can Pamukçu – Göz Hastalıkları Muayenehanesi¦Şehitkamil¦Muayenehane¦İncilipınar Mah. Binbaşı Fazıl Altan Cad. Kepkep Plaza¦¦
+Özel ADN International Hastanesi¦Nizip¦Hastane¦Mimar Sinan Mah. Niğbolu Sok. No:1¦¦
+Özel Ayıntap Park Göz Tıp Merkezi¦Şehitkamil¦Göz Merkezi¦Çakmak Mah. Tüfekçi Yusuf Bulvarı No:181¦¦
+Özel Bossan Hastanesi¦Şehitkamil¦Hastane¦Atakent Mah. 2015. Cad. No:13¦0342 236 00 36¦
+Özel Defa Life Hastanesi¦Şahinbey¦Hastane¦Güneykent Mah. Adnan Menderes Bulvarı No:74/1¦0342 335 33 32¦https://www.defalife.com.tr
+Özel Deva Hastanesi¦Şahinbey¦Hastane¦25 Aralık Mah. Tüfekçi Yusuf Bulvarı No:98¦0342 211 99 00¦
+Özel Düztepe Yaşam Hastanesi¦Şahinbey¦Hastane¦Düztepe Mah. Özdemirbey Cad. Sadıklar Sok. No:2¦¦
+Özel Gaziantep Emek Hastanesi¦Şehitkamil¦Hastane¦Emek Mah. Ali Nadi Ünler Bulvarı Şakir Sabri Cad. No:13¦0342 320 02 02¦
+Özel Göznuru Göz Hastanesi¦Şahinbey¦Göz Hastanesi¦Kolejtepe Mah. İnönü Cad. No:6¦¦
+Özel Hatem Hastanesi¦Şahinbey¦Hastane¦Alleben Mah. Kemal Köker Cad. No:41¦0342 220 15 15¦
+Özel NCR International Hospital¦Şehitkamil¦Hastane¦Mücahitler Mah. Gazi Muhtar Paşa Bulvarı No:56¦0342 211 99 30¦https://ncrhospital.com
+Özel Netgöz Tıp Merkezi¦Şehitkamil¦Göz Merkezi¦¦0342 322 47 00¦https://www.netgoz.com.tr
+Özel Prime Hospital¦Şehitkamil¦Hastane¦Mücahitler Mah. Gazimuhtarpaşa Bulvarı 9 Nolu Sok. No:37¦¦
+Özel Tam-Med Hastanesi¦Şahinbey¦Hastane¦Savcılı Mah. İnönü Cad. No:156¦¦
+Prof. Dr. Şeyhmus Arı – Göz Hastalıkları Muayenehanesi¦Şehitkamil¦Muayenehane¦15 Temmuz Mah. Alparslan Türkeş Cad. No:22¦¦
+SANKO Üniversitesi Hastanesi¦Şehitkamil¦Üniversite Hastanesi¦Değirmiçem Mah. 16049 Nolu Sok. No:2A¦¦https://www.sankohastanesi.com.tr
+@Giresun¦28¦38.591¦40.576
+Espiye Devlet Hastanesi¦Espiye¦Devlet Hastanesi¦Adabük Mah. Yavuz Sultan Selim Cd. No:9¦0454 611 20 33¦https://espiyedh.saglik.gov.tr
+Giresun Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Aksu Mahallesi Mehmet İzmen Caddesi No:145¦0454 310 20 20¦https://giresuneah.saglik.gov.tr
+Giresun Prof. Dr. A. İlhan Özdemir Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Teyyaredüzü Mah. Atatürk Bulvarı No:323¦0454 310 20 00¦https://giresundh.saglik.gov.tr
+Görele Op. Dr. Ergun Özdemir Devlet Hastanesi¦Görele¦Devlet Hastanesi¦Bozcaali Mah. Şehit Yüzbaşı Temel Kuğuoğlu Bulvarı No:198¦0454 513 11 38¦https://goreledh.saglik.gov.tr
+Özel Giresun Ada Hastanesi¦Merkez¦Hastane¦Aydınlar Mah. G.M.K. Bulv. No:248¦444 2 232¦https://www.giresunadahastanesi.com
+Özel Giresun Kent Hastanesi¦Merkez¦Hastane¦Mal Pazarı Mevkii G-City AVM Yanı¦0454 212 18 28¦https://www.kenthastanesi.com
+Şebinkarahisar Devlet Hastanesi¦Şebinkarahisar¦Devlet Hastanesi¦Aragüler Cad. Bülbül Mah. No:13¦0454 711 40 08¦https://sebinkarahisardh.saglik.gov.tr
+Tirebolu Devlet Hastanesi¦Tirebolu¦Devlet Hastanesi¦Hamam Mah. Gazipaşa Cad. No:369¦0454 411 42 28¦https://tireboludh.saglik.gov.tr
+@Gümüşhane¦29¦39.413¦40.332
+Gümüşhane Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Özcan Mahallesi Daltaban Semti¦0456 213 12 03¦https://gumushanedh.saglik.gov.tr
+Kelkit Devlet Hastanesi¦Kelkit¦Devlet Hastanesi¦Atatürk Cad. 17 Şubat Bulvarı No:104¦0456 317 10 29¦https://kelkitdh.saglik.gov.tr
+@Hakkâri¦30¦44.109¦37.435
+Hakkari Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Dağgöl Mah. Çevre Yolu Üzeri¦0438 211 60 67¦https://hakkaridh.saglik.gov.tr
+Yüksekova Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Yüksekova¦Devlet Hastanesi¦İpekyolu Üzeri, İnanlı Köyü Mevkii¦0438 351 11 51¦https://yuksekovadh.saglik.gov.tr
+@Hatay¦31¦36.256¦36.442
+Defne Devlet Hastanesi¦Defne¦Devlet Hastanesi¦Bostancık Mah. Değirmenyolu Cad.¦0326 227 15 15¦https://defnedh.saglik.gov.tr
+Dörtyol Devlet Hastanesi¦Dörtyol¦Devlet Hastanesi¦Numune Evler Mah. Şaban Akın Uçar Cad.¦0326 712 22 87¦https://dortyoldh.saglik.gov.tr
+Hassa Devlet Hastanesi¦Hassa¦Devlet Hastanesi¦Girne Mah. 99. Sok.¦0326 771 73 33¦https://hassadh.saglik.gov.tr
+Hatay Eğitim ve Araştırma Hastanesi¦Antakya¦Devlet Hastanesi¦Ekinci Mah. SSK Cad. No:4¦¦https://hatayeah.saglik.gov.tr
+Hatay Mustafa Kemal Üniversitesi Tayfur Ata Sökmen Tıp Fakültesi Araştırma Hastanesi¦Antakya¦Üniversite Hastanesi¦Serinyol, Tayfur Ata Sökmen Kampüsü¦¦https://hastane.mku.edu.tr
+İskenderun Devlet Hastanesi¦İskenderun¦Devlet Hastanesi¦Numune Mah. 903. Sok. No:31A¦0326 618 24 24¦https://iskenderundh.saglik.gov.tr
+Kırıkhan Devlet Hastanesi¦Kırıkhan¦Devlet Hastanesi¦Kurtuluş Mah. İnönü Bulvarı¦¦https://kirikhandh.saglik.gov.tr
+Özel Antakya Akademi Hastanesi¦Antakya¦Hastane¦Kavaslı Mah. Atatürk Bulvarı No:146 Odabaşı¦¦
+Özel İskenderun Gelişim Hastanesi¦İskenderun¦Hastane¦Numune Mah. Dr. Sadık Ahmet Cad. No:121¦0850 304 66 66¦https://www.gelisimhastanesi.com
+Reyhanlı Devlet Hastanesi¦Reyhanlı¦Devlet Hastanesi¦¦0326 413 10 49¦https://reyhanlidh.saglik.gov.tr
+Samandağ Devlet Hastanesi¦Samandağ¦Devlet Hastanesi¦Sutaşı Mah. Abdi İpekçi Cad.¦0326 512 38 80¦https://samandagdh.saglik.gov.tr
+@Iğdır¦76¦43.964¦39.904
+Iğdır Dr. Nevruz Erez Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Kışla Mah. Melekli Yolu Üzeri¦0476 226 03 02¦https://igdirdh.saglik.gov.tr
+@Isparta¦32¦30.953¦37.923
+Avrupagöz Isparta¦Merkez¦Göz Merkezi¦Çelebiler Mah. 1414 Sok. No:22¦¦
+Isparta Şehir Hastanesi¦Merkez¦Devlet Hastanesi¦Sanayi Mah. 104. Cad. No:51¦0246 213 44 00¦https://ispartasehir.saglik.gov.tr
+Özel Atanur Göz Hastanesi¦Merkez¦Göz Hastanesi¦Çelebiler Mah. Hamamcı Cad. (137. Cad.) No:31¦0246 218 57 57¦https://www.atanurgoz.com.tr
+Özel Davraz Yaşam Hastanesi¦Merkez¦Hastane¦Pirimehmet Mah. 1724 Sok. No:1¦0246 232 82 32¦https://www.davrazyasamhastanesi.com
+Özel Isparta Hastanesi¦Merkez¦Hastane¦Sanayi Mah. Altın Sok. No:16¦0246 218 19 19¦https://www.ispartahastanesi.com.tr
+Özel Meddem Hastanesi¦Merkez¦Hastane¦Çünür Mah. Süleyman Demirel Bulvarı (102. Cad.) No:179¦444 59 17¦https://meddem.com.tr
+Süleyman Demirel Üniversitesi Araştırma ve Uygulama Hastanesi¦Merkez¦Üniversite Hastanesi¦Doğu Yerleşkesi, Çünür¦0246 211 20 00¦https://hastane.sdu.edu.tr
+Uzm. Dr. Osman Cengiz Piribaş – Göz Hastalıkları Muayenehanesi¦Merkez¦Muayenehane¦Yayla Mah. Hastane Cad. Yurdagül Sok. Günhan Apt. No:11/2¦¦
+Uzm. Dr. Tamer Arıkan – Göz Hastalıkları Muayenehanesi¦Merkez¦Muayenehane¦Hastane Cad. No:82/A¦¦
+Yalvaç Devlet Hastanesi¦Yalvaç¦Devlet Hastanesi¦Sanayi Mah. Şehit Latif Keçeci Cad. No:10¦0246 441 72 80¦https://yalvacdh.saglik.gov.tr
+@İstanbul¦34¦28.561¦41.194
+Abat Cerrahi Tıp Merkezi¦Beylikdüzü¦Tıp Merkezi¦Kavaklı Mah. İbrahim Müteferrika Cad. No:3¦¦
+Academic Hospital¦Üsküdar¦Hastane¦Altunizade Mah. Nuhkuyusu Cad. No:94¦¦
+Acıbadem Altunizade Hastanesi¦Üsküdar¦Hastane¦Altunizade Mah. Yurtcan Sok. No:1¦¦https://www.acibadem.com.tr
+Acıbadem Atakent Hastanesi¦Küçükçekmece¦Hastane¦Halkalı Merkez Mah. Turgut Özal Bulvarı No:16¦¦https://www.acibadem.com.tr
+Acıbadem Ataşehir Hastanesi¦Ataşehir¦Hastane¦Atatürk Mah. Turgut Özal Bulvarı No:11¦¦https://www.acibadem.com.tr
+Acıbadem Bahçeşehir Tıp Merkezi¦Başakşehir¦Tıp Merkezi¦Bahçeşehir 1. Kısım Mah. Kemal Sunal Cad. No:6¦¦
+Acıbadem Bakırköy Hastanesi¦Bakırköy¦Hastane¦Zeytinlik Mah. Halit Ziya Uşaklıgil Cad. No:1¦¦https://www.acibadem.com.tr
+Acıbadem Beylikdüzü Cerrahi Tıp Merkezi¦Beylikdüzü¦Tıp Merkezi¦Barış Mah. Atilla İlhan Cad. No:13¦¦
+Acıbadem Etiler Tıp Merkezi¦Beşiktaş¦Tıp Merkezi¦Nispetiye Cad. No:40 Levent¦¦
+Acıbadem Kadıköy Hastanesi¦Kadıköy¦Hastane¦Acıbadem Mah. Tekin Sok. No:8¦¦https://www.acibadem.com.tr
+Acıbadem Kartal Hastanesi¦Kartal¦Hastane¦Çavuşoğlu Mah. Sanayi Cad. No:1¦¦https://www.acibadem.com.tr
+Acıbadem Maslak Hastanesi¦Sarıyer¦Hastane¦Darüşşafaka Mah. Büyükdere Cad. No:40 Maslak¦¦https://www.acibadem.com.tr
+Acıbadem Taksim Hastanesi¦Şişli¦Hastane¦İnönü Mah. Nizamiye Cad. No:9¦¦https://www.acibadem.com.tr
+Alemdağ Şifa Tıp Merkezi¦Sancaktepe¦Tıp Merkezi¦Meclis Mah. Atatürk Cad. No:123¦¦
+Altınbaş Üniversitesi Medical Park Bahçelievler Hastanesi¦Bahçelievler¦Hastane¦Bahçelievler Merkez Mah. Kültür Sok. E-5 Yolu No:1¦¦https://www.medicalpark.com.tr
+Avcılar Murat Kölük Devlet Hastanesi¦Avcılar¦Devlet Hastanesi¦Üniversite Mah. Yeni Yuva Sok. No:4¦¦
+Avicenna Ataşehir Hastanesi¦Ataşehir¦Hastane¦Küçükbakkalköy Mah. Kayışdağı Cad. No:47¦¦
+Avicenna Kartal Umut Hastanesi¦Kartal¦Hastane¦Petrol İş Mah. Üsküdar Cad. No:45¦¦
+Avrasya Hastanesi¦Gaziosmanpaşa¦Hastane¦Fevzi Çakmak Mah. Hekimsuyu Cad. No:26/34¦¦
+Avrupa Hospital İstanbul¦Arnavutköy¦Hastane¦Arnavutköy Merkez Mah. Eski Edirne Cad. No:1338¦¦
+Avrupa Retina Göz¦Şişli¦Göz Merkezi¦Teşvikiye Mah. Valikonağı Cad. Ayaz Apt. No:70 Kat:4 D:11¦¦
+Bahçeşehir Üniversitesi Medical Park Göztepe Hastanesi¦Kadıköy¦Hastane¦E-5 Üzeri Nisan Sok. No:17¦¦https://www.medicalpark.com.tr
+Başakşehir Çam ve Sakura Şehir Hastanesi¦Başakşehir¦Devlet Hastanesi¦Başakşehir Mah. G-434 Cad. No:2L¦¦
+Beşiktaş Sait Çiftçi Devlet Hastanesi¦Beşiktaş¦Devlet Hastanesi¦Dikilitaş Mah. Yıldız Cad. No:109¦¦
+Bezmialem Vakıf Üniversitesi Dragos Hastanesi¦Maltepe¦Üniversite Hastanesi¦Yalı Mah. Kennedy Cad. No:16¦¦
+Bezmialem Vakıf Üniversitesi Hastanesi¦Fatih¦Üniversite Hastanesi¦Adnan Menderes Bulvarı (Vatan Cad.)¦¦
+BHT Clinic İstanbul Tema Hastanesi¦Küçükçekmece¦Hastane¦Atakent Mah. 4. Cad. No:36¦¦
+Biruni Üniversitesi Tıp Fakültesi Hastanesi¦Küçükçekmece¦Üniversite Hastanesi¦Gültepe Mah. Halkalı Cad. No:99¦¦
+Central Hospital Ataşehir¦Ataşehir¦Hastane¦Küçükbakkalköy Mah. Kayışdağı Cad. No:57/A¦¦
+Central Hospital Etiler¦Beşiktaş¦Hastane¦Etiler Mah. Nispetiye Cad. Aydın Sok. No:1¦¦
+Central Hospital Kozyatağı¦Kadıköy¦Hastane¦Kozyatağı Mah. Kocayol Cad. No:19¦¦
+Doç. Dr. Orhan Karakaşlar – Göz Hastalıkları Muayenehanesi¦Beyoğlu¦Muayenehane¦Sıraselviler Cad. Taner Palas Apt. No:9¦¦
+Doç. Dr. Umut Aslı Dinç – Göz Hastalıkları Muayenehanesi¦Ataşehir¦Muayenehane¦Küçükbakkalköy Mah. Şenlik Sok. No:9/6¦¦
+Doğa Hospital¦Esenyurt¦Hastane¦Akşemseddin Mah. Doğan Araslı Bulvarı No:4¦¦
+Dr. Kiryako İliya Ayvatoğlu – Göz Hastalıkları Muayenehanesi¦Şişli¦Muayenehane¦Valikonağı Cad. Akkavak Sok. Halil Bey Apt. No:31/28 Nişantaşı¦¦
+Dünyagöz Beylikdüzü¦Beylikdüzü¦Göz Merkezi¦Cumhuriyet Mah. Gürpınar Yolu Cad. No:5-A Kaya Milenyum İş Merkezi¦444 4 469¦https://www.dunyagoz.com
+Dünyagöz Suadiye¦Kadıköy¦Göz Merkezi¦Suadiye Mah. Kazım Özalp Sok. No:25/A¦444 4 469¦https://www.dunyagoz.com
+Emsey Hospital¦Pendik¦Hastane¦Çamlık Mah. Selçuklu Cad. No:22¦¦
+EPA Göz Kliniği¦Şişli¦Göz Merkezi¦Halaskargazi Cad. Lotus Nişantaşı No:38-66 Kat:6¦¦
+Esenler Başakşehir Devlet Hastanesi¦Başakşehir¦Devlet Hastanesi¦Başak Mah. Yunus Emre Cad. 4. Etap 1. Kısım¦¦
+Global Dr Göz Tıp Merkezi¦Fatih¦Göz Merkezi¦Aksaray Mah. Turgut Özal Millet Cad. No:5 D:4¦¦
+Göztepe Prof. Dr. Süleyman Yalçın Şehir Hastanesi¦Kadıköy¦Devlet Hastanesi¦Eğitim Mah. Dr. Erkin Cad.¦¦
+Hisar Intercontinental Hospital¦Ümraniye¦Hastane¦Yamanevler Mah. Site Yolu Cad. No:7¦¦
+İbni Sina Kartal Hastanesi¦Kartal¦Hastane¦Atalar Mah. Üsküdar Cad. No:101¦¦
+İstanbul Arnavutköy Devlet Hastanesi¦Arnavutköy¦Devlet Hastanesi¦Arnavutköy Merkez Mah. Eski Edirne Cad. No:3¦¦
+İstanbul Bağcılar Eğitim ve Araştırma Hastanesi¦Bağcılar¦Devlet Hastanesi¦Merkez Mah. Mimar Sinan Cad. 6. Sok.¦¦
+İstanbul Bahçelievler Devlet Hastanesi¦Bahçelievler¦Devlet Hastanesi¦Kocasinan Merkez Mah. Karadeniz Cad. No:48¦¦
+İstanbul Bakırköy Dr. Sadi Konuk Eğitim ve Araştırma Hastanesi¦Bakırköy¦Devlet Hastanesi¦Zuhuratbaba Mah. Dr. Tevfik Sağlam Cad. No:11¦¦
+İstanbul Bayrampaşa Devlet Hastanesi¦Bayrampaşa¦Devlet Hastanesi¦İsmet Paşa Mah. Kenar Sok. No:22¦¦
+İstanbul Beykent Üniversitesi Hastanesi¦Büyükçekmece¦Üniversite Hastanesi¦Cumhuriyet Mah. Gürpınar Yolu Cad. Şafak Sok. E Blok No:1¦¦
+İstanbul Beykoz Devlet Hastanesi¦Beykoz¦Devlet Hastanesi¦İncirköy Mah. Kısayol Sok. No:1¦¦
+İstanbul Çatalca İlyas Çokay Devlet Hastanesi¦Çatalca¦Devlet Hastanesi¦Ferhatpaşa Mah. İstanbul Cad.¦¦
+İstanbul Eğitim ve Araştırma Hastanesi¦Fatih¦Devlet Hastanesi¦Kasap İlyas Mah. Org. Abdurrahman Nafiz Gürman Cad.¦¦
+İstanbul Esenyurt Devlet Hastanesi¦Esenyurt¦Devlet Hastanesi¦Fatih Mah. 19 Mayıs Bulvarı No:8¦¦
+İstanbul Eyüp Devlet Hastanesi¦Eyüpsultan¦Devlet Hastanesi¦Silahtarağa Cad. No:53-57¦¦
+İstanbul Fatih Sultan Mehmet Eğitim ve Araştırma Hastanesi¦Ataşehir¦Devlet Hastanesi¦İçerenköy Mah. E-5 Karayolu¦¦
+İstanbul Gaziosmanpaşa Eğitim ve Araştırma Hastanesi¦Gaziosmanpaşa¦Devlet Hastanesi¦Karayolları Mah. Osmanbey Cad. 621. Sok.¦¦
+İstanbul Haseki Eğitim ve Araştırma Hastanesi¦Sultangazi¦Devlet Hastanesi¦Uğur Mumcu Mah. Belediye Sok. No:7¦¦
+İstanbul Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesi¦Küçükçekmece¦Devlet Hastanesi¦Atakent Mah. Turgut Özal Bulvarı No:46/1¦¦
+İstanbul Pendik Devlet Hastanesi¦Pendik¦Devlet Hastanesi¦Batı Mah. Dr. Orhan Maltepe Cad. No:17¦¦
+İstanbul Prof. Dr. Cemil Taşcıoğlu Şehir Hastanesi¦Şişli¦Devlet Hastanesi¦Kaptan Paşa Mah. Darülaceze Cad. No:25 Okmeydanı¦¦
+İstanbul Prof. Dr. N. Reşat Belger Beyoğlu Göz Eğitim ve Araştırma Hastanesi¦Beyoğlu¦Devlet Hastanesi¦Bereketzade Mah. Bereketzade Cami Sok. No:2¦¦
+İstanbul Sarıyer İstinye Devlet Hastanesi¦Sarıyer¦Devlet Hastanesi¦İstinye Mah. İstinye Cad. No:98¦¦
+İstanbul Silivri Devlet Hastanesi¦Silivri¦Devlet Hastanesi¦Yeni Mah. Efrahim Öztürk Sok. No:1¦¦
+İstanbul Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi¦Şişli¦Devlet Hastanesi¦Halaskargazi Cad. Etfal Sok.¦¦
+İstanbul Tuzla Devlet Hastanesi¦Tuzla¦Devlet Hastanesi¦İçmeler Mah. Enise Sok. No:5¦¦
+İstanbul Üniversitesi İstanbul Tıp Fakültesi Hastanesi¦Fatih¦Üniversite Hastanesi¦Topkapı Mah. Turgut Özal Millet Cad.¦¦
+İstanbul Üniversitesi-Cerrahpaşa Cerrahpaşa Tıp Fakültesi Hastanesi¦Fatih¦Üniversite Hastanesi¦Cerrahpaşa Mah. Kocamustafapaşa Cad. No:53¦¦
+İstanbul Üsküdar Devlet Hastanesi¦Üsküdar¦Devlet Hastanesi¦Barbaros Mah.¦¦
+İstinye Üniversitesi Gaziosmanpaşa Hastanesi¦Gaziosmanpaşa¦Hastane¦Merkez Mah. Çukurçeşme Cad. No:51¦¦
+İstinye Üniversitesi Liv Hospital Bahçeşehir¦Esenyurt¦Hastane¦Aşık Veysel Mah. Süleyman Demirel Cad. No:1¦¦https://www.livhospital.com
+İstinye Üniversitesi Liv Hospital Topkapı¦Zeytinburnu¦Hastane¦Maltepe Mah. Edirne Çırpıcı Yolu Sok. No:9¦¦https://www.livhospital.com
+İstinye Üniversitesi Medical Park Gaziosmanpaşa Hastanesi¦Gaziosmanpaşa¦Hastane¦Merkez Mah. Çukurçeşme Cad. No:57¦¦https://www.medicalpark.com.tr
+Kartal Dr. Lütfi Kırdar Şehir Hastanesi¦Kartal¦Devlet Hastanesi¦Şemsidenizer Cad. E-5 Karayolu¦¦
+Kartal Kızılay Hastanesi¦Kartal¦Hastane¦Yukarı Mah. Kızılay Bulvarı No:30¦¦
+Kızılay Kağıthane Hastanesi¦Kağıthane¦Hastane¦Merkez Mah. Burcu Sok. No:9¦¦
+Koç Üniversitesi Hastanesi¦Zeytinburnu¦Üniversite Hastanesi¦Topkapı Mah. Davutpaşa Cad. No:4¦¦
+Kurtköy Ersoy Hastanesi¦Pendik¦Hastane¦Kurtköy Mah. Ankara Cad. No:390/3¦¦
+Liv Hospital Ulus¦Beşiktaş¦Hastane¦Ulus Mah. Ahmet Adnan Saygun Cad. Canan Sok.¦¦https://www.livhospital.com
+Liv Hospital Vadistanbul¦Sarıyer¦Hastane¦Ayazağa Mah. Kemerburgaz Cad. Vadistanbul Park Etabı 7F Blok¦¦https://www.livhospital.com
+Lokman Hekim İstanbul Hastanesi¦Pendik¦Hastane¦Yenişehir Mah. Kardelen Sok. No:2¦¦
+Maltepe Üniversitesi Hastanesi¦Maltepe¦Üniversite Hastanesi¦Feyzullah Cad. No:39¦¦
+Marmara Üniversitesi Pendik Eğitim ve Araştırma Hastanesi¦Pendik¦Üniversite Hastanesi¦Fevzi Çakmak Mah. Muhsin Yazıcıoğlu Cad. No:10¦¦
+Medar Hastanesi Ataşehir¦Ataşehir¦Hastane¦Kayışdağı Mah. Raci Cad. No:1¦¦
+Medicana Airport Medical Center¦Arnavutköy¦Tıp Merkezi¦Tayakadın Mah. Terminal Cad. No:1 İstanbul Havalimanı¦¦
+Medicana Ataköy Hastanesi¦Bakırköy¦Hastane¦Ataköy 2-5-6. Kısım Mah. Rauf Orbay Cad. No:2/1Z¦¦https://www.medicana.com.tr
+Medicana Ataşehir Hastanesi¦Ataşehir¦Hastane¦Küçükbakkalköy Mah. Vedat Günyol Cad. No:24¦¦https://www.medicana.com.tr
+Medicana Avcılar Hastanesi¦Avcılar¦Hastane¦Merkez Mah. Şamlı Sok. No:32¦¦https://www.medicana.com.tr
+Medicana Bahçelievler Hastanesi¦Bahçelievler¦Hastane¦Bahçelievler Merkez Mah. Adnan Kahveci Bulvarı No:2¦¦https://www.medicana.com.tr
+Medicana Çamlıca Hastanesi¦Üsküdar¦Hastane¦Kısıklı Mah. Alemdağ Cad. No:113¦¦https://www.medicana.com.tr
+Medicana Çamlıca Tıp Merkezi¦Üsküdar¦Tıp Merkezi¦Alemdağ Cad. No:103 Namazgah¦¦
+Medicana International İstanbul Hastanesi¦Beylikdüzü¦Hastane¦Beylikdüzü Cad. No:3¦¦https://www.medicana.com.tr
+Medicana Kadıköy Hastanesi¦Kadıköy¦Hastane¦Zühtüpaşa Mah. Recep Peker Cad. No:11¦¦https://www.medicana.com.tr
+Medicana Zincirlikuyu Hastanesi¦Şişli¦Hastane¦Büyükdere Cad. No:165¦¦https://www.medicana.com.tr
+Medipol Acıbadem Bölge Hastanesi¦Kadıköy¦Hastane¦Acıbadem Mah. Şht. Emin Çölen Sok. No:4¦444 70 44¦https://www.medipol.com.tr
+Medipol Bahçelievler Üniversite Hastanesi¦Bahçelievler¦Üniversite Hastanesi¦Çobançeşme Mah. Fatih Cad. No:1/8¦444 70 44¦https://www.medipol.com.tr
+Medipol Çamlıca Üniversite Hastanesi¦Üsküdar¦Üniversite Hastanesi¦Bulgurlu Mah. Alemdağ Cad. No:102¦444 70 44¦https://www.medipol.com.tr
+Medipol Esenler Üniversite Hastanesi¦Esenler¦Üniversite Hastanesi¦Birlik Mah. Bahçeler Cad. No:5¦444 70 44¦https://www.medipol.com.tr
+Medipol Koşuyolu Hastanesi¦Kadıköy¦Hastane¦Koşuyolu Mah. Lambacı Sok.¦444 70 44¦https://www.medipol.com.tr
+Medipol Mega Üniversite Hastanesi¦Bağcılar¦Üniversite Hastanesi¦TEM Avrupa Otoyolu Göztepe Çıkışı No:1¦444 70 44¦https://www.medipol.com.tr
+Medipol Pendik Üniversite Hastanesi¦Pendik¦Üniversite Hastanesi¦Bahçelievler Mah. Adnan Menderes Bulvarı No:31¦444 70 44¦https://www.medipol.com.tr
+Medipol Sefaköy Üniversite Hastanesi¦Küçükçekmece¦Üniversite Hastanesi¦Tevfik Bey Mah. Maslak Çeşme Cad. No:30¦444 70 44¦https://www.medipol.com.tr
+Medipol Vatan Üniversite Hastanesi¦Fatih¦Üniversite Hastanesi¦Molla Gürani Mah. Halıcılar Köşkü Sok. No:11¦444 70 44¦https://www.medipol.com.tr
+Medistate Kavacık Hastanesi¦Beykoz¦Hastane¦Rüzgarlıbahçe Mah. Cumhuriyet Cad. No:24 Kavacık¦¦
+Memorial Ataşehir Hastanesi¦Ataşehir¦Hastane¦Küçükbakkalköy Mah. Vedat Günyol Cad. No:28-30¦¦https://www.memorial.com.tr
+Memorial Bahçelievler Hastanesi¦Bahçelievler¦Hastane¦Bahçelievler Mah. Adnan Kahveci Bulvarı No:227¦¦https://www.memorial.com.tr
+Memorial Şişli Hastanesi¦Şişli¦Hastane¦Kaptan Paşa Mah. Piyale Paşa Bulvarı Okmeydanı Cad. No:4¦¦https://www.memorial.com.tr
+North Clinics Tıp Merkezi¦Beykoz¦Tıp Merkezi¦Ortaçeşme Mah. Çayır Cad. No:178¦¦
+Okan Üniversitesi Hastanesi¦Tuzla¦Üniversite Hastanesi¦İçmeler Mah. Aydınlıyolu Cad. No:2¦¦
+Op. Dr. Ali Nihat Ofluoğlu – Göz Hastalıkları Muayenehanesi¦Şişli¦Muayenehane¦Harbiye Mah. Mim Kemal Öke Cad. No:11 Kat:4 Nişantaşı¦¦
+Op. Dr. Bilal Kavşut – Göz Hastalıkları Muayenehanesi¦Bağcılar¦Muayenehane¦Güneşli Mah. Cumhuriyet Cad. No:48 Dinç İş Merkezi¦¦
+Op. Dr. Cengiz Duman – Göz Hastalıkları Muayenehanesi¦Sultanbeyli¦Muayenehane¦Hasanpaşa Mah. Fatih Bulvarı No:41¦¦
+Op. Dr. Ilgaz Yalvaç – Göz Hastalıkları Muayenehanesi¦Şişli¦Muayenehane¦Fulya Mah. Büyükdere Cad. No:74/A Torun Center Ofis 197/B¦¦
+Op. Dr. Leyla Kandur – Göz Hastalıkları Muayenehanesi¦Sarıyer¦Muayenehane¦Reşitpaşa Mah. Sezai Bey Cad. No:77¦¦
+Op. Dr. Turgut Yoleri – Göz Hastalıkları Muayenehanesi¦Büyükçekmece¦Muayenehane¦Barış Mah. Belediye Cad. No:30 Ginza Lavinya Park C Blok No:173¦¦
+Op. Dr. Yıldız Acar Ebcim – Göz Hastalıkları Muayenehanesi¦Kadıköy¦Muayenehane¦Caddebostan Mah. Bağdat Cad. Tatari Apt. No:1 Kat:3 D:14¦¦
+Özel Anadolu Sağlık Ataşehir Tıp Merkezi¦Ataşehir¦Tıp Merkezi¦Barbaros Mah. Ortabahar Sok. No:28¦¦
+Özel Avcılar Anadolu Hastanesi¦Avcılar¦Hastane¦Firuzköy Bulvarı Kayabaşı Sok. No:1/3¦¦
+Özel Avcılar Asya Göz Tıp Merkezi¦Avcılar¦Göz Merkezi¦Cihangir Mah. E-5 Yanyol Londra Asfaltı No:237/1¦0212 593 97 00¦
+Özel Bahat Hospital¦Sultangazi¦Hastane¦İsmetpaşa Mah. Eski Edirne Asfaltı No:653¦¦
+Özel Başarı Hastanesi¦Gaziosmanpaşa¦Hastane¦Yeni Mah. Hekimsuyu Cad. No:53¦¦
+Özel Batıgöz Altunizade Göz Sağlığı Tıp Merkezi¦Üsküdar¦Göz Merkezi¦Altunizade Mah. Prof. Dr. Fahrettin Kerim Gökay Cad. No:15¦444 23 24¦https://www.batigoz.com
+Özel Birinci Göz Hastanesi¦Beylikdüzü¦Göz Hastanesi¦Cumhuriyet Mah. Atatürk Bulvarı No:5¦¦
+Özel Çakmak Erdem Hastanesi¦Ümraniye¦Hastane¦Alemdağ Cad. Sezer Sok. No:3-5¦¦
+Özel Çamlıca Erdem Hastanesi¦Üsküdar¦Hastane¦Kısıklı Mah. Alemdağ Yanyolu No:36¦¦
+Özel Çevre Hastanesi¦Şişli¦Hastane¦Mecidiyeköy Mah. Cemal Sahir Sok. No:2¦¦
+Özel Doğan Hastanesi¦Küçükçekmece¦Hastane¦Cennet Mah. Ziya Gökalp Cad. No:2¦¦
+Özel Dünyagöz Hastanesi Altunizade¦Üsküdar¦Göz Hastanesi¦Altunizade Mah. Mahir İz Cad. No:7¦444 4 469¦https://www.dunyagoz.com
+Özel Dünyagöz Hastanesi Ataköy¦Bakırköy¦Göz Hastanesi¦Zeytinlik Mah. Sahil Yolu Cad. No:18 Ataköy¦444 4 469¦https://www.dunyagoz.com
+Özel Dünyagöz Hastanesi Ataşehir¦Ataşehir¦Göz Hastanesi¦Küçükbakkalköy Mah. Işıklar Cad. No:23¦444 4 469¦https://www.dunyagoz.com
+Özel Dünyagöz Hastanesi Bağcılar¦Bağcılar¦Göz Hastanesi¦İnönü Mah. Hoca Ahmet Yesevi Cad. No:13¦444 4 469¦https://www.dunyagoz.com
+Özel Dünyagöz Hastanesi Etiler¦Beşiktaş¦Göz Hastanesi¦Etiler Mah. Nispetiye Cad. Yanarsu Sok. No:1¦444 4 469¦https://www.dunyagoz.com
+Özel Dünyagöz Hastanesi Pendik¦Pendik¦Göz Hastanesi¦Doğu Mah. Ortanca Cad. No:79¦444 4 469¦https://www.dunyagoz.com
+Özel Elitium Cerrahi Tıp Merkezi¦Esenyurt¦Tıp Merkezi¦Esenkent Mah. Süleyman Demirel Cad. No:17¦¦
+Özel Ensar Hastanesi¦Esenler¦Hastane¦Birlik Mah. 835. Sok. No:2¦¦
+Özel Esenler Avicenna Hospital¦Esenler¦Hastane¦Menderes Mah. Atışalanı Cad. 307. Sok. No:2¦¦
+Özel Florence Nightingale Kadıköy Hastanesi¦Kadıköy¦Hastane¦Kızıltoprak, Bağdat Cad. No:63¦¦
+Özel FSM Tıp Merkezi Kavacık¦Beykoz¦Tıp Merkezi¦Kavacık Mah. Misafir Sok. No:1¦¦
+Özel Galata Polikliniği¦Beyoğlu¦Tıp Merkezi¦Salıpazarı, Meclis-i Mebusan Cad. No:19¦¦
+Özel Göz Nurunu Koruma Vakfı Bayrampaşa Göz Hastanesi¦Bayrampaşa¦Göz Hastanesi¦Yenidoğan Mah. Numunebağ Cad. Özgür Sok. No:5¦¦
+Özel Güneşli Erdem Hastanesi¦Bağcılar¦Hastane¦Güneşli Mah. Fevzi Çakmak Cad. No:72-74¦¦
+Özel Güngören Hastanesi¦Güngören¦Hastane¦Güneştepe Mah. Doğanbey Cad. No:1¦¦
+Özel Hayat Şifa Hastanesi¦Pendik¦Hastane¦Bahçelievler Mah. Aydınlı Yolu Cad. Zıpkın Sok. No:10¦¦
+Özel İstanbul Göz Hastanesi¦Bahçelievler¦Göz Hastanesi¦Çalışlar Cad. Neyyireneyir Sok. No:3¦¦
+Özel Levent Hastanesi¦Kağıthane¦Hastane¦Ortabayır Mah. Oto Cad. No:3¦¦
+Özel Medihaus Cerrahi Tıp Merkezi¦Esenyurt¦Tıp Merkezi¦Mevlana Mah. Sultan Ahmet Cad. No:9¦¦
+Özel Meditepe Cerrahi Tıp Merkezi¦Sancaktepe¦Tıp Merkezi¦Atatürk Cad. Günay Sok. No:2¦¦
+Özel Megagöz Tıp Merkezi¦Ümraniye¦Göz Merkezi¦İstiklal Mah. Gamsız Sk. No:3¦444 03 20¦
+Özel Nisa Hastanesi¦Bahçelievler¦Hastane¦Çobançeşme Mah. Fatih Cad. Okul Sok. No:2 Yenibosna¦¦
+Özel Pendik Şifa Tıp Merkezi¦Pendik¦Tıp Merkezi¦Doğu Mah. Ortanca Cad. No:66/3¦¦
+Özel Rumeli Hastanesi¦Küçükçekmece¦Hastane¦Tevfik Bey Mah. Mektep Sok. No:11¦¦
+Özel Silivri Anadolu Hastanesi¦Silivri¦Hastane¦Mimar Sinan Mah. Mimar Sinan Cad. No:72¦¦
+Özel Silivri Kolan Hastanesi¦Silivri¦Hastane¦Alibey Mah. Ali Çetinkaya Cad. No:105¦¦
+Özel Sistem Göz Hastalıkları Merkezi¦Pendik¦Göz Merkezi¦Batı Mah. Vişne Sok. No:9¦0216 354 96 96¦
+Özel Sultanbeyli Tıp Merkezi¦Sultanbeyli¦Tıp Merkezi¦Fatih Bulvarı Atatürk Cad. No:110¦¦
+Özel Surp Pırgiç Ermeni Hastanesi¦Zeytinburnu¦Hastane¦Kazlıçeşme Mah. Zakirbaşı Sok. No:32¦¦
+Özel Şişli Kolan Hastanesi¦Şişli¦Hastane¦Kaptanpaşa Mah. Darülaceze Cad. No:14 Okmeydanı¦¦
+Özel Yüzyıl Hastanesi Pendik¦Pendik¦Hastane¦Fevzi Çakmak Mah. Cemal Gürsel Cad. No:138¦¦
+Prof. Dr. Müslime Akbaba Yalaz – Göz Hastalıkları Muayenehanesi¦Ataşehir¦Muayenehane¦Barbaros Mah. Ihlamur Sok. My Prestige No:1 Kat:10 D:85¦¦
+Prof. Dr. Pelin Kaynak – Göz Hastalıkları Muayenehanesi¦Şişli¦Muayenehane¦Fulya, Hakkı Yeten Cad. No:17/14 Kat:6¦¦
+Prof. Dr. Tomris Şengör – Göz Hastalıkları Muayenehanesi¦Kadıköy¦Muayenehane¦Göztepe Mah. Bağdat Cad. No:244 Ergun Apt. D:10¦¦
+Retina Akademi – Prof. Dr. Gökhan Gülkılık¦Şişli¦Göz Merkezi¦Fulya Mah. Büyükdere Cad. No:74/A Torun Center Ofis 59¦¦
+Sultan 2. Abdülhamid Han Eğitim ve Araştırma Hastanesi¦Üsküdar¦Devlet Hastanesi¦Selimiye Mah. Tıbbiye Cad.¦¦
+Sultanbeyli Devlet Hastanesi¦Sultanbeyli¦Devlet Hastanesi¦Mehmet Akif Ersoy Mah. Cami Cad. No:3¦¦
+Sultanbeyli Ersoy Hastanesi¦Sultanbeyli¦Hastane¦Mehmet Akif Mah. Fatih Bulvarı No:175¦¦
+Şehit Prof. Dr. İlhan Varank Sancaktepe Eğitim ve Araştırma Hastanesi¦Sancaktepe¦Devlet Hastanesi¦Emek Mah. Yenice Sok. No:7¦¦
+Ümraniye Eğitim ve Araştırma Hastanesi¦Ümraniye¦Devlet Hastanesi¦Elmalıkent Mah. Adem Yavuz Cad. No:1¦¦
+Veni Vidi Göz Merkezi Atalar¦Kartal¦Göz Merkezi¦Petrol İş Mah. Üsküdar Cad. Besim Paşa Sok. No:1¦0850 474 50 29¦https://www.venividi.com.tr
+Veni Vidi Göz Merkezi Ataşehir¦Ataşehir¦Göz Merkezi¦Küçükbakkalköy Mah. Merdivenköy Yolu Cad. No:1¦0850 474 50 29¦https://www.venividi.com.tr
+Veni Vidi Göz Merkezi Bahçeşehir¦Esenyurt¦Göz Merkezi¦Esenkent Mah. Süleyman Demirel Cad. No:34¦0850 474 50 29¦https://www.venividi.com.tr
+Veni Vidi Göz Merkezi Bakırköy¦Bakırköy¦Göz Merkezi¦Zeytinlik Mah. Milliyetçi Sok. No:4/1¦0850 474 50 29¦https://www.venividi.com.tr
+Veni Vidi Göz Merkezi Caddebostan¦Kadıköy¦Göz Merkezi¦Caddebostan Mah. Bağdat Cad. No:257¦0850 474 50 29¦https://www.venividi.com.tr
+Veni Vidi Göz Merkezi Pendik¦Pendik¦Göz Merkezi¦Fevzi Çakmak Mah. Özenli Sok. No:1 Kaynarca¦0850 474 50 29¦https://www.venividi.com.tr
+Via Hospital Sancaktepe¦Sancaktepe¦Hastane¦Sarıgazi Mah. Osmangazi Cad. No:34¦¦
+VM Medical Park Florya Hastanesi¦Küçükçekmece¦Hastane¦Beşyol Mah. Akasya Sok. No:4¦¦https://www.medicalpark.com.tr
+VM Medical Park Maltepe Hastanesi¦Maltepe¦Hastane¦Cevizli Mah. Bağdat Cad. No:547¦¦https://www.medicalpark.com.tr
+VM Medical Park Pendik Hastanesi¦Pendik¦Hastane¦Fevzi Çakmak Mah. Eski Karakol Sok. No:9¦¦https://www.medicalpark.com.tr
+Yeditepe Üniversitesi Göz Hastanesi¦Beşiktaş¦Üniversite Hastanesi¦Balmumcu, Şakir Kesebir Cad. Gazi Umur Paşa Sok. No:28¦¦
+Yeditepe Üniversitesi Koşuyolu Hastanesi¦Kadıköy¦Üniversite Hastanesi¦Koşuyolu Mah. Koşuyolu Cad. No:168¦¦
+@İzmir¦35¦27.315¦38.484
+Aliağa Devlet Hastanesi¦Aliağa¦Devlet Hastanesi¦Yeni Mah. Rumeli Cad. No:7¦0232 616 87 87¦https://aliagadh.saglik.gov.tr
+Alsancak Nevvar Salih İşgören Devlet Hastanesi¦Konak¦Devlet Hastanesi¦Kültür Mah. Ali Çetinkaya Bulvarı No:26 Alsancak¦0232 463 64 65¦https://alsancakdh.saglik.gov.tr
+Balçova Metropol Tıp Merkezi¦Balçova¦Tıp Merkezi¦Onur Mah. Sarmaşık Cad. No:11/A-B¦¦https://www.metropoltip.com.tr
+Başkent Üniversitesi Zübeyde Hanım Uygulama ve Araştırma Merkezi¦Karşıyaka¦Üniversite Hastanesi¦Caher Dudayev Bulvarı No:175 Bostanlı¦0232 241 10 00¦https://izmir.baskenthastaneleri.com
+Bayındır Devlet Hastanesi¦Bayındır¦Devlet Hastanesi¦Mithatpaşa Mah. Hastane Cad. No:35¦0232 581 30 36¦https://bayindirdh.saglik.gov.tr
+Bergama Necla-Mithat Öztüre Devlet Hastanesi¦Bergama¦Devlet Hastanesi¦İslamsaray Mah. Adnan Menderes Bulvarı No:223¦0232 631 28 94¦https://bergamadh.saglik.gov.tr
+Bornova Türkan Özilhan Devlet Hastanesi¦Bornova¦Devlet Hastanesi¦Evka 3 Mah. Ankara Asfaltı Üzeri 4. Sanayi Girişi No:305¦0232 375 58 58¦https://bornovadh.saglik.gov.tr
+Buca Seyfi Demirsoy Eğitim ve Araştırma Hastanesi¦Buca¦Devlet Hastanesi¦Kozağaç Mah. Özmen Cad. No:147¦0232 452 52 52¦https://bucadh.saglik.gov.tr
+Çeşme Devlet Hastanesi¦Çeşme¦Devlet Hastanesi¦Fahrettinpaşa Mah. 2222 Sok. No:2/A Ilıca Yolu¦0232 712 07 77¦https://cesmedh.saglik.gov.tr
+Çiğli Eğitim ve Araştırma Hastanesi¦Çiğli¦Devlet Hastanesi¦Yeni Mah. 8780/1 Sok. No:18¦0232 398 37 00¦https://cigliegitimh.saglik.gov.tr
+Doç. Dr. Berkay Akmaz – Göz Hastalıkları Muayenehanesi¦Konak¦Muayenehane¦Talatpaşa Bulvarı No:4A Alsancak¦¦
+Doç. Dr. Halil Hüseyin Çağatay – Göz Hastalıkları Muayenehanesi¦Karşıyaka¦Muayenehane¦Yalı Mah. 6523 Sok. Park Yaşam İş Merkezi No:32/A Kat:1 D:110¦¦
+Dokuz Eylül Üniversitesi Araştırma ve Uygulama Hastanesi¦Balçova¦Üniversite Hastanesi¦İnciraltı Mah. Mithatpaşa Cad. No:1606¦0232 412 22 22¦https://hastane.deu.edu.tr
+Dr. Ebru Acar – Göz Hastalıkları Muayenehanesi¦Karşıyaka¦Muayenehane¦Yalı Mah. 6471 Sok. No:27 Kat:3 D:301¦¦
+Dr. Emine Deniz Eğrilmez – Göz Hastalıkları Muayenehanesi¦Bayraklı¦Muayenehane¦Mansuroğlu Mah. 1593/1 Sok. No:4 Lider Centrio B Blok Kat:4 D:43¦¦
+Dr. Hakan Türker – Göz Hastalıkları Muayenehanesi¦Karşıyaka¦Muayenehane¦Mavişehir Mah. 6436/2 Sok. No:18 Kat:6 D:6¦¦
+Ege Üniversitesi Tıp Fakültesi Hastanesi¦Bornova¦Üniversite Hastanesi¦Kazımdirik Mah. Üniversite Cad. No:9¦0232 343 43 43¦https://egehastane.ege.edu.tr
+Foça Devlet Hastanesi¦Foça¦Devlet Hastanesi¦Atatürk Mah. Çam Sok. No:7¦0232 812 42 15¦https://focadh.saglik.gov.tr
+Gaziemir Nevvar Salih İşgören Devlet Hastanesi¦Gaziemir¦Devlet Hastanesi¦Sevgi Mah. Nevvar Salih İşgören Cad. No:16¦0232 290 93 01¦https://gaziemirdh.saglik.gov.tr
+İEÜ Medical Point İzmir Hastanesi¦Karşıyaka¦Hastane¦İmbatlı Mah. Yeni Girne Bulvarı 1825 Sok. No:12¦0232 399 50 50¦https://www.mph.com.tr
+İzmir Büyükşehir Belediyesi Eşrefpaşa Hastanesi¦Konak¦Hastane¦Yenişehir Mah. Gaziler Cad. No:315¦0232 293 80 00¦https://esrefpasahastanesi.izmir.bel.tr
+İzmir Ekol Hastanesi¦Çiğli¦Hastane¦Ataşehir Mah. 8019/16 Sok. No:4¦0232 398 02 00¦
+İzmir Kâtip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi¦Karabağlar¦Üniversite Hastanesi¦Basın Sitesi Mah. Hasan Tahsin Cad. No:143¦0232 244 44 44¦https://izmirataturkeah.saglik.gov.tr
+İzmir Tepecik Eğitim ve Araştırma Hastanesi¦Konak¦Devlet Hastanesi¦Güney Mah. 1140/1 Sok. No:1¦0232 433 08 10¦https://tepecikeah.saglik.gov.tr
+Kemalpaşa Devlet Hastanesi¦Kemalpaşa¦Devlet Hastanesi¦Sekiz Eylül Mah. Kırovası Küme Bulvarı 81/1 Sok.¦444 35 20¦https://kemalpasadh.saglik.gov.tr
+Menderes Devlet Hastanesi¦Menderes¦Devlet Hastanesi¦Cüneytbey Mah. Çevre Yolu Bulvarı No:147¦0232 240 42 22¦https://menderesdh.saglik.gov.tr
+Menemen Devlet Hastanesi¦Menemen¦Devlet Hastanesi¦Uğur Mumcu Mah. 1249 Sok. No:11¦0232 832 58 59¦https://menemendh.saglik.gov.tr
+Metropol Aliağa Tıp Merkezi¦Aliağa¦Tıp Merkezi¦Kültür Mah. 252 Sok. No:6¦¦https://www.metropoltip.com.tr
+Op. Dr. Behram Yıldırımşimşek – Göz Hastalıkları Muayenehanesi¦Karşıyaka¦Muayenehane¦Yalı Mah. 6436/2 Sok. No:18/6¦¦
+Op. Dr. Mehmet Özbağçıvan – Göz Hastalıkları Muayenehanesi¦Konak¦Muayenehane¦Kültür Mah. Şevket Özçelik Sok. Nazlı Apt. No:17 Kat:5 Alsancak¦¦
+Op. Dr. Ömer Takeş – Göz Hastalıkları Muayenehanesi¦Konak¦Muayenehane¦Kültür Mah. Talatpaşa Bulvarı No:4 Alsancak¦¦
+Ödemiş Devlet Hastanesi¦Ödemiş¦Devlet Hastanesi¦Zafer Mah. Ortaç Sok. No:10¦0232 544 51 13¦https://odemisdh.saglik.gov.tr
+Özel Acıbadem İzmir Kent Hastanesi¦Çiğli¦Hastane¦Ataşehir Mah. 8229/1 Sok. No:56¦0850 222 53 68¦https://www.acibadem.com.tr
+Özel AG Avrupa Göz Hastalıkları Dal Merkezi¦Gaziemir¦Göz Merkezi¦Dokuz Eylül Mah. Önder Cad. No:111/B¦0232 251 24 25¦
+Özel Atagöz Tıp Merkezi¦Konak¦Göz Merkezi¦Çınarlı Mah. Fatih Cad. No:32¦0232 435 35 35¦https://www.atagoz.com.tr
+Özel Batı Anadolu Central Hospital¦Bayraklı¦Hastane¦1644 Sok. No:2/2¦0232 341 67 67¦https://www.centralhospital.com.tr
+Özel Batıgöz Balçova Cerrahi Tıp Merkezi¦Balçova¦Göz Merkezi¦Bahçelerarası Mah. Mithatpaşa Cad. No:36¦444 23 24¦https://www.batigoz.com
+Özel Batıgöz Çankaya Göz Sağlığı Merkezi¦Konak¦Göz Merkezi¦Şair Eşref Bulvarı 1371 Sok. No:9 Çankaya¦444 23 24¦https://www.batigoz.com
+Özel Batıgöz Şirinyer Göz Sağlığı Merkezi¦Buca¦Göz Merkezi¦337 Sok. No:4/A Şirinyer¦444 23 24¦https://www.batigoz.com
+Özel Dünyagöz Hastanesi İzmir¦Konak¦Göz Hastanesi¦Alsancak Mah. Ali Çetinkaya Bulvarı No:79¦444 44 69¦https://www.dunyagoz.com
+Özel Ege İnci Cerrahi Tıp Merkezi¦Narlıdere¦Tıp Merkezi¦Ilıca Mah. Mithatpaşa Cad. No:125¦0232 239 74 74¦https://egeincitipmerkezi.com
+Özel Ege Şehir Hastanesi¦Konak¦Hastane¦Yenişehir Mah. Gaziler Cad. No:472¦0232 390 03 90¦https://www.egesehirhastanesi.com.tr
+Özel Egegöz Bornova Göz Hastalıkları Merkezi¦Bornova¦Göz Merkezi¦Erzene Mah. Kazım Karabekir Cad. 77. Sok.¦0232 343 77 88¦https://www.egegoz.com.tr
+Özel Ekol Göz Tıp Merkezi¦Çiğli¦Göz Merkezi¦Mavişehir Kipa Kavşağı 8019/13 Sok. No:2¦0232 386 69 69¦https://www.ekolgoz.com
+Özel Gözde İzmir Hastanesi¦Konak¦Hastane¦Yenişehir Mah. Gaziler Cad. No:353/4¦0232 458 20 20¦https://www.gozdehastanesi.com.tr
+Özel Karşıyaka Göz Dal Merkezi¦Karşıyaka¦Göz Merkezi¦1715 Sok. No:54/1¦0232 368 82 22¦https://www.karsiyakagoz.com
+Özel Karşıyaka Göz Hastanesi¦Karşıyaka¦Göz Hastanesi¦Yalı Mah. Caher Dudayev Bulvarı No:71¦0232 362 54 54¦https://www.karsiyakagoz.com
+Özel Kaşkaloğlu Göz Hastanesi¦Konak¦Göz Hastanesi¦Mimar Sinan Mah. 1400 Sok. No:10 Alsancak¦0232 465 05 05¦https://www.kaskaloglu.com
+Özel KuzeyEge Göz Dal Merkezi¦Bergama¦Göz Merkezi¦Gaziosmanpaşa Mah. Adnan Menderes Bulvarı No:162¦0232 631 52 22¦https://kuzeyegegoz.com
+Özel Medicana International İzmir Hastanesi¦Konak¦Hastane¦Yenişehir Mah. İşçiler Cad. No:126¦0232 970 35 35¦https://www.medicana.com.tr
+Özel Metropol Hastanesi¦Çiğli¦Hastane¦Küçükçiğli Mah. Anadolu Cad. No:1169¦¦https://www.metropoltip.com.tr
+Özel Metropol Hatay Tıp Merkezi¦Karabağlar¦Tıp Merkezi¦Basın Sitesi Mah. İnönü Cad. No:471/A¦¦https://www.metropoltip.com.tr
+Özel Metropol Şemikler Tıp Merkezi¦Karşıyaka¦Tıp Merkezi¦Şemikler Mah. Anadolu Cad. No:593/A¦0232 336 64 65¦https://www.metropoltip.com.tr
+Özel Net Göz Cerrahi Tıp Merkezi¦Karşıyaka¦Göz Merkezi¦Yalı Mah. Caher Dudayev Bulvarı No:67¦0232 336 07 07¦https://www.netgoz.net
+Özel Retina Göz Hastalıkları Tıp Merkezi¦Konak¦Göz Merkezi¦1488 Sok. No:3 Alsancak¦0232 464 49 49¦https://retina-gm.com
+Özel Tınaztepe Buca Hastanesi¦Buca¦Hastane¦Tınaztepe Mah. 203/27 Sok. No:12¦0232 454 14 14¦https://www.tinaztepe.com
+Özel Tınaztepe Galen Hastanesi¦Bayraklı¦Hastane¦Manavkuyu Mah. 250 Sok. No:23¦0232 966 14 14¦https://www.tinaztepe.com
+Özel Tınaztepe Torbalı Hastanesi¦Torbalı¦Hastane¦Tepeköy Mah. Aydın Cad. No:336/1¦0232 856 07 06¦https://tinaztepetorbalihastanesi.com
+Özel Veni Vidi Göz Çiğli Tıp Merkezi¦Çiğli¦Göz Merkezi¦Ataşehir Mah. 8258/3 Sok. No:4 Mavişehir¦444 04 81¦https://www.venividi.com.tr
+Özel Veni Vidi Göz Konak Tıp Merkezi¦Konak¦Göz Merkezi¦Kahramanlar Mah. 1416 Sok. No:24¦444 04 81¦https://www.venividi.com.tr
+Özel Yaman Göz Merkezi¦Bayraklı¦Göz Merkezi¦Mustafa Kemal Cad. No:149 D:1¦0232 343 85 34¦
+Prof. Dr. Esin Başer – Göz Hastalıkları Muayenehanesi¦Bayraklı¦Muayenehane¦Mansuroğlu Mah. 1593/1 Sok. No:4 Lider Centrio B Blok Kat:10 D:105¦¦
+Prof. Dr. Sait Eğrilmez – Göz Hastalıkları Muayenehanesi¦Bayraklı¦Muayenehane¦Mansuroğlu Mah. 1593/1 Sok. No:4 Lider Centrio B Blok Kat:4 D:41¦¦
+Seferihisar Necat Hepkon Devlet Hastanesi¦Seferihisar¦Devlet Hastanesi¦Turabiye Mah. Yeşillik Cad. No:2¦0232 743 48 06¦https://seferihisardh.saglik.gov.tr
+Selçuk Devlet Hastanesi¦Selçuk¦Devlet Hastanesi¦Atatürk Mah. Dr. Sabri Yayla Bulvarı¦0232 892 70 36¦https://selcukdh.saglik.gov.tr
+Tire Dr. Ertuğrul Aker Devlet Hastanesi¦Tire¦Devlet Hastanesi¦Atatürk Mah. İnönü Bulvarı No:1¦0232 512 15 22¦https://tiredh.saglik.gov.tr
+Torbalı Devlet Hastanesi¦Torbalı¦Devlet Hastanesi¦Yedi Eylül Mah. Ekoten Cad. No:2¦0232 856 55 65¦https://torbalidh.saglik.gov.tr
+Urla Devlet Hastanesi¦Urla¦Devlet Hastanesi¦Torasan Mah. Özbek Yolu Cad. No:15¦0232 735 44 44¦https://urladh.saglik.gov.tr
+@Kahramanmaraş¦46¦36.986¦37.921
+HG Hospital¦Onikişubat¦Hastane¦Üngüt Mah. Prof. Dr. Necmettin Erbakan Blv. No:209¦¦
+Kahramanmaraş Elbistan Devlet Hastanesi¦Elbistan¦Devlet Hastanesi¦Karaelbistan Mah. Kızılcaoba No:1¦¦
+Kahramanmaraş Necip Fazıl Şehir Hastanesi¦Dulkadiroğlu¦Devlet Hastanesi¦Karacasu Kırım Mah. Gaziantep Yolu 12. Km¦0344 228 28 00¦https://necipfazildh.saglik.gov.tr
+Kahramanmaraş Sütçü İmam Üniversitesi Sağlık Uygulama ve Araştırma Hastanesi¦Onikişubat¦Üniversite Hastanesi¦Batı Çevreyolu Blv. No:251/A¦0344 300 34 34¦https://hastane.ksu.edu.tr
+Özel Uğur Göz Hastanesi¦Onikişubat¦Göz Hastanesi¦Şazibey Mah. Stad Cad. No:15¦0344 235 44 44¦
+@Karabük¦78¦32.633¦41.166
+Karabük Safranbolu Devlet Hastanesi¦Safranbolu¦Devlet Hastanesi¦Atatürk Mah. Sağlık Sk. No:42¦¦https://safranboludh.saglik.gov.tr
+Karabük Üniversitesi Eğitim ve Araştırma Hastanesi¦Merkez¦Üniversite Hastanesi¦Şirinevler Mah. Alpaslan Cad. No:1¦0370 415 80 00¦https://karabukeah.saglik.gov.tr
+Özel Medikar Hastanesi¦Merkez¦Hastane¦Üniversite Mah. Şehit Ateşe Reşat Moralı Bulvarı No:7¦444 7 078¦https://www.medikarhastanesi.com
+@Karaman¦70¦33.193¦37.043
+Ermenek Devlet Hastanesi¦Ermenek¦Devlet Hastanesi¦Seyran Mah. Hastane Sok. No:18¦0338 716 10 41¦https://ermenekdh.saglik.gov.tr
+Karaman Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Üniversite Mh. Şehit Ömer Halis Demir Cad. Blok No:7 İç No:1¦0338 226 30 00¦https://karamaneah.saglik.gov.tr
+Özel Karaman Mümine Hatun Hastanesi¦Merkez¦Hastane¦Mansurdede Mah. Atatürk Bulvarı 076 Sok. No:1¦¦
+Özel Karaman Selçuklu Hastanesi¦Merkez¦Hastane¦Sakabaşı Mah. 860. Sok. No:4¦0338 212 93 00¦
+Özel Karaman Tıp Merkezi¦Merkez¦Tıp Merkezi¦Tahsin Ünal Mah. Dr. Mehmet Armutlu Cad. No:4¦0338 212 88 33¦
+@Kars¦36¦43.066¦40.474
+Kafkas Üniversitesi Sağlık Araştırma ve Uygulama Hastanesi – Göz Hastalıkları¦Merkez¦Üniversite Hastanesi¦Şehitler Mah. Kafkas Üniversitesi¦¦
+Kars Harakani Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Yenişehir Mah. İsmail Aytemiz Bulvarı No:55¦0474 212 56 68¦https://harakanidh.saglik.gov.tr
+Sarıkamış Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Sarıkamış¦Devlet Hastanesi¦Yeni Mah. Kubilay 2. Sok. No:3/A¦0474 413 55 54¦https://sarikamisdh.saglik.gov.tr
+@Kastamonu¦37¦33.669¦41.491
+Kastamonu Eğitim ve Araştırma Hastanesi – Göz Hastalıkları¦Merkez¦Devlet Hastanesi¦Kuzeykent Mah. Cankat Sok. No:4¦0366 214 10 53¦https://kastamonueah.saglik.gov.tr/
+Özel Nefes Hastanesi¦Merkez¦Hastane¦Topçuoğlu Mah. Vali Enis Paşa Cad. No:7¦444 4 837¦https://nefeshastanesi.com/
+Taşköprü Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Taşköprü¦Devlet Hastanesi¦Bahçelievler Mah. Saim Tokatlı Cad. No:29/1¦0366 417 10 32¦https://taskoprudh.saglik.gov.tr/
+Tosya Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Tosya¦Devlet Hastanesi¦Dilküşah Mah. Kastamonu Cad. No:2¦0366 313 10 71¦
+@Kayseri¦38¦35.856¦38.679
+Acıbadem Kayseri Hastanesi¦Melikgazi¦Hastane¦Seyitgazi Mah. Mustafa Kemal Paşa Blv. No:1/1-A¦0352 207 44 44¦https://www.acibadem.com.tr
+Doç. Dr. Fatih Çakır Gündoğan – Göz Hastalıkları Muayenehanesi¦Melikgazi¦Muayenehane¦Hunat Mah. Nuh Mehmet Baldöktü Sok. Özer Plaza Kat:5 No:18¦¦
+DoktorÖz Göz ve Cerrahi Lazer Merkezi¦Kocasinan¦Göz Merkezi¦Sahabiye Mah. Mete Cad. No:9¦¦
+Erciyes Üniversitesi Tıp Fakültesi Gevher Nesibe Hastanesi¦Melikgazi¦Üniversite Hastanesi¦Köşk Mah. Prof. Dr. Turhan Feyzioğlu Cad. No:42¦0352 207 66 66¦https://hastaneler.erciyes.edu.tr
+İdeal Göz Merkezi¦Melikgazi¦Göz Merkezi¦Keykubat Mah. Osman Kavuncu Blv. No:273/A (Kadir Has Stadyumu yanı)¦¦
+Kayseri Özel Medical Palace Hastanesi¦Melikgazi¦Hastane¦Melikgazi Mah. Sevgi Sok. No:3¦¦
+Kayseri Şehir Hastanesi¦Kocasinan¦Devlet Hastanesi¦Şeker Mah. Muhsin Yazıcıoğlu Blv. No:77¦0352 315 77 00¦https://kayserisehir.saglik.gov.tr
+Memorial Kayseri Hastanesi¦Kocasinan¦Hastane¦Gevher Nesibe Mah. Salih Avgun Paşa Cad. Temizel Sok. No:13¦0352 315 66 66¦https://www.memorial.com.tr
+Op. Dr. Musa Karataşgüler – Göz Hastalıkları Muayenehanesi¦Kocasinan¦Muayenehane¦Gevher Nesibe Mah. Gür Sok. Ofisim Kayseri B Blok¦¦
+Özel Dünyam Hastanesi¦Kocasinan¦Hastane¦Hacı Saki Mah. Hastane Cad. Kenarcık Sok. No:10¦¦
+Özel Kayseri Lazergöz ve KBB Hastalıkları Cerrahi Tıp Merkezi¦Melikgazi¦Göz Merkezi¦Tacettin Veli Mah. Mehmet Özhaseki Blv. No:60¦¦
+Özel Kayseri Maya Göz Hastanesi¦Melikgazi¦Göz Hastanesi¦Köşk Mah. Talas Blv. No:41¦¦
+Özel Melikgazi Hastanesi¦Melikgazi¦Hastane¦Alparslan Mah. Gökçe Fidan Sok. No:6 (Kayseripark AVM arkası)¦0352 235 52 03¦
+Prof. Dr. Kuddusi Erkılıç – Göz Hastalıkları Muayenehanesi¦Melikgazi¦Muayenehane¦Tacettin Veli Mah. Lalezade Cad. No:45/2 Kartal İş Merkezi¦¦
+@Kırıkkale¦71¦33.698¦39.779
+Kırıkkale Üniversitesi Tıp Fakültesi Hastanesi – Göz Hastalıkları¦Yahşihan¦Üniversite Hastanesi¦Ankara Yolu 7. Km.¦¦
+Kırıkkale Yüksek İhtisas Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Bağlarbaşı Mahallesi, Lokman Hekim Caddesi¦0318 215 10 00¦https://kirikkaleyih.saglik.gov.tr
+@Kırklareli¦39¦27.444¦41.682
+Babaeski Devlet Hastanesi¦Babaeski¦Devlet Hastanesi¦Dindoğru Mah. 434 Nolu Sk.¦0288 512 10 44¦https://babaeskidh.saglik.gov.tr
+Demirköy İlçe Devlet Hastanesi¦Demirköy¦Devlet Hastanesi¦Hamdibey Mah. Muharrem Gülnar Cad. No:51¦0288 681 50 70¦https://demirkoyidh.saglik.gov.tr
+Kırklareli Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Karakaş Mah. Hastane Cad. No:9¦¦https://kirklarelieah.saglik.gov.tr
+Lüleburgaz Devlet Hastanesi¦Lüleburgaz¦Devlet Hastanesi¦E5 Karayolu Üzeri¦¦https://luleburgazdh.saglik.gov.tr
+Lüleburgaz Özel Derman Hastanesi¦Lüleburgaz¦Hastane¦Kocasinan Mah. Okullar Sk. No:30¦¦
+Op. Dr. Yusuf Türkyılmaz – Göz Hastalıkları Muayenehanesi¦Lüleburgaz¦Muayenehane¦Kocasinan Mah. Stad Cad. No:1-301¦¦
+Özel Bir Nefes Hastanesi¦Lüleburgaz¦Hastane¦Siteler Mah. Nazif Balkan Cad. No:35-37¦¦
+Özel Lüleburgaz Tıp Merkezi¦Lüleburgaz¦Tıp Merkezi¦Yıldız Mah. Cermen Cad. No:3¦¦
+Özel Medikent Hastanesi¦Lüleburgaz¦Hastane¦Dere Mah. Cumhuriyet Cad. No:16¦¦
+Pınarhisar Devlet Hastanesi¦Pınarhisar¦Devlet Hastanesi¦Camikebir Mah. 92. Sk. No:42¦0288 615 10 65¦https://pinarhisardh.saglik.gov.tr
+Vize Devlet Hastanesi¦Vize¦Devlet Hastanesi¦Namık Kemal Mah. Sağlık Sk. No:2¦0288 318 33 70¦https://vizedh.saglik.gov.tr
+@Kırşehir¦40¦34.168¦39.316
+Kaman Devlet Hastanesi¦Kaman¦Devlet Hastanesi¦Çiftlikli Mah. 4. Cad. No:1¦0386 712 71 50¦https://kamandh.saglik.gov.tr
+Kırşehir Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Kervansaray Mah. 2019. Sokak No:1¦0386 213 45 15¦https://kirsehireah.saglik.gov.tr
+@Kilis¦79¦37.145¦36.807
+Kilis Devlet Hastanesi Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Yaşar Aktürk Mah. Avukat Mehmet Abdi Bulut Cad. No:127¦0348 813 52 01¦https://kilisdh.saglik.gov.tr
+@Kocaeli¦41¦29.895¦40.859
+Acıbadem Kocaeli Hastanesi¦İzmit¦Hastane¦Yeni Mah. İnkılap Cad. No:9¦¦https://www.acibadem.com.tr
+Armedica Göz Merkezi¦Darıca¦Göz Merkezi¦Osmangazi Mah. Aşıroğlu Cad. No:76¦¦
+Darıca Farabi Eğitim ve Araştırma Hastanesi¦Darıca¦Devlet Hastanesi¦Fevzi Çakmak Mah. Dr. Zeki Acar Cad. No:62¦0262 656 43 44¦https://daricafarabieah.saglik.gov.tr
+Dilovası Devlet Hastanesi¦Dilovası¦Devlet Hastanesi¦Turgut Özal Mah. Çerkeşli Köyü Mevkii No:34¦0262 754 15 23¦https://dilovasidh.saglik.gov.tr
+Gebze Fatih Devlet Hastanesi¦Gebze¦Devlet Hastanesi¦Osman Yılmaz Mah. İlyas Uzuner Cad. No:1¦0262 644 14 60¦https://gebzefatihdh.saglik.gov.tr
+Gölcük Necati Çelik Devlet Hastanesi¦Gölcük¦Devlet Hastanesi¦Çiftlik Mah. İhsaniye Hastane Cad.¦0262 435 76 60¦
+İzmit Seka Devlet Hastanesi¦İzmit¦Devlet Hastanesi¦Yenidoğan Mah. D-100 Karayolu¦0262 322 34 60¦https://sekadh.saglik.gov.tr
+Karamürsel Devlet Hastanesi¦Karamürsel¦Devlet Hastanesi¦Kayacık Mah. Ercüment Kocaer Cad. Kalıcı Konutlar Mevkii¦0262 452 94 00¦https://karamurseldh.saglik.gov.tr
+Kocaeli Devlet Hastanesi¦İzmit¦Devlet Hastanesi¦Cedit Mah. Vezir Sok. No:20¦0262 309 20 00¦https://kocaelidh.saglik.gov.tr
+Kocaeli Üniversitesi Araştırma ve Uygulama Hastanesi¦İzmit¦Üniversite Hastanesi¦Umuttepe Yerleşkesi, Eski İstanbul Yolu 10. Km¦0262 303 75 75¦
+Körfez Devlet Hastanesi¦Körfez¦Devlet Hastanesi¦Yavuz Sultan Selim Mah. Mevlana Bulvarı No:29¦0262 526 66 66¦https://korfezdh.saglik.gov.tr
+Medical Park Gebze Hastanesi¦Gebze¦Hastane¦Kavak Cad. No:5 Belediye yanı¦0262 675 75 75¦https://www.medicalpark.com.tr
+Özel Aktif Kocaeli Hastanesi¦Başiskele¦Hastane¦Yeniköy Merkez Mah. Teknopark Cad. No:13¦0262 323 02 02¦
+Özel Anadolu Sağlık Merkezi Hastanesi¦Gebze¦Hastane¦Cumhuriyet Mah. 2255 Sok. No:3¦444 42 76¦https://www.anadolusaglik.org
+Özel Atakent Cihan Hastanesi¦İzmit¦Hastane¦Yenişehir Mah. Başak Cad. Özden Sok. No:33¦0262 331 09 09¦https://atakent.com
+Özel Çağın Göz Hastanesi¦İzmit¦Göz Hastanesi¦Yahya Kaptan Mah. Demokrasi Cad. No:38¦0262 281 10 00¦https://www.cagin.com
+Özel Çayırova Derman Tıp Merkezi¦Çayırova¦Tıp Merkezi¦Yeni Mah. Fatih Cad. No:125¦0262 743 42 40¦https://www.dermantip.com
+Özel Çayırova Tıp Merkezi¦Çayırova¦Tıp Merkezi¦Özgürlük Mah. Adnan Kahveci Cad. No:64¦0262 743 77 77¦https://cayirovatipmerkezi.com
+Özel Darıca Hayat Tıp Merkezi¦Darıca¦Tıp Merkezi¦Kazım Karabekir Mah. Atatürk Cad. No:8¦0262 655 39 83¦https://ozelhayattipmerkezi.com
+Özel Derince Marmara Tıp Merkezi¦Derince¦Tıp Merkezi¦Çenedağ Mah. Denizciler Cad.¦444 95 64¦https://www.ozelmarmaratip.com
+Özel Dr. Tahsin Özbek Tıp Merkezi¦İzmit¦Tıp Merkezi¦Ömerağa Mah. İstiklal Cad. No:130¦¦
+Özel Dünyagöz Hastanesi İzmit¦İzmit¦Göz Hastanesi¦Kadıköy Mah. Atatürk Bulvarı No:2 Bekirpaşa¦444 44 69¦https://www.dunyagoz.com
+Özel Gebze Merkez Hastanesi¦Gebze¦Hastane¦Güzeller Mah. Bağdat Cad. No:583¦444 64 41¦https://www.merkezhastanesi.com.tr
+Özel Gebze Şifa Tıp Merkezi¦Gebze¦Tıp Merkezi¦Tatlıkuyu Mah. Körfez Cad. No:24¦¦
+Özel Gebze Yüzyıl Hastanesi¦Gebze¦Hastane¦Sultan Orhan Mah. İlyas Bey Cad. No:38¦0262 642 83 83¦https://yuzyilgebze.com
+Özel Hospital Park Darıca Hastanesi¦Darıca¦Hastane¦Emek Mah. Fatih Sultan Mehmet Cad. No:131 Bayramoğlu¦444 37 03¦https://www.buyukanadoluhastanesi.com
+Özel Kocaeli Akademi Hastanesi¦Başiskele¦Hastane¦Ovacık Mah. D-100 Karayolu No:22-24¦0262 300 41 41¦https://www.akademihastanesi.com.tr
+Özel Konak Hastanesi¦İzmit¦Hastane¦Yenişehir Mah. Demokrasi Cad. No:44¦444 95 95¦https://www.konakhastanesi.com.tr
+Özel Körfez Marmara Hastanesi¦Körfez¦Hastane¦Güney Mah. Albay Sok. No:16¦0262 526 30 30¦https://www.marmarahastanesi.com.tr
+Özel Medar Gölcük Hastanesi¦Gölcük¦Hastane¦Çiftlik Mah. 4179. Sok. No:1 (Ford Sapağı karşısı)¦444 99 41¦https://www.medarhastanesi.com.tr
+Özel Merkez Prime Hastanesi¦Gebze¦Hastane¦Yenikent Mah. 2424. Sok. No:25¦444 64 41¦https://www.merkezprime.com.tr
+Sağlık Bilimleri Üniversitesi Kocaeli Derince Eğitim ve Araştırma Hastanesi¦Derince¦Devlet Hastanesi¦İbni Sina Mah. Lojman Sok.¦0262 317 80 00¦https://derincedh.saglik.gov.tr
+Uzm. Dr. Neşe Şenol – Göz Hastalıkları Muayenehanesi¦İzmit¦Muayenehane¦Alemdar Cad. Karaçetin İşhanı No:3¦¦
+Veni Vidi Göz Merkezi İzmit¦İzmit¦Göz Merkezi¦Yenişehir Mah. Demokrasi Cad. No:37¦0850 474 50 29¦https://www.venividi.com.tr
+VM Medical Park Gebze Hastanesi¦Gebze¦Hastane¦Osman Yılmaz Mah. İstanbul Cad. No:26¦444 44 84¦https://www.medicalpark.com.tr
+VM Medical Park Kocaeli Hastanesi¦Başiskele¦Hastane¦Ovacık Mah. D-100 Karayolu No:34 Symbol AVM yanı¦0262 888 30 00¦https://www.medicalpark.com.tr
+@Konya¦42¦32.64¦38.038
+Akşehir Devlet Hastanesi¦Akşehir¦Devlet Hastanesi¦Seyran Mah. Alparslan Türkeş Cad. No:42¦0332 813 64 74¦https://aksehirdh.saglik.gov.tr
+Başkent Üniversitesi Konya Uygulama ve Araştırma Merkezi Hastanesi¦Selçuklu¦Üniversite Hastanesi¦Hocacihan Mah. Saray Cad. No:1¦0332 257 06 06¦https://konya.baskenthastaneleri.com
+Beyşehir Devlet Hastanesi¦Beyşehir¦Devlet Hastanesi¦Esentepe Mah. 40525. Sokak No:1¦0332 221 08 00¦https://beysehirdh.saglik.gov.tr
+Bozkır Devlet Hastanesi¦Bozkır¦Devlet Hastanesi¦Yukarı Mah. 50034 Sok. No:9¦0332 426 10 43¦https://bozkirdh.saglik.gov.tr
+Cihanbeyli Devlet Hastanesi¦Cihanbeyli¦Devlet Hastanesi¦Atçeken Mah. Hastane Cad. No:61¦0332 673 40 94¦https://cihanbeylidh.saglik.gov.tr
+Çumra Devlet Hastanesi¦Çumra¦Devlet Hastanesi¦Meydan Mah. Hastane Cad. No:6¦0332 447 50 01¦https://cumradh.saglik.gov.tr
+Devakent Hastanesi¦Selçuklu¦Hastane¦Esenler Mah. Akbörk Sok. No:4¦¦
+Dr. Vefa Tanır Ilgın Devlet Hastanesi¦Ilgın¦Devlet Hastanesi¦Fahrettin Altay Mah. 115829. Sk. No:2¦0332 881 61 00¦https://ilgindh.saglik.gov.tr
+Dünyagöz Konya Hastanesi¦Selçuklu¦Göz Hastanesi¦Bedir Mah. Tebliğ Sk. No:1, Horozluhan OSB¦0850 222 44 69¦https://www.dunyagoz.com
+Karapınar Devlet Hastanesi¦Karapınar¦Devlet Hastanesi¦Ulus Mah. 133215. Sok. No:1/A¦0332 224 00 00¦https://karapinardh.saglik.gov.tr
+Konya Ereğli Devlet Hastanesi¦Ereğli¦Devlet Hastanesi¦Toros Mah. Şehit Metin Düzgün Cad. No:1A¦0332 223 50 00¦https://ereglidh.saglik.gov.tr
+Konya Meram Devlet Hastanesi¦Meram¦Devlet Hastanesi¦Ayanbey Mah. Yeni Meram Cad. No:97¦0332 221 00 00¦https://meramdh.saglik.gov.tr
+Konya Numune Hastanesi¦Selçuklu¦Devlet Hastanesi¦Ferhuniye Mah. Hastane Cad. No:22¦0332 235 45 00¦https://konyanumunedh.saglik.gov.tr
+Konya Şehir Hastanesi¦Karatay¦Devlet Hastanesi¦Akabe Mah. Adana Çevre Yolu Cad. No:112¦0332 310 50 00¦https://konyasehir.saglik.gov.tr
+Kulu Devlet Hastanesi¦Kulu¦Devlet Hastanesi¦Yeni Mah. Ahmet Baran Cad. Kozanlı Yolu¦0332 641 61 00¦https://kulubdh.saglik.gov.tr
+Necmettin Erbakan Üniversitesi Meram Tıp Fakültesi Hastanesi¦Meram¦Üniversite Hastanesi¦Yunus Emre Mah. Beyşehir Cad. No:281¦0332 223 70 00¦https://hastane.erbakan.edu.tr
+Op. Dr. Ahmet Husameddin Aksoy – Göz Hastalıkları Muayenehanesi¦Selçuklu¦Muayenehane¦Selçuk Mah. Metanet Sok. Esmira Plaza No:1/504¦¦
+Özel Akademi Konya Hastanesi¦Meram¦Hastane¦Pirebi Mah. Furgandede Cad. No:12-14¦0332 444 42 30¦https://www.akademihastanesi.com
+Özel Akademi Meram Hastanesi¦Meram¦Hastane¦Süleymanşah Mah. Beyşehir Cad. No:181¦0332 221 37 37¦https://www.akademimeramhastanesi.com
+Özel Konya Anıt Hastanesi¦Meram¦Hastane¦Pirebi Mah. Kemha Sk. No:1¦0332 353 04 05¦https://www.anithastanesi.com.tr
+Özel Konya Büyükşehir Hastanesi¦Selçuklu¦Hastane¦Hastane Cad. İktap Sok. No:28¦0332 236 54 07¦https://www.buyuksehirhastanesi.com
+Özel Konya Farabi Hastanesi¦Selçuklu¦Hastane¦Sancak Mah. Veysel Karani Cad. Ebru Sk. No:14¦0332 221 44 44¦https://www.farabihastanesi.com.tr
+Özel Konya Hospital¦Karatay¦Hastane¦Şemsi Tebrizi Mah. Şerafettin Cad. No:95¦0332 350 37 77¦https://www.ozelkonyahospital.com
+Özel Konyagöz Tıp Merkezi¦Selçuklu¦Tıp Merkezi¦Musalla Bağları Mah. Gazi Ahmet Değerli Sk. No:40¦444 0 246¦
+Özel Medicana Konya Hastanesi¦Selçuklu¦Hastane¦Musalla Bağları Mah. Gürz Sok. No:1¦0332 221 80 80¦https://www.medicana.com.tr
+Özel Medova Hastanesi¦Selçuklu¦Hastane¦Şeyh Şamil Mah. Dosteli Cad. No:52/1¦444 86 82¦https://www.medova.com.tr
+Özel Parkhayat Akşehir Hastanesi¦Akşehir¦Hastane¦İstasyon Mah. İstasyon Cad. No:119¦0332 310 10 10¦https://parkhayat.com
+Prof. Dr. Bengü Ekinci Köktekir – Göz Hastalıkları Muayenehanesi (BEK Göz Kliniği)¦Meram¦Muayenehane¦Melikşah Mah. Melikşah Cad. No:117 İç Kapı No:1¦¦
+Sağlık Bilimleri Üniversitesi Konya Beyhekim Eğitim ve Araştırma Hastanesi¦Selçuklu¦Devlet Hastanesi¦Beyhekim Mah. Devlethane Sok. No:2/A¦0332 224 30 00¦https://konyabeyhekimeah.saglik.gov.tr
+Selçuk Üniversitesi Tıp Fakültesi Hastanesi¦Selçuklu¦Üniversite Hastanesi¦Akademi Mah. Yeni İstanbul Cad. No:313 (Alaeddin Keykubad Kampüsü)¦0332 241 50 00¦https://hastane.selcuk.edu.tr
+Seydişehir Devlet Hastanesi¦Seydişehir¦Devlet Hastanesi¦Alaylar Bir Mah. Prof. Dr. Necmettin Erbakan Cad. No:26¦0332 582 39 30¦https://seydisehirdh.saglik.gov.tr
+Türk Kızılay Konya Ticaret Borsası Hastanesi¦Meram¦Hastane¦Şükran Mah. Taşkapı Medrese Sok. No:15¦0332 351 41 00¦https://www.kizilaysaglik.com.tr
+@Kütahya¦43¦29.588¦39.273
+Gediz Devlet Hastanesi¦Gediz¦Devlet Hastanesi¦Umurbey Mah. Mehmet Ersoy Cad. No:19/1¦¦https://gedizdh.saglik.gov.tr
+Kütahya Doç. Dr. Mustafa Kalemli Tavşanlı Devlet Hastanesi¦Tavşanlı¦Devlet Hastanesi¦Kavaklı Mah. Hacıahmet Kırı Mevkii No:1¦0274 614 22 22¦https://tavsanlidh.saglik.gov.tr
+Kütahya Şehir Hastanesi¦Merkez¦Devlet Hastanesi¦Evliya Çelebi Mah. Eken Paşa Cad. No:19¦0274 229 14 00¦https://kutahyasehir.saglik.gov.tr
+Özel Kütahya Anadolu Hastanesi¦Merkez¦Hastane¦Ali Paşa Mah. Fatih Sultan Mehmet Bulvarı No:9¦0274 226 42 42¦https://www.bskanadolu.com
+Özel Parkhayat Kütahya Hastanesi¦Merkez¦Hastane¦100. Yıl Mah. Dumlupınar Bulvarı No:26¦0274 202 02 02¦https://www.parkhayat.com
+Simav Doç. Dr. İsmail Karakuyu Devlet Hastanesi¦Simav¦Devlet Hastanesi¦Yeni Mah. Fuar Alanı No:2¦0274 513 70 48¦https://simavdh.saglik.gov.tr
+@Malatya¦44¦38.116¦38.512
+İnönü Üniversitesi Turgut Özal Tıp Merkezi¦Battalgazi¦Üniversite Hastanesi¦Elazığ Yolu 15. Km, Bulgurlu¦0422 341 06 60¦
+Malatya Darende Hulusi Efendi Devlet Hastanesi¦Darende¦Devlet Hastanesi¦Zaviye Mah.¦¦
+Malatya Eğitim ve Araştırma Hastanesi¦Yeşilyurt¦Devlet Hastanesi¦Özalper Mah. Turgut Özal Bulvarı No:4¦444 56 34¦https://malatyaeah.saglik.gov.tr
+Malatya Eğitim ve Araştırma Hastanesi Beydağı Kampüsü¦Yeşilyurt¦Devlet Hastanesi¦Karakavak Mah. Ankara Asfaltı¦¦https://malatyaeah.saglik.gov.tr
+Malatya Hayat Hastanesi¦Battalgazi¦Hastane¦Hüseyinbey Mah. Atatürk Cad. No:47/A¦¦
+Malatya Yeşilyurt Hasan Çalık Devlet Hastanesi¦Yeşilyurt¦Devlet Hastanesi¦Gedik Mah.¦¦
+Özel EGM Hayat Hastanesi¦Battalgazi¦Hastane¦Hüseyinbey Mah. Kışla Cad. No:37¦¦
+Özel Gözde Sıtmapınarı Hastanesi¦Battalgazi¦Hastane¦Niyazi Mah. İnönü Cad. No:145¦¦
+Özel Malatya Park Hospital¦Battalgazi¦Hastane¦Fırat Mah. Şefik Tugay Cad. No:15¦0422 325 50 50¦
+Özel Malatya Sevgi Hastanesi¦Battalgazi¦Hastane¦Kışla Cad. No:14¦¦
+Özel Müjde Hastanesi¦Battalgazi¦Hastane¦Fırat Mah. Hastane Cad. No:16¦¦
+Özel Sevgi Tıp Merkezi¦Battalgazi¦Tıp Merkezi¦İstasyon Cad. No:163 Sıtmapınarı Mevkii¦¦
+Özel Universal Göz Tıp Merkezi (Avrupagöz Malatya)¦Battalgazi¦Göz Merkezi¦Saray Mah. Ihlamur Sok. No:6¦¦
+@Manisa¦45¦28.148¦38.765
+Akhisar Mustafa Kirazoğlu Devlet Hastanesi¦Akhisar¦Devlet Hastanesi¦Reşatbey Mah. 167. Sok. No:126¦0236 413 91 91¦https://akhisardh.saglik.gov.tr
+Alaşehir Devlet Hastanesi¦Alaşehir¦Devlet Hastanesi¦Ilıca Mah. Sarısu Cad. No:9¦0236 653 10 65¦https://alasehirdh.saglik.gov.tr
+Demirci Devlet Hastanesi¦Demirci¦Devlet Hastanesi¦Dr. Mehmet Akarsu Mah. Nurullah Doğruel Bulvarı No:25¦0236 462 49 18¦https://demircidh.saglik.gov.tr
+Gördes Devlet Hastanesi¦Gördes¦Devlet Hastanesi¦Uzunçam Mah. Orman İşletme Küme Evleri Yanı No:24¦0236 547 10 15¦https://gordesdh.saglik.gov.tr
+Kırkağaç Devlet Hastanesi¦Kırkağaç¦Devlet Hastanesi¦Şair Eşref Mah. 85. Sok. No:24¦0236 588 11 03¦https://kirkagacdh.saglik.gov.tr
+Kula Devlet Hastanesi¦Kula¦Devlet Hastanesi¦4 Eylül Mah. Taptuk Emre Cad.¦0236 816 65 20¦https://kuladh.saglik.gov.tr
+Manisa Celal Bayar Üniversitesi Hafsa Sultan Hastanesi¦Yunusemre¦Üniversite Hastanesi¦Uncubozköy Mah. Mimar Sinan Bulvarı No:189¦0236 236 03 30¦https://hastane.mcbu.edu.tr
+Manisa Merkezefendi Devlet Hastanesi¦Yunusemre¦Devlet Hastanesi¦Merkezefendi Mah. Mimar Sinan Bulvarı No:141/A¦0236 231 45 87¦https://merkezefendidh.saglik.gov.tr
+Manisa Şehir Hastanesi¦Şehzadeler¦Devlet Hastanesi¦Adnan Menderes Mah. 132. Sok. No:15¦0236 229 26 00¦https://manisasehir.saglik.gov.tr
+Özel Akhisar Doğuş Hastanesi¦Akhisar¦Hastane¦Hürriyet Mah. 151/101¦0236 404 04 15¦https://akhisarozeldogus.com.tr
+Özel Batıgöz Manisa Tıp Merkezi¦Yunusemre¦Göz Merkezi¦75. Yıl Mah. Bahri Sarıtepe Cad. No:49/A¦444 23 24¦https://www.batigoz.com
+Özel Egegöz Manisa Göz Hastalıkları Merkezi¦Şehzadeler¦Göz Merkezi¦Sakarya Mah. Cumhuriyet Cad. No:74/A¦0236 250 50 50¦https://www.egegoz.com.tr
+Özel Egeumut Hastanesi¦Turgutlu¦Hastane¦Yıldırım Mah. Gar Sok. No:38¦0236 312 01 01¦https://www.egeumut.com.tr
+Özel Fer Soma Tıp Merkezi¦Soma¦Tıp Merkezi¦Zafer Mah. Saygılı Cad. No:54¦0236 613 61 29¦https://fersomatip.com
+Özel Gediz Tıp Merkezi¦Yunusemre¦Tıp Merkezi¦Merkez Efendi Mah. Doğu Cad. No:236/26¦0236 234 98 03¦https://www.gediztipmerkezi.com.tr
+Özel Grandmedical Hospital¦Yunusemre¦Hastane¦Güzelyurt Mah. 19 Mayıs Cad. No:4¦0236 302 02 02¦https://www.grandmedicalhospital.com.tr
+Özel Mavi Hospital¦Akhisar¦Hastane¦Kethüda Mah. 374. Sok. No:2¦0236 404 04 04¦https://mavihospital.com
+Özel Medigün Hastanesi¦Soma¦Hastane¦Hamidiye Mah. Vefa Sok. No:4¦0236 612 33 00¦https://medigunhastanesi.com
+Özel Medigüneş Hastanesi¦Salihli¦Hastane¦Zafer Mah. 629. Sok. No:27¦0236 712 07 12¦https://www.medigunes.com.tr
+Özel Salihli Can Hastanesi¦Salihli¦Hastane¦Yörük Mah. Avar Cad. No:123¦0236 715 40 00¦https://www.salihlican.com
+Özel Salihli Göz Sağlığı Dal Merkezi¦Salihli¦Göz Merkezi¦Aksoy Mah. Şüheda Cad. No:180/A¦¦
+Özel Salihli Hastanesi¦Salihli¦Hastane¦Cumhuriyet Mah. Menderes Bulvarı No:48¦0236 713 14 00¦https://www.osh.com.tr
+Özel Sarıkız Hastanesi¦Alaşehir¦Hastane¦Kurtuluş Mah. Karahanlılar Sok. No:13¦444 50 66¦https://www.sarikizhastanesi.com
+Özel Sekiz Eylül Hastanesi¦Şehzadeler¦Hastane¦Sakarya Mah. 1115 Sok. No:4¦0236 238 88 23¦https://www.sekizeylulhastanesi.com
+Özel Turgutlu Odak Göz Dal Merkezi¦Turgutlu¦Göz Merkezi¦Selvilitepe Mah. Av. Raşit Akan Sok. No:26¦0236 312 30 30¦https://www.turgutluodaktip.com.tr
+Salihli Devlet Hastanesi¦Salihli¦Devlet Hastanesi¦Sağlık Mah. Sadık Dinçer Cad. No:5¦0236 713 15 00¦https://salihlidh.saglik.gov.tr
+Saruhanlı Devlet Hastanesi¦Saruhanlı¦Devlet Hastanesi¦Cengiz Topel Mah. Ali Şanlıer Cad. No:1¦0236 357 41 17¦https://saruhanlidh.saglik.gov.tr
+Selendi Devlet Hastanesi¦Selendi¦Devlet Hastanesi¦Şerefiye Mah. Mehmet Akif Ersoy Cad. No:49/A¦0236 788 13 71¦https://selendidh.saglik.gov.tr
+Soma Devlet Hastanesi¦Soma¦Devlet Hastanesi¦Turgutalp Mah. Bergama Cad. No:225¦0236 613 19 73¦https://somadh.saglik.gov.tr
+Turgutlu Devlet Hastanesi¦Turgutlu¦Devlet Hastanesi¦Alan Kuyu Mevkii¦0236 313 30 89¦https://turgutludh.saglik.gov.tr
+Uzm. Dr. Fehmi Anıl – Göz Hastalıkları Muayenehanesi¦Şehzadeler¦Muayenehane¦Anafartalar Mah. Mustafa Kemal Paşa Cad. 2. Sok. No:1/1¦¦
+@Mardin¦47¦40.899¦37.366
+Derik Devlet Hastanesi¦Derik¦Devlet Hastanesi¦Zeytinpınar Mah. Roj Cad. Külebe Mevkii No:19¦0482 251 39 15¦https://derikdh.saglik.gov.tr
+Mardin Eğitim ve Araştırma Hastanesi – Göz Hastalıkları Kliniği¦Artuklu¦Devlet Hastanesi¦Nur Mah. Vali Ozan Cad. 4. Sk. No:3¦0482 212 10 48¦https://mardineah.saglik.gov.tr
+Mardin Kızıltepe Devlet Hastanesi¦Kızıltepe¦Devlet Hastanesi¦Yenikent Mah. Mardin Yolu Üzeri 5. km¦0482 312 39 44¦https://kiziltepedh.saglik.gov.tr
+Mardin Midyat Devlet Hastanesi¦Midyat¦Devlet Hastanesi¦Bahçelievler Mah. Zeynel Abidin Bulvarı No:14¦0482 462 11 06¦https://midyatdh.saglik.gov.tr
+Mardin Nusaybin Devlet Hastanesi¦Nusaybin¦Devlet Hastanesi¦8 Mart Mah. Nusaybin Girişi, İpekyolu Bitişiği¦0482 415 15 41¦https://nusaybindh.saglik.gov.tr
+Özel Cihanpol Hastanesi¦Kızıltepe¦Hastane¦Aşiti Mah. 20. Şanlıurfa Cad. No:2¦0482 213 98 00¦
+Özel Kızıltepe İpekyolu Hastanesi¦Kızıltepe¦Hastane¦Atatürk Mah. Nusaybin Cad. Şenyurt Kavşağı No:3¦0482 313 56 56¦https://ozelipekyoluhastanesi.com
+Özel Mardin Park Hastanesi¦Artuklu¦Hastane¦13 Mart Mah. M. Remzi Yersel Cad. No:8¦0482 212 99 99¦https://www.mardinpark.com.tr
+@Mersin¦33¦33.828¦36.691
+Anamur Devlet Hastanesi¦Anamur¦Devlet Hastanesi¦Sağlık Mah. Dr. Abdullah Çelik Cad. No:22¦0324 814 88 80¦https://anamurdh.saglik.gov.tr
+İçel Uzman Ata Tıp Merkezi¦Yenişehir¦Tıp Merkezi¦Eğriçam Mah. GMK Bulvarı Lagos Apt. No:489¦¦
+Mersin Özel Vizyon Göz Merkezi¦Akdeniz¦Göz Merkezi¦Turgutreis Mah. 4119 Sok. No:45/A (Çetinkaya AVM Karşısı)¦¦
+Mersin Şehir Eğitim ve Araştırma Hastanesi¦Toroslar¦Devlet Hastanesi¦Korukent Mah. 96015. Sok.¦¦
+Mersin Toros Devlet Hastanesi¦Akdeniz¦Devlet Hastanesi¦Yeni Mah. Cemalpaşa Cad. 5314 Sok.¦0324 233 71 80¦https://torosdh.saglik.gov.tr
+Mersin Türk Diyabet Cemiyeti Özel Diyabet Hastanesi¦Akdeniz¦Hastane¦Nusratiye Mah. 5004 Sok. No:7¦¦
+Mersin Üniversitesi Tıp Fakültesi Araştırma ve Uygulama Hastanesi¦Yenişehir¦Üniversite Hastanesi¦Çiftlikköy Mah. MEÜ Çiftlikköy Kampüsü¦¦
+Op. Dr. Fatma Ülkü Güray Çiçek – Göz Hastalıkları Muayenehanesi¦Yenişehir¦Muayenehane¦Güvenevler Mah. 1919 Sok. Medikal Plaza No:3 Kat:5 Daire:5¦¦
+Op. Dr. Recep Kaleci – Göz Hastalıkları Muayenehanesi¦Akdeniz¦Muayenehane¦Barış Mah. 4406 Sok. Mustafa Arif Yılmaz İş Hanı No:25/5¦¦
+Op. Dr. Sadi Müderris – Göz Hastalıkları Muayenehanesi¦Akdeniz¦Muayenehane¦Kiremithane Mah. İstiklal Cad. Eren Apt. No:14/2¦¦
+Op. Dr. Serkan Kılınç – Göz Hastalıkları Muayenehanesi¦Akdeniz¦Muayenehane¦Turgutreis Mah. Gazi Mustafa Kemal Bulvarı No:255 İç Oda No:8¦¦
+Özel Anamur Anamed Hastanesi¦Anamur¦Hastane¦Bahçelievler Mah. 20. Cad. Hoca Ahmet Yesevi Sok. No:29/A¦0324 814 41 44¦http://www.anamedhastanesi.com
+Özel Anamur Göz Dal Merkezi¦Anamur¦Göz Merkezi¦Esentepe Mah. Bulvar Cad. Nesibe Erdem Apt. Zemin Kat¦¦
+Özel İMC Hastanesi¦Akdeniz¦Hastane¦Turgut Reis Mah. İstiklal Cad. No:196¦0324 238 00 95¦http://www.imchospital.com
+Özel M City Hospital¦Mezitli¦Hastane¦Yeni Mah. Gazi Mustafa Kemal Bulvarı No:669¦0324 358 32 32¦
+Özel Mersin Forum Yaşam Hastanesi¦Yenişehir¦Hastane¦Güvenevler Mah. 20. Cad. No:48¦0324 325 46 46¦https://forumyasamhastanesi.com.tr
+Özel Mersin Niv Göz Merkezi¦Akdeniz¦Göz Merkezi¦Turgutreis Mah. 4140 Sok. No:14/1¦¦
+Özel Mersin Ortadoğu Hastanesi¦Mezitli¦Hastane¦Atatürk Mah. Üniversite Yolu 35. Sok. No:11¦0324 357 58 00¦https://ortadogumersin.com
+Özel Mersin Park Göz Merkezi¦Akdeniz¦Göz Merkezi¦Turgutreis Mah. Gazi Mustafa Kemal Bulvarı No:255/B-A¦¦
+Özel Mersin Sistem Cerrahi Tıp Merkezi¦Akdeniz¦Tıp Merkezi¦Kültür Mah. Atatürk Cad. No:66¦¦
+Özel Mersin Su Hastanesi¦Akdeniz¦Hastane¦İhsaniye Mah. Sait Çiftçi Cad. No:30¦444 8 595¦https://suhastanesi.com.tr
+Özel Olbamed Hastanesi¦Silifke¦Hastane¦Sarıcılar Mah. Desen Sok. No:13 (Mersin Yolu 1. Km)¦¦
+Özel Tarsus Maya Göz Merkezi¦Tarsus¦Göz Merkezi¦Öğretmenler Mah. 2903 Sok. No:9¦¦
+Özel VM Medical Park Mersin Hastanesi¦Mezitli¦Hastane¦Atatürk Mah. Gazi Mustafa Kemal Bulvarı No:676¦444 4 484¦https://www.medicalpark.com.tr/hastanelerimiz/mersin-hastanesi
+Özel Yenişehir Hastanesi¦Yenişehir¦Hastane¦Güvenevler Mah. 20. Cad. No:4¦¦
+Prof. Dr. Ayşe Ayça Sarı – Göz Hastalıkları Muayenehanesi¦Mezitli¦Muayenehane¦Yeni Mah. GMK Bulvarı Babil Kavşağı Üzeri Civanlar Plaza No:3¦¦
+Silifke Devlet Hastanesi¦Silifke¦Devlet Hastanesi¦Göksu Mah. Atatürk Cad. No:134¦0324 714 11 59¦https://silifkedh.saglik.gov.tr
+Tarsus Devlet Hastanesi¦Tarsus¦Devlet Hastanesi¦İsmetpaşa Mah. Rasim Dokur Cad. No:1¦0324 613 47 00¦https://tarsusdh.saglik.gov.tr
+Uzm. Dr. Ali Rıza Çift – Göz Hastalıkları Muayenehanesi¦Akdeniz¦Muayenehane¦Bahçe Mah. İstiklal Cad. 4604 Sok. Nesli Apt. No:4/9¦¦
+Uzm. Dr. Memet Cunudi Dağlı – Göz Hastalıkları Muayenehanesi¦Akdeniz¦Muayenehane¦Bahçe Mah. İstiklal Cad. No:136/1¦¦
+@Muğla¦48¦28.47¦37.027
+Acıbadem Bodrum Hastanesi¦Bodrum¦Hastane¦Ortakent Mah. Gölbaşı Sok. No:11¦0252 311 44 44¦https://www.acibadem.com.tr
+Acıbadem Bodrum Tıp Merkezi¦Bodrum¦Tıp Merkezi¦Türkkuyusu Mah. Kıbrıs Şehitleri Cad. No:60/1¦0252 313 30 30¦https://www.acibadem.com.tr
+Bodrum Devlet Hastanesi¦Bodrum¦Devlet Hastanesi¦Konacık Mah. Başeğmez Sok. No:3¦0252 313 14 20¦https://bodrumdh.saglik.gov.tr
+Dalaman Devlet Hastanesi¦Dalaman¦Devlet Hastanesi¦Söğütlüyurt Mah. Battalgazi Cad. No:26¦0252 692 50 26¦https://dalamandh.saglik.gov.tr
+Dr. Cavide Aya Cambazoğlu – Göz Hastalıkları Muayenehanesi¦Bodrum¦Muayenehane¦Çarşı Mah. Cevat Şakir Cad. No:24/2-3¦¦
+Dr. Cenk Kallemoğlu – Göz Hastalıkları Muayenehanesi¦Bodrum¦Muayenehane¦Türkkuyusu Mah. Kıbrıs Şehitleri Cad. No:59/B¦¦
+Dr. Meltem Karabacak Koçak – Göz Hastalıkları Muayenehanesi¦Bodrum¦Muayenehane¦Kıbrıs Şehitleri Cad. No:250/1-2¦¦
+Fethiye Devlet Hastanesi¦Fethiye¦Devlet Hastanesi¦Akarca Mah. Mustafa Kemal Bulvarı No:212¦0252 613 35 46¦https://fethiyedh.saglik.gov.tr
+Marmaris Devlet Hastanesi¦Marmaris¦Devlet Hastanesi¦Çamdibi Mah. Yeni Çevre Yolu Cad. 320. Sok.¦0252 412 10 29¦https://marmarisdh.saglik.gov.tr
+Milas Devlet Hastanesi¦Milas¦Devlet Hastanesi¦Emek Mah. Prof. Dr. Şadan Gökovalı Cad. No:65¦0252 513 57 01¦https://milasdh.saglik.gov.tr
+Muğla Eğitim ve Araştırma Hastanesi¦Menteşe¦Devlet Hastanesi¦Kötekli Mah. Marmaris Yolu No:48¦0252 214 13 23¦https://muglaeah.saglik.gov.tr
+Op. Dr. Ayzın Deniz Sertöz – Göz Hastalıkları Muayenehanesi¦Menteşe¦Muayenehane¦Muslihittin Mah. Abdi İpekçi Cad. No:25/6¦¦
+Op. Dr. Erkan Oğuz – Göz Hastalıkları Muayenehanesi¦Bodrum¦Muayenehane¦Konacık Mah. Atatürk Bulvarı No:88/2-4¦¦
+Op. Dr. Sebahattin Bozkurt – Göz Hastalıkları Muayenehanesi¦Menteşe¦Muayenehane¦Atatürk Mah. Karaoğlanoğlu Cad. No:20¦¦
+Ortaca Devlet Hastanesi¦Ortaca¦Devlet Hastanesi¦Gölbaşı Mah. Hastane Cad. No:6¦0252 282 53 13¦https://ortacadh.saglik.gov.tr
+Özel Ahu Hastanesi¦Marmaris¦Hastane¦Kemeraltı Mah. 167. Sok. No:3¦0252 417 77 77¦https://www.ahuhastanesi.com
+Özel Güney Göz Hastanesi¦Menteşe¦Göz Hastanesi¦Emirbeyazıt Mah. 19. Sok. No:1¦0252 214 59 59¦https://www.guneygoz.com.tr
+Özel İzan Sağlık Hastanesi¦Milas¦Hastane¦Ahmet Çavuş Hayıtlı Mah. Atatürk Bulvarı No:21¦0252 512 93 00¦https://izansaglik.com
+Özel Letoon Hospital¦Fethiye¦Hastane¦Pazaryeri Mah. Şehit Hasan Küçükçoban Cad. No:22¦0252 646 96 00¦https://www.letoonhospital.com.tr
+Özel Lokman Hekim Esnaf Hastanesi¦Fethiye¦Hastane¦Tuzla Mah. Sadi Pekin Cad. 54. Sok. No:3¦0252 612 64 00¦https://www.esnafhastanesi.com
+Özel Marmaris Yücelen Hastanesi¦Marmaris¦Hastane¦Cumhuriyet Mah. Turgut Özal Cad. No:1 Beldibi¦0252 419 10 10¦https://www.yucelen.com.tr
+Özel Medlife Tıp Merkezi¦Bodrum¦Tıp Merkezi¦Konacık Mah. Atatürk Bulvarı No:203/B¦0252 363 00 79¦https://medlifetipmerkezi.com
+Özel Muğla Yücelen Hastanesi¦Menteşe¦Hastane¦Marmaris Yolu Kötekli Mevkii¦0252 223 80 40¦https://www.yucelen.com.tr
+Özel Ortaca Yücelen Hastanesi¦Ortaca¦Hastane¦Atatürk Cad. No:80¦0252 282 52 52¦https://www.yucelen.com.tr
+Prof. Dr. Aylin Karalezli – Göz Hastalıkları Muayenehanesi¦Menteşe¦Muayenehane¦Emirbeyazıt Mah. Zübeyde Hanım Cad. Muğla Modern Sitesi 8/A Blok Kat:1 No:4¦¦
+Yatağan Devlet Hastanesi¦Yatağan¦Devlet Hastanesi¦Atatürk Mah. Mustafa Kemal Atatürk Bulvarı No:82¦0252 572 50 34¦https://yatagandh.saglik.gov.tr
+@Muş¦49¦41.882¦39.014
+Muş Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Saray Mah.¦¦https://musdh.saglik.gov.tr
+@Nevşehir¦50¦34.691¦38.812
+Nevşehir Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Ragıp Üner Mah. Karayazı Mevkii¦0384 215 33 00¦
+Özel Kapadokya Hastanesi¦Merkez¦Hastane¦Güzelyurt Mah. Vefa Küçük Cad. No:9¦¦
+Özel Versa Hastanesi¦Merkez¦Hastane¦Güzelyurt Mah. Ürgüp Cad. No:43¦0384 214 32 32¦
+@Niğde¦51¦34.737¦37.954
+Niğde Bor Devlet Hastanesi¦Bor¦Devlet Hastanesi¦Dink Mah. Okçuyolu¦0388 313 00 33¦
+Niğde Ömer Halisdemir Üniversitesi Eğitim ve Araştırma Hastanesi¦Merkez¦Üniversite Hastanesi¦Aşağı Kayabaşı Mah. Kumluca Mevkii¦0388 232 22 20¦https://omerhalisdemireah.saglik.gov.tr
+Özel Niğde Hayat Hastanesi¦Merkez¦Hastane¦Selçuk Mah. Alpat Sok. No:1¦0388 233 16 66¦
+Uzm. Dr. M. Salih Katırcıoğlu – Göz Hastalıkları Muayenehanesi¦Merkez¦Muayenehane¦Muratpaşa Cad. Erem Apt. Kat:1¦¦
+@Ordu¦52¦37.537¦40.787
+Gözde Lazer Göz Hastalıkları Merkezi¦Altınordu¦Göz Merkezi¦Bahçelievler Mah. Atatürk Bulvarı No:207/1¦¦
+Medical Park Ordu Hastanesi¦Altınordu¦Hastane¦Akyazı Mah. Şht. Ali Gaffar Okkan Cad. No:9¦444 44 84¦https://www.medicalpark.com.tr/hastanelerimiz/ordu-hastanesi
+Ordu Üniversitesi Eğitim ve Araştırma Hastanesi¦Altınordu¦Üniversite Hastanesi¦Bucak Mah. Nefsi Bucak Cad. No:94/1¦0452 225 01 85¦https://ordueah.saglik.gov.tr
+Özel Ordu Umut Hastanesi¦Altınordu¦Hastane¦Şahincili Mah. Zübeyde Hanım Cad. No:218¦¦
+Özel Ünye Çakırtepe Hastanesi¦Ünye¦Hastane¦Atatürk Mah. Tepe Yolu Cad. No:43¦¦
+Özel ZFK Bahçeşehir Hastanesi¦Fatsa¦Hastane¦Ayazlı Mah. Kumru-Korgan Asfaltı Cad. No:34¦0850 532 73 68¦
+Ünye Devlet Hastanesi¦Ünye¦Devlet Hastanesi¦Yüceler Mah. Kayalar Sok. No:3¦0452 323 30 30¦https://unyedh.saglik.gov.tr
+@Osmaniye¦80¦36.245¦37.265
+Osmaniye Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Selimiye Mah. Musa Şahin Bulvarı, Bölge Trafik Yanı¦0328 816 84 00¦https://osmaniyedh.saglik.gov.tr
+Osmaniye Kadirli Devlet Hastanesi¦Kadirli¦Devlet Hastanesi¦Şehit Orhan Gök Mah. Mustafa Kemal Atatürk Bulvarı No:128¦0328 717 77 77¦https://kadirlidh.saglik.gov.tr
+Özel Osmaniye İbn-i Sina Hastanesi¦Merkez¦Hastane¦Mareşal Fevzi Çakmak Mah. Musa Şahin Bulvarı No:2¦0328 813 50 10¦https://www.ibnisinahastanesi.com.tr
+Özel Osmaniye Park Hastanesi¦Merkez¦Hastane¦Alibeyli Mah. Karaoğlanoğlu Sok. No:20¦0328 813 47 00¦https://www.osmaniyeparkhastanesi.com.tr
+Özel Osmaniye Sevgi Hastanesi¦Merkez¦Hastane¦Raufbey Mah. Dr. Devlet Bahçeli Bulvarı 1. Etap No:27¦0328 400 00 01¦https://www.osmaniyesevgi.com.tr
+Özel Yeni Hayat Hastanesi¦Merkez¦Hastane¦Mehmet Akif Ersoy Mah. Atatürk Cad. No:395¦0328 826 01 01¦https://yenihayat.gen.tr
+@Rize¦53¦40.87¦40.932
+Özel Rize Göz Merkezi¦Merkez¦Göz Merkezi¦Eminettin Mah. Cumhuriyet Cad. No:82¦0464 217 58 00¦https://www.rizegoz.com
+Özel Rize Tıp Merkezi¦Merkez¦Tıp Merkezi¦Çarşı Mah. Anafartalar Cad. No:2¦0464 253 44 44¦https://www.rizetipmerkezi.com.tr
+Özel Şar Hospital¦Merkez¦Hastane¦Eminettin Mah. Cumhuriyet Cad. No:73¦0464 212 11 03¦https://www.sarhospital.com.tr
+Recep Tayyip Erdoğan Üniversitesi Eğitim ve Araştırma Hastanesi¦Merkez¦Üniversite Hastanesi¦İslampaşa Mah. Şehitler Cad. No:74¦0464 213 04 91¦https://rizeeah.saglik.gov.tr
+Rize Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Eminettin Mah. Valilik Karşısı¦0464 213 05 00¦https://rizedh.saglik.gov.tr
+Rize Kaçkar Devlet Hastanesi¦Pazar¦Devlet Hastanesi¦Hamidiye Mücavir Kaçkar Sok. No:27¦0464 623 59 59¦https://kackardh.saglik.gov.tr
+@Sakarya¦54¦30.54¦40.741
+Akyazı Devlet Hastanesi¦Akyazı¦Devlet Hastanesi¦İnönü Mah. D-140 Karayolu Üzeri No:305A¦0264 418 47 60¦https://akyazidh.saglik.gov.tr
+Dünyagöz Sakarya¦Serdivan¦Göz Hastanesi¦Arabacıalanı Mah. Mehmet Akif Ersoy Cad. No:7/A¦0850 222 44 69¦https://www.dunyagoz.com
+Geyve Devlet Hastanesi¦Geyve¦Devlet Hastanesi¦Tepecikler Mah.¦¦https://geyvedh.saglik.gov.tr
+Hendek Devlet Hastanesi¦Hendek¦Devlet Hastanesi¦Akpınar Mah. 4083 Sk. No:4¦0264 614 60 78¦https://hendekdh.saglik.gov.tr
+Karasu Devlet Hastanesi¦Karasu¦Devlet Hastanesi¦Aziziye Mah. Sahil Yolu¦0264 718 11 43¦https://karasudh.saglik.gov.tr
+Özel Adatıp Hastanesi¦Serdivan¦Hastane¦İstiklal Mah. Şehit Mehmet Karabaşoğlu Cad. No:67/A¦¦https://www.adatip.com.tr
+Özel Bilge Hastanesi¦Adapazarı¦Hastane¦Kurtuluş Mah. Bankalar Cad. No:63¦0264 274 41 22¦https://www.bilgehastanesi.com.tr
+Özel Focus Göz Tıp Merkezi¦Serdivan¦Göz Merkezi¦İstiklal Mah. 402. Sok. No:5¦444 20 54¦
+Özel İnci Göz Hastanesi¦Adapazarı¦Göz Hastanesi¦Yenigün Mah. Yeni Cami Bulvarı No:8¦444 47 59¦https://www.incigoz.com
+Özel Marmara Göz Tıp Merkezi¦Adapazarı¦Göz Merkezi¦Cumhuriyet Mah. Annem Sk. No:4¦¦
+Özel Medar Hastanesi Sakarya¦Serdivan¦Hastane¦Kemalpaşa Mah. Bağlar Cad. No:116¦¦https://www.medarhastanesi.com
+Sakarya Sadıka Sabancı Devlet Hastanesi¦Arifiye¦Devlet Hastanesi¦Aşağı Kirazca Mah. Sağlık Cad. No:11¦0264 229 31 60¦https://sadikasabancidh.saglik.gov.tr
+Sakarya Üniversitesi Eğitim ve Araştırma Hastanesi¦Adapazarı¦Üniversite Hastanesi¦Şirinevler Mah. Sağlık Cad. No:195¦0264 888 40 00¦
+Sakarya Yenikent Devlet Hastanesi¦Adapazarı¦Devlet Hastanesi¦Karaman Mah. M. Cahit Kıraç Bulvarı¦0264 221 35 00¦
+Serdivan Devlet Hastanesi¦Serdivan¦Devlet Hastanesi¦Bahçelievler Mah. Muhsin Yazıcıoğlu Bulvarı No:64/A¦0264 201 10 00¦https://serdivandh.saglik.gov.tr
+@Samsun¦55¦36.018¦41.213
+Doç. Dr. Muhammed Mustafa Kurt – Göz Hastalıkları Muayenehanesi (Samsun Göz Kliniği)¦Atakum¦Muayenehane¦Körfez Mah. Atatürk Blv. 5. Kısım No:112 Kat:3 D:5¦0850 811 79 92¦
+Dr. Öğr. Üyesi Adem Gül – Göz Hastalıkları Muayenehanesi¦Atakum¦Muayenehane¦Mimar Sinan Mah. 160. Sok. Özçakır Apt. Kat:4 D:14¦¦
+Dünyagöz Samsun¦İlkadım¦Göz Hastanesi¦19 Mayıs Mah. Dr. Kamil Cad. No:6¦0850 222 44 69¦https://www.dunyagozhospital.com
+Medicana International Samsun Hastanesi¦Canik¦Hastane¦Yenimahalle Mah. Şehit Mesut Birinci Cad. No:85¦¦
+Ondokuz Mayıs Üniversitesi Tıp Fakültesi Hastanesi¦Atakum¦Üniversite Hastanesi¦Körfez Mah. Ondokuz Mayıs Üniversitesi Kampüsü¦¦
+Özel Atasam Hastanesi¦İlkadım¦Hastane¦Derebahçe Mah. Bahçıvan Sok. No:14¦¦
+Özel Büyük Anadolu Hastanesi¦İlkadım¦Hastane¦İstasyon Mah. Atatürk Blv. No:62¦¦
+Özel Büyük Anadolu Meydan Hastanesi¦İlkadım¦Hastane¦Kale Mah. Atatürk Blv. Sahil Cad. No:160¦¦
+Özel Liv Hospital Samsun¦İlkadım¦Hastane¦Hançerli Mah. Dikmen Cad. No:4¦0362 999 80 00¦https://www.livhospital.com
+Özel Medibafra Hastanesi¦Bafra¦Hastane¦Altınyaprak Mah. Hastane Sok. No:27¦¦
+Samsun Çarşamba Devlet Hastanesi¦Çarşamba¦Devlet Hastanesi¦Helvacalı Mah. Hastane Cad.¦¦
+Samsun Gazi Devlet Hastanesi¦İlkadım¦Devlet Hastanesi¦Yenidoğan Mah. Aziziye Cad. No:86¦¦https://samsungazidh.saglik.gov.tr
+Samsun Vezirköprü Devlet Hastanesi¦Vezirköprü¦Devlet Hastanesi¦Taşkale Mah. Cumhuriyet Cad.¦¦
+Uzm. Dr. Abdurrahman Kılıçkaya – Göz Hastalıkları Muayenehanesi¦İlkadım¦Muayenehane¦Kale Mah. Salihbey Cad. Paşa İşhanı Kat:3 No:16¦¦
+Uzm. Dr. Özlem Beyazyıldız – Göz Hastalıkları Muayenehanesi¦Atakum¦Muayenehane¦Bahçelievler Mah. Abdülhamithan Cad. Su Apt. No:3 Kat:1¦¦
+VM Medical Park Samsun Hastanesi¦Atakum¦Hastane¦Mimarsinan Mah. Alparslan Blv. No:17¦¦
+@Siirt¦56¦42.185¦37.948
+Özel Siirt Hayat Hastanesi¦Merkez¦Hastane¦Fırat Mah. Atatürk Bulvarı No:32¦0484 223 65 00¦
+Siirt Eğitim ve Araştırma Hastanesi – Göz Hastalıkları Kliniği¦Merkez¦Devlet Hastanesi¦Yeni Mah. Hastane Cad.¦0484 224 81 61¦https://siirteah.saglik.gov.tr
+Siirt Kurtalan Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Kurtalan¦Devlet Hastanesi¦Cumhuriyet Mah. Recep Tayyip Erdoğan Bulvarı No:112¦0484 411 52 99¦https://kurtalandh.saglik.gov.tr
+@Sinop¦57¦34.884¦41.623
+Boyabat 75. Yıl Devlet Hastanesi¦Boyabat¦Devlet Hastanesi¦Çamlıca Mahallesi, Erol Demirkol Caddesi No:6¦0368 315 10 13¦https://boyabatdh.saglik.gov.tr
+Sinop Atatürk Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Osmaniye Mahallesi SSK Yanı Küme Evleri No:13¦0368 271 55 70¦https://sinopataturkdh.saglik.gov.tr
+Uzm. Dr. Ayhan Demirci – Göz Hastalıkları Muayenehanesi¦Merkez¦Muayenehane¦Sakarya Cad. No:53/1, Dolmabahçe Pasajı¦¦
+@Sivas¦58¦37.316¦39.568
+Medicana Sivas Hastanesi¦Merkez¦Hastane¦Kızılırmak Mah. M. Fethi Akyüz Cad. No: 8¦0346 215 05 55¦https://www.medicana.com.tr/sivas
+Sivas Cumhuriyet Üniversitesi Sağlık Hizmetleri Uygulama ve Araştırma Hastanesi¦Merkez¦Üniversite Hastanesi¦Sivas Cumhuriyet Üniversitesi Kampüsü¦0346 258 00 00¦https://hastaneler.cumhuriyet.edu.tr
+Sivas Numune Hastanesi¦Merkez¦Devlet Hastanesi¦Yeşilyurt Mah. Şifa Cad.¦0346 215 08 33¦https://sivasnumunedh.saglik.gov.tr
+Suşehri Devlet Hastanesi¦Suşehri¦Devlet Hastanesi¦Yalnızbağlar Mah. Hekim Sok.¦0346 311 40 08¦https://susehridh.saglik.gov.tr
+Şarkışla Devlet Hastanesi¦Şarkışla¦Devlet Hastanesi¦Yıldırım Mah. Ülkü Sok. No: 27¦0346 512 14 77¦https://sarkisladh.saglik.gov.tr
+@Şanlıurfa¦63¦39.104¦37.25
+Akçakale Devlet Hastanesi¦Akçakale¦Devlet Hastanesi¦Adnan Menderes Mah. Abdullah Gül Bulvarı No:290¦0414 318 93 00¦https://akcakaledh.saglik.gov.tr
+Birecik Devlet Hastanesi¦Birecik¦Devlet Hastanesi¦Kurtuluş Mah. Urfa Yolu Üzeri¦0414 652 10 83¦https://birecikdh.saglik.gov.tr
+Harran Üniversitesi Araştırma ve Uygulama Hastanesi¦Haliliye¦Üniversite Hastanesi¦Osmanbey Kampüsü¦0414 344 44 44¦https://hastane.harran.edu.tr
+Özel Lotus Hastanesi¦Karaköprü¦Hastane¦Şenevler Mah. Şanlıurfa-Diyarbakır Yolu No:142¦0414 317 39 99¦
+Özel Metrolife Hastanesi¦Karaköprü¦Hastane¦Şenevler Mah. 6129. Sok. No:2C¦444 6 350¦
+Özel Nev Hospital¦Haliliye¦Hastane¦Paşabağı Mah. Şani Efendi Cad. No:169¦444 1 349¦
+Özel Ruha Academia Hastanesi¦Haliliye¦Hastane¦Ertuğrul Gazi Mah. Prof. Selçuk Atilla Cad. No:4/1¦0414 314 10 00¦
+Özel Şanmed Hastanesi¦Haliliye¦Hastane¦Ertuğrul Gazi Mah. Yunus Emre Cad. No:76¦444 6 140¦
+Siverek Devlet Hastanesi¦Siverek¦Devlet Hastanesi¦Şanlıurfa Yolu Üzeri 8. Km¦0414 552 12 46¦https://siverekdh.saglik.gov.tr
+Suruç Devlet Hastanesi¦Suruç¦Devlet Hastanesi¦Barış Mah. Mis Sok. No:30¦¦https://surucdh.saglik.gov.tr
+Şanlıurfa Balıklıgöl Devlet Hastanesi¦Eyyübiye¦Devlet Hastanesi¦Akabe Mah. SSK Cad. No:1¦0414 318 90 00¦https://balikligoldh.saglik.gov.tr
+Şanlıurfa Eğitim ve Araştırma Hastanesi¦Eyyübiye¦Devlet Hastanesi¦Yenice Mah. Yenice Yolu No:1¦0414 317 17 17¦https://sanliurfaeah.saglik.gov.tr
+Şanlıurfa Mehmet Akif İnan Eğitim ve Araştırma Hastanesi¦Haliliye¦Devlet Hastanesi¦Ertuğrul Gazi Mah. 308. Sok. No:6C¦0414 318 60 00¦https://mehmetakifinaneah.saglik.gov.tr
+Viranşehir Devlet Hastanesi¦Viranşehir¦Devlet Hastanesi¦Yenişehir Mah. Yeni Hastane Cad. No:5/1¦0414 511 30 07¦https://viransehirdh.saglik.gov.tr
+@Şırnak¦73¦42.616¦37.507
+Cizre Dr. Selahattin Cizrelioğlu Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Cizre¦Devlet Hastanesi¦Sur Mah. Banecırf Mevki¦0486 617 04 10¦https://cizredh.saglik.gov.tr
+İdil Devlet Hastanesi – Göz Hastalıkları Polikliniği¦İdil¦Devlet Hastanesi¦Aşağı Mah. Hastane Cad.¦0486 551 36 36¦https://idildh.saglik.gov.tr
+Silopi Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Silopi¦Devlet Hastanesi¦Yenişehir Mah. 8. Cad. No:73¦0486 518 31 10¦https://silopidh.saglik.gov.tr
+Şırnak Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Bahçelievler Mah. Nucan Cad. No:34¦0486 216 13 61¦https://sirnakdh.saglik.gov.tr
+@Tekirdağ¦59¦27.445¦41.112
+Atamer Göz Merkezi¦Süleymanpaşa¦Göz Merkezi¦Gazi Mustafa Kemalpaşa Mah. Öztrak Cad. No:34¦¦
+Avrupagöz Çorlu¦Çorlu¦Göz Merkezi¦Muhittin Mah. Omurtak Cad. No:29/A¦¦
+Avrupagöz Tekirdağ¦Süleymanpaşa¦Göz Merkezi¦Hürriyet Mah. İstanbul Yolu Üzeri, Dereağzı Mevkii, Yalıkolu Cennet Sk.¦¦
+Dr. Öğr. Üyesi Tansu Gönen – Göz Hastalıkları Muayenehanesi¦Süleymanpaşa¦Muayenehane¦Hürriyet Mah. Necati Sezen Sk. Oscarville İş Merkezi No:26 Kat:1¦¦
+Dünyagöz Çorlu¦Çorlu¦Göz Merkezi¦Kazımiye Mah. Ali Fuat Cebesoy Cad. No:1¦¦https://www.dunyagoz.com
+İrmet Hospital Çerkezköy¦Çerkezköy¦Hastane¦Namık Kemal Bulvarı No:17-21¦0282 725 44 44¦https://irmethospital.com
+Op. Dr. Büşra Engin Potoğlu – Göz Hastalıkları Muayenehanesi¦Süleymanpaşa¦Muayenehane¦Hürriyet Mah. Akgün Sk. No:3-5 Kat:2 Daire:5¦¦
+Op. Dr. Saim Kılıç – Göz Hastalıkları Muayenehanesi¦Süleymanpaşa¦Muayenehane¦Cumhuriyet Meydanı Galip Cem İş Merkezi No:34 Kat:3¦¦
+Özel Çorlu Vatan Hastanesi¦Çorlu¦Hastane¦Esentepe Mah. Deva Sk. No:11/A¦0282 673 73 73¦https://corluvatan.com
+Özel Olgun Göz Tıp Merkezi¦Süleymanpaşa¦Göz Merkezi¦Hürriyet Mah. Elif Hanım Sok. No:9¦0282 261 93 61¦
+Özel Optimed Hastanesi Çerkezköy¦Çerkezköy¦Hastane¦Atatürk Cad. No:118¦0282 726 05 55¦https://www.optimed.com.tr
+Özel Optimed International Çorlu Hastanesi¦Çorlu¦Hastane¦Alipaşa Mah. Kılıç Ali Paşa Cad. No:36/1¦0282 726 05 55¦https://www.optimed.com.tr
+Özel Optimed Kapaklı Hastanesi¦Kapaklı¦Hastane¦Cumhuriyet Mah. Mithatpaşa Cad. No:15¦¦https://www.optimed.com.tr
+Özel Star Medica Hastanesi¦Süleymanpaşa¦Hastane¦Ortacami Mah. Cengiz Topel Meydanı No:10¦¦
+Özel Tekirdağ Yaşam Hastanesi¦Süleymanpaşa¦Hastane¦Hürriyet Mah. Büşra Sk. No:20¦0282 258 55 55¦https://yasamhastanesi.com.tr
+Tekirdağ Çerkezköy Devlet Hastanesi¦Çerkezköy¦Devlet Hastanesi¦Fatih Mah. Üzümlü Sk. No:1¦0282 736 80 00¦https://cerkezkoydh.saglik.gov.tr
+Tekirdağ Çorlu Devlet Hastanesi¦Çorlu¦Devlet Hastanesi¦Zafer Mah. Bülent Ecevit Bulvarı No:33¦0282 693 33 00¦https://corludh.saglik.gov.tr
+Tekirdağ ÇOSB Kapaklı Devlet Hastanesi¦Kapaklı¦Devlet Hastanesi¦İsmet Paşa OSB Mah. Atatürk Cad. No:14¦0282 758 37 22¦https://kapaklidh.saglik.gov.tr
+Tekirdağ Devlet Hastanesi¦Süleymanpaşa¦Devlet Hastanesi¦Ortacami Mah. Hastane Sk. No:5¦0282 262 53 55¦https://tekirdagdh.saglik.gov.tr
+Tekirdağ Dr. İsmail Fehmi Cumalıoğlu Şehir Hastanesi¦Süleymanpaşa¦Devlet Hastanesi¦İstiklal Mah. Yemen Sk. No:13 Çevre Yolu Üzeri¦0282 204 09 00¦https://tekirdagsehir.saglik.gov.tr
+Tekirdağ Hayrabolu Devlet Hastanesi¦Hayrabolu¦Devlet Hastanesi¦Aydınevler Mah. Osman Eseler Cad. No:10/A¦0282 315 44 41¦https://hayraboludh.saglik.gov.tr
+Tekirdağ Malkara Devlet Hastanesi¦Malkara¦Devlet Hastanesi¦Camiatik Mah. Pınar Cad. No:3¦0282 427 18 94¦https://malkaradh.saglik.gov.tr
+Tekirdağ Marmaraereğlisi İlçe Devlet Hastanesi¦Marmaraereğlisi¦Devlet Hastanesi¦Dereağzı Mah. 10016 Sk. No:9¦0282 613 24 10¦https://marmaraereglisidh.saglik.gov.tr
+Tekirdağ Muratlı Devlet Hastanesi¦Muratlı¦Devlet Hastanesi¦Muradiye Mah. Mustafa Kemal Cad. No:55¦0282 361 70 66¦https://muratlidh.saglik.gov.tr
+Tekirdağ Namık Kemal Üniversitesi Araştırma ve Uygulama Hastanesi¦Süleymanpaşa¦Üniversite Hastanesi¦Namık Kemal Cad. No:14¦0282 261 00 00¦https://hastane.nku.edu.tr
+Tekirdağ Saray Devlet Hastanesi¦Saray¦Devlet Hastanesi¦Ayaspaşa Mah. Kumardere Cad. No:2B¦0282 768 15 34¦https://saraydh.saglik.gov.tr
+Tekirdağ Şarköy Devlet Hastanesi¦Şarköy¦Devlet Hastanesi¦İstiklal Mah. Tavşan Pınar Mevkii Sk. No:2¦0282 518 11 83¦https://sarkoydh.saglik.gov.tr
+@Tokat¦60¦36.607¦40.366
+Erbaa Devlet Hastanesi – Göz Polikliniği¦Erbaa¦Devlet Hastanesi¦Yavuz Sultan Selim Mah. Yusuf Turgut Cad. No:135¦0356 715 10 52¦https://erbaadh.saglik.gov.tr
+Niksar Devlet Hastanesi – Göz Polikliniği¦Niksar¦Devlet Hastanesi¦Ayvaz Mah. Hızır Sok. No:3¦0356 527 88 00¦https://niksardh.saglik.gov.tr
+Op. Dr. Hasan Ayyıldız – Göz Hastalıkları Muayenehanesi¦Merkez¦Muayenehane¦Cedit Mah. Kenan Evren Cad. No:1/2 Karataş Apt.¦¦
+Özel Medical Park Tokat Hastanesi¦Merkez¦Hastane¦Yeşilırmak Mah. Vali Zekai Gümüşdiş Bulvarı No:29¦0356 217 10 00¦https://www.medicalpark.com.tr
+Tokat Devlet Hastanesi – Göz Polikliniği¦Merkez¦Devlet Hastanesi¦Yeni Mah. Gültekin Topçam Bulv. No:9¦0356 214 54 00¦https://tokatdh.saglik.gov.tr
+Tokat Gaziosmanpaşa Üniversitesi Hastanesi – Göz Hastalıkları¦Merkez¦Üniversite Hastanesi¦Kaleardı Mah. Muhittin Fişunoğlu Cad. Ali Çevki Erek Yerleşkesi¦0356 212 95 00¦https://hastane.gop.edu.tr
+Turhal Devlet Hastanesi – Göz Polikliniği¦Turhal¦Devlet Hastanesi¦Mareşal Fevzi Çakmak Mah. Alparslan Türkeş Bulvarı No:18¦0356 275 15 50¦https://turhaldh.saglik.gov.tr
+Zile Devlet Hastanesi – Göz Polikliniği¦Zile¦Devlet Hastanesi¦Kahya Mah. Ata Cad. No:1¦0356 317 50 98¦https://ziledh.saglik.gov.tr
+@Trabzon¦61¦39.818¦40.797
+Akçaabat Haçkalı Baba Devlet Hastanesi¦Akçaabat¦Devlet Hastanesi¦Yaylacık Mah. Plaj Sok. (Düzköy Kavşağı Karşısı) No:1¦0462 227 77 77¦https://akcaabatdh.saglik.gov.tr
+Araklı Bayram Halil Devlet Hastanesi¦Araklı¦Devlet Hastanesi¦Özgen Mah. Eski Yol Küme Evleri No:39A¦0462 721 49 62¦https://araklidh.saglik.gov.tr
+Karadeniz Lazer Göz Merkezi¦Ortahisar¦Göz Merkezi¦Kemerkaya Mah. Gazipaşa Cad. No:9/2¦¦
+Karadeniz Teknik Üniversitesi Farabi Hastanesi¦Ortahisar¦Üniversite Hastanesi¦Farabi Cad. No:64 KTÜ¦0462 377 50 00¦https://www.ktu.edu.tr/farabi
+Of Devlet Hastanesi¦Of¦Devlet Hastanesi¦Sulaklı Mah. Sanayi Cad. No:73¦0462 771 51 28¦https://ofdh.saglik.gov.tr
+Özel İmperial Hastanesi¦Ortahisar¦Hastane¦Kemerkaya Mah. Orhan Karakullukçu Bulvarı No:5¦0462 455 64 64¦https://www.imperialhastanesi.com
+Özel Kuzey Göz Hastalıkları Merkezi¦Ortahisar¦Göz Merkezi¦İnönü Mah. İnönü Cd. No: 88/1¦0462 222 32 22¦https://www.kuzeygoz.com
+Özel Medical Park Karadeniz Hastanesi¦Ortahisar¦Hastane¦İnönü Mah. Yavuz Selim Blv. No:190¦0462 229 70 70¦https://www.medicalpark.com.tr/trabzon-karadeniz-hastanesi/h-27
+Özel Medical Park Trabzon Hastanesi¦Akçaabat¦Hastane¦Yıldızlı Beldesi Merkez Mah. Devlet Sahil Yolu Cad. No:46¦0462 666 61 01¦https://www.medicalpark.com.tr
+Özel 7M Hastanesi¦Akçaabat¦Hastane¦Kavaklı Mah. Eski Samsun Yolu Cad. No:3/1¦¦
+Prof. Dr. Kubilay Çetinkaya – Göz Hastalıkları Muayenehanesi¦Ortahisar¦Muayenehane¦Gazipaşa Cad. Ziya Altınkaya Apt. No:10 Kat:4¦¦
+Prof. Dr. Nurettin Akyol – Göz Hastalıkları Muayenehanesi¦Ortahisar¦Muayenehane¦Meydan Hamam Sok. Doktorlar İş Hanı No:41¦¦
+Trabzon Anadolu Göz Merkezi¦Ortahisar¦Göz Merkezi¦Kemerkaya Mah. Kunduracılar Cad. No:55 Kat:2¦¦
+Trabzon Fatih Devlet Hastanesi¦Ortahisar¦Devlet Hastanesi¦İnönü Mah. İnönü Cad. No:119¦0462 230 22 85¦https://fatihdh.saglik.gov.tr
+Trabzon Kanuni Eğitim ve Araştırma Hastanesi (Kaşüstü Kampüsü)¦Yomra¦Devlet Hastanesi¦Kaşüstü Mevkii¦¦https://trabzonkanunieah.saglik.gov.tr
+Uzm. Dr. Gülseren Gül Kola – Göz Hastalıkları Muayenehanesi¦Ortahisar¦Muayenehane¦Cumhuriyet Mah. Defne Sok. Defne İşhanı¦¦
+@Tunceli¦62¦39.512¦39.189
+Tunceli Devlet Hastanesi – Göz Hastalıkları Polikliniği¦Merkez¦Devlet Hastanesi¦Cumhuriyet Mah., Elazığ Yolu¦¦https://tuncelidh.saglik.gov.tr
+@Uşak¦64¦29.36¦38.535
+Özel Uşak Göz Tıp Merkezi¦Merkez¦Göz Merkezi¦Ünalan Mah. 3. Yeşil Sk. No:22¦0276 224 64 06¦
+Uşak Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Fevzi Çakmak Mah. Denizli Cad. No:4¦0276 224 00 00¦https://usakeah.saglik.gov.tr
+@Van¦65¦43.638¦38.476
+Özel Lokman Hekim Van Hastanesi¦İpekyolu¦Hastane¦Cumhuriyet Mah. Zübeyde Hanım Cad. No:87¦444 99 11¦https://www.lokmanhekim.com.tr
+Özel Urartu Göz Tıp Merkezi¦İpekyolu¦Göz Merkezi¦Halilağa Mah. İpekyolu Cad. Stad Karşısı 3. Sk. No:3¦0432 215 79 99¦https://urartugoz.com.tr
+Sağlık Bilimleri Üniversitesi Van Eğitim ve Araştırma Hastanesi¦Edremit¦Devlet Hastanesi¦Süphan Mah. İpek Yolu Cad. No:505¦0432 215 76 00¦https://vaneah.saglik.gov.tr
+Van Yüzüncü Yıl Üniversitesi Dursun Odabaş Tıp Merkezi¦İpekyolu¦Üniversite Hastanesi¦Kazım Karabekir Cad.¦¦
+@Yalova¦77¦29.124¦40.587
+Aktif International Hospital Çiftlikköy¦Çiftlikköy¦Hastane¦Çiftlik Mah. Kemer Cad. No:5¦0226 352 66 66¦https://www.aktifinternational.com
+Aktif International Hospital Yalova¦Merkez¦Hastane¦Fevzi Çakmak Mah. Şehit Ömer Faydalı Cad. Fırın Sk. No:33/A¦0226 811 22 44¦https://www.aktifinternational.com
+Özel Yalova Atakent Hastanesi¦Merkez¦Hastane¦Adnan Menderes Mah. Ufuk Sk. No:7¦444 16 77¦https://atakent.com
+Yalova Eğitim ve Araştırma Hastanesi¦Merkez¦Devlet Hastanesi¦Bağlarbaşı Mah. Yakup Acar Cad. No:32¦0226 811 52 58¦https://yalovaeah.saglik.gov.tr
+@Yozgat¦66¦35.251¦39.663
+Akdağmadeni Şehit Sinan Babacan Devlet Hastanesi¦Akdağmadeni¦Devlet Hastanesi¦Gültepe Mah. 171 Sok. No:44¦0354 314 13 07¦https://akdagmadenidh.saglik.gov.tr
+Sarıkaya Devlet Hastanesi¦Sarıkaya¦Devlet Hastanesi¦Şekerpınar Mah. Hastane Cad. 675 Nolu Sok. No:4/B¦0354 772 33 66¦https://sarikayadh.saglik.gov.tr
+Yozgat Şehir Hastanesi¦Merkez¦Devlet Hastanesi¦Erdoğan Akdağ Mah. Viyana Cad. No:8¦0354 219 00 10¦https://yozgatsehir.saglik.gov.tr
+@Zonguldak¦67¦31.841¦41.252
+Devrek Devlet Hastanesi¦Devrek¦Devlet Hastanesi¦İsmetpaşa Mah. Zonguldak Asfaltı Cad. No:84¦0372 556 21 32¦https://devrekdh.saglik.gov.tr
+Karadeniz Ereğli Devlet Hastanesi¦Ereğli¦Devlet Hastanesi¦Süleymanlar Mah.¦¦https://karadenizereglidh.saglik.gov.tr
+Özel Ereğli Anadolu Hastanesi¦Ereğli¦Hastane¦Müftü Mah. Erdemir Cad. No:52¦0850 222 50 58¦https://anadoluhastaneleri.com
+Özel Karadeniz Ereğli Echomar Hastanesi¦Ereğli¦Hastane¦Müftü Mah. Çetin Apatay Bulvarı Yan Yolu No:18¦0372 312 28 88¦https://www.eregliechomar.com
+Özel Zonguldak Level Hospital¦Merkez¦Hastane¦Terakki Mah. Mimar Yılmaz Yaşkan Cad. No:6¦¦
+Zonguldak Atatürk Devlet Hastanesi¦Merkez¦Devlet Hastanesi¦Meşrutiyet Mah. Kapuz Cad. No:8¦0372 252 19 00¦https://zonguldakataturkdh.saglik.gov.tr
+Zonguldak Bülent Ecevit Üniversitesi Sağlık Uygulama ve Araştırma Merkezi¦Merkez¦Üniversite Hastanesi¦İncivez Mah. Üniversite Cad.¦0372 261 20 02¦https://hastane.beun.edu.tr
+Zonguldak Çaycuma Devlet Hastanesi¦Çaycuma¦Devlet Hastanesi¦Çay Mah. Topbaşı Mevkii¦0372 615 82 22¦https://caycumadh.saglik.gov.tr
