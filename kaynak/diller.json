@@ -78,8 +78,7 @@
   "kitap_git": "Ver el libro (en inglés)",
   "giz_b": "Tus datos se quedan contigo",
   "giz_alt": "Vizus no pide cuenta y no contiene anuncios ni rastreadores. Los valores que introduces, tus registros y la imagen de la cámara se procesan solo en tu dispositivo.",
-  "giz_git": "Política de privacidad (en inglés)",
-  "slogan": "No lo expliques. Muéstralo."
+  "giz_git": "Política de privacidad (en inglés)"
  },
  "de": {
   "loc": "de",
@@ -160,8 +159,7 @@
   "kitap_git": "Zum Buch (auf Englisch)",
   "giz_b": "Ihre Daten bleiben bei Ihnen",
   "giz_alt": "Vizus verlangt kein Konto und enthält weder Werbung noch Tracker. Eingegebene Werte, Ihre Aufzeichnungen und das Kamerabild werden nur auf Ihrem Gerät verarbeitet.",
-  "giz_git": "Datenschutzerklärung (auf Englisch)",
-  "slogan": "Nicht erklären. Zeigen."
+  "giz_git": "Datenschutzerklärung (auf Englisch)"
  },
  "pt": {
   "loc": "pt-BR",
@@ -242,8 +240,7 @@
   "kitap_git": "Ver o livro (em inglês)",
   "giz_b": "Seus dados ficam com você",
   "giz_alt": "O Vizus não pede conta e não tem anúncios nem rastreadores. Os valores que você digita, seus registros e a imagem da câmera são processados só no seu aparelho.",
-  "giz_git": "Política de privacidade (em inglês)",
-  "slogan": "Não explique. Mostre."
+  "giz_git": "Política de privacidade (em inglês)"
  },
  "it": {
   "loc": "it",
@@ -324,8 +321,7 @@
   "kitap_git": "Scopri il libro (in inglese)",
   "giz_b": "I tuoi dati restano a te",
   "giz_alt": "Vizus non chiede un account e non contiene pubblicità né tracciamento. I valori che inserisci, le tue registrazioni e l'immagine della fotocamera vengono elaborati solo sul tuo dispositivo.",
-  "giz_git": "Informativa sulla privacy (in inglese)",
-  "slogan": "Non spiegare. Mostra."
+  "giz_git": "Informativa sulla privacy (in inglese)"
  },
  "ar": {
   "loc": "ar",
@@ -406,8 +402,7 @@
   "kitap_git": "تعرّف على الكتاب (بالإنجليزية)",
   "giz_b": "بياناتك تبقى معك",
   "giz_alt": "لا يطلب Vizus إنشاء حساب، ولا يحتوي على إعلانات أو أدوات تتبّع. القيم التي تُدخلها وسجلاتك وصورة الكاميرا تُعالَج على جهازك فقط.",
-  "giz_git": "سياسة الخصوصية (بالإنجليزية)",
-  "slogan": "لا تشرح، اعرض."
+  "giz_git": "سياسة الخصوصية (بالإنجليزية)"
  },
  "az": {
   "loc": "az",
@@ -488,8 +483,7 @@
   "kitap_git": "Kitaba baxın (türkcə)",
   "giz_b": "Məlumatlarınız sizdə qalır",
   "giz_alt": "Vizus hesab açmağınızı istəmir, reklam və izləmə aləti yoxdur. Daxil etdiyiniz dəyərlər, qeydləriniz və kamera görüntüsü yalnız cihazınızda emal olunur.",
-  "giz_git": "Məxfilik siyasəti (türkcə)",
-  "slogan": "İzah etmə, göstər."
+  "giz_git": "Məxfilik siyasəti (türkcə)"
  },
  "fr": {
   "loc": "fr",
@@ -570,8 +564,7 @@
   "kitap_git": "Découvrir le livre (en anglais)",
   "giz_b": "Vos données restent chez vous",
   "giz_alt": "Vizus ne demande pas de compte et ne contient ni publicité ni pistage. Les valeurs que vous saisissez, vos enregistrements et l'image de l'appareil photo sont traités uniquement sur votre appareil.",
-  "giz_git": "Politique de confidentialité (en anglais)",
-  "slogan": "N'expliquez pas. Montrez."
+  "giz_git": "Politique de confidentialité (en anglais)"
  },
  "zh": {
   "loc": "zh-Hans",
@@ -652,8 +645,7 @@
   "kitap_git": "了解这本书（英文）",
   "giz_b": "您的数据留在您手中",
   "giz_alt": "Vizus 不需要账户，没有广告，也不做跟踪。您输入的数值、您的记录和相机图像都只在您的设备上处理。",
-  "giz_git": "隐私政策（英文）",
-  "slogan": "别讲解，直接展示。"
+  "giz_git": "隐私政策（英文）"
  },
  "ja": {
   "loc": "ja",
@@ -734,8 +726,7 @@
   "kitap_git": "書籍について（英語）",
   "giz_b": "データはあなたの手元に",
   "giz_alt": "Vizus はアカウント不要で、広告やトラッキングもありません。入力した値、保存した記録、カメラの画像は端末の中だけで処理されます。",
-  "giz_git": "プライバシーポリシー（英語）",
-  "slogan": "説明より、見せる。"
+  "giz_git": "プライバシーポリシー（英語）"
  },
  "ko": {
   "loc": "ko",
@@ -816,8 +807,7 @@
   "kitap_git": "책 소개(영어)",
   "giz_b": "데이터는 내 기기에만",
   "giz_alt": "Vizus는 계정이 필요 없고 광고나 추적 도구도 없습니다. 입력한 값, 저장한 기록, 카메라 이미지는 기기 안에서만 처리됩니다.",
-  "giz_git": "개인정보 처리방침(영어)",
-  "slogan": "설명하지 말고, 보여주세요."
+  "giz_git": "개인정보 처리방침(영어)"
  },
  "id": {
   "loc": "id",
@@ -898,8 +888,7 @@
   "kitap_git": "Lihat bukunya (bahasa Inggris)",
   "giz_b": "Data Anda tetap di perangkat Anda",
   "giz_alt": "Vizus tidak meminta akun dan tidak berisi iklan atau pelacakan. Nilai yang Anda masukkan, catatan Anda, dan gambar kamera hanya diproses di perangkat Anda.",
-  "giz_git": "Kebijakan privasi (bahasa Inggris)",
-  "slogan": "Jangan jelaskan. Tunjukkan."
+  "giz_git": "Kebijakan privasi (bahasa Inggris)"
  },
  "ms": {
   "loc": "ms",
@@ -980,8 +969,7 @@
   "kitap_git": "Lihat buku (bahasa Inggeris)",
   "giz_b": "Data anda kekal pada peranti anda",
   "giz_alt": "Vizus tidak memerlukan akaun dan tiada iklan atau penjejakan. Nilai yang anda masukkan, rekod anda dan imej kamera hanya diproses pada peranti anda.",
-  "giz_git": "Dasar privasi (bahasa Inggeris)",
-  "slogan": "Jangan terangkan. Tunjukkan."
+  "giz_git": "Dasar privasi (bahasa Inggeris)"
  },
  "hi": {
   "loc": "hi",
@@ -1062,7 +1050,6 @@
   "kitap_git": "पुस्तक देखें (अंग्रेज़ी में)",
   "giz_b": "आपका डेटा आपके पास रहता है",
   "giz_alt": "Vizus कोई खाता नहीं माँगता और इसमें न विज्ञापन हैं, न ट्रैकिंग। आपके डाले गए मान, आपके रिकॉर्ड और कैमरे की छवि केवल आपके डिवाइस पर संसाधित होते हैं।",
-  "giz_git": "गोपनीयता नीति (अंग्रेज़ी में)",
-  "slogan": "समझाइए मत, दिखाइए।"
+  "giz_git": "गोपनीयता नीति (अंग्रेज़ी में)"
  }
 }
