@@ -483,7 +483,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   if(/^\/p\//.test(yol)&&!document.querySelector('.sayfa-govde')){
     fetch('/feeds/pages/default?alt=json&max-results=50').then(function(r){return r.json()}).then(function(j){
       var g=(j.feed.entry||[]).filter(function(x){return x.link.some(function(l){return l.rel==='alternate'&&l.href.split('?')[0].slice(-yol.length)===yol})})[0];
-      if(g){var k=document.createElement('div');k.className='sayfa-govde';k.innerHTML=g.content.$t;document.getElementById('main').appendChild(k)}
+      if(g){var k=document.createElement('div');k.className='sayfa-govde';k.innerHTML=g.content.$t;document.getElementById('main').appendChild(k);k.querySelectorAll('script').forEach(function(s){var n=document.createElement('script');for(var i=0;i<s.attributes.length;i++)n.setAttribute(s.attributes[i].name,s.attributes[i].value);n.text=s.textContent;s.parentNode.replaceChild(n,s)})}
       bagla();
     }).catch(bagla);
   }else{bagla()}
