@@ -808,5 +808,248 @@
   "giz_b": "데이터는 내 기기에만",
   "giz_alt": "Vizus는 계정이 필요 없고 광고나 추적 도구도 없습니다. 입력한 값, 저장한 기록, 카메라 이미지는 기기 안에서만 처리됩니다.",
   "giz_git": "개인정보 처리방침(영어)"
+ },
+ "id": {
+  "loc": "id",
+  "ad": "Bahasa Indonesia",
+  "img": "en",
+  "indir": "Unduh di App Store",
+  "ucretsiz": "Unduh gratis · iPhone dan iPad",
+  "baslik": "Vizus: alat untuk optisien dan dokter mata",
+  "ozet": "{n} alat untuk optisien dan dokter mata dalam satu aplikasi: demonstrasi lensa, pengukuran, perhitungan, tes, alat klinis, dan buku Optik 101.",
+  "h_sabit": "Semua alat untuk toko optik dan ruang praktik, dalam satu aplikasi.",
+  "h_alt": "Vizus menggabungkan demonstrasi lensa, pengukuran, perhitungan, tes, dan penjelasan untuk pasien, khusus untuk optisien dan dokter mata. Tanpa akun dan tanpa koneksi internet.",
+  "vitrin": [
+   "Demonstrasi lensa",
+   "Ketebalan lensa",
+   "Kontrol Miopia",
+   "Model Mata 3D",
+   "Bagan Visus",
+   "Semua alat"
+  ],
+  "vitrin_ad": "Pilih alat dari aplikasi",
+  "sayi": [
+   "alat",
+   "bahasa, termasuk bahasa Indonesia",
+   "data pribadi yang dikumpulkan"
+  ],
+  "kim_b": "Untuk siapa?",
+  "kim": [
+   [
+    "Optisien",
+    "Tunjukkan, ukur, dan hitung di depan pelanggan."
+   ],
+   [
+    "Dokter mata",
+    "Alat klinis untuk pemeriksaan, penjelasan kepada pasien, dan pencatatan."
+   ],
+   [
+    "Untuk keduanya",
+    "Pembelajaran, gim, dan referensi."
+   ]
+  ],
+  "arac_say": "{} alat",
+  "grup": {
+   "magaza": "Tunjukkan di toko",
+   "olcu": "Ukur dan hitung",
+   "test": "Tes dengan pelanggan",
+   "anket": "Kuesioner singkat",
+   "muayene": "Pemeriksaan",
+   "sasilik": "Strabismus dan neuro-oftalmologi",
+   "cerrahi": "Bedah dan penjelasan untuk pasien",
+   "kayit": "Pencatatan dan gambar",
+   "egitim": "Pembelajaran",
+   "mevzuat": "Peraturan",
+   "rehber": "Direktori",
+   "oyun": "Gim"
+  },
+  "ekran_b": "Di dalam aplikasi",
+  "ekran": [
+   "Beranda: alat per kategori",
+   "Studio Demonstrasi Lensa",
+   "Simulator Lensa Kacamata",
+   "Kontrol Miopia",
+   "Model Mata 3D",
+   "Uji Buta Warna",
+   "Bagan Visus",
+   "Halaman dari buku"
+  ],
+  "pro_alt": "Sebagian besar alat gratis. Alat premium bisa dicoba tiga kali sehari tanpa PRO; PRO membukanya tanpa batas.",
+  "pro_m": [
+   "@@PRO@@: penggunaan tanpa batas",
+   "Remote untuk mengendalikan bagan visus dari ponsel",
+   "Logo dan nama toko Anda di layar",
+   "Simpan dan cetak hasil"
+  ],
+  "pro_f": "Langganan tahunan",
+  "pro_n": "Pembayaran diproses oleh Apple dan App Store menampilkan harga dalam mata uang Anda. Kelola atau batalkan langganan dari akun Apple Anda.",
+  "y": " dan ",
+  "kitap_alt": "Panduan lapangan untuk optisien dan mahasiswa, di dalam aplikasi dan dalam bahasa Indonesia.",
+  "kitap_git": "Lihat bukunya (bahasa Inggris)",
+  "giz_b": "Data Anda tetap di perangkat Anda",
+  "giz_alt": "Vizus tidak meminta akun dan tidak berisi iklan atau pelacakan. Nilai yang Anda masukkan, catatan Anda, dan gambar kamera hanya diproses di perangkat Anda.",
+  "giz_git": "Kebijakan privasi (bahasa Inggris)"
+ },
+ "ms": {
+  "loc": "ms",
+  "ad": "Bahasa Melayu",
+  "img": "en",
+  "indir": "Muat turun di App Store",
+  "ucretsiz": "Muat turun percuma · iPhone dan iPad",
+  "baslik": "Vizus: alat untuk pakar optik dan doktor mata",
+  "ozet": "{n} alat untuk pakar optik dan doktor mata dalam satu aplikasi: demonstrasi kanta, pengukuran, pengiraan, ujian, alat klinikal dan buku Optik 101.",
+  "h_sabit": "Semua alat untuk kedai optik dan klinik, dalam satu aplikasi.",
+  "h_alt": "Vizus menghimpunkan demonstrasi kanta, pengukuran, pengiraan, ujian dan penerangan untuk pesakit, khas untuk pakar optik dan doktor mata. Tanpa akaun dan tanpa sambungan internet.",
+  "vitrin": [
+   "Demonstrasi kanta",
+   "Ketebalan kanta",
+   "Kawalan miopia",
+   "Model Mata 3D",
+   "Carta Visus",
+   "Semua alat"
+  ],
+  "vitrin_ad": "Pilih alat daripada aplikasi",
+  "sayi": [
+   "alat",
+   "bahasa, termasuk bahasa Melayu",
+   "data peribadi yang dikumpul"
+  ],
+  "kim_b": "Untuk siapa?",
+  "kim": [
+   [
+    "Pakar optik",
+    "Tunjuk, ukur dan kira di hadapan pelanggan."
+   ],
+   [
+    "Doktor mata",
+    "Alat klinikal untuk pemeriksaan, penerangan kepada pesakit dan rekod."
+   ],
+   [
+    "Untuk kedua-duanya",
+    "Pembelajaran, permainan dan rujukan."
+   ]
+  ],
+  "arac_say": "{} alat",
+  "grup": {
+   "magaza": "Tunjuk di kedai",
+   "olcu": "Ukur dan kira",
+   "test": "Ujian bersama pelanggan",
+   "anket": "Soal selidik ringkas",
+   "muayene": "Pemeriksaan",
+   "sasilik": "Strabismus dan neuro-oftalmologi",
+   "cerrahi": "Pembedahan dan penerangan kepada pesakit",
+   "kayit": "Rekod dan lukisan",
+   "egitim": "Pembelajaran",
+   "mevzuat": "Peraturan",
+   "rehber": "Direktori",
+   "oyun": "Permainan"
+  },
+  "ekran_b": "Di dalam aplikasi",
+  "ekran": [
+   "Laman utama: alat mengikut kategori",
+   "Studio Demonstrasi Kanta",
+   "Simulator Kanta Cermin Mata",
+   "Kawalan miopia",
+   "Model Mata 3D",
+   "Uji Buta Warna",
+   "Carta Visus",
+   "Halaman daripada buku"
+  ],
+  "pro_alt": "Kebanyakan alat adalah percuma. Alat premium boleh dicuba tiga kali sehari tanpa PRO; PRO membukanya tanpa had.",
+  "pro_m": [
+   "@@PRO@@: penggunaan tanpa had",
+   "Alat kawalan jauh untuk carta visus daripada telefon",
+   "Logo dan nama kedai anda pada skrin",
+   "Simpan dan cetak keputusan"
+  ],
+  "pro_f": "Langganan tahunan",
+  "pro_n": "Pembayaran diuruskan oleh Apple dan App Store memaparkan harga dalam mata wang anda. Urus atau batalkan langganan daripada akaun Apple anda.",
+  "y": " dan ",
+  "kitap_alt": "Panduan lapangan untuk pakar optik dan pelajar, di dalam aplikasi dan dalam bahasa Melayu.",
+  "kitap_git": "Lihat buku (bahasa Inggeris)",
+  "giz_b": "Data anda kekal pada peranti anda",
+  "giz_alt": "Vizus tidak memerlukan akaun dan tiada iklan atau penjejakan. Nilai yang anda masukkan, rekod anda dan imej kamera hanya diproses pada peranti anda.",
+  "giz_git": "Dasar privasi (bahasa Inggeris)"
+ },
+ "hi": {
+  "loc": "hi",
+  "ad": "हिन्दी",
+  "img": "en",
+  "indir": "App Store से डाउनलोड करें",
+  "ucretsiz": "मुफ़्त डाउनलोड · iPhone और iPad",
+  "baslik": "Vizus: ऑप्टिशियन और नेत्र डॉक्टरों के लिए टूल",
+  "ozet": "ऑप्टिशियन और नेत्र डॉक्टरों के लिए एक ही ऐप में {n} टूल: लेंस प्रदर्शन, माप, गणना, परीक्षण, क्लिनिकल टूल और ऑप्टिशियनरी 101 पुस्तक।",
+  "h_sabit": "ऑप्टिकल शॉप और क्लिनिक के सभी टूल, एक ही ऐप में।",
+  "h_alt": "Vizus लेंस प्रदर्शन, माप, गणना, परीक्षण और मरीज़ों के लिए समझाने वाले टूल एक जगह लाता है, ऑप्टिशियन और नेत्र डॉक्टरों के लिए। न खाता चाहिए, न इंटरनेट।",
+  "vitrin": [
+   "लेंस प्रदर्शन",
+   "लेंस की मोटाई",
+   "मायोपिया नियंत्रण",
+   "3D नेत्र मॉडल",
+   "विज़न चार्ट",
+   "सभी टूल"
+  ],
+  "vitrin_ad": "ऐप से कोई टूल चुनें",
+  "sayi": [
+   "टूल",
+   "भाषाएँ, हिन्दी सहित",
+   "एकत्र किया गया व्यक्तिगत डेटा"
+  ],
+  "kim_b": "यह किसके लिए है?",
+  "kim": [
+   [
+    "ऑप्टिशियन",
+    "ग्राहक के सामने दिखाएँ, मापें और गणना करें।"
+   ],
+   [
+    "नेत्र डॉक्टर",
+    "जाँच, मरीज़ को समझाने और रिकॉर्ड रखने के लिए क्लिनिकल टूल।"
+   ],
+   [
+    "दोनों के लिए",
+    "सीखना, खेल और संदर्भ।"
+   ]
+  ],
+  "arac_say": "{} टूल",
+  "grup": {
+   "magaza": "शॉप में दिखाएँ",
+   "olcu": "मापें और गणना करें",
+   "test": "ग्राहक के साथ परीक्षण",
+   "anket": "छोटी प्रश्नावलियाँ",
+   "muayene": "जाँच",
+   "sasilik": "भेंगापन और न्यूरो-ऑप्थल्मोलॉजी",
+   "cerrahi": "सर्जरी और मरीज़ को समझाना",
+   "kayit": "रिकॉर्ड और ड्रॉइंग",
+   "egitim": "सीखना",
+   "mevzuat": "विनियम",
+   "rehber": "निर्देशिका",
+   "oyun": "खेल"
+  },
+  "ekran_b": "ऐप के अंदर",
+  "ekran": [
+   "होम: श्रेणी के अनुसार टूल",
+   "लेंस प्रदर्शन स्टूडियो",
+   "चश्मा लेंस सिम्युलेटर",
+   "मायोपिया नियंत्रण",
+   "3D नेत्र मॉडल",
+   "रंग अंधता परीक्षण",
+   "विज़न चार्ट",
+   "पुस्तक का एक पृष्ठ"
+  ],
+  "pro_alt": "ज़्यादातर टूल मुफ़्त हैं। प्रीमियम टूल PRO के बिना दिन में तीन बार आज़माए जा सकते हैं; PRO उन्हें बिना सीमा के खोलता है।",
+  "pro_m": [
+   "@@PRO@@: असीमित उपयोग",
+   "फ़ोन से विज़न चार्ट चलाने वाला रिमोट",
+   "स्क्रीन पर आपकी शॉप का लोगो और नाम",
+   "परिणाम सहेजें और प्रिंट करें"
+  ],
+  "pro_f": "वार्षिक सदस्यता",
+  "pro_n": "भुगतान Apple द्वारा संभाला जाता है और App Store आपकी मुद्रा में कीमत दिखाता है। सदस्यता को अपने Apple खाते से प्रबंधित या रद्द करें।",
+  "y": " और ",
+  "kitap_alt": "ऑप्टिशियनों और विद्यार्थियों के लिए एक व्यावहारिक मार्गदर्शिका, ऐप में और हिन्दी में।",
+  "kitap_git": "पुस्तक देखें (अंग्रेज़ी में)",
+  "giz_b": "आपका डेटा आपके पास रहता है",
+  "giz_alt": "Vizus कोई खाता नहीं माँगता और इसमें न विज्ञापन हैं, न ट्रैकिंग। आपके डाले गए मान, आपके रिकॉर्ड और कैमरे की छवि केवल आपके डिवाइस पर संसाधित होते हैं।",
+  "giz_git": "गोपनीयता नीति (अंग्रेज़ी में)"
  }
 }

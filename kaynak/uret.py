@@ -63,7 +63,7 @@ SURUM13_TARIH = ('Aralık 2026', 'December 2026')
 # Uygulamadaki dil notu yalnız Japonca ve Fransızcayı sayar; sitede Korece de yazılır.
 SURUM14_DIL = {'tr': ('Japonca, Fransızca ve Korece', 'Uygulama ve Optisyenlik 101 kitabı artık Japonca, Fransızca ve Korece de kullanılabilir. Dili Ayarlar\'dan seçin.'),
                'en': ('Japanese, French and Korean', 'The app and the Opticianry 101 book are now available in Japanese, French and Korean too. Pick the language in Settings.')}
-N_DIL = 12
+N_DIL = 15
 def yasal(tur):
     # Görünümdeki `case .gizlilik: YasalMetinGorunumu…` satırı değil, metni döndüren blok.
     blok = prof[re.search(r'case \.%s:\s*return \[' % tur, prof).start():]
@@ -85,7 +85,7 @@ T = {
   vitrin=[('studyo-0', 'Cam gösterimi', 'Progresifi|gösterin.', 20), ('simulator-0', 'Cam kalınlığı', 'Kalınlığı|kıyaslayın.', 55), ('esel-0', 'Görme eşeli', 'Görmeyi|ölçün.', 90), ('iol-0', 'IOL simülatörü', 'Merceği|anlatın.', 125), ('kitap-9', 'Optisyenlik 101', 'Kitabı|açın.', 160), ('ana', 'Tüm araçlar', 'Hepsini|bulun.', 180)],
   vitrin_ad='Uygulamadan bir araç seçin', h_sabit='Mağazada ve klinikte gereken her araç tek uygulamada.',
   h_alt='Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.',
-  sayi=[(str(N_TR), 'araç'), (str(N_DIL), 'dil: Türkçe, İngilizce, İspanyolca, Almanca, Portekizce, İtalyanca, Arapça, Azerbaycanca, Fransızca, Çince, Japonca, Korece'), ('0', 'toplanan kişisel veri')],
+  sayi=[(str(N_TR), 'araç'), (str(N_DIL), 'dil: Türkçe, İngilizce, İspanyolca, Almanca, Portekizce, İtalyanca, Arapça, Azerbaycanca, Fransızca, Çince, Japonca, Korece, Endonezce, Malayca, Hintçe'), ('0', 'toplanan kişisel veri')],
   kim_b='Kimin için?', kim=[('o', 'Optisyenler', 'Müşteriye göstererek anlatın, ölçün, hesaplayın.'), ('h', 'Göz hekimleri', 'Muayene, hasta anlatımı ve kayıt için klinik araçlar.'), ('i', 'İkisi için', 'Eğitim, oyunlar, mevzuat ve rehber.')],
   arac_say='{} araç', pro_rozet='PRO',
   ekran_b='Uygulamadan', ekran=[('ana', 'Ana ekran: araçlar kategorilere ayrılmış'), ('studyo-0', 'Cam Gösterim Stüdyosu'), ('miyopikontrol-0', 'Miyopi Kontrolü'), ('simulator-0', 'Gözlük Camı Simülatörü'), ('atlas3b-0', '3B Göz Modeli'), ('t-renk-1', 'Ishihara plakaları'), ('esel-0', 'Görme Eşeli'), ('iol-0', 'IOL Simülatörü'), ('kitap-9', 'Optisyenlik 101'), ('kitapoku-9', 'Kitaptan bir sayfa')],
@@ -127,7 +127,7 @@ T = {
   vitrin=[('studyo-0', 'Lens demo', 'Show the|progressive.', 20), ('simulator-0', 'Lens thickness', 'Compare|thickness.', 55), ('esel-0', 'Acuity chart', 'Measure|vision.', 90), ('iol-0', 'IOL simulator', 'Explain|the lens.', 125), ('kitap-9', 'Opticianry 101', 'Open|the book.', 160), ('ana', 'All tools', 'Find|every tool.', 180)],
   vitrin_ad='Pick a tool from the app', h_sabit='Every tool the shop and the clinic need, in one app.',
   h_alt='Vizus brings lens demos, measurement, calculators, tests and patient-education tools together for opticians and eye doctors. No account, works offline.',
-  sayi=[(str(N_EN), 'tools'), (str(N_DIL), 'languages: English, Spanish, German, Portuguese, Italian, Arabic, Azerbaijani, French, Chinese, Japanese, Korean and Turkish'), ('0', 'personal data collected')],
+  sayi=[(str(N_EN), 'tools'), (str(N_DIL), 'languages: English, Spanish, German, Portuguese, Italian, Arabic, Azerbaijani, French, Chinese, Japanese, Korean, Indonesian, Malay, Hindi and Turkish'), ('0', 'personal data collected')],
   kim_b='Who is it for?', kim=[('o', 'Opticians', 'Show the customer, measure and calculate.'), ('h', 'Eye doctors', 'Clinical tools for examination, patient education and records.'), ('i', 'For both', 'Learning, games and reference.')],
   arac_say='{} tools', pro_rozet='PRO',
   ekran_b='Inside the app', ekran=[('ana', 'Home: tools grouped by category'), ('studyo-0', 'Lens Demo Studio'), ('miyopikontrol-0', 'Myopia Control'), ('simulator-0', 'Spectacle Lens Simulator'), ('atlas3b-0', '3D Eye Model'), ('t-renk-1', 'Ishihara plates'), ('esel-0', 'Visual acuity chart'), ('iol-0', 'IOL Simulator'), ('kitap-9', 'Opticianry 101'), ('kitapoku-9', 'A page from the book')],
@@ -194,8 +194,8 @@ S12 = {
 }
 
 # Açılış sayfasında 1.4 duyurusu (alt sayfaları Türkçe/İngilizce olduğu için yalnız bu iki dilde).
-HABER14 = {'tr': ('Yeni: 1.4', 'Kendim için düzeni, Mevzuat metinlerini PDF olarak kaydetme, Japonca, Fransızca ve Korece.', 'Yenilikler'),
-           'en': ('New: 1.4', 'A “For myself” mode, PDF export in the Legislation Library, and Japanese, French and Korean.', "What's new")}
+HABER14 = {'tr': ('Yeni: 1.4', 'Kendim için düzeni, Mevzuat metinlerini PDF olarak kaydetme ve yedi yeni dil: Japonca, Fransızca, Çince, Korece, Endonezce, Malayca, Hintçe.', 'Yenilikler'),
+           'en': ('New: 1.4', 'A “For myself” mode, PDF export in the Legislation Library and seven new languages: Japanese, French, Chinese, Korean, Indonesian, Malay and Hindi.', "What's new")}
 T['tr']['ipad_b'], T['en']['ipad_b'] = 'iPad\'de de', 'On iPad too'
 
 LOGO = '<svg viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60 61) scale(.98) translate(-60 -59)"><g fill="currentColor"><rect x="14" y="22" width="28" height="14" rx="3"/><rect x="78" y="22" width="28" height="14" rx="3"/><rect x="25" y="42" width="23" height="12" rx="3"/><rect x="72" y="42" width="23" height="12" rx="3"/><rect x="35" y="60" width="18" height="10" rx="2.5"/><rect x="67" y="60" width="18" height="10" rx="2.5"/><rect x="43.5" y="76" width="13" height="8" rx="2"/><rect x="63.5" y="76" width="13" height="8" rx="2"/></g><circle cx="60" cy="96" r="5.5" fill="#ffd400"/></g></svg>'
@@ -475,9 +475,9 @@ B_YOL = {
 }
 for _d in DILLER: B_YOL[_d] = dict(B_YOL['tr' if _d == 'az' else 'en'], ana='/p/%s.html' % _d)
 EN_ADRES = ['en', 'book', 'privacy', 'terms', 'support', 'whats-new']
-DIL_SIRA = ['tr', 'en', 'es', 'de', 'pt', 'it', 'ar', 'az', 'fr', 'zh', 'ja', 'ko']
+DIL_SIRA = ['tr', 'en', 'es', 'de', 'pt', 'it', 'ar', 'az', 'fr', 'zh', 'ja', 'ko', 'id', 'ms', 'hi']
 # Bayraklar uygulamadaki dil seçimiyle aynı (flag-icons, MIT); Windows emoji bayrak göstermediği için SVG.
-BAYRAK = {'tr': 'tr', 'en': 'us', 'es': 'es', 'de': 'de', 'pt': 'br', 'it': 'it', 'ar': 'sa', 'az': 'az', 'fr': 'fr', 'zh': 'cn', 'ja': 'jp', 'ko': 'kr'}
+BAYRAK = {'tr': 'tr', 'en': 'us', 'es': 'es', 'de': 'de', 'pt': 'br', 'it': 'it', 'ar': 'sa', 'az': 'az', 'fr': 'fr', 'zh': 'cn', 'ja': 'jp', 'ko': 'kr', 'id': 'id', 'ms': 'my', 'hi': 'in'}
 def bayrak(l): return '<img class="bayrak" src="%simg/bayrak/%s.svg" alt="" width="20" height="15" />' % (VARLIK, BAYRAK[l])
 DUNYA = '<svg class="mi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM3.500 12h17M12 3c2.500 2.500 3.700 5.500 3.700 9s-1.200 6.500-3.700 9c-2.500-2.500-3.700-5.500-3.700-9S9.500 5.500 12 3z"/></svg>'
 
