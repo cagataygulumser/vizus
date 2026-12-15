@@ -466,6 +466,28 @@ a{color:var(--mavi)}
 @media (max-width:640px){.kitap-sayi{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 .kf.vurgu h3{padding-right:46px}
 .kitap-v h1{white-space:nowrap;font-size:clamp(34px,5vw,68px)}
+/* Yasal sayfalar: açılır kapanır */
+.yasal-s .not{color:var(--soluk);font-size:15px;margin-bottom:22px}
+.yk-ozet{margin-top:0!important;background:var(--degrade);color:#fff;border-radius:22px;padding:24px 26px;box-shadow:0 24px 50px -34px rgba(10,60,140,.6)}
+.yk-ozet h2{color:#fff!important;font-size:15px!important;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px!important}
+.yk-ozet h2::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sari);margin-left:8px;vertical-align:middle}
+.yk-ozet p{color:#fff!important;font-family:var(--govde)!important;font-size:17.5px!important;line-height:1.6}
+.yk-arac{display:flex;justify-content:space-between;align-items:center;margin:30px 0 -14px;color:var(--soluk);font-size:14.5px;font-weight:600}
+.yk-tum{font:600 14.5px/1 var(--govde);color:var(--mavi);background:var(--mavi-zemin);border:0;border-radius:999px;padding:10px 16px;cursor:pointer}
+.yk-tum:hover{background:#dbe9fb}
+.yasal-s .sk-liste-dis{gap:10px}
+.yk summary{padding:14px 18px!important;gap:14px!important}
+.yk .sk-no{width:42px!important;height:42px!important;border-radius:12px!important;font-size:15px!important;background:var(--mavi-zemin)!important;color:var(--mavi)!important;box-shadow:none!important}
+.yk[open] .sk-no{background:var(--degrade)!important;color:#fff!important}
+.yk .sk-bas h2{margin:0!important;font:700 18px/1.25 var(--baslik)!important;color:var(--murekkep)}
+.yk .sk-bas h2::before,.yk .sk-bas h2::after{content:none!important}
+.yk-ic{padding:0 22px 20px 74px}
+.yk-ic p{font-family:var(--okuma);font-size:17.5px;line-height:1.62;margin:0}
+.yk-ic p+p{margin-top:.8em}
+.yk-obur{display:flex;justify-content:space-between;align-items:center;margin-top:26px;padding:18px 22px;border-radius:18px;border:1px solid var(--cizgi);background:#fff;font:700 17px/1.2 var(--baslik);color:var(--murekkep)!important;text-decoration:none!important}
+.yk-obur span{color:var(--mavi);font-size:20px}
+.yk-obur:hover{border-color:#cfe0f7;box-shadow:0 18px 40px -32px rgba(10,60,140,.5)}
+@media (max-width:640px){.yk summary{padding:12px 14px!important;gap:10px!important}.yk .sk-no{width:36px!important;height:36px!important;font-size:13px!important}.yk .sk-bas h2{font-size:16.5px!important}.yk-ic{padding:0 16px 16px}.yk-ic p{font-size:16.5px}.yk-ozet{padding:20px}.yk-ozet p{font-size:16px!important}}
 
 /* Blogger: iki dilin kabuğu temada birlikte durur; sayfanın diline göre biri gösterilir. */
 .kabuk-en{display:none}

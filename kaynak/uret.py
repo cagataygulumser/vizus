@@ -456,6 +456,44 @@ def kitap(t):
 def swift(s):
     return s.replace('\\"', '"').replace('\\n', '\n')
 
+# Yasal metinlerin açılır kapanır görünümü: metin birebir korunur, yalnızca etiketler sarılır.
+YASAL_UI = {
+ 'gizlilik': ('tr', 'GİZLİLİK', ('kosullar', 'Kullanım koşulları')),
+ 'kosullar': ('tr', 'KULLANIM KOŞULLARI', ('gizlilik', 'Gizlilik politikası')),
+ 'privacy': ('en', 'PRIVACY', ('terms', 'Terms of use')),
+ 'terms': ('en', 'TERMS', ('privacy', 'Privacy policy')),
+}
+def yasal_akordeon(adres, ham):
+    import re
+    d, ust, (obur, obur_ad) = YASAL_UI[adres]
+    bol = re.findall(r'<section><h2>(.*?)</h2>(.*?)</section>', ham, re.S)
+    bas = ham[:ham.index('<section>')]
+    son = ham[ham.rindex('</section>') + len('</section>'):]
+    assert son.strip() == '</article>', son[:80]
+    ozet_ad = ('Kısaca', 'In short')
+    kartlar, ilk = '', ''
+    n = 0
+    for t, ic in bol:
+        if t in ozet_ad and not ilk and not kartlar:
+            ilk = f'<section class="yk-ozet"><h2>{t}</h2>{ic}</section>'
+            continue
+        n += 1
+        kartlar += f'<details class="sk yk"><summary><span class="sk-no">{n:02d}</span><span class="sk-bas"><h2>{t}</h2></span><span class="sk-ok" aria-hidden="true"></span></summary><div class="yk-ic">{ic}</div></details>'
+    ac, kapa = ('Tümünü aç', 'Tümünü kapat') if d == 'tr' else ('Expand all', 'Collapse all')
+    say = f'{n} başlık' if d == 'tr' else f'{n} sections'
+    ara = (f'<div class="yk-arac"><span>{say}</span><button type="button" class="yk-tum" data-ac="{ac}" data-kapa="{kapa}" '
+           'onclick="var a=this.closest(\'article\').querySelectorAll(\'details.yk\'),o=![].every.call(a,function(x){return x.open});'
+           '[].forEach.call(a,function(x){x.open=o});this.textContent=o?this.dataset.kapa:this.dataset.ac">'
+           f'{ac}</button></div>')
+    bag = f'<a class="yk-obur" href="/p/{obur}.html">{obur_ad}<span aria-hidden="true">→</span></a>'
+    bas = bas.replace('<article class="metin">', f'<article class="metin yasal-s"><p class="ust-yazi">{ust}</p>', 1)
+    return f'{bas}{ilk}{ara}<div class="sk-liste-dis">{kartlar}</div>{bag}</article>'
+
+def yasal_metin(h):
+    import re, html as H
+    h = re.sub(r'<p class="ust-yazi">.*?</p>|<div class="yk-arac">.*?</div>|<a class="yk-obur".*?</a>|<span class="sk-no">.*?</span>', '', h)
+    return re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', h))).strip()
+
 def yasal_sayfa(t, bolum, liste, ek):
     d = t['dil']
     ogeler = [(swift(a), swift(b)) for a, b in liste]
@@ -718,7 +756,11 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
     # Yasal sayfalar 15 Aralık'tan beri kaynak/yasal/'dan gelir (yayındaki onaylı metin).
     for adres in ('gizlilik', 'kosullar', 'privacy', 'terms'):
         yp = os.path.join(KOK, 'kaynak', 'yasal', adres + '.html')
-        if os.path.exists(yp): sayfalar[adres] = (sayfalar[adres][0], open(yp, encoding='utf-8').read())
+        if os.path.exists(yp):
+            ham = open(yp, encoding='utf-8').read()
+            yeni = yasal_akordeon(adres, ham)
+            assert yasal_metin(yeni) == yasal_metin(ham), adres + ': yasal metin değişti'
+            sayfalar[adres] = (sayfalar[adres][0], yeni)
     zincir = ''
     for i, (adres, (baslik, govde)) in enumerate(sayfalar.items()):
         tam = baslik if 'Vizus' in baslik else baslik + ' | Vizus'
