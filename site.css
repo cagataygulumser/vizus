@@ -293,3 +293,80 @@ summary small::after{font-weight:500}
 .ekranlar.ipad .serit figure{width:min(380px,78vw)}
 .ekranlar.ipad .serit img{border-radius:20px}
 html[lang=ko] main{word-break:keep-all}
+
+/* ===== Yeni tema (15 Aralık 2026): uygulama simgesiyle aynı degrade #3FA0FF → #0A5FD1, sarı vurgu ===== */
+:root{--mavi:#0A5FD1;--acik:#3FA0FF;--sari:#FFD400;--mavi-zemin:#e6f1ff;--degrade:linear-gradient(135deg,#3FA0FF 0%,#0A5FD1 100%);--cerceve:#0c1322}
+a{color:var(--mavi)}
+.marka svg{background:var(--degrade);box-shadow:0 6px 14px -8px rgba(10,95,209,.8)}
+.ust nav a[aria-current]{background:var(--mavi-zemin);color:var(--mavi)}
+.ok{color:var(--mavi)}
+.sayilar b{color:var(--mavi)}
+/* Açılış: degrade zemin, beyaz başlık, sarı vurgu */
+.vitrin{background:var(--degrade);color:#fff;position:relative;isolation:isolate}
+.vitrin::before,.vitrin::after{content:"";position:absolute;z-index:-1;border-radius:50%;border:2px solid rgba(255,255,255,.14);pointer-events:none}
+.vitrin::before{width:62vw;aspect-ratio:1;left:-24vw;top:-30vw}
+.vitrin::after{width:46vw;aspect-ratio:1;right:-14vw;bottom:-26vw}
+.vitrin h1{color:#fff;font-weight:700}
+.vitrin h1 .vurgu{color:var(--sari)}
+.v-alt{color:rgba(255,255,255,.9)}
+.vitrin .not{color:#dcebff}
+.vitrin .haber{color:#eaf3ff}
+.vitrin .haber .rozet{background:var(--sari);color:#0f1b3d;font-weight:700}
+.vitrin .haber a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.v-sahne::before{background:radial-gradient(closest-side,rgba(255,255,255,.28) 0,rgba(255,255,255,0) 100%)}
+.v-arka::after{display:none}
+.v-arka{opacity:1;filter:saturate(.9) brightness(.97)}
+.v-ikonlar img{position:absolute;z-index:2;width:64px;height:64px;padding:9px;background:#fff;border-radius:18px;box-shadow:0 18px 30px -16px rgba(6,40,100,.55)}
+.v-ikonlar img:nth-child(1){left:-4%;top:16%;transform:rotate(-8deg)}
+.v-ikonlar img:nth-child(2){left:2%;top:58%;transform:rotate(6deg);width:54px;height:54px}
+.v-ikonlar img:nth-child(3){right:-2%;top:10%;transform:rotate(7deg)}
+.v-ikonlar img:nth-child(4){right:4%;top:52%;transform:rotate(-6deg);width:54px;height:54px}
+@media (max-width:980px){.v-ikonlar{display:none}}
+/* Cihaz çerçeveleri (CSS ile çizilir; Apple görseli kullanılmaz). Çerçeve ekranın gölgesiyle çizilir, ölçüler cihaz genişliğine (cqw) göre. */
+.cihaz{position:relative;container-type:inline-size;filter:drop-shadow(0 26px 30px rgba(10,30,70,.28))}
+.cihaz .ekran{position:relative;overflow:hidden;background:#fff;margin:3.8cqw;box-shadow:0 0 0 3.8cqw var(--cerceve),0 0 0 calc(3.8cqw + 1.5px) #4a546c}
+.cihaz img{display:block;width:100%;height:auto;border:0!important;border-radius:0!important;box-shadow:none!important;background:none!important;transform:none!important;margin:0!important}
+.cihaz.telefon .ekran{border-radius:12cqw;aspect-ratio:660/1434}
+.cihaz.telefon::before,.cihaz.telefon::after{content:"";position:absolute;width:3px;background:#3a435a;border-radius:2px}
+.cihaz.telefon::before{left:-2px;top:20%;height:9%;box-shadow:0 -34px 0 0 #3a435a}
+.cihaz.telefon::after{right:-2px;top:26%;height:14%}
+.durum{position:absolute;left:0;right:0;top:0;height:6.3%;display:flex;align-items:center;padding:0 7.5% 0 12%;pointer-events:none}
+.durum b{font:600 4.6cqw/1 var(--govde);color:#0f1b3d;letter-spacing:-.01em}
+.durum i{position:absolute;left:50%;top:22%;transform:translateX(-50%);width:30%;height:56%;background:#000;border-radius:999px}
+.durum::after{content:"";margin-left:auto;width:19%;height:40%;background:no-repeat right center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 16'%3E%3Cg fill='%230f1b3d'%3E%3Crect x='0' y='10' width='3.5' height='5' rx='1'/%3E%3Crect x='5.5' y='7' width='3.5' height='8' rx='1'/%3E%3Crect x='11' y='4' width='3.5' height='11' rx='1'/%3E%3Crect x='16.5' y='1' width='3.5' height='14' rx='1'/%3E%3Cpath d='M34 4.2a11 11 0 0 1 14 0l-1.8 2a8.2 8.2 0 0 0-10.4 0zM37.1 7.7a6.2 6.2 0 0 1 7.8 0L43 9.8a3.4 3.4 0 0 0-4 0zM41 14l-2-2.3a2.9 2.9 0 0 1 4 0z'/%3E%3Crect x='53' y='2' width='20' height='12' rx='3.5' fill='none' stroke='%230f1b3d' stroke-opacity='.45' stroke-width='1.4'/%3E%3Crect x='55' y='4' width='15' height='8' rx='2'/%3E%3Crect x='74' y='6' width='1.6' height='4' rx='.8' fill-opacity='.45'/%3E%3C/g%3E%3C/svg%3E")}
+.cihaz.tablet .ekran{margin:3.2cqw;box-shadow:0 0 0 3.2cqw var(--cerceve),0 0 0 calc(3.2cqw + 1.5px) #4a546c;border-radius:2.6cqw;aspect-ratio:834/1210}
+.cihaz.tablet::after{content:"";position:absolute;left:50%;top:1.2%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#2b3450}
+/* Açılıştaki iki telefon */
+.v-telefon.cihaz{border:0;border-radius:0;overflow:visible;background:none;box-shadow:none;aspect-ratio:auto}
+.v-telefon .ekran img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v-telefon .durum{z-index:2}
+/* Uygulamadan ve iPad şeritleri */
+.serit{padding-top:14px;padding-bottom:34px}
+.serit figure{width:min(250px,62vw)}
+.ekranlar.ipad .serit figure{width:min(360px,76vw)}
+@media (min-width:1180px){.ekranlar.ipad .serit{justify-content:center}}
+/* Kitap tanıtımında telefon */
+.kitap-t>.cihaz{width:min(240px,58vw)}
+.kahraman-gorsel>.cihaz{width:min(320px,72vw)}
+.kahraman-gorsel.ikili>.cihaz{width:min(240px,42vw)}
+.kahraman-gorsel.ikili>.cihaz+.cihaz{margin:56px 0 0 -64px}
+/* 1.4 ile gelen yeni araçlar */
+.yeni14 h2{margin-bottom:26px}
+.yeni14 h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;background:var(--sari);margin-top:14px}
+.y14{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.y14 li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--cizgi);border-radius:18px;padding:16px 16px 18px}
+.y14 .ai{flex:none;width:48px;height:48px;padding:6px;border-radius:13px;background:var(--mavi-zemin)}
+.y14 b{display:inline;font:600 16.5px/1.25 var(--govde);color:var(--murekkep)}
+.y14 span{display:block;color:var(--soluk);font-size:14.5px;margin-top:4px;line-height:1.45}
+/* PRO kartı: degrade */
+.pro-b>div{background:var(--degrade);box-shadow:0 30px 60px -36px rgba(10,95,209,.7)}
+.pro-b .giris{color:#eaf3ff}
+.pro-b .not{color:#d6e8ff}
+.pro-b .tik li::before{color:var(--sari)}
+.dugme{background:var(--mavi)}
+.alt{background:#0b1f45}
+.v-arka.cihaz{position:absolute}
+.v-ikonlar img:nth-child(3){right:-7%;top:12%}
+.v-ikonlar img:nth-child(4){right:-3%;top:60%}
+.v-ikonlar img:nth-child(1){left:-12%}
+.v-ikonlar img:nth-child(2){left:-7%}

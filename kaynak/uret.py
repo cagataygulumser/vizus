@@ -58,7 +58,7 @@ _sy = open(os.path.join(UYG, 'Model/SurumYenilikleri.swift'), encoding='utf-8').
 SURUM14 = re.findall(r'\("[^"]+", "((?:[^"\\]|\\.)*)", "((?:[^"\\]|\\.)*)"\)', _sy)
 SURUM14_TARIH = ('Aralık 2026', 'December 2026')
 # 1.3 notları (uygulamadaki liste 1.4'e geçti; site için sabit).
-SURUM13 = {'tr': [('Yeni diller', "Uygulama, bütün araçlar ve Optisyenlik 101 kitabı artık birçok dilde. Dili Ayarlar'dan bayrağına dokunarak seçin."), ('Katman katman 3B göz modeli', "Canlı Göz Atlası'nda gerçek anatomi verisine dayanan yeni model: katmanları ayırın, kesit açın, parçaya dokununca adını görün."), ('Ana ekranı düzenleyin', 'Bölümleri gösterin, gizleyin, sırasını değiştirin; yaklaşan günler yana kayan tek bir şeritte.'), ('Müşteri ve Sipariş Defteri', 'Reçete ve siparişleri müşteri müşteri kaydedin, durumunu izleyin. PRO ile kullanılır; kayıtlarınızı her zaman görüp dışa aktarabilirsiniz.'), ('Defter yedeği ve PDF', "Ders Defteri yedekleri artık Vizus'a özel bir dosyada; notlarınızı PDF olarak da dışa aktarabilirsiniz."), ('Gerçek Ishihara ve Stilling plakaları', "Renk Testi'nde artık gerçek tarihî plakalar: Ishihara ile kırmızı-yeşil tarama, Stilling ile sayı okuma."), ('Mevzuat kitap gibi', "Mevzuat Kütüphanesi'nde kaldığınız yerden devam edin, maddeleri kaydedin ve paylaşın."), ('Güncellemeden haberiniz olsun', 'Yeni sürüm çıktığında uygulama haber verir; her güncellemeden sonra bu ekran neler değiştiğini gösterir.')], 'en': [('New languages', 'The app, every tool and the Optics 101 book now come in many languages. Pick yours in Settings by tapping its flag.'), ('Layer-by-layer 3D eye model', 'A new model in the Living Eye Atlas, built on real anatomical data: separate the layers, open a cross-section and tap a part to see its name.'), ('Arrange your home screen', 'Show, hide and reorder sections; upcoming days now sit in a single strip you can swipe.'), ('Customer and Order Book', 'Record prescriptions and orders customer by customer and track their status. Works with PRO; you can always view and export your records.'), ('Notebook backup and PDF', 'Notebook backups now use a Vizus-only file type, and you can also export your notes as a PDF.'), ('Genuine Ishihara and Stilling plates', 'The Colour Test now uses genuine historical plates: Ishihara for red-green screening, Stilling for reading numbers.'), ('Legislation that reads like a book', 'Pick up where you left off in the Legislation Library, save articles and share them.'), ('Stay up to date', 'The app lets you know when a new version is out, and after each update this screen shows what has changed.')]}
+SURUM13 = {'tr': [('Yeni diller', "Uygulama, bütün araçlar ve Optisyenlik 101 kitabı artık birçok dilde. Dili Ayarlar'dan bayrağına dokunarak seçin."), ('Katman katman 3B göz modeli', "3B Göz Modeli'nde gerçek anatomi verisine dayanan yeni model: katmanları ayırın, kesit açın, parçaya dokununca adını görün."), ('Ana ekranı düzenleyin', 'Bölümleri gösterin, gizleyin, sırasını değiştirin; yaklaşan günler yana kayan tek bir şeritte.'), ('Müşteri ve Sipariş Defteri', 'Reçete ve siparişleri müşteri müşteri kaydedin, durumunu izleyin. PRO ile kullanılır; kayıtlarınızı her zaman görüp dışa aktarabilirsiniz.'), ('Defter yedeği ve PDF', "Ders Defteri yedekleri artık Vizus'a özel bir dosyada; notlarınızı PDF olarak da dışa aktarabilirsiniz."), ('Gerçek Ishihara ve Stilling plakaları', "Renk Testi'nde artık gerçek tarihî plakalar: Ishihara ile kırmızı-yeşil tarama, Stilling ile sayı okuma."), ('Mevzuat kitap gibi', "Mevzuat Kütüphanesi'nde kaldığınız yerden devam edin, maddeleri kaydedin ve paylaşın."), ('Güncellemeden haberiniz olsun', 'Yeni sürüm çıktığında uygulama haber verir; her güncellemeden sonra bu ekran neler değiştiğini gösterir.')], 'en': [('New languages', 'The app, every tool and the Optics 101 book now come in many languages. Pick yours in Settings by tapping its flag.'), ('Layer-by-layer 3D eye model', 'A new 3D eye model, built on real anatomical data: separate the layers, open a cross-section and tap a part to see its name.'), ('Arrange your home screen', 'Show, hide and reorder sections; upcoming days now sit in a single strip you can swipe.'), ('Customer and Order Book', 'Record prescriptions and orders customer by customer and track their status. Works with PRO; you can always view and export your records.'), ('Notebook backup and PDF', 'Notebook backups now use a Vizus-only file type, and you can also export your notes as a PDF.'), ('Genuine Ishihara and Stilling plates', 'The Colour Test now uses genuine historical plates: Ishihara for red-green screening, Stilling for reading numbers.'), ('Legislation that reads like a book', 'Pick up where you left off in the Legislation Library, save articles and share them.'), ('Stay up to date', 'The app lets you know when a new version is out, and after each update this screen shows what has changed.')]}
 SURUM13_TARIH = ('Aralık 2026', 'December 2026')
 # Uygulamadaki dil notu yalnız Japonca ve Fransızcayı sayar; sitede Korece de yazılır.
 SURUM14_DIL = {'tr': ('Japonca, Fransızca ve Korece', 'Uygulama ve Optisyenlik 101 kitabı artık Japonca, Fransızca ve Korece de kullanılabilir. Dili Ayarlar\'dan seçin.'),
@@ -194,8 +194,40 @@ S12 = {
 }
 
 # Açılış sayfasında 1.4 duyurusu (alt sayfaları Türkçe/İngilizce olduğu için yalnız bu iki dilde).
-HABER14 = {'tr': ('Yeni: 1.4', 'Kendim için düzeni, Mevzuat metinlerini PDF olarak kaydetme ve yedi yeni dil: Japonca, Fransızca, Çince, Korece, Endonezce, Malayca, Hintçe.', 'Yenilikler'),
-           'en': ('New: 1.4', 'A “For myself” mode, PDF export in the Legislation Library and seven new languages: Japanese, French, Chinese, Korean, Indonesian, Malay and Hindi.', "What's new")}
+HABER14 = {'tr': ('Yeni: 1.4', 'Çerçeve Tarayıcı, Nistagmus İzleyici, Göz Kırpma Sayacı, Damar Görüntüleme, Kendim için düzeni ve yedi yeni dil.', 'Yenilikler'),
+           'en': ('New: 1.4', 'Frame Scanner, Nystagmus Tracker, Blink Counter, Surface Vessel View, a “For myself” mode and seven new languages.', "What's new")}
+# Uygulamadaki 1.4 notlarında olmayan, sitede yazılan yeni araçlar (yalnız tr/en Yenilikler sayfası).
+SURUM14_EK = {'tr': [('Çerçeve Tarayıcı', 'Çerçevenin fotoğrafından cam şeklini çıkarır, reçeteye göre 3B kalınlık önizlemesi gösterir. PRO ile kullanılır; günde 3 ücretsiz deneme.'),
+                     ('Nistagmus İzleyici ve Göz Kırpma Sayacı', 'Göz hekimleri için iki yeni muayene aracı: kamerayla göz hareketini kaydedip çözümleyin; kırpma sıklığını ve kırpmalar arası süreyi ölçün.'),
+                     ('Damar Görüntüleme', 'Kamera görüntüsünde yüzeydeki damarları belirginleştirir.'),
+                     ('Formül Kartları', 'En çok kullanılan 26 optik formül; konu konu çevirin, tekrar edin.'),
+                     ('Sesli Görme Testi', 'Rakamı sesli söyleyin; kamera mesafeyi ölçer. İsterseniz ikinci bir telefon uzaktan kumanda olur.')],
+              'en': [('Frame Scanner', 'Takes the lens shape from a photo of the frame and shows a 3D thickness preview for the prescription. Works with PRO; 3 free tries a day.'),
+                     ('Nystagmus Tracker and Blink Counter', 'Two new examination tools for eye doctors: record and analyse eye movement with the camera; measure blink rate and the time between blinks.'),
+                     ('Surface Vessel View', 'Makes surface vessels easier to see in the camera image.'),
+                     ('Formula Cards', 'The 26 most used optical formulas; flip and review them topic by topic.'),
+                     ('Voice Vision Test', 'Say the digit out loud; the camera measures the distance. A second phone can serve as a remote control.')]}
+# Açılışta "1.4 ile gelen yeni araçlar" kartları (araç adı ve açıklaması uygulamanın çevirisinden).
+YENI14 = ['tarayici', 'nistagmus', 'kirpma', 'damar', 'mksimulator', 'formulkart', 't-sesli', 'guneskat']
+YENI14_B = {'tr': '1.4 ile gelen yeni araçlar', 'en': 'New tools in 1.4', 'es': 'Nuevas herramientas en la 1.4', 'de': 'Neue Werkzeuge in 1.4',
+            'pt': 'Novas ferramentas na 1.4', 'it': 'Nuovi strumenti nella 1.4', 'ar': 'أدوات جديدة في الإصدار 1.4', 'az': '1.4-də yeni alətlər',
+            'fr': 'Nouveaux outils de la 1.4', 'zh': '1.4 版新增工具', 'ja': '1.4 の新しいツール', 'ko': '1.4의 새 도구',
+            'id': 'Alat baru di 1.4', 'ms': 'Alat baharu dalam 1.4', 'hi': '1.4 में नए टूल'}
+# Açılış başlığında sarı vurgulanan son bölüm (virgülsüz başlıklar için; ötekiler son virgülden bölünür).
+VURGU = {'tr': 'tek uygulamada.', 'de': 'in einer App.', 'pt': 'em um só app.', 'az': 'bir tətbiqdə.', 'ko': '앱 하나에.'}
+def baslik_vurgu(d, h):
+    v = VURGU.get(d)
+    if v and h.endswith(v):
+        return e(h[:-len(v)]) + '<span class="vurgu">' + e(v) + '</span>'
+    i = max(h.rfind(c) for c in (',', '，', '、', '،'))
+    if i < 0: return e(h)
+    return e(h[:i + 1]) + ' <span class="vurgu">' + e(h[i + 1:].strip()) + '</span>'
+# Cihaz çizimleri: Apple görseli değil, CSS ile çizilmiş sade çerçeve. Durum çubuğu ekran görüntüsündeki boş şeride oturur.
+DURUM = '<span class="durum" aria-hidden="true"><b>9:41</b><i></i></span>'
+def telefon(ic, sinif=''):
+    return f'<div class="cihaz telefon{sinif}"><div class="ekran">{ic}{DURUM}</div></div>'
+def tablet(ic):
+    return f'<div class="cihaz tablet"><div class="ekran">{ic}</div></div>'
 T['tr']['ipad_b'], T['en']['ipad_b'] = 'iPad\'de de', 'On iPad too'
 
 LOGO = '<svg viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60 61) scale(.98) translate(-60 -59)"><g fill="currentColor"><rect x="14" y="22" width="28" height="14" rx="3"/><rect x="78" y="22" width="28" height="14" rx="3"/><rect x="25" y="42" width="23" height="12" rx="3"/><rect x="72" y="42" width="23" height="12" rx="3"/><rect x="35" y="60" width="18" height="10" rx="2.5"/><rect x="67" y="60" width="18" height="10" rx="2.5"/><rect x="43.5" y="76" width="13" height="8" rx="2"/><rect x="63.5" y="76" width="13" height="8" rx="2"/></g><circle cx="60" cy="96" r="5.5" fill="#ffd400"/></g></svg>'
@@ -225,7 +257,7 @@ def sayfa(t, anahtar, baslik, ozet, govde, yol, es_yol, sinif=''):
 <meta property="og:image" content="{ALAN}/img/paylasim-{t['dil']}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6839302205">
-<meta name="theme-color" content="#0b2a5c">
+<meta name="theme-color" content="#0A5FD1">
 <link rel="icon" href="/ikon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/ikon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -314,7 +346,8 @@ def ana(t):
             ogeler = ''.join('<li>%s<div><b>%s</b>%s%s<span>%s</span></div></li>' % (sim(a, 38), e(ad(a)), ' <i class="pro">PRO</i>' if a[0] in PRO_ARAC else '', ' <i class="pro yeni">1.2</i>' if a[0] in YENI12 or (d == 'en' and a[0] in EN_YENI12) else '', e(kisa(a))) for a in liste)
             gr += f'<details><summary>{sim(liste[0], 44)}<span>{e(gad(gid, gtr, gen))}</span><small>{t["arac_say"].format(len(liste))}</small></summary><ul class="arac ikonlu">{ogeler}</ul></details>'
         kim += f'<section class="kim-s"><h3>{e(kb)}</h3><p>{e(ka)}</p>{gr}</section>'
-    ekran = ''.join(f'<figure><img src="/img/{il}-{k}.jpg" alt="{e(a)}" width="660" height="1434" loading="lazy"><figcaption>{e(a)}</figcaption></figure>' for k, a in t['ekran'])
+    ekran = ''.join(f'<figure>{telefon(f"<img src=\"/img/{il}-{k}.jpg\" alt=\"{e(a)}\" width=\"660\" height=\"1434\" loading=\"lazy\">")}<figcaption>{e(a)}</figcaption></figure>' for k, a in t['ekran'])
+    yeni14 = ''.join('<li><img class="ai" src="/img/ikon/%s.webp" alt="" width="48" height="48" loading="lazy"><div><b>%s</b>%s<span>%s</span></div></li>' % (a[0], e(ad(a)), ' <i class="pro">PRO</i>' if a[0] in PRO_ARAC else '', e(kisa(a))) for i in YENI14 for a in araclar if a[0] == i)
     sayi = ''.join(f'<div><b>{s}</b><span>{e(a)}</span></div>' for s, a in t['sayi'])
     satir = ''.join(f'<span class="s{i}">{e(s)}</span>' for i, s in enumerate(t['h1']))
     rozet = '' if KITAP_YAYINDA else f'<span class="rozet">{e(t["yakinda"])}</span>'
@@ -324,25 +357,27 @@ def ana(t):
     h14 = HABER14.get(d)
     haber14 = f'<p class="haber"><span class="rozet">{e(h14[0])}</span> {e(h14[1])} <a href="{t["yol"]["yeni"]}">{e(h14[2])}</a></p>' if h14 else ''
     ek = dict(t['ekran'])
-    ipad = ''.join(f'<figure><img src="/img/{il}-ipad-{k}.jpg" alt="{e(ek[a])}" width="834" height="1210" loading="lazy"><figcaption>{e(ek[a])}</figcaption></figure>' for k, a in (('ana', 'ana'), ('studyo', 'studyo-0'), ('esel', 'esel-0')))
+    ipad = ''.join(f'<figure>{tablet(f"<img src=\"/img/{il}-ipad-{k}.jpg\" alt=\"{e(ek[a])}\" width=\"834\" height=\"1210\" loading=\"lazy\">")}<figcaption>{e(ek[a])}</figcaption></figure>' for k, a in (('ana', 'ana'), ('studyo', 'studyo-0'), ('esel', 'esel-0')))
     haber = haber14 if SURUM12_YAYINDA else f'<p class="haber"><span class="rozet">{e(t["yeni12"])}</span> {e(t["haber12"])} <a href="{t["yol"]["yeni"]}">{e(t["haber_git"])}</a></p>'
     v = t['vitrin']
+    suslu = '<div class="v-ikonlar" aria-hidden="true">' + ''.join(f'<img src="/img/ikon/{i}.webp" alt="" width="96" height="96">' for i in ('esel', 'studyo', 'tarayici', 'formulkart')) + '</div>'
     def resimler(kay):
         return ''.join(f'<img src="/img/{il}-{k}.jpg" alt="{e(a) if i == kay and kay == 0 else ""}" width="660" height="1434"{" class=\"acik\"" if i == kay else " loading=\"lazy\""}>' for i, (k, a, _, _) in enumerate(v))
     secici = ''.join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}">{e(a)}</button>' for i, (k, a, soz, aci) in enumerate(v))
     g = f'''<section class="vitrin">
   <div class="v-ic">
     <div class="v-yazi">
-      <h1>{e(t['h_sabit'])}</h1>
+      <h1>{baslik_vurgu(d, t['h_sabit'])}</h1>
       <p class="v-alt">{e(t['h_alt'])}</p>
       <div class="v-indir">{indir(t)}<p class="not">{e(t['ucretsiz'])}</p></div>
       {haber}
     </div>
-    <div class="v-sahne"><div class="v-telefon v-arka" aria-hidden="true">{resimler(1)}</div><div class="v-telefon v-on">{resimler(0)}</div></div>
+    <div class="v-sahne"><div class="v-telefon v-arka cihaz telefon" aria-hidden="true"><div class="ekran">{resimler(1)}{DURUM}</div></div><div class="v-telefon v-on cihaz telefon"><div class="ekran">{resimler(0)}{DURUM}</div></div>{suslu}</div>
   </div>
   <div class="v-secici" role="group" aria-label="{e(t['vitrin_ad'])}"><div class="v-serit">{secici}</div></div>
 </section>
 <section class="sayilar" aria-label="{e(t['baslik'])}">{sayi}</section>
+<section class="yeni14"><h2>{e(YENI14_B.get(d, YENI14_B['en']))}</h2><ul class="y14">{yeni14}</ul></section>
 <section class="kim"><h2>{e(t['kim_b'])}</h2><div class="kim-iz">{kim}</div></section>
 <section class="ekranlar"><h2>{e(t['ekran_b'])}</h2><div class="serit" tabindex="0">{ekran}</div></section>
 <section class="ekranlar ipad"><h2>{e(t.get('ipad_b', 'iPad'))}</h2><div class="serit" tabindex="0">{ipad}</div></section>
@@ -356,7 +391,7 @@ def ana(t):
   </div>
 </section>
 <section class="kitap-t">
-  <img src="/img/{il}-{t.get('kitap_img', 'kitap-9')}.jpg" alt="{e(t['kitap_b'])}" width="660" height="1434" loading="lazy">
+  {telefon(f'<img src="/img/{il}-{t.get("kitap_img", "kitap-9")}.jpg" alt="{e(t["kitap_b"])}" width="660" height="1434" loading="lazy">')}
   <div>
     {rozet}
     <h2>{e(t['kitap_b'])}</h2>
@@ -392,7 +427,7 @@ def kitap(t):
     {rozet}
     {indir(t)}
   </div>
-  <div class="kahraman-gorsel ikili"><img src="/img/{d}-kitap-9.jpg" alt="{e(k['h1'])}" width="660" height="1434"><img src="/img/{d}-kitapoku-9.jpg" alt="" width="660" height="1434"></div>
+  <div class="kahraman-gorsel ikili">{telefon(f'<img src="/img/{d}-kitap-9.jpg" alt="{e(k["h1"])}" width="660" height="1434">')}{telefon('<img src="/img/%s-kitapoku-9.jpg" alt="" width="660" height="1434">' % d)}</div>
 </section>
 <section class="izgara"><h2>{e(k['ne_b'])}</h2><div class="uclu">{ne}</div></section>
 <section class="icindekiler"><h2>{e(k['icin_b'])}</h2>{ic}</section>
@@ -432,6 +467,7 @@ def yenilik(t):
     l11 = ''.join(f'<li><span>{e(m)}</span></li>' for m in yy['s11_m'])
     l12 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in S12[d])
     l14 = ''.join(f'<li><b>{e(SURUM14_DIL[d][0] if a == "Japonca ve Fransızca" else Y(swift(a), d))}</b><span>{e(SURUM14_DIL[d][1] if a == "Japonca ve Fransızca" else Y(swift(b), d))}</span></li>' for a, b in SURUM14)
+    l14 += ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in SURUM14_EK.get(d, []))
     l13 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in SURUM13[d])
     t12 = SURUM12_TARIH[0 if d == 'tr' else 1] if SURUM12_YAYINDA else ('yakında' if d == 'tr' else 'coming soon')
     return f'''<article class="metin"><h1>{e(yy['h1'])}</h1>
@@ -607,7 +643,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
 <meta content='{VARLIK}img/paylasim-tr.jpg' property='og:image'/>
 <meta content='summary_large_image' name='twitter:card'/>
 <meta content='app-id=6839302205' name='apple-itunes-app'/>
-<meta content='#0b2a5c' name='theme-color'/>
+<meta content='#0A5FD1' name='theme-color'/>
 <link href='{VARLIK}ikon.svg' rel='icon' type='image/svg+xml'/>
 <link href='{VARLIK}ikon-180.png' rel='apple-touch-icon'/>
 <link href='https://fonts.googleapis.com' rel='preconnect'/>
@@ -652,6 +688,10 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
      'privacy': (en['g']['baslik'], yasal_sayfa(en, 'g', GIZ, [en['ek_giz']] + en['ek_giz_and'])), 'terms': (en['s']['baslik'], yasal_sayfa(en, 's', SART, [en['ek_sart']] + en['ek_sart_and'])),
     }
     for d in DILLER: sayfalar[d] = (T[d]['baslik'], ana(T[d]))
+    # Yasal sayfalar 15 Aralık'tan beri kaynak/yasal/'dan gelir (yayındaki onaylı metin).
+    for adres in ('gizlilik', 'kosullar', 'privacy', 'terms'):
+        yp = os.path.join(KOK, 'kaynak', 'yasal', adres + '.html')
+        if os.path.exists(yp): sayfalar[adres] = (sayfalar[adres][0], open(yp, encoding='utf-8').read())
     zincir = ''
     for i, (adres, (baslik, govde)) in enumerate(sayfalar.items()):
         tam = baslik if 'Vizus' in baslik else baslik + ' | Vizus'
@@ -662,7 +702,8 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
     open(os.path.join(cik, 'tema.xml'), 'w', encoding='utf-8').write(tema)
     liste = []
     for adres, (baslik, govde) in sayfalar.items():
-        open(os.path.join(cik, 'sayfalar', adres + '.html'), 'w', encoding='utf-8').write(xhtml(govde))
+        ham = os.path.exists(os.path.join(KOK, 'kaynak', 'yasal', adres + '.html'))
+        open(os.path.join(cik, 'sayfalar', adres + '.html'), 'w', encoding='utf-8').write(govde if ham else xhtml(govde))
         liste.append({'adres': adres, 'baslik': baslik})
     json.dump(liste, open(os.path.join(cik, 'sayfalar.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     ELMA = eski_elma
