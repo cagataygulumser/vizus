@@ -99,10 +99,10 @@ T = {
   yakinda='1.1 sürümüyle geliyor', yeni12='1.2 ile geliyor', haber12='%d oyun, Ders Defteri, mevzuatın güncel metni ve yeni kitap okuyucu.' % N_OYUN, haber_git='Neler geliyor?',
   k=dict(
    baslik='Optisyenlik 101: Optisyenler ve öğrenciler için saha rehberi', ozet='18 bölümlük optisyenlik saha rehberi Vizus uygulamasında: reçete okuma, ölçüm, camlar, çerçeveler, atölye ve şikâyet çözümü. İlk bölüm ücretsiz.',
-   ust='KİTAP', h1='Optisyenlik 101', alt='Optisyenler ve öğrenciler için saha rehberi. Yaklaşık on yıllık mağaza tecrübesinden süzülen 18 bölüm; Vizus\'un içinde, araçlarla birlikte.', yazar='Çağatay Gülümser',
+   ust='KİTAP', h1='Optisyenlik 101', alt='Optisyenler ve öğrenciler için saha rehberi. Yaklaşık on yıllık mağaza tecrübesinden süzülen 18 bölüm; Vizus\'un içinde, araçlarla birlikte.', yazar='Optisyen Çağatay Gülümser',
    ne_b='İçinde ne var?', ne=[('18 bölüm, 6 ek', 'Meslekten reçeteye, camdan atölyeye, şikâyet çözümünden mağaza işleyişine sahada gereken her konu.'), ('Sorular ve cevapları', 'Her bölümün sonunda özet ve kendinizi sınayacağınız sorular; cevap bir dokunuşla açılır.'), ('İşaretlenebilir kontrol listeleri', 'Teslim, ölçüm ve sipariş listelerini iş başında tek tek işaretleyin.'), ('Araçlarla birlikte çalışır', 'Okuduğunuz konunun Vizus aracı bölümün başında; tek dokunuşla açılır.'), ('Yazdırılabilir formlar', 'Teslim kontrol listesi ve şikâyet kayıt formu paylaşılabilir, yazdırılabilir.'), ('İnternetsiz okunur', 'Kitabın tamamı uygulamanın içindedir; arama, yer imi ve kaldığın yerden devam.')],
    icin_b='İçindekiler', kisim=[('I', 'Mesleğe giriş', ['Okuldan mağazaya: hoş geldiniz', 'Optisyenin yasal çerçevesi ve etik']), ('II', 'Göz ve görme', ['Gözün yapısı ve görme nasıl oluşur', 'Kırma kusurları', 'Optisyenin tanıması gereken göz hastalıkları ve kırmızı bayraklar', 'Çocuklar, yaşlılar ve özel durumlar']), ('III', 'Reçete ve ölçüm', ['Reçete okuma ve yorumlama', 'Ölçüm: PD, montaj yüksekliği ve çerçeve açıları']), ('IV', 'Camlar, çerçeveler, kontak lens', ['Gözlük camları', 'Multifokal ve progresif camlar', 'Çerçeveler ve çerçeve seçimi', 'Kontak lens temelleri']), ('V', 'Atölye', ['Atölye: aletler, fokometre ve cam işleme', 'Çerçeve ayarı ve tamir']), ('VI', 'Şikâyet çözümü', ['"Yeni gözlüğümle göremiyorum": sistematik sorun giderme']), ('VII', 'Mağaza, iletişim, kariyer', ['Müşteri iletişimi ve dürüst danışmanlık', 'Mağaza işleyişi', 'Kariyer ve sürekli öğrenme'])],
-   ucret_b='Ne ücretsiz, ne ücretli?', ucret=[('Ücretsiz', 'İçindekiler, 1. bölümün tamamı ve her bölümün ilk başlığı.'), ('Kitabın tamamı', 'Tek seferlik satın alma; abonelik değildir. ₺399,99.'), ('Vizus PRO aboneleri', 'Aynı kitap indirimli: ₺249,99.'), ('İki dil', 'Tek satın alma Türkçe ve İngilizce sürümü birlikte açar; aynı Apple hesabındaki bütün cihazlarınızda geçerlidir.')],
+   ucret_b='Ne ücretsiz, ne ücretli?', ucret=[('Ücretsiz', 'İçindekiler, 1. bölümün tamamı ve her bölümün ilk başlığı.'), ('Kitabın tamamı', 'Tek seferlik satın alma; abonelik değildir. ₺399,99.'), ('Vizus PRO aboneleri', 'Aynı kitap indirimli: ₺249,99.'), ('15 dilde', 'Kitap uygulamanın 15 dilinin hepsinde okunur; tek satın alma hepsini açar ve aynı Apple hesabındaki bütün cihazlarınızda geçerlidir.')],
    uyari='Kitaptaki mevzuat bilgileri yazım tarihindeki duruma göredir; uygulamada her zaman güncel metni esas alın. Göz sağlığı bölümleri bir optisyenin gözüyle yazılmıştır; hiçbir cümlesi tanı ya da tedavi amacı taşımaz.'),
   d=dict(baslik='Destek', ozet='Vizus için yardım, sık sorulan sorular ve iletişim.', h1='Destek', alt='Bir sorun mu var, bir araç mı eksik? Yazın, yanıtlayalım.', yaz='E-posta gönder',
    sss=[('Vizus ücretli mi?', 'İndirmesi ücretsizdir ve araçların çoğu ücretsiz çalışır. Seçkin araçlar PRO olmadan günde üç kez denenebilir.'), ('PRO aboneliğimi nasıl iptal ederim?', 'iPhone ya da iPad\'de Ayarlar > adınız > Abonelikler bölümünden. Abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse yenilenir.'), ('Satın aldığım PRO ya da kitap yeni cihazımda görünmüyor.', 'Aynı Apple hesabıyla giriş yapıp satın alma ekranındaki "Satın almayı geri yükle" düğmesine dokunun.'), ('İade alabilir miyim?', 'Ödemeler Apple tarafından işlenir; iade talebini reportaproblem.apple.com adresinden Apple\'a yaparsınız.'), ('Verilerim bir yere gönderiliyor mu?', 'Hayır. Hesap yoktur; girdiğiniz değerler, kayıtlar ve kamera görüntüsü yalnızca cihazınızda kalır.'), ('Android sürümü var mı?', 'Android sürümü kapalı testte; yakında Google Play\'de.'), ('Bir hata buldum ya da bir araç önermek istiyorum.', 'Uygulamada Ayarlar > Geri bildirim bölümünden ya da e-postayla iletebilirsiniz.')]),
@@ -141,10 +141,10 @@ T = {
   yakinda='Coming with version 1.1', yeni12='Coming in 1.2', haber12='%d games, a study notebook and a new book reader.' % N_OYUN, haber_git='See what is coming',
   k=dict(
    baslik='Opticianry 101: a field guide for opticians and students', ozet='An 18-chapter opticianry field guide inside the Vizus app: reading prescriptions, measurement, lenses, frames, the workshop and troubleshooting. Chapter 1 is free.',
-   ust='BOOK', h1='Opticianry 101', alt='A field guide for opticians and students. Eighteen chapters distilled from about ten years on the shop floor; inside Vizus, alongside the tools.', yazar='Çağatay Gülümser',
+   ust='BOOK', h1='Opticianry 101', alt='A field guide for opticians and students. Eighteen chapters distilled from about ten years on the shop floor; inside Vizus, alongside the tools.', yazar='Optician Çağatay Gülümser',
    ne_b="What's inside?", ne=[('18 chapters, 6 appendices', 'Everything you need on the shop floor: from prescriptions to lenses, the workshop, troubleshooting complaints and running the practice.'), ('Questions and answers', 'A summary and self-test questions at the end of every chapter; one tap reveals the answer.'), ('Tick-off checklists', 'Tick off the dispensing, measurement and ordering checklists as you work.'), ('Works with the tools', 'The Vizus tool for the topic you are reading sits at the top of the chapter; one tap opens it.'), ('Printable forms', 'The dispensing checklist and the complaint record form can be shared or printed.'), ('Reads offline', 'The whole book is inside the app, with search, bookmarks and continue reading.')],
    icin_b='Contents', kisim=[('I', 'Entering the profession', ['From school to the shop: welcome', "The optician's legal framework and ethics"]), ('II', 'The eye and vision', ['The structure of the eye and how vision forms', 'Refractive errors', 'Eye diseases the optician should recognize, and red flags', 'Children, older people and special situations']), ('III', 'Prescription and measurement', ['Reading and interpreting the prescription', 'Measurement: PD, fitting height and frame angles']), ('IV', 'Lenses, frames, contact lenses', ['Spectacle lenses', 'Multifocal and progressive lenses', 'Frames and frame selection', 'Contact lens basics']), ('V', 'The workshop', ['The workshop: tools, the lensmeter and lens processing', 'Frame adjustment and repair']), ('VI', 'Solving complaints', ['"I can\'t see with my new glasses": systematic troubleshooting']), ('VII', 'Shop, communication, career', ['Customer communication and honest advice', 'Running the shop', 'Career and lifelong learning'])],
-   ucret_b="What's free, what's paid?", ucret=[('Free', 'The table of contents, all of Chapter 1 and the first section of every chapter.'), ('The full book', 'A one-time purchase, not a subscription. US $24.99; the App Store shows the price in your currency.'), ('Vizus PRO subscribers', 'The same book at a lower price: US $14.99.'), ('Two languages', 'One purchase unlocks both the English and the Turkish edition, on all devices signed in with the same Apple account.')],
+   ucret_b="What's free, what's paid?", ucret=[('Free', 'The table of contents, all of Chapter 1 and the first section of every chapter.'), ('The full book', 'A one-time purchase, not a subscription. US $24.99; the App Store shows the price in your currency.'), ('Vizus PRO subscribers', 'The same book at a lower price: US $14.99.'), ('15 languages', 'The book reads in all 15 languages of the app; one purchase unlocks them all and works on every device with the same Apple account.')],
    uyari='The regulatory chapter describes the framework in Türkiye as an example and reflects the situation at the time of writing. The eye health chapters are written from an optician\'s point of view; not one sentence in them is meant for diagnosis or treatment.'),
   d=dict(baslik='Support', ozet='Help, frequently asked questions and contact for Vizus.', h1='Support', alt='Something not working, or a tool you miss? Write to us.', yaz='Send an email',
    sss=[('Is Vizus paid?', 'It is free to download and most tools are free. The premium tools can be tried three times a day without PRO.'), ('How do I cancel my PRO subscription?', 'On your iPhone or iPad: Settings > your name > Subscriptions. The subscription renews unless cancelled at least 24 hours before the period ends.'), ('My PRO or book purchase does not show on my new device.', 'Sign in with the same Apple account and tap "Restore purchase" on the purchase screen.'), ('Can I get a refund?', 'Payments are handled by Apple; request a refund from Apple at reportaproblem.apple.com.'), ('Is my data sent anywhere?', 'No. There is no account; the values you enter, saved results and the camera image stay on your device.'), ('Is there an Android version?', 'The Android version is in closed testing and coming soon to Google Play.'), ('I found a bug or want to suggest a tool.', 'Use Settings > Feedback in the app, or send an email.')]),
@@ -383,7 +383,7 @@ def ana(t):
 <section class="ekranlar ipad"><h2>{e(t.get('ipad_b', 'iPad'))}</h2><div class="serit" tabindex="0">{ipad}</div></section>
 <section class="pro-b">
   <div>
-    <h2>{e(t['pro_b'])}</h2>
+    <h2 class="pro-logo" aria-label="{e(t['pro_b'])}"><span class="pl-simge">{LOGO}</span><span class="pl-ad" aria-hidden="true">Vizus</span><span class="pl-pro" aria-hidden="true">PRO</span></h2>
     <p class="giris">{e(t['pro_alt'])}</p>
     <ul class="tik">{''.join('<li>%s</li>' % e(m) for m in t['pro_m'])}</ul>
     <p class="fiyat">{e(t['pro_f'])}</p>
@@ -407,35 +407,155 @@ def ana(t):
 <section class="son">{indir(t)}<p class="not">{e(t['ucretsiz'])}</p></section>'''
     return g
 
+KITAP_IKON = ['<path d="M5 4.5h10.5a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h10.5"/>', '<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.5v.4M12 16.6v.1"/>', '<path d="M8 6.5h11M8 12h11M8 17.5h11M3.8 6.5l1 1 1.7-2M3.8 12l1 1 1.7-2M3.8 17.5l1 1 1.7-2"/>', '<path d="M14.5 6.5a4 4 0 0 1 3 6.700L12 18l-5.500-5.500a4 4 0 0 1 5.700-5.600zM9 15l-4.500 4.500"/>', '<path d="M7 8V4h10v4M7 17H5a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z"/>', '<path d="M4 9.5a12 12 0 0 1 16 0M7 12.800a7.500 7.500 0 0 1 10 0M10 16a3 3 0 0 1 4 0M12 19.200v.1M4 4l16 16"/>']
+KITAP_EK = {
+ 'tr': dict(sayi=[('18', 'bölüm'), ('6', 'ek'), ('7', 'kısım'), ('15', 'dil')], kim_b='Kimler için?', kim=[('Optisyenlik öğrencileri', 'Okulda öğrendiğinizi mağazadaki işe bağlayan, sırayla ilerleyen bir rehber.'), ('Yeni mezun optisyenler', 'İlk aylarda en çok sorulan sorular: reçete, ölçü, cam seçimi ve şikâyetler.'), ('Deneyimli optisyenler', 'Ekibe yeni katılanlara verebileceğiniz ortak bir başvuru kaynağı.')],
+   ucret_alt='Kitabın bir kısmı herkese açık; tamamı tek seferlik satın alma ile açılır.', katki_b='Okur katkıları', katki='Kitaba eklenmesini istediğiniz bir bilgi, örnek ya da düzeltme varsa bize yazın. Uygun bulunan katkılar sonraki güncellemede, bölümün sonuna adınızla eklenir.', katki_git='Katkı gönder', bolum='bölüm', ucretsiz='Ücretsiz', vurgu='PRO ile'),
+ 'en': dict(sayi=[('18', 'chapters'), ('6', 'appendices'), ('7', 'parts'), ('15', 'languages')], kim_b='Who is it for?', kim=[('Opticianry students', 'A step-by-step guide that links what you learn at school to work in the shop.'), ('Newly qualified opticians', 'The questions that come up most in the first months: prescriptions, measuring, lens choice and complaints.'), ('Experienced opticians', 'A shared reference you can hand to new members of your team.')],
+   ucret_alt='Part of the book is open to everyone; the whole book unlocks with a one-time purchase.', katki_b='Reader contributions', katki='If there is information, an example or a correction you would like to see in the book, write to us. Suitable contributions are added at the end of the chapter, with your name, in a later update.', katki_git='Send a contribution', bolum='chapters', ucretsiz='Free', vurgu='With PRO'),
+}
+
 def kitap(t):
     k, d = t['k'], t['dil']
-    ne = ''.join(f'<div><h3>{e(b)}</h3><p>{e(a)}</p></div>' for b, a in k['ne'])
+    x = KITAP_EK[d]
+    ne = ''.join(f'<div class="kn"><span class="kn-ik"><svg viewBox="0 0 24 24" aria-hidden="true">{KITAP_IKON[i % len(KITAP_IKON)]}</svg></span><h3>{e(b)}</h3><p>{e(a)}</p></div>' for i, (b, a) in enumerate(k['ne']))
     n = 0; ic = ''
     for no, ad_, bl in k['kisim']:
         li = ''
         for b in bl:
             n += 1; li += f'<li><b>{n}</b>{e(b)}</li>'
-        ic += f'<details{" open" if no=="I" else ""}><summary><span><i>{no}</i>{e(ad_)}</span><small>{len(bl)}</small></summary><ol class="bolum">{li}</ol></details>'
-    uc = ''.join(f'<div><h3>{e(b)}</h3><p>{e(a)}</p></div>' for b, a in k['ucret'])
+        ic += f'<details{" open" if no=="I" else ""}><summary><span><i>{no}</i>{e(ad_)}</span><small>{len(bl)} {e(x["bolum"])}</small></summary><ol class="bolum">{li}</ol></details>'
+    uc = ''
+    for i, (b, a) in enumerate(k['ucret']):
+        sinif = ' vurgu' if i == 2 else ''
+        uc += f'<div class="kf{sinif}">{"<span class=\"kf-rozet\">PRO</span>" if i == 2 else ""}<h3>{e(b)}</h3><p>{e(a)}</p></div>'
+    sayi = ''.join(f'<div><b>{a}</b><span>{e(b)}</span></div>' for a, b in x['sayi'])
+    kim = ''.join(f'<div><h3>{e(b)}</h3><p>{e(a)}</p></div>' for b, a in x['kim'])
     rozet = '' if KITAP_YAYINDA else f'<span class="rozet">{e(t["yakinda"])}</span>'
-    return f'''<section class="kahraman kitap-k">
-  <div class="kahraman-yazi">
-    <p class="ust-yazi">{e(k['ust'])}</p>
-    <h1>{e(k['h1'])}</h1>
-    <p class="giris">{e(k['alt'])}</p>
-    <p class="yazar">{e(k['yazar'])}</p>
-    {rozet}
-    {indir(t)}
+    return f'''<section class="kitap-v">
+  <div class="kv-ic">
+    <div class="kv-yazi">
+      <p class="kv-ust"><span>{'E-KİTAP' if d == 'tr' else 'E-BOOK'}</span>{'Vizus içinde' if d == 'tr' else 'Inside Vizus'}</p>
+      <h1>{e(k['h1'])}</h1>
+      <p class="kv-alt">{e(k['alt'])}</p>
+      <p class="kv-yazar">{e(k['yazar'])}</p>
+      {rozet}
+      <div class="v-indir">{indir(t)}</div>
+    </div>
+    <div class="kv-sahne">{telefon(f'<img src="/img/{d}-kitap-9.jpg" alt="{e(k["h1"])}" width="660" height="1434">')}{telefon('<img src="/img/%s-kitapoku-9.jpg" alt="" width="660" height="1434">' % d)}</div>
   </div>
-  <div class="kahraman-gorsel ikili">{telefon(f'<img src="/img/{d}-kitap-9.jpg" alt="{e(k["h1"])}" width="660" height="1434">')}{telefon('<img src="/img/%s-kitapoku-9.jpg" alt="" width="660" height="1434">' % d)}</div>
 </section>
-<section class="izgara"><h2>{e(k['ne_b'])}</h2><div class="uclu">{ne}</div></section>
+<section class="sayilar kitap-sayi">{sayi}</section>
+<section class="izgara"><h2>{e(k['ne_b'])}</h2><div class="kn-izgara">{ne}</div></section>
+<section class="izgara kim-k"><h2>{e(x['kim_b'])}</h2><div class="uclu">{kim}</div></section>
 <section class="icindekiler"><h2>{e(k['icin_b'])}</h2>{ic}</section>
-<section class="izgara ucret"><h2>{e(k['ucret_b'])}</h2><div class="ikili-i">{uc}</div><p class="not">{e(k['uyari'])}</p></section>
+<section class="izgara ucret"><h2>{e(k['ucret_b'])}</h2><p class="giris">{e(x['ucret_alt'])}</p><div class="kf-izgara">{uc}</div><p class="not">{e(k['uyari'])}</p></section>
+<section class="katki"><div><h2>{e(x['katki_b'])}</h2><p class="giris">{e(x['katki'])}</p><a class="dugme" href="mailto:{E_POSTA}?subject={'Optisyenlik%20101%20katk%C4%B1' if d == 'tr' else 'Opticianry%20101%20contribution'}">{e(x['katki_git'])}</a></div></section>
 <section class="son">{indir(t)}<p class="not">{e(t['ucretsiz'])}</p></section>'''
 
 def swift(s):
     return s.replace('\\"', '"').replace('\\n', '\n')
+
+# Yasal metinlerin açılır kapanır görünümü: metin birebir korunur, yalnızca etiketler sarılır.
+YASAL_UI = {
+ 'gizlilik': ('tr', 'GİZLİLİK', ('kosullar', 'Kullanım koşulları')),
+ 'kosullar': ('tr', 'KULLANIM KOŞULLARI', ('gizlilik', 'Gizlilik politikası')),
+ 'privacy': ('en', 'PRIVACY', ('terms', 'Terms of use')),
+ 'terms': ('en', 'TERMS', ('privacy', 'Privacy policy')),
+}
+def yasal_akordeon(adres, ham, ui=None):
+    import re
+    if ui is None:
+        d, ust, (obur, obur_ad) = YASAL_UI[adres]
+        ac, kapa = ('Tümünü aç', 'Tümünü kapat') if d == 'tr' else ('Expand all', 'Collapse all')
+        say_k = '{n} başlık' if d == 'tr' else '{n} sections'
+    else:
+        ust, obur, obur_ad, ac, kapa, say_k = ui
+    bol = re.findall(r'<section><h2>(.*?)</h2>(.*?)</section>', ham, re.S)
+    bas = ham[:ham.index('<section>')]
+    son = ham[ham.rindex('</section>') + len('</section>'):]
+    assert son.strip() == '</article>', son[:80]
+    kartlar, ilk = '', ''
+    n = 0
+    for i, (t, ic) in enumerate(bol):
+        if i == 0 and adres.startswith(('gizlilik', 'privacy')):
+            ilk = f'<section class="yk-ozet"><h2>{t}</h2>{ic}</section>'
+            continue
+        n += 1
+        kartlar += f'<details class="sk yk"><summary><span class="sk-no">{n:02d}</span><span class="sk-bas"><h2>{t}</h2></span><span class="sk-ok" aria-hidden="true"></span></summary><div class="yk-ic">{ic}</div></details>'
+    say = say_k.replace('{n}', str(n))
+    ara = (f'<div class="yk-arac"><span>{say}</span><button type="button" class="yk-tum" data-ac="{ac}" data-kapa="{kapa}" '
+           'onclick="var a=this.closest(\'article\').querySelectorAll(\'details.yk\'),o=![].every.call(a,function(x){return x.open});'
+           '[].forEach.call(a,function(x){x.open=o});this.textContent=o?this.dataset.kapa:this.dataset.ac">'
+           f'{ac}</button></div>')
+    bag = f'<a class="yk-obur" href="/p/{obur}.html">{obur_ad}<span aria-hidden="true">→</span></a>'
+    bas = bas.replace('<article class="metin">', f'<article class="metin yasal-s"><p class="ust-yazi">{ust}</p>', 1)
+    return f'{bas}{ilk}{ara}<div class="sk-liste-dis">{kartlar}</div>{bag}</article>'
+
+# 13 dilde yasal sayfalar: uygulamanın çevirisi + kaynak/yasal_diller.py (iOS + Android bölümleri).
+def yasal_dil_sayfalari():
+    import re, html as H, importlib.util
+    sp = importlib.util.spec_from_file_location('yasal_diller', os.path.join(KOK, 'kaynak', 'yasal_diller.py'))
+    YD = importlib.util.module_from_spec(sp); sp.loader.exec_module(YD)
+    def uyg(k, loc):
+        k = swift(k)
+        v = X[k]['localizations'][loc]['stringUnit']['value']
+        return v
+    G = dict((swift(a), swift(b)) for a, b in GIZ); S = dict((swift(a), swift(b)) for a, b in SART)
+    tr_giz = open(os.path.join(KOK, 'kaynak', 'yasal', 'gizlilik.html'), encoding='utf-8').read()
+    araclar_tr = H.unescape(re.search(r'TrueDepth kamerayı ve ARKit yüz izlemeyi kullanır: (.*?)\.</p>', tr_giz).group(1))
+    araclar_tr = araclar_tr.split(', '); araclar_tr[-1:] = araclar_tr[-1].rsplit(' ve ', 1)
+    def p(*parcalar):
+        out = ''
+        for i, x in enumerate(parcalar):
+            x = e(x).replace(E_POSTA, f'<a href="mailto:{E_POSTA}">{E_POSTA}</a>')
+            out += ('<p>' if i == 0 else '<p style="margin-top:.8em">') + x + '</p>'
+        return out
+    sonuc = {}
+    for d, t in YD.D.items():
+        loc = DILLER[d]['loc']
+        iki = '：' if d in ('zh', 'ja') else ': '
+        ios = lambda x: t['ios'] + iki + x
+        andr = lambda x: 'Android' + iki + x
+        par = lambda k: [x for x in uyg(k, loc).split('\n\n')]
+        kitap = uyg('Optisyenlik 101', loc)
+        adlar = [uyg(a, loc) for a in araclar_tr]
+        ayr = '、' if d in ('zh', 'ja') else ('، ' if d == 'ar' else ', ')
+        araclar = ayr.join(adlar[:-1]) + t['ve'] + adlar[-1]
+        def bolum(baslik, govde): return f'<section><h2>{e(baslik)}</h2>{govde}</section>'
+        def app(k, src): return bolum(uyg(k, loc), p(*par(src[k])))
+        g = ''.join([
+            app('Kısaca', G), app('Kamera', G),
+            bolum(t['h_yuz'], p(t['yuz1'].replace('{araclar}', araclar), t['yuz2'], t['yuz3'], t['yuz4'])),
+            app('Mikrofon', G), app('Fotoğraflar', G),
+            bolum(uyg('Konum', loc), p(ios(uyg(G['Konum'], loc)), andr(t['konum_and']))),
+            bolum(t['h_yerel'], p(ios(t['yerel_ios']), andr(t['yerel_and']))),
+            app('Müşteri ve hasta kayıtları', G),
+            bolum(uyg('Yedekleme ve silme', loc), p(ios(uyg(G['Yedekleme ve silme'], loc)), andr(t['yedek_and']))),
+            app('PDF, yazdırma ve paylaşma', G), app('Bildirimler', G), app('Rehber başvurusu', G),
+            app('Geri bildirim ve kitap katkısı', G), app('İnternet bağlantısı', G),
+            bolum(t['h_ml'], p(t['ml'])),
+            bolum(uyg('Satın alma', loc), p(t['satin'].replace('{kitap}', kitap))),
+            app('KVKK aydınlatma metni', G), app('Değişiklikler', G), app('İletişim', G)])
+        pro = par(S['Vizus PRO aboneliği'])
+        assert len(pro) == 2, (d, len(pro))
+        s_ = ''.join([
+            app('Kullanım amacı', S), app('Testler ve kamerayla ölçüm', S), app('Mesleki sorumluluk', S),
+            bolum(uyg('Vizus PRO aboneliği', loc), p(pro[0], ios(pro[1]), andr(t['pro_and']))),
+            bolum(uyg('Ücretsiz deneme ve kodlar', loc), p(t['den1'], ios(t['den_ios']), t['den_kod'])),
+            app('Optisyenlik 101 kitabı', S), app('Eklediğiniz içerik', S), app('Mevzuat bilgileri', S),
+            app('Rehber kayıtları', S), app('Fikri haklar', S), app('Sorumluluğun sınırı', S),
+            app('Uygulanacak hukuk', S), app('Değişiklikler', S)])
+        h_g, h_s = uyg('Gizlilik politikası', loc), uyg('Kullanım şartları', loc)
+        for tur, govde, h1, ust, obur, obur_ad in (('privacy', g, h_g, t['ust_g'], 'terms-' + d, h_s), ('terms', s_, h_s, t['ust_s'], 'privacy-' + d, h_g)):
+            ham = f'<article class="metin"><h1>{e(h1)}</h1><p class="not">{e(t["guncel"])}</p>{govde}</article>'
+            sonuc[f'{tur}-{d}'] = (h1, yasal_akordeon(tur, ham, (e(ust), obur, e(obur_ad), e(t['ac']), e(t['kapa']), e(t['say']))))
+    return sonuc
+
+def yasal_metin(h):
+    import re, html as H
+    h = re.sub(r'<p class="ust-yazi">.*?</p>|<div class="yk-arac">.*?</div>|<a class="yk-obur".*?</a>|<span class="sk-no">.*?</span>', '', h)
+    return re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', h))).strip()
 
 def yasal_sayfa(t, bolum, liste, ek):
     d = t['dil']
@@ -467,15 +587,22 @@ def yenilik(t):
     l11 = ''.join(f'<li><span>{e(m)}</span></li>' for m in yy['s11_m'])
     l12 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in S12[d])
     l14 = ''.join(f'<li><b>{e(SURUM14_DIL[d][0] if a == "Japonca ve Fransızca" else Y(swift(a), d))}</b><span>{e(SURUM14_DIL[d][1] if a == "Japonca ve Fransızca" else Y(swift(b), d))}</span></li>' for a, b in SURUM14)
-    l14 += ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in SURUM14_EK.get(d, []))
+    l14 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in SURUM14_EK.get(d, [])) + l14
     l13 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in SURUM13[d])
     t12 = SURUM12_TARIH[0 if d == 'tr' else 1] if SURUM12_YAYINDA else ('yakında' if d == 'tr' else 'coming soon')
-    return f'''<article class="metin"><h1>{e(yy['h1'])}</h1>
-<section class="surum"><h2>{'Sürüm' if d == 'tr' else 'Version'} 1.4 <small>{e(SURUM14_TARIH[0 if d == 'tr' else 1])}</small></h2><ul class="arac">{l14}</ul></section>
-<section class="surum"><h2>{'Sürüm' if d == 'tr' else 'Version'} 1.3 <small>{e(SURUM13_TARIH[0 if d == 'tr' else 1])}</small></h2><ul class="arac">{l13}</ul></section>
-<section class="surum"><h2>{'Sürüm' if d == 'tr' else 'Version'} 1.2 <small>{e(t12)}</small></h2><ul class="arac">{l12}</ul></section>
-<section class="surum"><h2>{e(yy['s11'])} <small>{e(yy['s11_d'])}</small></h2><ul class="arac">{l11}</ul></section>
-<section class="surum"><h2>{e(yy['s10'])} <small>{e(yy['s10_d'])}</small></h2><ul class="arac">{l10}</ul></section></article>'''
+    sv = 'Sürüm' if d == 'tr' else 'Version'
+    say = (lambda n: f'{n} yenilik') if d == 'tr' else (lambda n: f'{n} changes')
+    kart = lambda no, tarih, liste, n, acik, ozet: f'<details class="sk"{" open" if acik else ""}><summary><span class="sk-no">{no}</span><span class="sk-bas"><b>{e(sv)} {no}</b><small>{e(tarih)} · {e(say(n))}</small><em>{e(ozet)}</em></span><span class="sk-ok" aria-hidden="true"></span></summary><ul class="arac sk-liste">{liste}</ul></details>'
+    ilk = lambda l: re.findall(r'<b>(.*?)</b>', l)[:3]
+    oz = lambda l: ' · '.join(html.unescape(x) for x in ilk(l)) if ilk(l) else ''
+    kartlar = (kart('1.4', SURUM14_TARIH[0 if d == 'tr' else 1], l14, l14.count('<li>'), True, oz(l14)) +
+               kart('1.3', SURUM13_TARIH[0 if d == 'tr' else 1], l13, l13.count('<li>'), False, oz(l13)) +
+               kart('1.2', t12, l12, l12.count('<li>'), False, oz(l12)) +
+               kart('1.1', yy['s11_d'], l11, l11.count('<li>'), False, html.unescape(re.sub('<[^>]+>', '', yy['s11_m'][0]))[:90] + '…') +
+               kart('1.0', yy['s10_d'], l10, l10.count('<li>'), False, oz(l10)))
+    giris = 'Her sürümde gelen yeni araçlar ve iyileştirmeler. Bir sürümün ayrıntısını görmek için üstüne dokunun.' if d == 'tr' else 'New tools and improvements in every release. Tap a version to see the details.'
+    return f'''<article class="metin yenilik-s"><p class="ust-yazi">{'SÜRÜM NOTLARI' if d == 'tr' else 'RELEASE NOTES'}</p><h1>{e(yy['h1'])}</h1><p class="giris">{e(giris)}</p>
+<div class="sk-liste-dis">{kartlar}</div></article>'''
 
 def yaz(yol, icerik):
     p = os.path.join(CIKTI, yol.strip('/'), 'index.html') if yol.endswith('/') else os.path.join(CIKTI, yol.strip('/'))
@@ -510,6 +637,9 @@ B_YOL = {
  'en': dict(ana='/p/en.html', kitap='/p/book.html', giz='/p/privacy.html', sart='/p/terms.html', destek='/p/support.html', yeni='/p/whats-new.html'),
 }
 for _d in DILLER: B_YOL[_d] = dict(B_YOL['tr' if _d == 'az' else 'en'], ana='/p/%s.html' % _d)
+# Gizlilik ve koşullar her dilde ayrı sayfa (privacy-xx, terms-xx).
+for _d in DILLER: B_YOL[_d].update(giz='/p/privacy-%s.html' % _d, sart='/p/terms-%s.html' % _d)
+YASAL_DIL = {('%s-%s' % (_t, _d)): _d for _d in DILLER for _t in ('privacy', 'terms')}
 EN_ADRES = ['en', 'book', 'privacy', 'terms', 'support', 'whats-new']
 # Dile özel destek sayfaları (Blogger'da elle yazıldı; gövdeleri bu betikte üretilmez). Listede olmayan dil İngilizce destek sayfasına gider.
 DESTEK = {'tr': 'destek', 'en': 'support', 'es': 'soporte', 'de': 'hilfe', 'pt': 'suporte', 'it': 'assistenza', 'ar': 'daam', 'az': 'destek-az'}
@@ -598,9 +728,13 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   var ds=@@DESTEK@@,dsy=function(l){return '/p/'+(ds[l]||(l==='az'?ds.tr:ds.en))+'.html'};
   var destekte=Object.keys(ds).some(function(l){return yol==='/p/'+ds[l]+'.html'});
   if(ds[dl])document.querySelectorAll('a[href="/p/destek.html"],a[href="/p/support.html"]').forEach(function(a){if(!a.classList.contains('dil'))a.setAttribute('href',dsy(dl))});
+  var yz=function(l,t){return l==='tr'?(t==='g'?'/p/gizlilik.html':'/p/kosullar.html'):(l==='en'?(t==='g'?'/p/privacy.html':'/p/terms.html'):'/p/'+(t==='g'?'privacy-':'terms-')+l+'.html')};
+  var ym=yol.match(/^\\/p\\/(gizlilik|kosullar|privacy|terms)(-[a-z]+)?\\.html$/),yt=ym&&(/gizlilik|privacy/.test(ym[1])?'g':'s');
+  if(dl!=='tr'&&dl!=='en'){document.querySelectorAll('a[href="/p/privacy.html"],a[href="/p/gizlilik.html"]').forEach(function(a){if(!a.classList.contains('dil'))a.setAttribute('href',yz(dl,'g'))});document.querySelectorAll('a[href="/p/terms.html"],a[href="/p/kosullar.html"]').forEach(function(a){if(!a.classList.contains('dil'))a.setAttribute('href',yz(dl,'s'))})}
   document.querySelectorAll('a.dil').forEach(function(a){
     try{var es=JSON.parse(a.getAttribute('data-es'));if(es[yol])a.setAttribute('href',es[yol])}catch(e){}
     if(destekte)a.setAttribute('href',dsy(a.getAttribute('data-dil')));
+    if(yt)a.setAttribute('href',yz(a.getAttribute('data-dil'),yt));
     a.addEventListener('click',function(){sakla(a.getAttribute('data-dil'))});
   });
   var bagla=function(){
@@ -616,7 +750,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   };
   // Sayfa gövdesi temadan gelmediyse Blogger beslemesinden alınır.
   if(/^\\/p\\//.test(yol)&&!document.querySelector('.sayfa-govde')){
-    fetch('/feeds/pages/default?alt=json&max-results=50').then(function(r){return r.json()}).then(function(j){
+    fetch('/feeds/pages/default?alt=json&max-results=150').then(function(r){return r.json()}).then(function(j){
       var g=(j.feed.entry||[]).filter(function(x){return x.link.some(function(l){return l.rel==='alternate'&&l.href.split('?')[0].slice(-yol.length)===yol})})[0];
       if(g){var k=document.createElement('div');k.className='sayfa-govde';k.innerHTML=g.content.$t;document.getElementById('main').appendChild(k);k.querySelectorAll('script').forEach(function(s){var n=document.createElement('script');for(var i=0;i<s.attributes.length;i++)n.setAttribute(s.attributes[i].name,s.attributes[i].value);n.text=s.textContent;s.parentNode.replaceChild(n,s)})}
       bagla();
@@ -624,7 +758,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   }else{bagla()}
 })();"""
     js = js.replace('@@VITRIN@@', VITRIN_JS).replace('@@DESTEK@@', json.dumps(DESTEK))
-    bas_js = "(function(){var dy=%s,en=%s,yeni=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;var k=m&&(dy[m[1]]||m[1]);if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else if(m&&yeni.indexOf(k)>-1){d.className+=(k==='az'?'':' en');d.lang=k;if(k==='ar')d.dir='rtl'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}var b=(navigator.language||'tr').toLowerCase().slice(0,2);if(!s&&b!=='tr')s=yeni.indexOf(b)>-1?b:'en';if(s&&s!=='tr')location.replace('/p/'+s+'.html')}}})();" % (json.dumps(DESTEK_DIL), json.dumps(EN_ADRES), json.dumps(list(DILLER)))
+    bas_js = "(function(){var dy=%s,en=%s,yeni=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;var k=m&&(dy[m[1]]||m[1]);if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else if(m&&yeni.indexOf(k)>-1){d.className+=(k==='az'?'':' en');d.lang=k;if(k==='ar')d.dir='rtl'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}var b=(navigator.language||'tr').toLowerCase().slice(0,2);if(!s&&b!=='tr')s=yeni.indexOf(b)>-1?b:'en';if(s&&s!=='tr')location.replace('/p/'+s+'.html')}}})();" % (json.dumps(dict(DESTEK_DIL, **YASAL_DIL)), json.dumps(EN_ADRES), json.dumps(list(DILLER)))
     tema = f"""<?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
 <html b:css='false' b:js='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.3.0' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
@@ -688,10 +822,16 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
      'privacy': (en['g']['baslik'], yasal_sayfa(en, 'g', GIZ, [en['ek_giz']] + en['ek_giz_and'])), 'terms': (en['s']['baslik'], yasal_sayfa(en, 's', SART, [en['ek_sart']] + en['ek_sart_and'])),
     }
     for d in DILLER: sayfalar[d] = (T[d]['baslik'], ana(T[d]))
+    # destek ve support sayfaları Blogger'da elle yazılmış destek merkezidir (öbür dillerdeki soporte, hilfe… ile aynı yapı); üretici bunları yazmaz.
     # Yasal sayfalar 15 Aralık'tan beri kaynak/yasal/'dan gelir (yayındaki onaylı metin).
     for adres in ('gizlilik', 'kosullar', 'privacy', 'terms'):
         yp = os.path.join(KOK, 'kaynak', 'yasal', adres + '.html')
-        if os.path.exists(yp): sayfalar[adres] = (sayfalar[adres][0], open(yp, encoding='utf-8').read())
+        if os.path.exists(yp):
+            ham = open(yp, encoding='utf-8').read()
+            yeni = yasal_akordeon(adres, ham)
+            assert yasal_metin(yeni) == yasal_metin(ham), adres + ': yasal metin değişti'
+            sayfalar[adres] = (sayfalar[adres][0], yeni)
+    sayfalar.update(yasal_dil_sayfalari())
     zincir = ''
     for i, (adres, (baslik, govde)) in enumerate(sayfalar.items()):
         tam = baslik if 'Vizus' in baslik else baslik + ' | Vizus'
@@ -702,6 +842,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
     open(os.path.join(cik, 'tema.xml'), 'w', encoding='utf-8').write(tema)
     liste = []
     for adres, (baslik, govde) in sayfalar.items():
+        if adres in ('destek', 'support'): continue
         ham = os.path.exists(os.path.join(KOK, 'kaynak', 'yasal', adres + '.html'))
         open(os.path.join(cik, 'sayfalar', adres + '.html'), 'w', encoding='utf-8').write(govde if ham else xhtml(govde))
         liste.append({'adres': adres, 'baslik': baslik})

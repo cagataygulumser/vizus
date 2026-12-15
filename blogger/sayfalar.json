@@ -8,10 +8,6 @@
   "baslik": "Yenilikler"
  },
  {
-  "adres": "destek",
-  "baslik": "Destek"
- },
- {
   "adres": "gizlilik",
   "baslik": "Gizlilik politikası"
  },
@@ -30,10 +26,6 @@
  {
   "adres": "whats-new",
   "baslik": "What's new"
- },
- {
-  "adres": "support",
-  "baslik": "Support"
  },
  {
   "adres": "privacy",
@@ -94,5 +86,109 @@
  {
   "adres": "hi",
   "baslik": "Vizus: ऑप्टिशियन और नेत्र डॉक्टरों के लिए टूल"
+ },
+ {
+  "adres": "privacy-es",
+  "baslik": "Política de privacidad"
+ },
+ {
+  "adres": "terms-es",
+  "baslik": "Condiciones de uso"
+ },
+ {
+  "adres": "privacy-de",
+  "baslik": "Datenschutzerklärung"
+ },
+ {
+  "adres": "terms-de",
+  "baslik": "Nutzungsbedingungen"
+ },
+ {
+  "adres": "privacy-pt",
+  "baslik": "Política de privacidade"
+ },
+ {
+  "adres": "terms-pt",
+  "baslik": "Termos de uso"
+ },
+ {
+  "adres": "privacy-it",
+  "baslik": "Informativa sulla privacy"
+ },
+ {
+  "adres": "terms-it",
+  "baslik": "Condizioni d'uso"
+ },
+ {
+  "adres": "privacy-ar",
+  "baslik": "سياسة الخصوصية"
+ },
+ {
+  "adres": "terms-ar",
+  "baslik": "شروط الاستخدام"
+ },
+ {
+  "adres": "privacy-az",
+  "baslik": "Məxfilik siyasəti"
+ },
+ {
+  "adres": "terms-az",
+  "baslik": "İstifadə şərtləri"
+ },
+ {
+  "adres": "privacy-fr",
+  "baslik": "Politique de confidentialité"
+ },
+ {
+  "adres": "terms-fr",
+  "baslik": "Conditions d'utilisation"
+ },
+ {
+  "adres": "privacy-zh",
+  "baslik": "隐私政策"
+ },
+ {
+  "adres": "terms-zh",
+  "baslik": "使用条款"
+ },
+ {
+  "adres": "privacy-ja",
+  "baslik": "プライバシーポリシー"
+ },
+ {
+  "adres": "terms-ja",
+  "baslik": "利用規約"
+ },
+ {
+  "adres": "privacy-ko",
+  "baslik": "개인정보 처리방침"
+ },
+ {
+  "adres": "terms-ko",
+  "baslik": "이용 약관"
+ },
+ {
+  "adres": "privacy-id",
+  "baslik": "Kebijakan privasi"
+ },
+ {
+  "adres": "terms-id",
+  "baslik": "Ketentuan penggunaan"
+ },
+ {
+  "adres": "privacy-ms",
+  "baslik": "Dasar privasi"
+ },
+ {
+  "adres": "terms-ms",
+  "baslik": "Terma penggunaan"
+ },
+ {
+  "adres": "privacy-hi",
+  "baslik": "गोपनीयता नीति"
+ },
+ {
+  "adres": "terms-hi",
+  "baslik": "उपयोग की शर्तें"
  }
 ]
