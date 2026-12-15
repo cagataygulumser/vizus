@@ -293,3 +293,6 @@ summary small::after{font-weight:500}
 .ekranlar.ipad .serit figure{width:min(380px,78vw)}
 .ekranlar.ipad .serit img{border-radius:20px}
 html[lang=ko] main{word-break:keep-all}
+
+/* Slogan */
+.slogan{display:inline-block;margin:0 0 16px;padding:6px 14px;border-radius:999px;background:var(--sari,#ffd400);color:#14233b;font-weight:800;font-size:clamp(15px,1.6vw,18px);letter-spacing:.01em}

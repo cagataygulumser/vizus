@@ -83,7 +83,7 @@ T = {
   ozet='Optisyenler ve göz hekimleri için %d araç tek uygulamada:' % N_TR + ' cam gösterimi, ölçüm, hesap, testler, klinik araçlar ve Optisyenlik 101 kitabı.',
   h1=['Mağazada', 've klinikte', 'gereken her araç', 'tek uygulamada.'],
   vitrin=[('studyo-0', 'Cam gösterimi', 'Progresifi|gösterin.', 20), ('simulator-0', 'Cam kalınlığı', 'Kalınlığı|kıyaslayın.', 55), ('esel-0', 'Görme eşeli', 'Görmeyi|ölçün.', 90), ('iol-0', 'IOL simülatörü', 'Merceği|anlatın.', 125), ('kitap-9', 'Optisyenlik 101', 'Kitabı|açın.', 160), ('ana', 'Tüm araçlar', 'Hepsini|bulun.', 180)],
-  vitrin_ad='Uygulamadan bir araç seçin', h_sabit='Mağazada ve klinikte gereken her araç tek uygulamada.',
+  slogan='Anlatma, göster.', vitrin_ad='Uygulamadan bir araç seçin', h_sabit='Mağazada ve klinikte gereken her araç tek uygulamada.',
   h_alt='Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.',
   sayi=[(str(N_TR), 'araç'), (str(N_DIL), 'dil: Türkçe, İngilizce, İspanyolca, Almanca, Portekizce, İtalyanca, Arapça, Azerbaycanca, Fransızca, Çince, Japonca, Korece, Endonezce, Malayca, Hintçe'), ('0', 'toplanan kişisel veri')],
   kim_b='Kimin için?', kim=[('o', 'Optisyenler', 'Müşteriye göstererek anlatın, ölçün, hesaplayın.'), ('h', 'Göz hekimleri', 'Muayene, hasta anlatımı ve kayıt için klinik araçlar.'), ('i', 'İkisi için', 'Eğitim, oyunlar, mevzuat ve rehber.')],
@@ -125,7 +125,7 @@ T = {
   ozet='%d tools for opticians and eye doctors in one app:' % N_EN + ' lens demos, measurement, calculators, tests, clinical tools and the Opticianry 101 book.',
   h1=['Every tool', 'the shop and', 'the clinic need,', 'in one app.'],
   vitrin=[('studyo-0', 'Lens demo', 'Show the|progressive.', 20), ('simulator-0', 'Lens thickness', 'Compare|thickness.', 55), ('esel-0', 'Acuity chart', 'Measure|vision.', 90), ('iol-0', 'IOL simulator', 'Explain|the lens.', 125), ('kitap-9', 'Opticianry 101', 'Open|the book.', 160), ('ana', 'All tools', 'Find|every tool.', 180)],
-  vitrin_ad='Pick a tool from the app', h_sabit='Every tool the shop and the clinic need, in one app.',
+  slogan="Don't explain. Show.", vitrin_ad='Pick a tool from the app', h_sabit='Every tool the shop and the clinic need, in one app.',
   h_alt='Vizus brings lens demos, measurement, calculators, tests and patient-education tools together for opticians and eye doctors. No account, works offline.',
   sayi=[(str(N_EN), 'tools'), (str(N_DIL), 'languages: English, Spanish, German, Portuguese, Italian, Arabic, Azerbaijani, French, Chinese, Japanese, Korean, Indonesian, Malay, Hindi and Turkish'), ('0', 'personal data collected')],
   kim_b='Who is it for?', kim=[('o', 'Opticians', 'Show the customer, measure and calculate.'), ('h', 'Eye doctors', 'Clinical tools for examination, patient education and records.'), ('i', 'For both', 'Learning, games and reference.')],
@@ -167,7 +167,7 @@ for _d, _v in DILLER.items():
     _b = T['tr'] if _d == 'az' else T['en']
     T[_d] = dict(_b, dil=_d, img=_v['img'], grup=_v['grup'], ve=_v['y'], indir=_v['indir'], ucretsiz=_v['ucretsiz'],
         baslik=_v['baslik'], ozet=_v['ozet'].format(n=N_EN), h_sabit=_v['h_sabit'], h_alt=_v['h_alt'],
-        vitrin=[(k, a, '', 0) for k, a in zip(V_YENI, _v['vitrin'])], vitrin_ad=_v['vitrin_ad'],
+        vitrin=[(k, a, '', 0) for k, a in zip(V_YENI, _v['vitrin'])], vitrin_ad=_v['vitrin_ad'], slogan=_v['slogan'],
         sayi=list(zip([str(N_EN), str(N_DIL), '0'], _v['sayi'])), kim_b=_v['kim_b'], kim=[(k,) + tuple(x) for k, x in zip('ohi', _v['kim'])],
         arac_say=_v['arac_say'], ekran_b=_v['ekran_b'], ekran=list(zip(E_YENI, _v['ekran'])), pro_b='Vizus PRO', pro_alt=_v['pro_alt'], pro_m=_v['pro_m'],
         pro_f=_v['pro_f'], pro_n=_v['pro_n'], kitap_b=Y('Optisyenlik 101', _d), kitap_alt=_v['kitap_alt'], kitap_git=_v['kitap_git'], kitap_img='kitapoku-9',
@@ -333,6 +333,7 @@ def ana(t):
     g = f'''<section class="vitrin">
   <div class="v-ic">
     <div class="v-yazi">
+      <p class="slogan">{e(t['slogan'])}</p>
       <h1>{e(t['h_sabit'])}</h1>
       <p class="v-alt">{e(t['h_alt'])}</p>
       <div class="v-indir">{indir(t)}<p class="not">{e(t['ucretsiz'])}</p></div>
