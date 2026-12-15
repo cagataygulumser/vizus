@@ -463,24 +463,27 @@ YASAL_UI = {
  'privacy': ('en', 'PRIVACY', ('terms', 'Terms of use')),
  'terms': ('en', 'TERMS', ('privacy', 'Privacy policy')),
 }
-def yasal_akordeon(adres, ham):
+def yasal_akordeon(adres, ham, ui=None):
     import re
-    d, ust, (obur, obur_ad) = YASAL_UI[adres]
+    if ui is None:
+        d, ust, (obur, obur_ad) = YASAL_UI[adres]
+        ac, kapa = ('Tümünü aç', 'Tümünü kapat') if d == 'tr' else ('Expand all', 'Collapse all')
+        say_k = '{n} başlık' if d == 'tr' else '{n} sections'
+    else:
+        ust, obur, obur_ad, ac, kapa, say_k = ui
     bol = re.findall(r'<section><h2>(.*?)</h2>(.*?)</section>', ham, re.S)
     bas = ham[:ham.index('<section>')]
     son = ham[ham.rindex('</section>') + len('</section>'):]
     assert son.strip() == '</article>', son[:80]
-    ozet_ad = ('Kısaca', 'In short')
     kartlar, ilk = '', ''
     n = 0
-    for t, ic in bol:
-        if t in ozet_ad and not ilk and not kartlar:
+    for i, (t, ic) in enumerate(bol):
+        if i == 0 and adres.startswith(('gizlilik', 'privacy')):
             ilk = f'<section class="yk-ozet"><h2>{t}</h2>{ic}</section>'
             continue
         n += 1
         kartlar += f'<details class="sk yk"><summary><span class="sk-no">{n:02d}</span><span class="sk-bas"><h2>{t}</h2></span><span class="sk-ok" aria-hidden="true"></span></summary><div class="yk-ic">{ic}</div></details>'
-    ac, kapa = ('Tümünü aç', 'Tümünü kapat') if d == 'tr' else ('Expand all', 'Collapse all')
-    say = f'{n} başlık' if d == 'tr' else f'{n} sections'
+    say = say_k.replace('{n}', str(n))
     ara = (f'<div class="yk-arac"><span>{say}</span><button type="button" class="yk-tum" data-ac="{ac}" data-kapa="{kapa}" '
            'onclick="var a=this.closest(\'article\').querySelectorAll(\'details.yk\'),o=![].every.call(a,function(x){return x.open});'
            '[].forEach.call(a,function(x){x.open=o});this.textContent=o?this.dataset.kapa:this.dataset.ac">'
@@ -488,6 +491,66 @@ def yasal_akordeon(adres, ham):
     bag = f'<a class="yk-obur" href="/p/{obur}.html">{obur_ad}<span aria-hidden="true">→</span></a>'
     bas = bas.replace('<article class="metin">', f'<article class="metin yasal-s"><p class="ust-yazi">{ust}</p>', 1)
     return f'{bas}{ilk}{ara}<div class="sk-liste-dis">{kartlar}</div>{bag}</article>'
+
+# 13 dilde yasal sayfalar: uygulamanın çevirisi + kaynak/yasal_diller.py (iOS + Android bölümleri).
+def yasal_dil_sayfalari():
+    import re, html as H, importlib.util
+    sp = importlib.util.spec_from_file_location('yasal_diller', os.path.join(KOK, 'kaynak', 'yasal_diller.py'))
+    YD = importlib.util.module_from_spec(sp); sp.loader.exec_module(YD)
+    def uyg(k, loc):
+        k = swift(k)
+        v = X[k]['localizations'][loc]['stringUnit']['value']
+        return v
+    G = dict((swift(a), swift(b)) for a, b in GIZ); S = dict((swift(a), swift(b)) for a, b in SART)
+    tr_giz = open(os.path.join(KOK, 'kaynak', 'yasal', 'gizlilik.html'), encoding='utf-8').read()
+    araclar_tr = H.unescape(re.search(r'TrueDepth kamerayı ve ARKit yüz izlemeyi kullanır: (.*?)\.</p>', tr_giz).group(1))
+    araclar_tr = araclar_tr.split(', '); araclar_tr[-1:] = araclar_tr[-1].rsplit(' ve ', 1)
+    def p(*parcalar):
+        out = ''
+        for i, x in enumerate(parcalar):
+            x = e(x).replace(E_POSTA, f'<a href="mailto:{E_POSTA}">{E_POSTA}</a>')
+            out += ('<p>' if i == 0 else '<p style="margin-top:.8em">') + x + '</p>'
+        return out
+    sonuc = {}
+    for d, t in YD.D.items():
+        loc = DILLER[d]['loc']
+        iki = '：' if d in ('zh', 'ja') else ': '
+        ios = lambda x: t['ios'] + iki + x
+        andr = lambda x: 'Android' + iki + x
+        par = lambda k: [x for x in uyg(k, loc).split('\n\n')]
+        kitap = uyg('Optisyenlik 101', loc)
+        adlar = [uyg(a, loc) for a in araclar_tr]
+        ayr = '、' if d in ('zh', 'ja') else ('، ' if d == 'ar' else ', ')
+        araclar = ayr.join(adlar[:-1]) + t['ve'] + adlar[-1]
+        def bolum(baslik, govde): return f'<section><h2>{e(baslik)}</h2>{govde}</section>'
+        def app(k, src): return bolum(uyg(k, loc), p(*par(src[k])))
+        g = ''.join([
+            app('Kısaca', G), app('Kamera', G),
+            bolum(t['h_yuz'], p(t['yuz1'].replace('{araclar}', araclar), t['yuz2'], t['yuz3'], t['yuz4'])),
+            app('Mikrofon', G), app('Fotoğraflar', G),
+            bolum(uyg('Konum', loc), p(ios(uyg(G['Konum'], loc)), andr(t['konum_and']))),
+            bolum(t['h_yerel'], p(ios(t['yerel_ios']), andr(t['yerel_and']))),
+            app('Müşteri ve hasta kayıtları', G),
+            bolum(uyg('Yedekleme ve silme', loc), p(ios(uyg(G['Yedekleme ve silme'], loc)), andr(t['yedek_and']))),
+            app('PDF, yazdırma ve paylaşma', G), app('Bildirimler', G), app('Rehber başvurusu', G),
+            app('Geri bildirim ve kitap katkısı', G), app('İnternet bağlantısı', G),
+            bolum(t['h_ml'], p(t['ml'])),
+            bolum(uyg('Satın alma', loc), p(t['satin'].replace('{kitap}', kitap))),
+            app('KVKK aydınlatma metni', G), app('Değişiklikler', G), app('İletişim', G)])
+        pro = par(S['Vizus PRO aboneliği'])
+        assert len(pro) == 2, (d, len(pro))
+        s_ = ''.join([
+            app('Kullanım amacı', S), app('Testler ve kamerayla ölçüm', S), app('Mesleki sorumluluk', S),
+            bolum(uyg('Vizus PRO aboneliği', loc), p(pro[0], ios(pro[1]), andr(t['pro_and']))),
+            bolum(uyg('Ücretsiz deneme ve kodlar', loc), p(t['den1'], ios(t['den_ios']), t['den_kod'])),
+            app('Optisyenlik 101 kitabı', S), app('Eklediğiniz içerik', S), app('Mevzuat bilgileri', S),
+            app('Rehber kayıtları', S), app('Fikri haklar', S), app('Sorumluluğun sınırı', S),
+            app('Uygulanacak hukuk', S), app('Değişiklikler', S)])
+        h_g, h_s = uyg('Gizlilik politikası', loc), uyg('Kullanım şartları', loc)
+        for tur, govde, h1, ust, obur, obur_ad in (('privacy', g, h_g, t['ust_g'], 'terms-' + d, h_s), ('terms', s_, h_s, t['ust_s'], 'privacy-' + d, h_g)):
+            ham = f'<article class="metin"><h1>{e(h1)}</h1><p class="not">{e(t["guncel"])}</p>{govde}</article>'
+            sonuc[f'{tur}-{d}'] = (h1, yasal_akordeon(tur, ham, (e(ust), obur, e(obur_ad), e(t['ac']), e(t['kapa']), e(t['say']))))
+    return sonuc
 
 def yasal_metin(h):
     import re, html as H
@@ -574,6 +637,9 @@ B_YOL = {
  'en': dict(ana='/p/en.html', kitap='/p/book.html', giz='/p/privacy.html', sart='/p/terms.html', destek='/p/support.html', yeni='/p/whats-new.html'),
 }
 for _d in DILLER: B_YOL[_d] = dict(B_YOL['tr' if _d == 'az' else 'en'], ana='/p/%s.html' % _d)
+# Gizlilik ve koşullar her dilde ayrı sayfa (privacy-xx, terms-xx).
+for _d in DILLER: B_YOL[_d].update(giz='/p/privacy-%s.html' % _d, sart='/p/terms-%s.html' % _d)
+YASAL_DIL = {('%s-%s' % (_t, _d)): _d for _d in DILLER for _t in ('privacy', 'terms')}
 EN_ADRES = ['en', 'book', 'privacy', 'terms', 'support', 'whats-new']
 # Dile özel destek sayfaları (Blogger'da elle yazıldı; gövdeleri bu betikte üretilmez). Listede olmayan dil İngilizce destek sayfasına gider.
 DESTEK = {'tr': 'destek', 'en': 'support', 'es': 'soporte', 'de': 'hilfe', 'pt': 'suporte', 'it': 'assistenza', 'ar': 'daam', 'az': 'destek-az'}
@@ -662,9 +728,13 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   var ds=@@DESTEK@@,dsy=function(l){return '/p/'+(ds[l]||(l==='az'?ds.tr:ds.en))+'.html'};
   var destekte=Object.keys(ds).some(function(l){return yol==='/p/'+ds[l]+'.html'});
   if(ds[dl])document.querySelectorAll('a[href="/p/destek.html"],a[href="/p/support.html"]').forEach(function(a){if(!a.classList.contains('dil'))a.setAttribute('href',dsy(dl))});
+  var yz=function(l,t){return l==='tr'?(t==='g'?'/p/gizlilik.html':'/p/kosullar.html'):(l==='en'?(t==='g'?'/p/privacy.html':'/p/terms.html'):'/p/'+(t==='g'?'privacy-':'terms-')+l+'.html')};
+  var ym=yol.match(/^\\/p\\/(gizlilik|kosullar|privacy|terms)(-[a-z]+)?\\.html$/),yt=ym&&(/gizlilik|privacy/.test(ym[1])?'g':'s');
+  if(dl!=='tr'&&dl!=='en'){document.querySelectorAll('a[href="/p/privacy.html"],a[href="/p/gizlilik.html"]').forEach(function(a){if(!a.classList.contains('dil'))a.setAttribute('href',yz(dl,'g'))});document.querySelectorAll('a[href="/p/terms.html"],a[href="/p/kosullar.html"]').forEach(function(a){if(!a.classList.contains('dil'))a.setAttribute('href',yz(dl,'s'))})}
   document.querySelectorAll('a.dil').forEach(function(a){
     try{var es=JSON.parse(a.getAttribute('data-es'));if(es[yol])a.setAttribute('href',es[yol])}catch(e){}
     if(destekte)a.setAttribute('href',dsy(a.getAttribute('data-dil')));
+    if(yt)a.setAttribute('href',yz(a.getAttribute('data-dil'),yt));
     a.addEventListener('click',function(){sakla(a.getAttribute('data-dil'))});
   });
   var bagla=function(){
@@ -680,7 +750,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   };
   // Sayfa gövdesi temadan gelmediyse Blogger beslemesinden alınır.
   if(/^\\/p\\//.test(yol)&&!document.querySelector('.sayfa-govde')){
-    fetch('/feeds/pages/default?alt=json&max-results=50').then(function(r){return r.json()}).then(function(j){
+    fetch('/feeds/pages/default?alt=json&max-results=150').then(function(r){return r.json()}).then(function(j){
       var g=(j.feed.entry||[]).filter(function(x){return x.link.some(function(l){return l.rel==='alternate'&&l.href.split('?')[0].slice(-yol.length)===yol})})[0];
       if(g){var k=document.createElement('div');k.className='sayfa-govde';k.innerHTML=g.content.$t;document.getElementById('main').appendChild(k);k.querySelectorAll('script').forEach(function(s){var n=document.createElement('script');for(var i=0;i<s.attributes.length;i++)n.setAttribute(s.attributes[i].name,s.attributes[i].value);n.text=s.textContent;s.parentNode.replaceChild(n,s)})}
       bagla();
@@ -688,7 +758,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   }else{bagla()}
 })();"""
     js = js.replace('@@VITRIN@@', VITRIN_JS).replace('@@DESTEK@@', json.dumps(DESTEK))
-    bas_js = "(function(){var dy=%s,en=%s,yeni=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;var k=m&&(dy[m[1]]||m[1]);if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else if(m&&yeni.indexOf(k)>-1){d.className+=(k==='az'?'':' en');d.lang=k;if(k==='ar')d.dir='rtl'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}var b=(navigator.language||'tr').toLowerCase().slice(0,2);if(!s&&b!=='tr')s=yeni.indexOf(b)>-1?b:'en';if(s&&s!=='tr')location.replace('/p/'+s+'.html')}}})();" % (json.dumps(DESTEK_DIL), json.dumps(EN_ADRES), json.dumps(list(DILLER)))
+    bas_js = "(function(){var dy=%s,en=%s,yeni=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;var k=m&&(dy[m[1]]||m[1]);if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else if(m&&yeni.indexOf(k)>-1){d.className+=(k==='az'?'':' en');d.lang=k;if(k==='ar')d.dir='rtl'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}var b=(navigator.language||'tr').toLowerCase().slice(0,2);if(!s&&b!=='tr')s=yeni.indexOf(b)>-1?b:'en';if(s&&s!=='tr')location.replace('/p/'+s+'.html')}}})();" % (json.dumps(dict(DESTEK_DIL, **YASAL_DIL)), json.dumps(EN_ADRES), json.dumps(list(DILLER)))
     tema = f"""<?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
 <html b:css='false' b:js='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.3.0' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
@@ -761,6 +831,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
             yeni = yasal_akordeon(adres, ham)
             assert yasal_metin(yeni) == yasal_metin(ham), adres + ': yasal metin değişti'
             sayfalar[adres] = (sayfalar[adres][0], yeni)
+    sayfalar.update(yasal_dil_sayfalari())
     zincir = ''
     for i, (adres, (baslik, govde)) in enumerate(sayfalar.items()):
         tam = baslik if 'Vizus' in baslik else baslik + ' | Vizus'
