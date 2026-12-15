@@ -453,7 +453,7 @@ a{color:var(--mavi)}
 .yk[open] .sk-no{background:var(--degrade)!important;color:#fff!important}
 .yk .sk-bas h2{margin:0!important;font:700 18px/1.25 var(--baslik)!important;color:var(--murekkep)}
 .yk .sk-bas h2::before,.yk .sk-bas h2::after{content:none!important}
-.yk-ic{padding:0 22px 20px 74px}
+.yk-ic{padding:0 22px 20px;padding-inline-start:74px}
 .yk-ic p{font-family:var(--okuma);font-size:17.5px;line-height:1.62;margin:0}
 .yk-ic p+p{margin-top:.8em}
 .yk-obur{display:flex;justify-content:space-between;align-items:center;margin-top:26px;padding:18px 22px;border-radius:18px;border:1px solid var(--cizgi);background:#fff;font:700 17px/1.2 var(--baslik);color:var(--murekkep)!important;text-decoration:none!important}
