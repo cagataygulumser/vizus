@@ -55,11 +55,18 @@ GRUP = [  # (kimlik, TR, EN, kitle)
 ]
 prof = open(os.path.join(UYG, 'Arayuz/ProfilGorunumu.swift'), encoding='utf-8').read()
 _sy = open(os.path.join(UYG, 'Model/SurumYenilikleri.swift'), encoding='utf-8').read()
-SURUM13 = re.findall(r'\("[^"]+", "((?:[^"\\]|\\.)*)", "((?:[^"\\]|\\.)*)"\)', _sy)
+SURUM14 = re.findall(r'\("[^"]+", "((?:[^"\\]|\\.)*)", "((?:[^"\\]|\\.)*)"\)', _sy)
+SURUM14_TARIH = ('Aralık 2026', 'December 2026')
+# 1.3 notları (uygulamadaki liste 1.4'e geçti; site için sabit).
+SURUM13 = {'tr': [('Yeni diller', "Uygulama, bütün araçlar ve Optisyenlik 101 kitabı artık birçok dilde. Dili Ayarlar'dan bayrağına dokunarak seçin."), ('Katman katman 3B göz modeli', "Canlı Göz Atlası'nda gerçek anatomi verisine dayanan yeni model: katmanları ayırın, kesit açın, parçaya dokununca adını görün."), ('Ana ekranı düzenleyin', 'Bölümleri gösterin, gizleyin, sırasını değiştirin; yaklaşan günler yana kayan tek bir şeritte.'), ('Müşteri ve Sipariş Defteri', 'Reçete ve siparişleri müşteri müşteri kaydedin, durumunu izleyin. PRO ile kullanılır; kayıtlarınızı her zaman görüp dışa aktarabilirsiniz.'), ('Defter yedeği ve PDF', "Ders Defteri yedekleri artık Vizus'a özel bir dosyada; notlarınızı PDF olarak da dışa aktarabilirsiniz."), ('Gerçek Ishihara ve Stilling plakaları', "Renk Testi'nde artık gerçek tarihî plakalar: Ishihara ile kırmızı-yeşil tarama, Stilling ile sayı okuma."), ('Mevzuat kitap gibi', "Mevzuat Kütüphanesi'nde kaldığınız yerden devam edin, maddeleri kaydedin ve paylaşın."), ('Güncellemeden haberiniz olsun', 'Yeni sürüm çıktığında uygulama haber verir; her güncellemeden sonra bu ekran neler değiştiğini gösterir.')], 'en': [('New languages', 'The app, every tool and the Optics 101 book now come in many languages. Pick yours in Settings by tapping its flag.'), ('Layer-by-layer 3D eye model', 'A new model in the Living Eye Atlas, built on real anatomical data: separate the layers, open a cross-section and tap a part to see its name.'), ('Arrange your home screen', 'Show, hide and reorder sections; upcoming days now sit in a single strip you can swipe.'), ('Customer and Order Book', 'Record prescriptions and orders customer by customer and track their status. Works with PRO; you can always view and export your records.'), ('Notebook backup and PDF', 'Notebook backups now use a Vizus-only file type, and you can also export your notes as a PDF.'), ('Genuine Ishihara and Stilling plates', 'The Colour Test now uses genuine historical plates: Ishihara for red-green screening, Stilling for reading numbers.'), ('Legislation that reads like a book', 'Pick up where you left off in the Legislation Library, save articles and share them.'), ('Stay up to date', 'The app lets you know when a new version is out, and after each update this screen shows what has changed.')]}
 SURUM13_TARIH = ('Aralık 2026', 'December 2026')
-N_DIL = 8
+# Uygulamadaki dil notu yalnız Japonca ve Fransızcayı sayar; sitede Korece de yazılır.
+SURUM14_DIL = {'tr': ('Japonca, Fransızca ve Korece', 'Uygulama ve Optisyenlik 101 kitabı artık Japonca, Fransızca ve Korece de kullanılabilir. Dili Ayarlar\'dan seçin.'),
+               'en': ('Japanese, French and Korean', 'The app and the Opticianry 101 book are now available in Japanese, French and Korean too. Pick the language in Settings.')}
+N_DIL = 15
 def yasal(tur):
-    blok = prof[prof.index('case .%s:' % tur):]
+    # Görünümdeki `case .gizlilik: YasalMetinGorunumu…` satırı değil, metni döndüren blok.
+    blok = prof[re.search(r'case \.%s:\s*return \[' % tur, prof).start():]
     blok = blok[:blok.index(']\n')]
     return re.findall(r'\("((?:[^"\\]|\\.)*)", "((?:[^"\\]|\\.)*)"\)', blok)
 GIZ, SART = yasal('gizlilik'), yasal('sartlar')
@@ -78,7 +85,7 @@ T = {
   vitrin=[('studyo-0', 'Cam gösterimi', 'Progresifi|gösterin.', 20), ('simulator-0', 'Cam kalınlığı', 'Kalınlığı|kıyaslayın.', 55), ('esel-0', 'Görme eşeli', 'Görmeyi|ölçün.', 90), ('iol-0', 'IOL simülatörü', 'Merceği|anlatın.', 125), ('kitap-9', 'Optisyenlik 101', 'Kitabı|açın.', 160), ('ana', 'Tüm araçlar', 'Hepsini|bulun.', 180)],
   vitrin_ad='Uygulamadan bir araç seçin', h_sabit='Mağazada ve klinikte gereken her araç tek uygulamada.',
   h_alt='Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.',
-  sayi=[(str(N_TR), 'araç'), (str(N_DIL), 'dil: Türkçe, İngilizce, İspanyolca, Almanca, Portekizce, İtalyanca, Arapça, Azerbaycanca'), ('0', 'toplanan kişisel veri')],
+  sayi=[(str(N_TR), 'araç'), (str(N_DIL), 'dil: Türkçe, İngilizce, İspanyolca, Almanca, Portekizce, İtalyanca, Arapça, Azerbaycanca, Fransızca, Çince, Japonca, Korece, Endonezce, Malayca, Hintçe'), ('0', 'toplanan kişisel veri')],
   kim_b='Kimin için?', kim=[('o', 'Optisyenler', 'Müşteriye göstererek anlatın, ölçün, hesaplayın.'), ('h', 'Göz hekimleri', 'Muayene, hasta anlatımı ve kayıt için klinik araçlar.'), ('i', 'İkisi için', 'Eğitim, oyunlar, mevzuat ve rehber.')],
   arac_say='{} araç', pro_rozet='PRO',
   ekran_b='Uygulamadan', ekran=[('ana', 'Ana ekran: araçlar kategorilere ayrılmış'), ('studyo-0', 'Cam Gösterim Stüdyosu'), ('miyopikontrol-0', 'Miyopi Kontrolü'), ('simulator-0', 'Gözlük Camı Simülatörü'), ('atlas3b-0', '3B Göz Modeli'), ('t-renk-1', 'Ishihara plakaları'), ('esel-0', 'Görme Eşeli'), ('iol-0', 'IOL Simülatörü'), ('kitap-9', 'Optisyenlik 101'), ('kitapoku-9', 'Kitaptan bir sayfa')],
@@ -120,7 +127,7 @@ T = {
   vitrin=[('studyo-0', 'Lens demo', 'Show the|progressive.', 20), ('simulator-0', 'Lens thickness', 'Compare|thickness.', 55), ('esel-0', 'Acuity chart', 'Measure|vision.', 90), ('iol-0', 'IOL simulator', 'Explain|the lens.', 125), ('kitap-9', 'Opticianry 101', 'Open|the book.', 160), ('ana', 'All tools', 'Find|every tool.', 180)],
   vitrin_ad='Pick a tool from the app', h_sabit='Every tool the shop and the clinic need, in one app.',
   h_alt='Vizus brings lens demos, measurement, calculators, tests and patient-education tools together for opticians and eye doctors. No account, works offline.',
-  sayi=[(str(N_EN), 'tools'), (str(N_DIL), 'languages: English, Spanish, German, Portuguese, Italian, Arabic, Azerbaijani and Turkish'), ('0', 'personal data collected')],
+  sayi=[(str(N_EN), 'tools'), (str(N_DIL), 'languages: English, Spanish, German, Portuguese, Italian, Arabic, Azerbaijani, French, Chinese, Japanese, Korean, Indonesian, Malay, Hindi and Turkish'), ('0', 'personal data collected')],
   kim_b='Who is it for?', kim=[('o', 'Opticians', 'Show the customer, measure and calculate.'), ('h', 'Eye doctors', 'Clinical tools for examination, patient education and records.'), ('i', 'For both', 'Learning, games and reference.')],
   arac_say='{} tools', pro_rozet='PRO',
   ekran_b='Inside the app', ekran=[('ana', 'Home: tools grouped by category'), ('studyo-0', 'Lens Demo Studio'), ('miyopikontrol-0', 'Myopia Control'), ('simulator-0', 'Spectacle Lens Simulator'), ('atlas3b-0', '3D Eye Model'), ('t-renk-1', 'Ishihara plates'), ('esel-0', 'Visual acuity chart'), ('iol-0', 'IOL Simulator'), ('kitap-9', 'Opticianry 101'), ('kitapoku-9', 'A page from the book')],
@@ -185,6 +192,11 @@ S12 = {
         ('Lens Demo Studio', 'Photochromic animation and a shareable summary.'),
         ('A short app tour', 'A skippable introduction on first launch; an upcoming awareness day card on the home screen.')],
 }
+
+# Açılış sayfasında 1.4 duyurusu (alt sayfaları Türkçe/İngilizce olduğu için yalnız bu iki dilde).
+HABER14 = {'tr': ('Yeni: 1.4', 'Kendim için düzeni, Mevzuat metinlerini PDF olarak kaydetme ve yedi yeni dil: Japonca, Fransızca, Çince, Korece, Endonezce, Malayca, Hintçe.', 'Yenilikler'),
+           'en': ('New: 1.4', 'A “For myself” mode, PDF export in the Legislation Library and seven new languages: Japanese, French, Chinese, Korean, Indonesian, Malay and Hindi.', "What's new")}
+T['tr']['ipad_b'], T['en']['ipad_b'] = 'iPad\'de de', 'On iPad too'
 
 LOGO = '<svg viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60 61) scale(.98) translate(-60 -59)"><g fill="currentColor"><rect x="14" y="22" width="28" height="14" rx="3"/><rect x="78" y="22" width="28" height="14" rx="3"/><rect x="25" y="42" width="23" height="12" rx="3"/><rect x="72" y="42" width="23" height="12" rx="3"/><rect x="35" y="60" width="18" height="10" rx="2.5"/><rect x="67" y="60" width="18" height="10" rx="2.5"/><rect x="43.5" y="76" width="13" height="8" rx="2"/><rect x="63.5" y="76" width="13" height="8" rx="2"/></g><circle cx="60" cy="96" r="5.5" fill="#ffd400"/></g></svg>'
 ELMA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.500-4.500M12 15l4.500-4.500M5 20h14"/></svg>'
@@ -309,7 +321,11 @@ def ana(t):
     pro_ad = [ad(a) for a in ARAC if a[0] in PRO_ARAC and a[0] not in YENI12 and a[4] != 'miyopi']
     pro_ad = ', '.join(pro_ad[:-1]) + t.get('ve', ' ve ' if d == 'tr' else ' and ') + pro_ad[-1]
     t = dict(t, pro_m=[m.replace('@@PRO@@', pro_ad) for m in t['pro_m']])
-    haber = '' if SURUM12_YAYINDA else f'<p class="haber"><span class="rozet">{e(t["yeni12"])}</span> {e(t["haber12"])} <a href="{t["yol"]["yeni"]}">{e(t["haber_git"])}</a></p>'
+    h14 = HABER14.get(d)
+    haber14 = f'<p class="haber"><span class="rozet">{e(h14[0])}</span> {e(h14[1])} <a href="{t["yol"]["yeni"]}">{e(h14[2])}</a></p>' if h14 else ''
+    ek = dict(t['ekran'])
+    ipad = ''.join(f'<figure><img src="/img/{il}-ipad-{k}.jpg" alt="{e(ek[a])}" width="834" height="1210" loading="lazy"><figcaption>{e(ek[a])}</figcaption></figure>' for k, a in (('ana', 'ana'), ('studyo', 'studyo-0'), ('esel', 'esel-0')))
+    haber = haber14 if SURUM12_YAYINDA else f'<p class="haber"><span class="rozet">{e(t["yeni12"])}</span> {e(t["haber12"])} <a href="{t["yol"]["yeni"]}">{e(t["haber_git"])}</a></p>'
     v = t['vitrin']
     def resimler(kay):
         return ''.join(f'<img src="/img/{il}-{k}.jpg" alt="{e(a) if i == kay and kay == 0 else ""}" width="660" height="1434"{" class=\"acik\"" if i == kay else " loading=\"lazy\""}>' for i, (k, a, _, _) in enumerate(v))
@@ -329,6 +345,7 @@ def ana(t):
 <section class="sayilar" aria-label="{e(t['baslik'])}">{sayi}</section>
 <section class="kim"><h2>{e(t['kim_b'])}</h2><div class="kim-iz">{kim}</div></section>
 <section class="ekranlar"><h2>{e(t['ekran_b'])}</h2><div class="serit" tabindex="0">{ekran}</div></section>
+<section class="ekranlar ipad"><h2>{e(t.get('ipad_b', 'iPad'))}</h2><div class="serit" tabindex="0">{ipad}</div></section>
 <section class="pro-b">
   <div>
     <h2>{e(t['pro_b'])}</h2>
@@ -414,9 +431,11 @@ def yenilik(t):
     l10 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in n10)
     l11 = ''.join(f'<li><span>{e(m)}</span></li>' for m in yy['s11_m'])
     l12 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in S12[d])
-    l13 = ''.join(f'<li><b>{e(Y(swift(a), d))}</b><span>{e(Y(swift(b), d))}</span></li>' for a, b in SURUM13)
+    l14 = ''.join(f'<li><b>{e(SURUM14_DIL[d][0] if a == "Japonca ve Fransızca" else Y(swift(a), d))}</b><span>{e(SURUM14_DIL[d][1] if a == "Japonca ve Fransızca" else Y(swift(b), d))}</span></li>' for a, b in SURUM14)
+    l13 = ''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in SURUM13[d])
     t12 = SURUM12_TARIH[0 if d == 'tr' else 1] if SURUM12_YAYINDA else ('yakında' if d == 'tr' else 'coming soon')
     return f'''<article class="metin"><h1>{e(yy['h1'])}</h1>
+<section class="surum"><h2>{'Sürüm' if d == 'tr' else 'Version'} 1.4 <small>{e(SURUM14_TARIH[0 if d == 'tr' else 1])}</small></h2><ul class="arac">{l14}</ul></section>
 <section class="surum"><h2>{'Sürüm' if d == 'tr' else 'Version'} 1.3 <small>{e(SURUM13_TARIH[0 if d == 'tr' else 1])}</small></h2><ul class="arac">{l13}</ul></section>
 <section class="surum"><h2>{'Sürüm' if d == 'tr' else 'Version'} 1.2 <small>{e(t12)}</small></h2><ul class="arac">{l12}</ul></section>
 <section class="surum"><h2>{e(yy['s11'])} <small>{e(yy['s11_d'])}</small></h2><ul class="arac">{l11}</ul></section>
@@ -456,9 +475,9 @@ B_YOL = {
 }
 for _d in DILLER: B_YOL[_d] = dict(B_YOL['tr' if _d == 'az' else 'en'], ana='/p/%s.html' % _d)
 EN_ADRES = ['en', 'book', 'privacy', 'terms', 'support', 'whats-new']
-DIL_SIRA = ['tr', 'en', 'es', 'de', 'pt', 'it', 'ar', 'az']
+DIL_SIRA = ['tr', 'en', 'es', 'de', 'pt', 'it', 'ar', 'az', 'fr', 'zh', 'ja', 'ko', 'id', 'ms', 'hi']
 # Bayraklar uygulamadaki dil seçimiyle aynı (flag-icons, MIT); Windows emoji bayrak göstermediği için SVG.
-BAYRAK = {'tr': 'tr', 'en': 'us', 'es': 'es', 'de': 'de', 'pt': 'br', 'it': 'it', 'ar': 'sa', 'az': 'az'}
+BAYRAK = {'tr': 'tr', 'en': 'us', 'es': 'es', 'de': 'de', 'pt': 'br', 'it': 'it', 'ar': 'sa', 'az': 'az', 'fr': 'fr', 'zh': 'cn', 'ja': 'jp', 'ko': 'kr', 'id': 'id', 'ms': 'my', 'hi': 'in'}
 def bayrak(l): return '<img class="bayrak" src="%simg/bayrak/%s.svg" alt="" width="20" height="15" />' % (VARLIK, BAYRAK[l])
 DUNYA = '<svg class="mi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM3.500 12h17M12 3c2.500 2.500 3.700 5.500 3.700 9s-1.200 6.500-3.700 9c-2.500-2.500-3.700-5.500-3.700-9S9.500 5.500 12 3z"/></svg>'
 

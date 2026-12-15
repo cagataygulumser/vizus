@@ -1,6 +1,6 @@
 # vizus.cagataygulumser.com
 
-Vizus uygulamasının tanıtım sitesi (Türkçe ve İngilizce). Site Blogger'da barınır; bu dal görselleri (GitHub Pages: cagataygulumser.github.io/vizus/) ve üretim betiğini tutar.
+Vizus uygulamasının tanıtım sitesi (Türkçe ve İngilizce; açılış sayfası 15 dilde). Site Blogger'da barınır; bu dal görselleri (GitHub Pages: cagataygulumser.github.io/vizus/) ve üretim betiğini tutar.
 
 - `blogger/tema.xml`: Blogger teması (ana sayfa, üst ve alt bölüm, stil).
 - `blogger/sayfalar/*.html`: her Blogger sayfasının gövdesi; dosya adı sayfanın adresidir (`/p/<ad>.html`).
