@@ -407,7 +407,7 @@
  "az": {
   "loc": "az",
   "ad": "Azərbaycan dili",
-  "img": "tr",
+  "img": "az",
   "indir": "App Store-dan yükləyin",
   "ucretsiz": "Pulsuz yüklənir · iPhone və iPad",
   "baslik": "Vizus: optiklər və göz həkimləri üçün alətlər",
@@ -812,7 +812,7 @@
  "id": {
   "loc": "id",
   "ad": "Bahasa Indonesia",
-  "img": "en",
+  "img": "id",
   "indir": "Unduh di App Store",
   "ucretsiz": "Unduh gratis · iPhone dan iPad",
   "baslik": "Vizus: alat untuk optisien dan dokter mata",
@@ -893,7 +893,7 @@
  "ms": {
   "loc": "ms",
   "ad": "Bahasa Melayu",
-  "img": "en",
+  "img": "ms",
   "indir": "Muat turun di App Store",
   "ucretsiz": "Muat turun percuma · iPhone dan iPad",
   "baslik": "Vizus: alat untuk pakar optik dan doktor mata",
@@ -974,7 +974,7 @@
  "hi": {
   "loc": "hi",
   "ad": "हिन्दी",
-  "img": "en",
+  "img": "hi",
   "indir": "App Store से डाउनलोड करें",
   "ucretsiz": "मुफ़्त डाउनलोड · iPhone और iPad",
   "baslik": "Vizus: ऑप्टिशियन और नेत्र डॉक्टरों के लिए टूल",
