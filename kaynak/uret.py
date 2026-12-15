@@ -475,6 +475,9 @@ B_YOL = {
 }
 for _d in DILLER: B_YOL[_d] = dict(B_YOL['tr' if _d == 'az' else 'en'], ana='/p/%s.html' % _d)
 EN_ADRES = ['en', 'book', 'privacy', 'terms', 'support', 'whats-new']
+# Dile özel destek sayfaları (Blogger'da elle yazıldı; gövdeleri bu betikte üretilmez). Listede olmayan dil İngilizce destek sayfasına gider.
+DESTEK = {'tr': 'destek', 'en': 'support', 'es': 'soporte', 'de': 'hilfe', 'pt': 'suporte', 'it': 'assistenza', 'ar': 'daam', 'az': 'destek-az'}
+DESTEK_DIL = {v: k for k, v in DESTEK.items() if k not in ('tr', 'en')}
 DIL_SIRA = ['tr', 'en', 'es', 'de', 'pt', 'it', 'ar', 'az', 'fr', 'zh', 'ja', 'ko', 'id', 'ms', 'hi']
 # Bayraklar uygulamadaki dil seçimiyle aynı (flag-icons, MIT); Windows emoji bayrak göstermediği için SVG.
 BAYRAK = {'tr': 'tr', 'en': 'us', 'es': 'es', 'de': 'de', 'pt': 'br', 'it': 'it', 'ar': 'sa', 'az': 'az', 'fr': 'fr', 'zh': 'cn', 'ja': 'jp', 'ko': 'kr', 'id': 'id', 'ms': 'my', 'hi': 'in'}
@@ -556,8 +559,12 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
   var dl=document.documentElement.lang;
   document.querySelectorAll('.dil-sec').forEach(function(s){var c=s.querySelector('.dil[data-dil="'+dl+'"]');if(c){c.classList.add('su');s.querySelector('.dil-ad').textContent=c.textContent;var b=c.querySelector('.bayrak'),o=s.querySelector('summary .bayrak');if(b&&o){o.src=b.src;s.classList.add('hazir')}}});
   document.addEventListener('click',function(ev){document.querySelectorAll('.dil-sec[open]').forEach(function(s){if(!s.contains(ev.target))s.removeAttribute('open')})});
+  var ds=@@DESTEK@@,dsy=function(l){return '/p/'+(ds[l]||(l==='az'?ds.tr:ds.en))+'.html'};
+  var destekte=Object.keys(ds).some(function(l){return yol==='/p/'+ds[l]+'.html'});
+  if(ds[dl])document.querySelectorAll('a[href="/p/destek.html"],a[href="/p/support.html"]').forEach(function(a){if(!a.classList.contains('dil'))a.setAttribute('href',dsy(dl))});
   document.querySelectorAll('a.dil').forEach(function(a){
     try{var es=JSON.parse(a.getAttribute('data-es'));if(es[yol])a.setAttribute('href',es[yol])}catch(e){}
+    if(destekte)a.setAttribute('href',dsy(a.getAttribute('data-dil')));
     a.addEventListener('click',function(){sakla(a.getAttribute('data-dil'))});
   });
   var bagla=function(){
@@ -580,8 +587,8 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
     }).catch(bagla);
   }else{bagla()}
 })();"""
-    js = js.replace('@@VITRIN@@', VITRIN_JS)
-    bas_js = "(function(){var en=%s,yeni=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else if(m&&yeni.indexOf(m[1])>-1){d.className+=(m[1]==='az'?'':' en');d.lang=m[1];if(m[1]==='ar')d.dir='rtl'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}var b=(navigator.language||'tr').toLowerCase().slice(0,2);if(!s&&b!=='tr')s=yeni.indexOf(b)>-1?b:'en';if(s&&s!=='tr')location.replace('/p/'+s+'.html')}}})();" % (json.dumps(EN_ADRES), json.dumps(list(DILLER)))
+    js = js.replace('@@VITRIN@@', VITRIN_JS).replace('@@DESTEK@@', json.dumps(DESTEK))
+    bas_js = "(function(){var dy=%s,en=%s,yeni=%s;var m=location.pathname.match(/^\\/p\\/([a-z-]+)\\.html$/);var d=document.documentElement;var k=m&&(dy[m[1]]||m[1]);if(m&&en.indexOf(m[1])>-1){d.className+=' en';d.lang='en'}else if(m&&yeni.indexOf(k)>-1){d.className+=(k==='az'?'':' en');d.lang=k;if(k==='ar')d.dir='rtl'}else{d.lang='tr';if(location.pathname==='/'){var s=null;try{s=localStorage.getItem('vizus-dil')}catch(e){}var b=(navigator.language||'tr').toLowerCase().slice(0,2);if(!s&&b!=='tr')s=yeni.indexOf(b)>-1?b:'en';if(s&&s!=='tr')location.replace('/p/'+s+'.html')}}})();" % (json.dumps(DESTEK_DIL), json.dumps(EN_ADRES), json.dumps(list(DILLER)))
     tema = f"""<?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
 <html b:css='false' b:js='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.3.0' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
