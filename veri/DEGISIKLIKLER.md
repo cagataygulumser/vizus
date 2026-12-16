@@ -6,3 +6,4 @@ Bir kayıt eklenmeden önce: spam değil mi, aynı firma zaten var mı, adres ve
 | Tarih | Dosya | Değişiklik |
 | --- | --- | --- |
 | 2026-12-14 | ikisi | İlk yayın: 81 il, 5.075 optik mağaza, 1.141 göz sağlığı merkezi (uygulamadaki veriyle aynı) |
+| 2026-12-16 | optik | Eklendi: Rüyam Optik & Lens (Antalya/Muratpaşa). E-posta talebi; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
