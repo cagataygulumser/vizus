@@ -11,3 +11,4 @@ Bir kayıt eklenmeden önce: spam değil mi, aynı firma zaten var mı, adres ve
 | 2026-12-16 | optik | Eklendi: Mutlu Optik (Mersin/Yenişehir). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
 | 2026-12-16 | optik | Eklendi: Azra Optik (Ankara/Altındağ). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
 | 2026-12-16 | optik | Eklendi: Kadir Optik (Çankırı/Merkez). Form başvurusu; Google Haritalar'da bulunamadı; kullanıcı onayıyla eklendi |
+| 2026-12-16 | optik | Eklendi: İkon Optik (Konya/Meram). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
