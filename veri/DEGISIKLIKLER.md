@@ -9,3 +9,4 @@ Bir kayıt eklenmeden önce: spam değil mi, aynı firma zaten var mı, adres ve
 | 2026-12-16 | optik | Eklendi: Rüyam Optik & Lens (Antalya/Muratpaşa). E-posta talebi; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
 | 2026-12-16 | optik | Eklendi: Figen Optik (İzmir/Buca). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor; kapı no haritadaki ve Instagram'daki gibi 104/B (formda 104/C) |
 | 2026-12-16 | optik | Eklendi: Mutlu Optik (Mersin/Yenişehir). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
+| 2026-12-16 | optik | Eklendi: Azra Optik (Ankara/Altındağ). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
