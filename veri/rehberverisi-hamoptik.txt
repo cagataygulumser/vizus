@@ -3512,7 +3512,7 @@ Paçacı Optik¦Bornova¦¦Barbaros Mah. 5311 Sok. 3/D¦0232 462 76 76¦
 Park Optik¦Buca¦¦İnkılap Mah. Mehmet Akif Cad. No:97/A¦0554 208 79 35¦
 Perla Optik¦Aliağa¦¦Kazım Dirik Mah. İstiklal Cad. No:100/A¦0505 109 00 35¦
 Plan Optik¦Karşıyaka¦¦Dedebaşı Mah. Ali Alp Böke Cad. 1777 Sok. 91/A¦0232 368 35 97¦
-Platin Lens Optik¦Konak¦¦Güzelyalı Mah. Mithatpaşa Cad. 927/A¦¦
+Platin Lens Optik¦Konak¦¦Güzelyalı Mah. Mithatpaşa Cad. 927/A¦0232 285 05 88¦
 Plus Optik¦Torbalı¦¦Ertuğrul Mah. 3035 Sok. 36/A¦0232 855 53 52¦
 Prizma Optik¦Bayraklı¦¦Adalet Mah. Manas Blv. 30¦0232 435 41 08¦
 Prizma Optik – Bornova¦Bornova¦¦Çınar Mah. 297. Sok. No:6¦0232 462 01 62¦
@@ -3582,7 +3582,7 @@ Zafer Optik¦Konak¦¦SSK Rant Tesisleri A Blok¦0232 425 72 21¦
 Zirve Optik¦Karşıyaka¦¦Bahariye Mah. 1671. Sok. 100/A¦0232 381 73 97¦
 @Kahramanmaraş¦46¦36.986¦37.921
 Ak Deniz Optik¦Pazarcık¦¦Ahmet Bozdağ Mah. Ahmet Bozdağ Cad. No:62¦0551 126 75 60¦
-Ak Optik Lens¦Onikişubat¦¦Şazibey Mah. Stad Cad. No:6/A¦0541 235 16 50¦
+Ak Optik Lens¦Onikişubat¦¦Fatih Mah. NFK Bulvarı No:54/C¦0541 235 16 50¦
 Aksu Optik¦Pazarcık¦¦Ahmet Bozdağ Mah. Ahmet Aksu Cad. No:18/A¦0344 311 45 50¦
 Asil Optik & Lens¦Onikişubat¦¦Tekerek Mah.¦0531 893 87 26¦
 Atasun Optik – Elbistan¦Elbistan¦¦Güneşli Mah. Cumhuriyet Cad. No:7¦0544 889 63 18¦
@@ -4449,7 +4449,7 @@ Optik Shop – Datça¦Datça¦¦İskele Mah. 74. Sok. No:14/A¦0850 302 48 34¦
 Ortaca Optik¦Ortaca¦¦Terzialiler Mah. Cumhuriyet Cad. No:75/A¦0538 612 85 50¦
 Ortakent Optik¦Bodrum¦¦Ortakentyahşi Ortakent Mah. Cumhuriyet Cad. No:141/B¦0507 244 02 58¦
 Özge Optik¦Ortaca¦¦Terzialiler Mah. Başoğlu Sok. No:10¦0252 282 48 08¦
-Poyraz Optik¦Fethiye¦¦Cumhuriyet Mah. 500. Sok. No:20/AB¦¦https://poyrazoptikfethiye.com
+Poyraz Optik¦Fethiye¦¦Cumhuriyet Mah. 500. Sok. No:20/AB¦0545 131 48 98¦https://poyrazoptikfethiye.com
 Renk Optik¦Fethiye¦¦Kesikkapı Mah. Atatürk Cad. No:59/A¦0543 363 09 80¦
 Saydam Optik – Dalaman¦Dalaman¦¦Merkez Mah. Atatürk 1. Sok. No:3/B¦0252 692 64 01¦
 Saydam Optik – Marmaris¦Marmaris¦¦Tepe Mah. 51. Sok. No:12¦0252 413 45 54¦

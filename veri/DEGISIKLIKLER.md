@@ -12,3 +12,6 @@ Bir kayıt eklenmeden önce: spam değil mi, aynı firma zaten var mı, adres ve
 | 2026-12-16 | optik | Eklendi: Azra Optik (Ankara/Altındağ). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
 | 2026-12-16 | optik | Eklendi: Kadir Optik (Çankırı/Merkez). Form başvurusu; Google Haritalar'da bulunamadı; kullanıcı onayıyla eklendi |
 | 2026-12-16 | optik | Eklendi: İkon Optik (Konya/Meram). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
+| 2026-12-16 | optik | Düzeltildi: Ak Optik Lens (Onikişubat). Firma bildirimi ya da firmanın kendi sitesi; kullanıcı onayıyla |
+| 2026-12-16 | optik | Düzeltildi: Platin Lens Optik (Konak). Firma bildirimi ya da firmanın kendi sitesi; kullanıcı onayıyla |
+| 2026-12-16 | optik | Düzeltildi: Poyraz Optik (Fethiye). Firma bildirimi ya da firmanın kendi sitesi; kullanıcı onayıyla |
