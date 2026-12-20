@@ -37,7 +37,7 @@
 "ad": "Cam Kalınlığı Karşılaştırma",
 "kisa": "1.50'den 1.74'e kenar kalınlığı ve ağırlık yan yana",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "PD ve Montaj Yüksekliği Ölçer",
@@ -677,7 +677,7 @@
 "ad": "Lens Thickness Comparison",
 "kisa": "Edge thickness and weight from 1.50 to 1.74, side by side",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "PD and Fitting Height Meter",
@@ -1281,7 +1281,7 @@
 "ad": "Comparación de espesor de lentes",
 "kisa": "Espesor de borde y peso de 1,50 a 1,74, uno al lado del otro",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "Medidor de DP y altura de montaje",
@@ -1885,7 +1885,7 @@
 "ad": "Glasdicken-Vergleich",
 "kisa": "Randdicke und Gewicht von 1,50 bis 1,74 im direkten Vergleich",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "PD- und Einschleifhöhen-Messer",
@@ -2489,7 +2489,7 @@
 "ad": "Comparação de espessura de lentes",
 "kisa": "Espessura de borda e peso de 1,50 a 1,74, lado a lado",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "Medidor de DP e altura de montagem",
@@ -3093,7 +3093,7 @@
 "ad": "Confronto spessore lenti",
 "kisa": "Spessore al bordo e peso da 1,50 a 1,74, fianco a fianco",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "Misuratore di DI e altezza di montaggio",
@@ -3697,7 +3697,7 @@
 "ad": "مقارنة سماكة العدسات",
 "kisa": "سماكة الحافة والوزن من 1.50 إلى 1.74 جنبًا إلى جنب",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "مقياس PD وارتفاع التركيب",
@@ -4301,7 +4301,7 @@
 "ad": "Linza Qalınlığı Müqayisəsi",
 "kisa": "1.50-dən 1.74-ə kənar qalınlığı və çəki yan-yana",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "PD və Montaj Hündürlüyü Ölçən",
@@ -4905,7 +4905,7 @@
 "ad": "Comparaison d'épaisseur des verres",
 "kisa": "Épaisseur au bord et poids de 1,50 à 1,74, côte à côte",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "Mesure de l'EP et de la hauteur de montage",
@@ -5509,7 +5509,7 @@
 "ad": "镜片厚度对比",
 "kisa": "从 1.50 到 1.74 的边厚和重量并排对比",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "瞳距与配镜高度测量",
@@ -6113,7 +6113,7 @@
 "ad": "レンズの厚さ比較",
 "kisa": "1.50から1.74までの縁厚と重さを並べて比較",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "PD・アイポイント高さ測定",
@@ -6717,7 +6717,7 @@
 "ad": "렌즈 두께 비교",
 "kisa": "1.50부터 1.74까지 가장자리 두께와 무게를 나란히",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "PD와 아이포인트 높이 측정기",
@@ -7321,7 +7321,7 @@
 "ad": "Perbandingan Ketebalan Lensa",
 "kisa": "Ketebalan tepi dan berat dari 1,50 hingga 1,74, berdampingan",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "Pengukur PD dan Tinggi Fitting",
@@ -7925,7 +7925,7 @@
 "ad": "Perbandingan Ketebalan Kanta",
 "kisa": "Ketebalan tepi dan berat dari 1.50 hingga 1.74, bersebelahan",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "Pengukur PD dan Tinggi Fitting",
@@ -8529,7 +8529,7 @@
 "ad": "लेंस मोटाई तुलना",
 "kisa": "1.50 से 1.74 तक किनारे की मोटाई और वज़न, साथ-साथ",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "pdolcer": {
 "ad": "PD और फ़िटिंग ऊँचाई मीटर",
