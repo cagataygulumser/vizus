@@ -1,0 +1,200 @@
+@t-renk
+Renk görüşü için tarama testleri bir arada: gerçek Ishihara plakalarıyla kırmızı-yeşil tarama, Stilling plakalarıyla sayı okuma, çocuklar için şekiller ve D-15 renk dizme.
+Gerçek plakalar: Ishihara ve Stilling'in tarihî plakaları.
+Çocuklar için: Okuma bilmeyenler için daire, kare, üçgen ve yıldız.
+D-15 dizme: Standart ve desatüre panel; karışıklık ekseni ve derecesi.
+Gün ışığına yakın, parlamasız bir ortam hazırlayın.
+Testi seçin ve plakaları sırayla gösterin.
+Sonucu okuyun; tarama amaçlı olduğunu hatırlatın.
+@t-astigmat
+Saat kadranı çizgileriyle astigmat taraması. Bazı çizgiler daha koyu ya da net görünüyorsa bu, astigmat olabileceğine dair bir ipucudur.
+Her göz ayrı: Bir göz kapatılarak sırayla sınanır.
+Saat yönü: En koyu görünen çizgilerin hangi saatler arasında olduğu işaretlenir.
+Sade sonuç: Sonuç anlaşılır bir dille yazılır.
+Ekrana yaklaşık 1–1,5 metre uzaktan, iyi ışıkta bakın.
+Bir gözü kapatıp kadranın ortasına bakın, sonra diğer gözle tekrarlayın.
+Farklı görünen çizgileri işaretleyin ve sonucu okuyun.
+@t-amsler
+Sarı nokta (makula) için Amsler ızgarası. Ortadaki noktaya bakarken eğri, silik ya da eksik görünen kareleri işaretleyin.
+Her göz ayrı: Okuma gözlüğüyle, bir göz kapalı.
+İşaretleme: Bozulan alanları parmağınızla ızgara üzerinde işaretleyin.
+Takip: Sonucu kaydedip zaman içinde karşılaştırın.
+Okuma mesafesinde, iyi ışıkta tutun.
+Bir gözü kapatıp ortadaki noktaya bakın.
+Farklı görünen kareleri işaretleyin, diğer gözle tekrarlayın.
+@t-keskinlik
+E harfiyle uzak görme taraması. Ön kamera mesafeyi ölçer; kişi yaklaşıp uzaklaştıkça harf kendiliğinden boyutlanır.
+Otomatik mesafe: Ayrıca mesafe ayarlamaya gerek yok.
+Yön seçimi: E harfinin kollarının baktığı yön oklarla işaretlenir.
+Her göz ayrı: Sağ ve sol göz sırayla sınanır.
+Cihazı göz hizasında sabitleyin, yaklaşık 1–2 metre geri çekilin.
+Bir gözü kapatıp E'nin yönünü işaretleyin.
+Diğer gözle tekrarlayın ve sonucu okuyun.
+@t-sesli
+Ekranda beliren rakamı sesli söyleyin; ön kamera mesafeyi ölçer, rakam boyu mesafeye göre ayarlanır. Dokunmadan yapılan bir görme taraması.
+Sesle yanıt: Mikrofon rakamı dinler; mikrofon kullanılamazsa dokunarak yanıt verilir.
+Mesafe ölçümü: Ön kamera yüzün uzaklığını ölçer.
+Uzaktan kumanda: İkinci bir telefon kumanda olarak kullanılabilir.
+Cihazı göz hizasında bir yere dayayın ve geri çekilin.
+Bir gözü kapatın; beliren rakamı sesli söyleyin.
+Diğer gözle tekrarlayın ve sonucu okuyun.
+@t-yakin
+Okuma mesafesine göre yazı boyunu ayarlayan yakın okuma kartı. Mesafeyi seçin ya da ön kameranın ölçmesine bırakın.
+Mesafeye göre boyut: Cihaz yaklaşıp uzaklaştıkça yazılar yeniden boyutlanır.
+Satır karşılıkları: Her satırın yaklaşık değeri (6/12 gibi) yazar.
+Gözlükle ya da gözlüksüz: Varsa yakın gözlüğü takılı olarak denenir.
+Okuma mesafesini seçin ya da otomatik modu açın.
+Cihazı rahat okuma mesafesinde tutun.
+Okuyabildiğiniz en küçük satırı işaretleyin.
+@t-kontrast
+Harfler adım adım soluklaşır; seçilebilen en soluk harf kontrast duyarlılığı hakkında fikir verir.
+Soluklaşan harfler: Her seviyede kontrast azalır.
+Basit yanıt: Görülen harf seçilir, seçilemeyince "Göremiyorum"a dokunulur.
+Doğru ortam: Parlak ekran ve aydınlık oda önerilir.
+Ekran parlaklığını yükseltin, cihazı kol mesafesinde (yaklaşık 50 cm) göz hizasında tutun.
+Gördüğünüz harfi seçin.
+Seçemediğiniz seviyede testi bitirip sonucu okuyun.
+@t-duokrom
+Kırmızı ve yeşil zemin üzerindeki harflerden hangisinin daha net göründüğüne bakılarak numara dengesi hakkında fikir edinilir.
+Kırmızı-yeşil zemin: Harfler iki renkte yan yana.
+Her göz ayrı: Bir göz kapatılarak sınanır.
+Açıklama: Hangi tarafın net görünmesinin ne anlama gelebileceği kısa notla.
+Gözlükle, ekrana birkaç metre uzaktan bakın.
+Bir gözü kapatıp hangi taraftaki harflerin daha net göründüğünü seçin.
+Diğer gözle tekrarlayın.
+@t-kornokta
+Herkesin gözünde optik sinirin çıktığı yerde küçük bir kör nokta vardır. Bu deneme, bir gözü kapatıp ekrana yaklaşıp uzaklaşarak kendi kör noktanızı fark etmenizi sağlar.
+Basit deney: Artıya bakarken yandaki daire doğru mesafede bir anda kaybolur.
+Eğitici: Kör noktanın neden oluştuğu ve tamamen olağan olduğu anlatılır.
+Her göz ayrı: İki göz için de denenir.
+Sol gözü kapatın, sağ gözle artıya bakın.
+Bakışınızı ayırmadan ekrana yavaşça yaklaşıp uzaklaşın.
+Dairenin kaybolduğu anı fark edin; diğer gözle tekrarlayın.
+@t-baskin
+Hangi gözünüzün baskın olduğunu iki basit yöntemle bulun: ellerle üçgen yöntemi ve işaret parmağı yöntemi.
+İki yöntem: 3–5 metre uzaktaki küçük bir hedefle, adım adım çizimli anlatım.
+Sonuç: Sağ ya da sol göz baskınlığı; doğrulamak için diğer yöntem de denenir.
+Neden önemli: Baskın göz bilgisi fotoğraf, atıcılık ve monovizyon planlamasında kullanılır.
+Uzakta küçük bir hedef seçin (priz, kapı kolu, saat).
+İki göz açıkken hedefi elinizle ya da parmağınızla hizalayın, sonra gözleri sırayla kapatın.
+Hedefin hangi göz açıkken yerinde kaldığını işaretleyin.
+@t-ardil
+Karşıt renklerde ardıl görüntü deneyi: renkli bir resmin ortasındaki noktaya 25 saniye bakıp beyaz alana geçince karşıt renklerde bir görüntü belirir.
+Renk deneyi: Gözün renk algısını eğlenceli biçimde gösterir.
+Birkaç resim: Kalp, gökkuşağı ve diğer resimlerle tekrar edin.
+Eğitici: Ardıl görüntünün neden oluştuğu kısaca açıklanır.
+Ortadaki noktaya göz kırpmamaya çalışarak bakın.
+Süre bitince beyaz alanda beliren görüntüye dikkat edin.
+Açıklamayı okuyun, başka bir resimle tekrarlayın.
+@t-siralama
+Renk kapaklarını tonuna göre sıraya dizin. Klinikte kullanılan D-15 düzeninde puanlama yapılır.
+Dizme oyunu: Kapakları sürükleyerek sıralayın.
+D-15 puanı: Karışıklık ekseni ve derecesi hesaplanır.
+Tarama amaçlı: Sonuç yorumunu göz hekimi yapar.
+Başlangıç kapağından başlayın.
+En yakın tonu seçerek kapakları dizin.
+Sonucu ve çizimi inceleyin.
+@t-yarisma
+Göz sağlığı üzerine bilgi yarışması: efsaneler, anatomi, gözlük ve lens. 40 soruluk havuzdan sorular.
+Eğlenceli: Mağazada bekleyen müşteri ya da öğrenciler için.
+Açıklamalı: Her sorunun doğru cevabı kısa açıklamayla.
+Puan: Sonunda toplam puan.
+Yarışmayı başlatın.
+Soruları yanıtlayın.
+Açıklamaları okuyun, puanınızı görün.
+@t-kuru
+Kuru göz belirtilerini kısa sorularla yoklayan anket. Belirtilerin sıklığı bir puana çevrilir.
+Kısa sorular: Son bir haftayı düşünerek yanıtlanır.
+Puan: Belirtilerin düzeyi hakkında fikir verir.
+Bilgilendirme: Göz hekimine görünme zamanı hakkında sade not.
+Soruları sırayla yanıtlayın.
+Puanınızı görün.
+Sonuç notunu okuyun.
+@t-yorgunluk
+Dijital göz yorgunluğu anketi: ekran kullanımı ve belirtilere göre bir puan verir.
+Belirtiler ve alışkanlıklar: Sorular hem yakınmaları hem ekran alışkanlıklarını kapsar.
+Puan: Yorgunluk düzeyi hakkında fikir.
+Öneriler: Ekran başında göz için kısa ipuçları.
+Soruları yanıtlayın.
+Puanınızı görün.
+Önerileri okuyun.
+@t-miyopi
+Çocuğun yaşı, aile öyküsü ve günlük alışkanlıklarına göre miyopi açısından risk düzeyi hakkında fikir verir.
+Veliye yönelik: Sade sorular, anlaşılır sonuç.
+Alışkanlıklar: Açık havada geçen süre, yakın çalışma ve ekran.
+Bilgilendirme: Muayene yerine geçmez; düzenli kontrolü hatırlatır.
+Soruları veliyle birlikte yanıtlayın.
+Risk düzeyini görün.
+Sonuç notunu veliyle paylaşın.
+@t-glokom
+Glokom çoğu zaman belirti vermez. Bu anket bilinen risk etkenlerini kısa sorularla yoklar.
+Risk etkenleri: Yaş, aile öyküsü ve diğer etkenler.
+Sade sonuç: Risk düzeyi hakkında fikir.
+Hatırlatma: Düzenli göz muayenesinin önemi.
+Soruları yanıtlayın.
+Sonucu görün.
+Göz muayenesi zamanını not edin.
+@t-gece
+Gece sürüşünde far parlaması ve kamaşma yakınmalarını yoklayan kısa anket.
+Gece görüşü: Karanlıkta ve farlarda yaşanan zorluklar.
+Puan: Yakınmaların düzeyi.
+Bilgilendirme: Sürücü camı ve muayene hakkında kısa not.
+Soruları yanıtlayın.
+Puanınızı görün.
+Sonuç notunu okuyun.
+@t-alerji
+Kaşıntı, sulanma ve mevsimsel yakınmaları yoklayan göz alerjisi anketi.
+Belirtiler: Kaşıntı, kızarıklık, sulanma.
+Mevsim: Yakınmaların hangi dönemlerde arttığı.
+Bilgilendirme: Sonuç tanı değildir.
+Soruları yanıtlayın.
+Puanınızı görün.
+Sonuç notunu okuyun.
+@t-lens
+Kontakt lens hijyenini ve enfeksiyon riskini artıran alışkanlıkları yoklar.
+Alışkanlıklar: Takma süresi, temizlik, suyla temas.
+Riskli davranışlar: Hangi alışkanlıkların değişmesi gerektiği.
+Bilgilendirme: Lens kullanıcıları için kısa öneriler.
+Soruları yanıtlayın.
+Sonucu görün.
+Önerileri lens kullanıcısıyla paylaşın.
+@t-okuma
+40 yaş sonrası yakını görme yakınmalarını yoklayan anket.
+Yakın görme: Okuma, telefon ve ekranla ilgili yakınmalar.
+Puan: Yakınmaların düzeyi hakkında fikir.
+Bilgilendirme: Yakın düzeltme seçenekleri hakkında sade not.
+Soruları yanıtlayın.
+Puanınızı görün.
+Sonuç notunu okuyun.
+@t-diyabet
+Diyabeti olanlara göz dibi muayenesinin zamanını hatırlatan kısa yoklama.
+Takip: Son göz muayenesinin tarihi ve diyabet süresi.
+Hatırlatma: Bir sonraki muayene zamanı hakkında fikir.
+Sade dil: Hasta ve yakınları için anlaşılır.
+Soruları yanıtlayın.
+Sonucu görün.
+Muayene zamanını not edin.
+@t-uv
+Gözünüzün ne kadar UV ışığa maruz kaldığını ve korunma alışkanlıklarınızı yoklar.
+Maruziyet: Açık havada geçen süre ve ortam.
+Korunma: Güneş gözlüğü ve şapka alışkanlıkları.
+Öneriler: Güneş gözlüğü seçimiyle ilgili kısa notlar.
+Soruları yanıtlayın.
+Sonucu görün.
+Önerileri okuyun.
+@t-ergonomi
+Masa, ekran ve ışık düzeninizi göz açısından puanlayan kontrol listesi.
+Ekran konumu: Mesafe, yükseklik ve açı.
+Işık: Yansıma ve ortam ışığı.
+Puan ve öneri: Neyi değiştirebileceğinize dair kısa notlar.
+Listeyi çalışma yerinizde işaretleyin.
+Puanınızı görün.
+Önerilere göre düzeni değiştirin.
+@t-muayene
+Yaşa ve risk durumuna göre göz muayenesi için önerilen aralığı gösterir.
+Yaşa göre: Çocuktan yetişkine önerilen aralıklar.
+Risk durumu: Diyabet, aile öyküsü ve diğer etkenler.
+Sade sonuç: Bir sonraki muayene için zaman önerisi.
+Yaşı ve durumu girin.
+Önerilen aralığı görün.
+Muayene zamanını not edin.

@@ -1,0 +1,29 @@
+<!-- vizus-arac-bag (kaynak/araclar/uret_araclar.py) -->
+<style>.arac-bag{display:contents;color:inherit;text-decoration:none}ul.arac li:has(.arac-bag){cursor:pointer;border-radius:12px;transition:background .15s}ul.arac li:has(.arac-bag):hover{background:rgba(47,134,255,.08)}</style>
+<script>//<![CDATA[
+(function(){
+ var M={"tr": "Araçlar", "en": "Tools", "es": "Herramientas", "de": "Werkzeuge", "pt": "Ferramentas", "it": "Strumenti", "ar": "الأدوات", "az": "Alətlər", "fr": "Outils", "zh": "工具", "ja": "ツール", "ko": "도구", "id": "Alat", "ms": "Alat", "hi": "टूल"};
+ function dil(){var l=(document.documentElement.lang||'tr').slice(0,2);return M[l]?l:'en';}
+ function yol(l,id){return '/p/arac.html'+(l==='tr'?(id?'?id='+id:''):'?lang='+l+(id?'&id='+id:''));}
+ function bagla(){
+  var l=dil();
+  document.querySelectorAll('li').forEach(function(li){
+   if(li.querySelector('.arac-bag')||li.closest('#vizus-arac')||li.closest('a'))return;
+   var im=li.querySelector('img.ai[src*="/ikon/"]'); if(!im)return;
+   var id=(im.getAttribute('src').match(/ikon\/([a-z0-9-]+)\.webp/)||[])[1]; if(!id)return;
+   var a=document.createElement('a');a.className='arac-bag';a.href=yol(l,id);
+   while(li.firstChild)a.appendChild(li.firstChild);li.appendChild(a);
+  });
+  document.querySelectorAll('header.ust nav').forEach(function(n){
+   if(n.querySelector('.menu-arac'))return;
+   var a=document.createElement('a');a.className='menu-arac';a.href=yol(l,'');
+   a.innerHTML='<svg class="mi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span></span>';
+   a.lastChild.textContent=M[l];
+   if(location.pathname==='/p/arac.html')a.setAttribute('aria-current','page');
+   var ilk=n.children[1]; n.insertBefore(a,ilk||null);
+  });
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(bagla,60);});else setTimeout(bagla,60);
+ window.addEventListener('load',function(){setTimeout(bagla,200);});
+})();
+//]]></script>
