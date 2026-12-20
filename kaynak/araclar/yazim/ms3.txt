@@ -1,0 +1,168 @@
+@esel
+Jadikan tablet atau monitor sebagai carta visus. Optotipe dikira untuk jarak pemeriksaan yang dimasukkan dan untuk skrin anda; setiap baris memaparkan nilai desimal, Snellen, dan logMAR.
+Ditentukur sesuai jarak: Masukkan jarak pemeriksaan; tinggi optotipe dikira untuknya.
+Pelbagai optotipe: Huruf dan bentuk untuk kanak-kanak yang belum boleh membaca; latar belakang merah-hijau.
+Kawalan jauh: Telefon kedua sebagai alat kawalan jauh menukar baris dari sisi pesakit (PRO).
+Buka carta dan masukkan jarak pemeriksaan.
+Letakkan peranti pada jarak itu, pada paras mata pesakit.
+Tukar baris semasa membaca; jika perlu gunakan telefon kedua sebagai alat kawalan jauh.
+@fiks
+Sasaran fiksasi yang menarik dan bergerak untuk menjaga perhatian semasa pemeriksaan, terutama pada kanak-kanak. Membantu mengamati fiksasi, pengikutan, dan sakade.
+Pelbagai gerakan: Pegun, horizontal, vertikal, melingkar, angka lapan, dan melompat.
+Refleks dekat: Sasaran yang membesar dan mengecil.
+Isyarat suara: Bunyi singkat setiap sasaran melompat.
+Pilih sasaran dan gerakan.
+Pegang peranti di depan pesakit.
+Amati pengikutan dan gerakan mata.
+@pupil
+Cahaya pemeriksaan dan penggaris pupil. Masukkan diameter kedua pupil dalam cahaya terang dan redup, lalu lihat pada cahaya mana anisokoria bertambah.
+Penggaris pupil: Bulatan berukuran nyata di skrin.
+Cahaya pemeriksaan: Skrin sebagai sumber cahaya.
+Nota anisokoria: Petunjuk singkat apakah perbezaan bertambah di terang atau gelap.
+Buka penggaris dan pegang di samping pupil.
+Masukkan kedua diameter dalam cahaya terang dan redup.
+Baca nota dan nilai bersama pemeriksaan klinis.
+@alan
+Saringan lapang pandang suprathreshold di tablet. Pesakit melihat tanda tengah dan mengetik semasa melihat cahaya di tepi.
+Stimulus tetap: Ukuran dan durasi stimulus tetap; titik yang terlewat diuji ulang.
+Mata demi mata: Mata lain ditutup; jarak dipaparkan di skrin.
+Peta hasil: Titik yang kelihatan dan terlewat pada peta.
+Dudukkan pesakit pada jarak yang ditunjukkan dan tutup satu mata.
+Minta pesakit melihat tanda tengah dan mengetik semasa melihat cahaya.
+Semak hasilnya; ini adalah saringan.
+@gonyo
+Belajar menilai sudut bilik mata depan pada mata parametrik: ubah insersi iris, lebar sudut, dan profil iris, lalu bandingkan potongan dengan paparan gonioskopi.
+Penilaian: Sistem Spaeth, Shaffer, dan Scheie.
+Indentasi: Lihat bagaimana gambaran gonioskopi berubah dengan indentasi.
+Latihan: Nilai paparan, pilih derajat, dan semak jawapan.
+Lihat paparan gonioskopi.
+Lakukan indentasi jika perlu.
+Pilih derajat dan semak jawapan; potongan akan terbuka.
+@damar
+Pengolahan gambar yang menonjolkan pembuluh darah permukaan pada gambar kamera. Untuk tujuan pendidikan; tidak digunakan untuk diagnosis atau tindakan.
+Kanal dan kontras: Laraskan kanal warna, kontras, dan ketebalan garisan.
+Cahaya dan bekukan: Hidupkan lampu, bekukan gambar, dan simpan.
+Perbandingan: Gambar yang diperjelas dan asli bersebelahan.
+Buka kamera belakang.
+Pegang kamera tegak lurus kulit pada jarak 10–20 cm.
+Laraskan kanal dan kontras hingga gambar paling jelas.
+@nistagmus
+Rakam gerakan mata dengan kamera atau buka video; dari kedudukan iris dihasilkan grafik kedudukan mata serta nilai fasa pantas dan kecepatan fasa lambat.
+Grafik kedudukan mata: Gerakan dari masa ke masa.
+Ukuran: Kekerapan denyut, fasa pantas, dan kecepatan fasa lambat.
+Rakaman atau video: Rakaman langsung atau video dari galeri.
+Pegang telefon 25–35 cm dari wajah, pada paras mata, dengan pencahayaan yang baik.
+Dengan kepala pegun, rakam sekurang-kurangnya 5 saat.
+Nilai grafik dan nombor bersama pemeriksaan klinis.
+@kirpma
+Mengira kedipan spontan dengan kamera: kedipan per minit dan jeda antar-kedipan. Bermanfaat dalam penilaian mata kering.
+Kira kedipan: Kedipan per minit dan jeda di antaranya.
+Nilai rujukan: Dengan sumber yang dicantumkan.
+Privasi: Gambar diproses di peranti.
+Dudukkan orang menghadap kamera.
+Ukur sekurang-kurangnya 2 minit.
+Ulangi dalam kondisi sama dan bandingkan.
+@okn
+Gunakan skrin sebagai drum optokinetik: laraskan arah, kecepatan, dan lebar garisan, beralih ke skrin penuh, dan amati responsnya.
+Garis yang boleh dilaraskan: Arah, kecepatan, dan lebar garisan.
+Tindak balas yang diharapkan: Arah fasa lambat dan pantas di skrin.
+Skrin penuh: Pegang tablet di depan pesakit seperti drum.
+Pilih arah dan kecepatan.
+Beralih ke skrin penuh dan pegang tablet di depan pesakit.
+Bandingkan tindak balas di kedua arah.
+@worth
+Ujian 4 titik Worth di skrin. Pesakit memakai cermin mata merah-hijau dan menyebutkan berapa titik yang kelihatan; arti setiap jawapan dijelaskan.
+Sasaran di skrin: Empat titik merah dan hijau.
+Jawapan: Penjelasan tentang fusi, supresi, dan diplopia.
+Jarak: Untuk jauh dan dekat.
+Pakaikan cermin mata merah-hijau pada pesakit (kanta merah di kanan).
+Tanyakan berapa titik dan warna apa yang kelihatan.
+Pilih jawapan dan baca penjelasannya.
+@parks
+Bantuan ujian tiga langkah Parks-Bielschowsky untuk menemukan otot paretik pada deviasi vertikal akibat kelumpuhan satu otot.
+Tiga langkah: Setiap jawapan menyingkirkan otot tertentu.
+Penyingkiran visual: Delapan otot siklovertikal memudar pada skema.
+Nota: Bila ujian berlaku dan bila tidak.
+Pilih mata mana yang lebih tinggi pada kedudukan primer.
+Pilih arah pandang tempat deviasi bertambah.
+Pilih tindak balas terhadap kecondongan kepala dan baca hasilnya.
+@sasilik
+Pelajari ujian tutup dan tutup-buka pada skema serta jelaskan kepada pesakit.
+Tropia dan foria: Gerakan mata semasa ditutup dipaparkan sebagai animasi.
+Langkah demi langkah: Mata mana yang bergerak dan bagaimana, dijelaskan setiap kali ditutup.
+Pendidikan: Untuk pelajar dan penjelasan kepada pesakit.
+Pilih jenis deviasi.
+Gantikan penutup antara kedua mata.
+Amati gerakan dan baca penjelasannya.
+@desat
+Ujian desaturasi merah: bandingkan ketepuan warna merah antara kedua mata atau antara dua bagian lapang pandang.
+Tiga cara: Sasaran tunggal, dua kotak, dan perbandingan dengan acuan.
+Penggunaan: Nota untuk setiap cara.
+Perbandingan subjektif: Warna skrin tidak diseragamkan; hasil bersifat pelengkap.
+Pilih cara.
+Minta pesakit menutup mata bergantian dan membandingkan warna merah.
+Catat jawabannya.
+@iol
+Tunjukkan kepada pesakit bagaimana berbagai kanta intraokular memengaruhi penglihatan: monofokal, EDOF, trifokal, dan lainnya.
+Per jarak: Ketajaman untuk jauh, menengah, dan dekat.
+Paparan malam: Gambaran ilustratif halo dan silau.
+Perbandingan: Di samping penglihatan dengan katarak dan kanta lain.
+Pilih jenis kanta.
+Ubah jarak untuk menunjukkan tampilannya.
+Diskusikan pilihan sesuai harapan pesakit.
+@defokus
+Tunjukkan pada carta baca seperti apa penglihatan pada jarak kerja yang dipilih, menggunakan kurva defokus terpublikasi dari berbagai desain kanta intraokular.
+Data terpublikasi: Kurva dari dokumen resmi.
+Pilih jarak: Kamera hadapan boleh mengukur jarak telefon ke wajah.
+Perbandingan: Kanta lain dipaparkan pudar pada grafik yang sama.
+Pilih desain kanta.
+Pilih jarak atau biarkan kamera hadapan mengukurnya.
+Semak paparan carta dan kurvanya.
+@reksis
+Latihan keterampilan tangan untuk kapsuloreksis. Gambar bulatan tertutup yang terpusat dengan diameter sasaran; diameter, kebulatan, dan desentrasi dinilai.
+Skor: Dari 100, untuk diameter, kebulatan, dan desentrasi.
+Umpan balik: Risiko reksis yang kecil atau melebar ke tepi.
+Ulangi: Berlatih dengan diameter sasaran berbeza.
+Pilih diameter sasaran.
+Gambar bulatan dengan jari atau pen.
+Baca skor dan umpan baliknya.
+@indirekt
+Belajar membaca bayangan terbalik oftalmoskopi indirek. Condongkan telefon untuk meneroka bagian tepi.
+Bayangan terbalik: Gambar diputar 180° pada kanta pembesar.
+Kedudukan jam: Relatif terhadap arah pandang pemeriksa.
+Latihan: Beralih antara bayangan tegak dan terbalik.
+Buka alat dan pilih kawasan.
+Condongkan telefon untuk meneroka bagian tepi.
+Temukan kedudukan sebenarnya dari struktur yang kelihatan.
+@kamera
+Lekapkan telefon ke okuler slit lamp untuk mengambil foto segmen anterior. Cincin penyelarasan, zoom, lampu, dan foto dengan label mata dan tarikh.
+Penyelarasan: Cincin untuk memusatkan dengan tepat pada okuler.
+Pengambilan: Foto diberi label mata dan tarikh.
+Privasi: Foto dihapus semasa keluar dari alat; kongsi untuk menyimpannya.
+Fokuskan slit lamp terlebih dahulu dengan mata anda sendiri.
+Bawa kamera telefon ke tengah okuler, kira-kira 1–2 cm.
+Ambil foto dan kongsi untuk menyimpannya.
+@cizim
+Gambar temuan dengan jari pada skema kornea atau fundus. Kedudukan jam serta tanda nasal–temporal memudahkan penentuan lokasi.
+Kode warna: Warna gambar yang lazim sudah tersedia.
+Skema: Kornea dan fundus.
+Perkongsian: Kongsi gambar untuk menyimpannya.
+Pilih skema.
+Pilih warna dan ketebalan, lalu gambar temuannya.
+Kongsi gambar; jangan tambahkan nama pesakit.
+@muayenenotu
+Nota pemeriksaan pantas dengan templat untuk tajam penglihatan, refraksi, tekanan intraokular, serta temuan segmen anterior dan posterior. Kongsi sebagai PDF atau cetak.
+Templat: Kolom yang lazim sudah tersedia.
+PDF: Kongsi nota sebagai PDF atau cetak.
+Di peranti: Nota hanya ada di peranti ini, dengan perlindungan fail.
+Buat nota baharu.
+Isi temuan pada templat.
+Kongsi sebagai PDF atau cetak.
+@icd
+Cari kode diagnosis ICD-10 untuk penyakit mata. Ketik kode untuk menyalinnya.
+Pencarian: Berdasarkan diagnosis atau kode.
+Bab: Kode disusun per bab.
+Salin pantas: Satu ketikan menyalin ke papan klip.
+Ketik diagnosis atau karakter awal kode.
+Temukan kode di senarai.
+Ketik untuk menyalin.

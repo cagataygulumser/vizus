@@ -1,0 +1,176 @@
+@studyo
+Tunjukkan kanta, jangan hanya menjelaskannya. Bandingkan lapisan, ketebalan, zon kanta progresif, kanta berwarna, dan kanta fotokromik secara langsung di skrin.
+Lapisan bersebelahan: Tunjukkan perbezaan antirefleksi, penapis cahaya biru, dan lapisan lain dalam satu adegan dengan meleret pemegang kuning.
+Kanta progresif dan pejabat: Tunjukkan zon jauh, menengah, dan dekat, koridor sempit dan lebar, dalam adegan meja kerja dengan skrin dan teks.
+Warna dan fotokromik: Abu-abu, coklat, hijau, dan warna lain, serta animasi kanta fotokromik yang menggelap.
+Buka alat dan pilih topik: lapisan, ketebalan, progresif, atau warna.
+Halakan tablet ke pelanggan dan ubah adegan serta pilihan bersama.
+Kongsi ringkasan pilihan kepada pelanggan.
+@simulator
+Masukkan preskripsi dan bingkai untuk melihat kedudukan kanta di bingkai, PD dan tinggi fitting, prisma akibat desentrasi, serta ketebalan tepi dalam satu skrin.
+Kesan prismatik: Apabila pusat optik beralih, prisma dikira dengan peraturan Prentice, mengambil kira silinder dan aksis.
+Ketebalan tepi: Lihat tepi tertipis dan tertebal, dengan nilai anggaran per indeks.
+Tata letak progresif: Tunjukkan zon kanta progresif di dalam bingkai sesuai tinggi fitting.
+Masukkan preskripsi, PD, dan ukuran bingkai.
+Leret kanta di dalam bingkai; prisma dan ketebalan langsung diperbarui.
+Simpan hasilnya atau tambahkan ke fail pelanggan.
+@musteridosya
+Catat preskripsi, ukuran, dan tempahan per pelanggan. Pantau status tempahan, dapatkan peringatan semasa jadual penyerahan, dan siapkan PDF untuk pelanggan.
+Nota pelanggan dan preskripsi: Nama, kontak, preskripsi, ukuran, dan detail opsional dalam satu fail.
+Penjejakan tempahan: Ikuti setiap tempahan per tahap dan simpan tarikh penyerahan dengan peringatan.
+Tersimpan di peranti: Nota hanya ada di peranti anda, dengan perlindungan fail.
+Tambahkan pelanggan baharu serta masukkan preskripsi dan ukuran.
+Buka tempahan dan perbarui statusnya langkah demi langkah.
+Apabila penyerahan, siapkan PDF untuk pelanggan atau eksport nota anda.
+@kalinlikkarsi
+Tunjukkan bersebelahan seberapa tebal dan berat preskripsi yang sama pada indeks 1.50, 1.60, 1.67, dan 1.74. Pelanggan melihat perbedaannya sendiri.
+Indeks bersebelahan: Ketebalan tepi dan tengah serta anggaran perbezaan berat sekilas.
+Sferis dan asferis: Bandingkan pengaruh desain asferis terhadap ketebalan.
+Berdasarkan bingkai: Masukkan ukuran bingkai dan PD untuk mengira desentrasi dan diameter kanta minimum.
+Masukkan preskripsi; jika perlu tambahkan ukuran bingkai dan PD.
+Bandingkan indeks bersebelahan.
+Halakan skrin ke pelanggan dan pilih bersama.
+@pdolcer
+Ukur PD, tinggi fitting, dan sudut pemakaian bingkai dengan kamera semasa pelanggan memakai cermin mata. Panduan suara membantu membawa kamera pada paras mata.
+PD dan tinggi fitting: Tanda pupil, jambatan, dan tepi bawah kanta boleh dibetulkan setelah foto diambil.
+Sudut pemakaian: Bantuan untuk sudut pantoskopik, lengkung bingkai, dan jarak verteks.
+Skala: Pada peranti dengan Face ID, skala berasal dari sensor kedalaman kamera hadapan; dengan kamera belakang anda memasukkan lebar bingkai.
+Laraskan bingkai di wajah pelanggan dan pegang telefon tegak pada paras mata.
+Pelanggan melihat kamera; foto diambil automatik semasa sudah sejajar.
+Semak tanda, pembetulan jika perlu, dan simpan hasilnya.
+@tarayici
+Ambil bentuk kanta dari foto bingkai yang diambil dari depan. Masukkan ukuran dan preskripsi untuk melihat ketebalan kanta dalam 3D pada model kepala.
+Bentuk dari foto: Ketik bukaan kanta; kontur dilacak dan boleh dibetulkan manual.
+Peta ketebalan: Ketebalan tepi di setiap titik dipaparkan dengan warna.
+Pratonton 3D: Putar hasil bersama bingkai dan model kepala untuk melihat dari segala sudut.
+Letakkan bingkai di latar belakang rata, satu warna, dan kontras, lalu foto lurus dari depan.
+Ketik bukaan kanta, lalu masukkan ukuran dan preskripsi.
+Semak ketebalan dan paparan 3D bersama pelanggan.
+@deneme
+Pilih model, warna, dan ukuran; bingkai muncul di wajah anda pada kamera hadapan dengan ukuran menghampiri nyata. Putar kepala untuk melihat kedudukan kaki.
+Mendekati ukuran nyata: Bingkai duduk di wajah sesuai ukuran yang dipilih.
+Sudut: Laraskan kecondongan bingkai untuk mengubah posisinya di wajah.
+Privasi: Gambar tidak keluar dari peranti; hanya disimpan jika anda mengambil dan berkongsi foto.
+Buka alat dan pilih model, warna, dan ukuran bingkai.
+Pegang telefon setinggi wajah, kira-kira sepanjang lengan.
+Putar kepala ke kiri dan kanan, lalu ambil foto paparan yang anda suka.
+@gorus
+Tunjukkan dengan gambar ilustratif bagaimana penglihatan boleh berubah pada miopia, hipermetropia, astigmatisme, katarak, glaukoma, dan kondisi lain.
+Per kondisi: Bagaimana kabur atau hilangnya penglihatan terjadi, dengan penjelasan ringkas untuk tiap kondisi.
+Bersebelahan: Tunjukkan penglihatan normal dan yang terdampak dalam adegan yang sama.
+Perkongsian: Kongsi gambar perbandingan kepada pelanggan atau pesakit.
+Pilih kondisi yang ingin ditunjukkan.
+Ubah tahap keterukan untuk menunjukkan perbezaan.
+Kongsi gambar jika perlu.
+@miyopikontrol
+Semua tentang kanta pemeriksaan susulan miopia di satu tempat: jelaskan teknologinya kepada ibu bapa, cek singkat tabiat kanak-kanak, ikuti pemasangan langkah demi langkah, dan simpan fail pemantauan.
+Perkenalkan kanta: Teknologi seperti DIMS, HALT, CARE, dan DOT bersebelahan dengan diagram.
+Asisten pemasangan: Senarai semak bingkai, pengukuran, penyetelan, dan penyerahan, diakhiri laporan pemasangan.
+Pemantauan dan halaman ibu bapa: Simpan nilai dari doktor per tarikh dan dapatkan peringatan pemeriksaan susulan.
+Tunjukkan kanta dan cara pemakaiannya kepada ibu bapa.
+Pilih bingkai, lalu selesaikan pengukuran dan penyerahan dengan asisten.
+Buka fail pemantauan dan tambahkan nilai dari doktor di setiap pemeriksaan susulan.
+@mksimulator
+Memaparkan zon tengah jernih dan zon penjagaan kanta pemeriksaan susulan miopia pada bingkai yang dimasukkan, dalam 2D dan 3D, serta mencantumkan hal yang perlu diperhatikan.
+Berdasarkan bingkai: Masukkan ukuran bingkai dan kedudukan pupil untuk melihat letak zon di bingkai.
+Nota kesesuaian: Penilaian singkat seperti "kelihatan sesuai", "semak hal ini", atau "kelihatan tidak sesuai".
+2D dan 3D: Zon kanta pada gambar dan pada paparan 3D yang boleh diputar.
+Pilih desain kanta.
+Masukkan ukuran bingkai dan kedudukan pupil.
+Semak penilaian dan gambar; keputusan akhir diambil setelah pemeriksaan semasa cermin mata digunakan.
+@mavi
+Tunjukkan di skrin perbezaan yang dihasilkan kanta penapis cahaya biru. Pelanggan membandingkan paparan dengan dan tanpa penapis bersebelahan.
+Bersebelahan: Leret pemegang kuning untuk membandingkan dengan dan tanpa penapis.
+Adegan skrin: Adegan penggunaan komputer dan telefon.
+Penjelasan ringkas: Apa fungsi penapis, dengan kata-kata yang mudah difahami pelanggan.
+Pilih adegan.
+Leret pemegang untuk menunjukkan perbezaan.
+Jawab pertanyaan pelanggan dengan teks penjelasan.
+@surucu
+Tunjukkan dengan adegan ilustratif silau lampu kenderaan dari depan di malam hari dan pengaruh kanta memandu terhadap kontras.
+Jalan malam: Bagaimana silau dan pantulan lampu memengaruhi penglihatan.
+Perbandingan: Kanta berlapis dan tanpa lapisan bersebelahan dalam adegan yang sama.
+Kontras: Perbezaan semasa senja dan hujan.
+Pilih adegan.
+Leret pemegang untuk membandingkan kanta.
+Bicarakan tabiat memandu pelanggan dan pilih bersama.
+@polarize
+Tunjukkan dalam hitungan semasa dengan skrin apakah cermin mata hitam benar-benar terpolarisasi. Skrin yang menggelap semasa cermin mata diputar 90 derajat di depannya adalah ciri penapis polarisasi.
+Ujian pantas: Buka skrin uji putih dan putar cermin mata di depannya.
+Jelaskan hasil: Nota singkat arti menggelap, perubahan warna, atau tidak ada perubahan.
+Perbandingan: Tunjukkan kanta biasa dan kanta polarisasi bersebelahan.
+Buka skrin uji putih.
+Pegang cermin mata di depan skrin dan putar perlahan-lahan 90 derajat.
+Lihat apakah skrin menggelap; ulangi di skrin lain untuk memastikan.
+@yuzsekli
+Jelaskan bentuk bingkai mana yang boleh menyeimbangkan bentuk wajah. Beberapa pertanyaan singkat menentukan bentuk wajah dan memaparkan bentuk yang sesuai.
+Bentuk wajah: Saran bingkai untuk wajah oval, bulat, segi empat sama, hati, dan lainnya.
+Penjelasan visual: Bentuk yang sesuai dan yang perlu dipilih dengan hati-hati, dalam gambar.
+Bersama pelanggan: Halakan skrin dan pilih bersama.
+Tentukan bentuk wajah pelanggan bersama.
+Lihat bentuk bingkai yang disarankan.
+Lanjutkan bersama ke model yang sesuai di kedai.
+@guneskat
+Pilih cermin mata hitam yang tepat untuk setiap penggunaan: memandu, pantai, salju, kota, olahraga, atau kanak-kanak. Kategori 0–4, warna dan lapisan, uji polarisasi, serta pilihan berukuran dalam satu tempat.
+Pilihan per penggunaan: Kategori, warna, dan lapisan yang tepat untuk setiap penggunaan.
+Warna dan lapisan: Lihat pemandangan yang sama dengan kanta abu-abu, coklat, hijau, polarisasi, dan cermin.
+Senarai semak: Semak label, UV, CE, kualiti kanta, dan bingkai bersama pelanggan.
+Pilih penggunaan pelanggan.
+Bandingkan kategori dan warna yang disarankan.
+Lakukan uji polarisasi jika perlu dan lengkapi senarai semak.
+@formuller
+Masukkan preskripsi sekali; transposisi, verteks, ekuivalen sferis, desentrasi, ketebalan, dan prisma langsung muncul di bawahnya.
+Satu skrin: Pengiraan optik umum dari preskripsi yang sama.
+Lihat formula: Ketik hasil untuk melihat formula dan langkahnya.
+Dengan bingkai: Masukkan PD dan ukuran bingkai untuk mengira desentrasi dan ketebalan.
+Masukkan preskripsi.
+Tambahkan PD dan ukuran bingkai jika perlu.
+Ketik hasil untuk melihat formula dan penjelasan.
+@lensmetre
+Perkirakan kuasa kanta cermin mata untuk latihan dengan kamera dan grid titik. Grid dipaparkan di skrin kedua atau di kertas yang dicetak skala 100%.
+Pembacaan automatik: Hasil muncul semasa kanta pegun di tengah grid.
+Skrin atau kertas: Buka grid di peranti lain, atau cetak dan semak skalanya dengan penggaris.
+Untuk latihan: Untuk kanta fokus tunggal; selalu konfirmasi hasil dengan lensmeter.
+Buka grid di skrin kedua atau cetak.
+Ukur dulu tanpa cermin mata, lalu bawa kanta ke tengah antara telefon dan grid.
+Lihat hasil semasa pembacaan stabil; ukur lagi untuk kanta lainnya.
+@cerceve
+Jelaskan dengan gambar arti nombor seperti 52□18-140 pada kaki atau jambatan bingkai.
+Sistem boxing: Lebar kanta, jambatan, dan panjang kaki dalam gambar.
+Ukuran B dan diameter: Kegunaan nilai yang tidak dicetak di bingkai.
+Jelaskan ke pelanggan: Halakan skrin dan tunjukkan dengan penjelasan ringkas.
+Masukkan tiga nombor pada bingkai.
+Lihat gambar dan penjelasannya.
+Tambahkan ukuran B jika perlu.
+@receteoku
+Pelajari arti SPH, CYL, AXIS, ADD, dan prisma pada preskripsi, lalu berlatih menulis preskripsi.
+Nilai per nilai: Arti setiap kolom dengan kata-kata ringkas.
+Latihan: Soalan membaca dan menulis preskripsi dengan benar.
+Transposisi: Beralih antara penulisan silinder plus dan minus.
+Masukkan preskripsi atau pilih contoh.
+Baca penjelasannya.
+Kerjakan soalan latihan.
+@lenskutu
+Jelaskan arti BC, DIA, PWR, CYL, dan AX pada kotak kanta sentuh, pada kotak 3D tanpa merek yang boleh diputar.
+Kotak 3D: Putar kotak dengan jari dan ketik label yang menyala.
+Penjelasan ringkas: Arti setiap nilai, singkat dan jelas.
+Tanpa merek: Kotak bersifat ilustratif dan bukan milik merek mana pun.
+Putar kotak.
+Ketik label yang ingin diketahui.
+Baca penjelasan bersama pelanggan.
+@mesafe
+Ukur jarak kerja anda ke telefon, buku, atau komputer dengan kamera hadapan dan bandingkan dengan rentang biasa untuk aktiviti itu.
+Pengukuran kamera: Pegang peranti seperti biasa; kamera hadapan mengukur jaraknya.
+Per aktiviti: Pilih telefon, buku, tablet, atau komputer.
+Privasi: Gambar tidak keluar dari peranti dan tidak disimpan.
+Pilih untuk apa anda mengukur.
+Pegang peranti dalam kedudukan biasa anda.
+Baca hasilnya; ingat ini pengukuran anggaran.
+@anizo
+Apabila kedua mata memiliki preskripsi berbeza, kira perbezaan ukuran bayangan yang dihasilkan kanta cermin mata dan prisma vertikal semasa melihat ke bawah.
+Perbezaan ukuran bayangan: Peratusan anggaran dengan jarak verteks dan data kanta.
+Prisma vertikal: Perbezaan semasa membaca di bawah pusat optik.
+Gambar: Gambar diperbesar agar perbedaannya mudah dilihat.
+Masukkan preskripsi kedua mata.
+Ubah jarak verteks dan titik baca jika perlu.
+Semak hasil dan penjelasannya.

@@ -1,0 +1,248 @@
+@kitap
+Panduan lapangan bagi optisien dan pelajar di dalam aplikasi: 18 bab dan lampiran, soalan akhir bab, senarai semak, dan alat baca.
+Pembaca: Tema siang, sepia, dan malam, huruf dan spasi baris boleh dilaraskan.
+Nota dan serlahan: Penanda, nota, dan serlahan di satu tempat.
+Kuiz bab: Kuiz 10 soalan di akhir setiap bab.
+Buka buku; senarai isi dan Bab 1 percuma.
+Buat nota dan serlahan semasa membaca.
+Kerjakan kuiz di akhir bab.
+@anatomi
+Pelajari anatomi mata dengan menempatkan bagian-bagiannya di tempat yang benar.
+Seret dan lepas: Pindahkan bagian ke tempat yang benar pada skema.
+Dengan penjelasan: Nama dan fungsi setiap bagian.
+Cuba lagi: Ulangi bagian yang salah tempat.
+Mulakan teka-teki.
+Seret bagian ke tempatnya.
+Semak hasil dan penjelasannya.
+@torik
+Lihat langkah demi langkah bagaimana kanta sentuh torik berputar dan bagaimana aksis dikompensasi. Latih peraturan LARS.
+Kanta boleh diputar: Putar kanta dengan jari.
+Peraturan: Peraturan LARS dan CAAS dijelaskan.
+Untuk latihan: Pemasangan dan peresepan kanta sentuh adalah tugas doktor mata.
+Masukkan aksis preskripsi.
+Laraskan besar dan arah putaran kanta.
+Kira aksis yang dikompensasi dan semak.
+@prentice
+Latih pengiraan prisma dan arah basis yang timbul semasa pusat optik didesentrasi. Peraturan Prentice: prisma = desentrasi (cm) × kuasa kanta (D).
+Pembuat soalan: Preskripsi dan desentrasi baharu setiap pusingan.
+Dengan silinder: Silinder dan aksis diperhitungkan.
+Gambar: Skema kanta dan desentrasi.
+Baca preskripsi dan desentrasi.
+Kira prisma dan arah basis.
+Semak jawapan dan baca penjelasannya.
+@atolye
+Latih pengiraan sebelum pemasangan kanta: dari bingkai dan ukuran, temukan seberapa jauh dan ke arah mana pusat optik digeser serta diameter blank yang dibutuhkan.
+Desentrasi: Horizontal dan vertikal, dengan sistem boxing.
+Diameter blank: Dari diameter efektif dan desentrasi.
+Solusi langkah demi langkah: Pengiraan setiap soalan dijelaskan.
+Baca soalan.
+Kira desentrasi dan diameter.
+Semak solusi langkah demi langkah.
+@foko
+Latihan membaca lensmeter. Fokuskan garisan tipis dan tebal, lalu temukan preskripsi kanta dari dua pembacaan dan roda aksis.
+Sasaran realistik: Sasaran dan roda kuasa lensmeter.
+Silinder dan aksis: Kira silinder dari dua pembacaan.
+Penjelasan: Solusi setiap soalan.
+Putar roda kuasa hingga garisan tipis tajam.
+Lalu fokuskan garisan tebal dan baca aksisnya.
+Tulis preskripsi dan semak.
+@isin
+Lihat laluan cahaya secara interaktif dengan kanta, prisma, dan model mata.
+Topik: Pembiasan, kanta, model mata, astigmatisme, verteks, dan teleskop.
+Boleh dilaraskan: Ubah objek dan kuasa kanta.
+Pengajaran: Penjelasan visual untuk pelajar.
+Pilih topik.
+Ubah nilai dan amati diagram sinar.
+Baca formula dan penjelasannya.
+@formulkart
+26 formula yang paling kerap digunakan dalam optik, dalam bentuk kad. Balik dan ulangi per topik.
+Kad topik: Formula dikumpulkan per topik.
+Belajar dengan kad: Balik kad untuk menguji diri.
+Dengan penjelasan: Arti dan satuan setiap formula.
+Pilih topik.
+Belajar dengan membalik kad.
+Ulangi kad yang sulit.
+@sinav
+Ujian pilihan ganda dan pelajaran singkat dari subjek pendidikan optik. 20 soalan per tahap; kad laporan anda diisi seiring masa.
+Subjek: Lebih daripada 1.600 soalan.
+Dengan penjelasan: Jawapan benar dan penjelasan setelah setiap soalan.
+Kad laporan: Kemajuan anda tersimpan di peranti.
+Pilih subjek dan tahap.
+Jawab soalan.
+Semak kad laporan dan penjelasannya.
+@defter
+Nota, soalan tersimpan, formula, artikel, dan istilah anda di satu tempat. Tulis, gambar, ulangi, dan eksport sebagai PDF.
+Buku nota: Buku nota terpisah untuk setiap topik.
+Menulis dan menggambar: Dengan jari atau Apple Pencil.
+Pengulangan: Soalan dan istilah tersimpan, kad demi kad.
+Buat buku nota baharu.
+Buat nota atau simpan soalan dan istilah dari alat.
+Ulangi, dan eksport sebagai PDF jika perlu.
+@sozluk
+Istilah optik dan kesehatan mata dengan penjelasan ringkas.
+Pencarian: Pencarian pantas berdasarkan istilah.
+Bahasa ringkas: Untuk pelajar dan untuk menjelaskan kepada pelanggan.
+Simpan ke nota: Tambahkan istilah ke buku nota.
+Cari istilah.
+Baca penjelasannya.
+Simpan ke buku nota bila ingin.
+@atlas3b
+Putar mata dalam 3D, buka potongan, dan pisahkan lapisannya; ketik bagian untuk melihat nama dan fungsinya.
+Lapisan: Bola mata, otot ekstraokular, dan saraf optik.
+Potongan: Lihat bagian dalam mata.
+Sumber: Berdasarkan data anatomi berlesen terbuka; untuk pendidikan dan bersifat skematis.
+Putar model dengan jari dan cubit untuk memperbesar.
+Pisahkan lapisan atau buka potongan.
+Ketik bagian dan baca nama serta fungsinya.
+@tarih
+Sejarah optik, cermin mata, kanta sentuh, dan oftalmologi pada garisan masa, dari papirus Mesir purba hingga kini.
+Garis masa: Terokai berbagai zaman.
+Pencarian: Berdasarkan penemuan atau nama.
+Kisah singkat: Penjelasan singkat untuk setiap peristiwa.
+Tatal garisan masa.
+Ketik satu titik.
+Baca penjelasannya.
+@gunler
+Kalendar hari dan minggu kesadaran kesehatan mata, dengan pemberitahuan peringatan opsional.
+Kalendar: Hari kesadaran bulan demi bulan.
+Info singkat: Topik dan makna setiap hari.
+Peringatan: Notifikasi untuk hari-hari mendatang.
+Pilih bulan.
+Baca tentang hari tersebut.
+Hidupkan peringatan bila ingin.
+@bilgikarti
+Kad informasi yang boleh dicetak tentang katarak, glaukoma, mata kering, dan lainnya, untuk ditunjukkan kepada pelanggan atau pesakit.
+Kad siap pakai: Topik yang kerap anda jelaskan.
+Kad saya: Buat kad anda sendiri (PRO).
+Cetak dan kongsi: Paparkan kad skrin penuh atau kongsi sebagai PDF.
+Pilih topik.
+Paparkan kad skrin penuh.
+Cetak atau kongsi jika perlu.
+@gozlukyap
+Buat cermin mata dalam tujuh tahap, dari pelanggan hingga penyerahan: tafsirkan preskripsi, pilih bingkai, ukur, tempah kanta, dan serahkan.
+Skenario nyata: Setiap pelanggan punya kebutuhan berbeza.
+Tujuh tahap: Preskripsi, bingkai, pengukuran, bengkel, dan penyerahan.
+Skor: Poin untuk keputusan yang tepat di setiap tahap.
+Dengar pelanggan.
+Selesaikan tahap mengikut urutan.
+Baca hasil dan penjelasannya.
+@gorselsoru
+Soalan berbasis gambar preskripsi, sasaran lensmeter, ukuran bingkai, dan prisma.
+Soalan bergambar: Gambar hal yang anda lihat setiap hari di kedai.
+Tanpa kalkulator: Gunakan nombor pada gambar.
+Skor: Jawapan pantas dan beruntun memberi poin bonus.
+Mulakan pusingan.
+Lihat gambar dan pilih jawapan.
+Baca penjelasannya.
+@gunvaka
+Kasus baharu setiap hari. Selesaikan dan pertahankan rentetan anda.
+Kasus harian: Satu soalan per hari.
+Rentetan: Berapa hari berturut-turut anda menyelesaikannya.
+Untuk latihan: Tidak menggantikan penilaian nyata.
+Buka kasus hari ini.
+Pilih jawapan anda.
+Baca penjelasannya; besok ada kasus baharu.
+@hatabul
+Pemeriksaan akhir sebelum penyerahan: bandingkan preskripsi dengan pembacaan lensmeter dan temukan kesalahannya.
+Skenario realistik: Preskripsi dan pengukuran bersebelahan.
+Jenis kesalahan: Sferis, silinder, aksis, dan PD.
+Penjelasan: Mengapa kesalahan itu penting.
+Semak preskripsi dan pembacaan.
+Pilih nilai yang salah.
+Baca penjelasannya.
+@fokoyaris
+Baca sasaran lensmeter dan tulis preskripsi sebelum masa habis.
+Berpacu masa: Membaca melawan jam.
+Sasaran realistik: Paparan lensmeter.
+Skor: Untuk pembacaan yang benar dan pantas.
+Mulakan balapan.
+Baca sasaran dan tulis preskripsi.
+Lihat skor anda.
+@transpoze
+Transposisikan preskripsi ke bentuk silinder lainnya sebelum lawan anda.
+Berdua atau sendiri: Bertanding dengan rakan.
+Pusingan pantas: Preskripsi baharu setiap pusingan.
+Penjelasan: Langkah-langkah transposisi.
+Mulakan pusingan.
+Transposisikan preskripsi.
+Lihat jawapan benar dan langkahnya.
+@musteri
+Saat sukar di kedai: pilih yang terbaik dari tiga jawapan atas ayat pelanggan dan jaga kepercayaannya.
+Komunikasi: Kalimat pelanggan yang realistik.
+Meteran kepercayaan: Jawapan salah menurunkan kepercayaan.
+Penjelasan: Mengapa jawapan benar itu benar.
+Dengar pelanggan.
+Pilih jawapan anda.
+Baca penjelasannya.
+@cerceveusta
+Dengar pelanggan, lihat preskripsi, dan pilih yang terbaik dari tiga bingkai.
+Ketebalan dan kesesuaian: Bagaimana ukuran bingkai memengaruhi hasil untuk preskripsi tersebut.
+Sebab: Setiap pilihan dijelaskan.
+Kasus realistik: Preskripsi dan keinginan yang berbeza.
+Baca keinginan dan preskripsi pelanggan.
+Pilih salah satu bingkai.
+Baca penjelasannya.
+@fundusavci
+Baca temuan pada gambar skematis fundus dan pilih diagnosis yang paling mungkin.
+Gambaran klasik: Tiga belas gambaran fundus berbeza.
+Setiap pusingan berbeza: Soalan muncul dalam urutan rawak.
+Untuk latihan: Gambar skematis.
+Amati gambarnya.
+Pilih diagnosis.
+Baca penjelasannya.
+@retino
+Amati refleks retinoskopi dan neutralkan.
+Gerakan refleks: Sama arah atau berlawanan dengan garisan cahaya.
+Peneutralan: Tambahkan kanta hingga titik neutral.
+Preskripsi: Kira hasil untuk jarak kerja.
+Sapukan garisan cahaya melintasi pupil.
+Tambahkan kanta sesuai refleks.
+Kira preskripsi pada titik neutral.
+@sasidedektif
+Temukan deviasi dan sisinya dari refleks cahaya kornea dan ujian tutup.
+Refleks cahaya: Letak refleks pada pupil.
+Ujian tutup: Mata mana yang bergerak.
+Penjelasan: Setiap kasus dijelaskan, termasuk pseudostrabismus.
+Lihat refleksnya.
+Lakukan ujian tutup.
+Pilih deviasi dan sisinya.
+@pupilvaka
+Baca temuan pupil dalam cahaya terang, gelap, dan dengan lampu suluh, lalu temukan diagnosisnya.
+Tiga kondisi: Terang, gelap, dan tindak balas cahaya.
+Kasus: Gambaran pupil klasik.
+Penjelasan: Sebab setiap diagnosis.
+Semak kasusnya.
+Pilih diagnosis.
+Baca penjelasannya.
+@alanesle
+Lihat gambar lapang pandang kedua mata dan pilih lokasi lesi yang paling menjelaskan defek tersebut.
+Laluan visual: Dari saraf optik hingga lobus oksipital.
+Defek klasik: Hemianopia, kuadrantanopia, dan lainnya.
+Untuk latihan: Gambar skematis.
+Amati gambar lapang pandang.
+Pilih lokasi lesi.
+Baca penjelasannya.
+@icdkod
+Lihat diagnosis, temukan kodenya; lihat kode, temukan diagnosisnya. Pelajari kode mata umum sambil bermain.
+Dua arah: Dari diagnosis ke kode dan dari kode ke diagnosis.
+Pusingan pantas: Soalan singkat.
+Skor: Untuk jawapan benar.
+Mulakan pusingan.
+Pilih kode atau diagnosis.
+Lihat skor anda.
+@duello
+Dua pemain, satu skrin: letakkan telefon di antara anda berdua; soalan yang sama muncul di kedua sisi dan yang pertama mengetik jawapan benar menang.
+Dua pemain: Bersama rakan di peranti yang sama.
+Soalan optik: Preskripsi, pengiraan, dan istilah.
+Menyeronokkan: Untuk rehat kelas dan di kedai.
+Letakkan telefon di meja di antara anda berdua.
+Baca soalan dan jadilah yang pertama mengetik jawapan benar.
+Lihat skornya.
+@kelime
+Memburu perkataan dengan istilah kamus dan permainan tabu untuk dimainkan berkelompok.
+Memburu perkataan: Temukan istilah dari huruf-huruf.
+Tabu istilah: Jelaskan istilah tanpa memakai perkataan larangan.
+Berkelompok: Di kelas atau bersama rakan.
+Pilih permainan.
+Bermain sendiri atau berkelompok.
+Lihat skornya.

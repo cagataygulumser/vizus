@@ -1,0 +1,200 @@
+@t-renk
+Tes skrining penglihatan warna dalam satu tempat: skrining merah-hijau dengan pelat Ishihara asli, membaca angka dengan pelat Stilling, bentuk untuk anak-anak, dan pengurutan warna D-15.
+Pelat asli: Pelat Ishihara dan Stilling historis.
+Untuk anak-anak: Lingkaran, persegi, segitiga, dan bintang bagi yang belum bisa membaca.
+Pengurutan D-15: Panel standar dan pudar; sumbu kebingungan dan tingkat keparahan.
+Gunakan ruangan tanpa silau dengan cahaya mendekati siang hari.
+Pilih tes dan tunjukkan pelat secara berurutan.
+Baca hasilnya dan ingat bahwa ini tes skrining.
+@t-astigmat
+Skrining astigmatisme dengan garis jam. Jika beberapa garis tampak lebih gelap atau tajam, itu petunjuk kemungkinan astigmatisme.
+Satu mata bergantian: Setiap mata diuji dengan mata lain ditutup.
+Arah jam: Tandai di antara jam berapa garis tergelap berada.
+Hasil sederhana: Hasil ditulis dengan kata-kata sederhana.
+Lihat layar dari jarak sekitar 1–1,5 meter dengan cahaya baik.
+Tutup satu mata dan lihat tengah jam, lalu ulangi dengan mata lain.
+Tandai garis yang tampak berbeda dan baca hasilnya.
+@t-amsler
+Kisi Amsler untuk makula. Sambil melihat titik tengah, tandai kotak yang tampak bergelombang, pudar, atau hilang.
+Satu mata bergantian: Dengan kacamata baca, satu mata ditutup.
+Penandaan: Tandai area yang terdistorsi pada kisi dengan jari.
+Pemantauan: Simpan hasil dan bandingkan dari waktu ke waktu.
+Pegang pada jarak baca dengan cahaya baik.
+Tutup satu mata dan lihat titik tengah.
+Tandai kotak yang berbeda dan ulangi dengan mata lain.
+@t-keskinlik
+Skrining penglihatan jauh dengan huruf E. Kamera depan mengukur jarak, dan ukuran huruf berubah sendiri saat orang mendekat atau menjauh.
+Jarak otomatis: Tidak perlu mengatur jarak.
+Arah: Tandai arah kaki huruf E dengan panah.
+Satu mata bergantian: Mata kanan dan kiri bergiliran.
+Pasang perangkat sejajar mata dan mundur sekitar 1–2 meter.
+Tutup satu mata dan tandai arah huruf E.
+Ulangi dengan mata lain dan baca hasilnya.
+@t-sesli
+Ucapkan angka di layar dengan keras; kamera depan mengukur jarak dan ukuran angka menyesuaikan. Skrining penglihatan tanpa menyentuh layar.
+Jawab dengan suara: Mikrofon mendengarkan angka; jika tidak tersedia, jawab dengan mengetuk.
+Pengukuran jarak: Kamera depan mengukur seberapa jauh wajah.
+Kendali jarak jauh: Ponsel kedua dapat dipakai sebagai remote.
+Letakkan perangkat sejajar mata lalu mundur.
+Tutup satu mata dan ucapkan angka yang muncul.
+Ulangi dengan mata lain dan baca hasilnya.
+@t-yakin
+Kartu baca dekat yang menyesuaikan ukuran teks dengan jarak baca. Pilih jarak atau biarkan kamera depan mengukurnya.
+Ukuran sesuai jarak: Teks berubah ukuran saat perangkat mendekat atau menjauh.
+Nilai baris: Nilai perkiraan tiap baris (misalnya 6/12) ditampilkan.
+Dengan atau tanpa kacamata: Jika punya kacamata baca, coba dengan memakainya.
+Pilih jarak baca atau nyalakan mode otomatis.
+Pegang perangkat pada jarak baca yang nyaman.
+Tandai baris terkecil yang dapat Anda baca.
+@t-kontrast
+Huruf makin pudar tahap demi tahap; huruf terpudar yang masih bisa Anda kenali memberi gambaran sensitivitas kontras.
+Huruf memudar: Kontras turun di setiap tingkat.
+Jawaban sederhana: Pilih huruf yang terlihat; ketuk "Tidak terlihat" bila tidak bisa.
+Kondisi tepat: Disarankan layar terang dan ruangan bercahaya baik.
+Naikkan kecerahan layar dan pegang perangkat sejauh lengan (sekitar 50 cm) sejajar mata.
+Pilih huruf yang Anda lihat.
+Bila tidak bisa memilih huruf lagi, selesaikan dan baca hasilnya.
+@t-duokrom
+Melihat apakah huruf lebih tajam di latar merah atau hijau memberi gambaran keseimbangan resep.
+Latar merah-hijau: Huruf pada dua warna berdampingan.
+Satu mata bergantian: Diuji dengan satu mata ditutup.
+Penjelasan: Catatan singkat arti sisi yang lebih tajam.
+Dengan kacamata, lihat layar dari beberapa meter.
+Tutup satu mata dan pilih sisi yang lebih tajam.
+Ulangi dengan mata lain.
+@t-kornokta
+Setiap mata memiliki titik buta kecil tempat saraf optik keluar. Percobaan ini membuat Anda menyadari titik buta sendiri dengan menutup satu mata dan mendekat ke layar.
+Percobaan sederhana: Saat melihat tanda silang, lingkaran di sebelahnya hilang pada jarak tertentu.
+Edukatif: Mengapa titik buta ada dan bahwa itu sepenuhnya normal.
+Satu mata bergantian: Coba dengan kedua mata.
+Tutup mata kiri dan lihat tanda silang dengan mata kanan.
+Tanpa mengalihkan pandangan, perlahan dekati dan jauhi layar.
+Perhatikan saat lingkaran hilang; ulangi dengan mata lain.
+@t-baskin
+Temukan mata dominan Anda dengan dua cara sederhana: segitiga tangan dan jari menunjuk.
+Dua cara: Dengan sasaran kecil sejauh 3–5 meter, dijelaskan langkah demi langkah dengan gambar.
+Hasil: Dominan mata kanan atau kiri; coba cara lain untuk memastikan.
+Mengapa penting: Dominansi mata dipakai dalam fotografi, menembak, dan perencanaan monovisi.
+Pilih sasaran kecil di kejauhan (stopkontak, gagang pintu, atau jam).
+Dengan kedua mata terbuka, sejajarkan sasaran dengan tangan atau jari, lalu tutup mata bergantian.
+Tandai mata mana yang terbuka saat sasaran tetap di tempat.
+@t-ardil
+Percobaan bayangan susulan dengan warna berlawanan: tatap titik di tengah gambar berwarna selama 25 detik, lalu bayangan berwarna berlawanan muncul di area putih.
+Percobaan warna: Cara menyenangkan menunjukkan bagaimana mata menangkap warna.
+Beberapa gambar: Ulangi dengan hati, pelangi, dan gambar lain.
+Edukatif: Penjelasan singkat mengapa bayangan susulan muncul.
+Tatap titik tengah sambil berusaha tidak berkedip.
+Saat waktu habis, perhatikan bayangan yang muncul di area putih.
+Baca penjelasan dan coba gambar lain.
+@t-siralama
+Urutkan tutup warna berdasarkan rona. Dinilai dengan format D-15 yang dipakai di klinik.
+Permainan mengurutkan: Geser tutup warna ke urutannya.
+Skor D-15: Sumbu kebingungan dan tingkat keparahan dihitung.
+Hanya skrining: Hasil ditafsirkan oleh dokter mata.
+Mulai dari tutup acuan.
+Urutkan dengan memilih rona terdekat.
+Tinjau hasil dan diagramnya.
+@t-yarisma
+Kuis kesehatan mata: mitos, anatomi, kacamata, dan lensa, dari bank 40 soal.
+Menyenangkan: Untuk pelanggan di ruang tunggu atau mahasiswa.
+Dengan penjelasan: Jawaban benar setiap soal dijelaskan singkat.
+Skor: Total Anda di akhir.
+Mulai kuis.
+Jawab pertanyaan.
+Baca penjelasan dan lihat skor Anda.
+@t-kuru
+Kuesioner singkat tentang gejala mata kering. Seberapa sering gejala muncul diubah menjadi skor.
+Pertanyaan singkat: Dijawab dengan memikirkan seminggu terakhir.
+Skor: Gambaran tingkat gejala.
+Informasi: Catatan sederhana kapan perlu ke dokter mata.
+Jawab pertanyaan secara berurutan.
+Lihat skor Anda.
+Baca catatan hasil.
+@t-yorgunluk
+Kuesioner kelelahan mata digital yang memberi skor berdasarkan penggunaan layar dan gejala.
+Gejala dan kebiasaan: Pertanyaan mencakup keluhan dan kebiasaan di depan layar.
+Skor: Gambaran tingkat kelelahan.
+Tips: Tips singkat untuk mata di depan layar.
+Jawab pertanyaan.
+Lihat skor Anda.
+Baca tipsnya.
+@t-miyopi
+Memberi gambaran tingkat risiko miopia anak berdasarkan usia, riwayat keluarga, dan kebiasaan sehari-hari.
+Untuk orang tua: Pertanyaan sederhana dan hasil yang jelas.
+Kebiasaan: Waktu di luar ruangan, aktivitas dekat, dan layar.
+Informasi: Tidak menggantikan pemeriksaan; mengingatkan pentingnya kontrol rutin.
+Jawab pertanyaan bersama orang tua.
+Lihat tingkat risikonya.
+Bagikan catatan hasil kepada orang tua.
+@t-glokom
+Glaukoma sering tidak bergejala. Kuesioner ini memeriksa faktor risiko yang diketahui dengan pertanyaan singkat.
+Faktor risiko: Usia, riwayat keluarga, dan faktor lain.
+Hasil sederhana: Gambaran tingkat risiko.
+Pengingat: Mengapa pemeriksaan mata rutin penting.
+Jawab pertanyaan.
+Lihat hasilnya.
+Catat kapan harus melakukan pemeriksaan mata.
+@t-gece
+Kuesioner singkat tentang silau lampu kendaraan saat mengemudi di malam hari.
+Penglihatan malam: Kesulitan dalam gelap dan saat ada lampu kendaraan.
+Skor: Tingkat keluhan.
+Informasi: Catatan singkat tentang lensa mengemudi dan pemeriksaan.
+Jawab pertanyaan.
+Lihat skor Anda.
+Baca catatan hasil.
+@t-alerji
+Kuesioner alergi mata yang mencakup gatal, berair, dan keluhan musiman.
+Gejala: Gatal, kemerahan, dan berair.
+Musim: Kapan keluhan memburuk.
+Informasi: Hasil bukan diagnosis.
+Jawab pertanyaan.
+Lihat skor Anda.
+Baca catatan hasil.
+@t-lens
+Memeriksa kebersihan lensa kontak dan kebiasaan yang meningkatkan risiko infeksi.
+Kebiasaan: Lama pemakaian, perawatan, dan kontak dengan air.
+Perilaku berisiko: Kebiasaan mana yang perlu diubah.
+Informasi: Tips singkat bagi pengguna lensa.
+Jawab pertanyaan.
+Lihat hasilnya.
+Bagikan tips kepada pengguna lensa.
+@t-okuma
+Kuesioner tentang keluhan penglihatan dekat setelah usia 40 tahun.
+Penglihatan dekat: Keluhan saat membaca, memakai ponsel, dan layar.
+Skor: Gambaran tingkat keluhan.
+Informasi: Catatan sederhana tentang pilihan koreksi dekat.
+Jawab pertanyaan.
+Lihat skor Anda.
+Baca catatan hasil.
+@t-diyabet
+Pemeriksaan singkat yang mengingatkan penyandang diabetes kapan pemeriksaan retina perlu dilakukan.
+Pemantauan: Tanggal pemeriksaan mata terakhir dan lama diabetes.
+Pengingat: Gambaran kapan pemeriksaan berikutnya.
+Bahasa sederhana: Mudah diikuti pasien dan keluarga.
+Jawab pertanyaan.
+Lihat hasilnya.
+Catat tanggal pemeriksaan.
+@t-uv
+Memeriksa seberapa banyak sinar UV yang diterima mata Anda dan kebiasaan perlindungan Anda.
+Paparan: Waktu di luar ruangan dan lingkungan.
+Perlindungan: Kebiasaan memakai kacamata hitam dan topi.
+Tips: Catatan singkat memilih kacamata hitam.
+Jawab pertanyaan.
+Lihat hasilnya.
+Baca tipsnya.
+@t-ergonomi
+Daftar periksa yang menilai meja, layar, dan pencahayaan Anda dari sudut pandang mata.
+Posisi layar: Jarak, tinggi, dan sudut.
+Cahaya: Pantulan dan pencahayaan ruangan.
+Skor dan tips: Catatan singkat tentang apa yang bisa diubah.
+Telusuri daftar di tempat kerja Anda.
+Lihat skor Anda.
+Ubah tata letak sesuai tips.
+@t-muayene
+Menampilkan interval pemeriksaan mata yang disarankan menurut usia dan risiko.
+Menurut usia: Interval yang disarankan dari anak hingga dewasa.
+Risiko: Diabetes, riwayat keluarga, dan faktor lain.
+Hasil sederhana: Waktu yang disarankan untuk pemeriksaan berikutnya.
+Masukkan usia dan kondisi.
+Lihat interval yang disarankan.
+Catat kapan pemeriksaan dijadwalkan.
