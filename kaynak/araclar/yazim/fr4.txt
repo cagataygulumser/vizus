@@ -1,0 +1,248 @@
+@kitap
+Un guide pratique pour opticiens et étudiants, dans l'application : 18 chapitres et annexes, questions de fin de chapitre, listes de contrôle et outils de lecture.
+Liseuse: Thèmes jour, sépia et nuit, police et interligne réglables.
+Notes et surlignages: Signets, notes et surlignages au même endroit.
+Quiz de chapitre: Un quiz de 10 questions à la fin de chaque chapitre.
+Ouvrez le livre ; le sommaire et le chapitre 1 sont gratuits.
+Prenez des notes et surlignez en lisant.
+Faites le quiz de fin de chapitre.
+@anatomi
+Apprenez l'anatomie de l'œil en remettant les parties à leur place.
+Glisser-déposer: Placez les parties au bon endroit sur le schéma.
+Avec explications: Le nom et le rôle de chaque partie.
+Réessayer: Reprenez les parties mal placées.
+Lancez le puzzle.
+Faites glisser les parties à leur place.
+Consultez le résultat et les explications.
+@torik
+Voyez pas à pas comment une lentille de contact torique tourne et comment l'axe est compensé. Entraînez-vous à la règle LARS.
+Lentille orientable: Faites tourner la lentille avec le doigt.
+Règles: Règles LARS et CAAS expliquées.
+Pour s'entraîner: L'adaptation et la prescription des lentilles relèvent de l'ophtalmologiste.
+Saisissez l'axe de la prescription.
+Réglez l'amplitude et le sens de rotation de la lentille.
+Calculez l'axe compensé et vérifiez-le.
+@prentice
+Entraînez-vous à calculer le prisme et l'orientation de la base créés lorsque le centre optique est décentré. Règle de Prentice : prisme = décentrement (cm) × puissance du verre (D).
+Générateur d'exercices: Une nouvelle ordonnance et un nouveau décentrement à chaque tour.
+Avec cylindre: Le cylindre et l'axe sont pris en compte.
+Dessin: Un schéma du verre et du décentrement.
+Lisez l'ordonnance et le décentrement.
+Calculez le prisme et l'orientation de la base.
+Vérifiez votre réponse et lisez l'explication.
+@atolye
+Entraînez-vous au calcul avant le montage : à partir de la monture et des mesures, trouvez de combien et dans quel sens décentrer le centre optique et le diamètre de verre nécessaire.
+Décentrement: Horizontal et vertical, selon le système boxing.
+Diamètre du verre: À partir du diamètre effectif et du décentrement.
+Solution pas à pas: Le calcul de chaque exercice expliqué.
+Lisez l'exercice.
+Calculez le décentrement et le diamètre.
+Vérifiez la solution pas à pas.
+@foko
+Entraînement à la lecture au frontofocomètre. Mettez au point les traits fins et épais et trouvez la correction du verre à partir des deux lectures et de la molette d'axe.
+Mire réaliste: Mire et molette de puissance du frontofocomètre.
+Cylindre et axe: Calculez le cylindre à partir des deux lectures.
+Explication: La solution de chaque exercice.
+Tournez la molette jusqu'à ce que les traits fins soient nets.
+Puis mettez au point les traits épais et lisez l'axe.
+Notez la correction et vérifiez-la.
+@isin
+Visualisez de façon interactive le trajet de la lumière avec des lentilles, des prismes et un modèle d'œil.
+Thèmes: Réfraction, lentilles, modèle d'œil, astigmatisme, distance verre-œil et lunettes astronomiques.
+Réglable: Changez l'objet et la puissance de la lentille.
+Enseignement: Une explication visuelle pour les étudiants.
+Choisissez un thème.
+Changez les valeurs et observez le tracé des rayons.
+Lisez la formule et l'explication.
+@formulkart
+Les 26 formules les plus utilisées en optique, sur des cartes. Retournez-les et révisez par thème.
+Cartes par thème: Formules regroupées par thème.
+Réviser avec les cartes: Retournez une carte pour vous tester.
+Expliquées: Le sens et les unités de chaque formule.
+Choisissez un thème.
+Révisez en retournant les cartes.
+Reprenez celles qui vous semblent difficiles.
+@sinav
+Examens à choix multiples et leçons courtes issus des matières de la formation d'opticien. 20 questions par niveau ; votre bulletin se remplit au fil du temps.
+Matières: Plus de 1 600 questions.
+Avec explications: La bonne réponse et une explication après chaque question.
+Bulletin: Votre progression est enregistrée sur l'appareil.
+Choisissez une matière et un niveau.
+Répondez aux questions.
+Consultez le bulletin et les explications.
+@defter
+Vos notes, questions enregistrées, formules, articles et termes au même endroit. Écrivez, dessinez, révisez et exportez en PDF.
+Carnets: Un carnet pour chaque thème.
+Écrire et dessiner: Au doigt ou avec l'Apple Pencil.
+Révision: Questions et termes enregistrés, carte par carte.
+Créez un nouveau carnet.
+Prenez des notes ou enregistrez des questions et des termes depuis les outils.
+Révisez et exportez en PDF si besoin.
+@sozluk
+Les termes de l'optique et de la santé des yeux, expliqués simplement.
+Recherche: Recherche rapide par terme.
+Langage simple: Pour les étudiants et pour expliquer aux clients.
+Ajouter au carnet: Enregistrez un terme dans votre carnet.
+Recherchez un terme.
+Lisez l'explication.
+Enregistrez-le dans votre carnet si vous voulez.
+@atlas3b
+Faites tourner l'œil en 3D, ouvrez une coupe et séparez les couches ; touchez une partie pour voir son nom et son rôle.
+Couches: Globe oculaire, muscles oculomoteurs et nerf optique.
+Coupe: Voyez l'intérieur de l'œil.
+Sources: Fondé sur des données anatomiques sous licence ouverte ; pédagogique et schématique.
+Faites tourner le modèle au doigt et pincez pour zoomer.
+Séparez les couches ou ouvrez la coupe.
+Touchez une partie pour lire son nom et son rôle.
+@tarih
+L'histoire de l'optique, des lunettes, des lentilles de contact et de l'ophtalmologie sur une frise chronologique, des papyrus de l'Égypte ancienne à nos jours.
+Frise chronologique: Parcourez les époques.
+Recherche: Par invention ou par nom.
+Petites histoires: Une courte explication pour chaque événement.
+Faites défiler la frise.
+Touchez un point.
+Lisez l'explication.
+@gunler
+Un calendrier des journées et semaines de sensibilisation à la santé des yeux, avec des rappels facultatifs.
+Calendrier: Journées de sensibilisation mois par mois.
+Brève information: Le thème et le sens de chaque journée.
+Rappels: Notifications pour les journées à venir.
+Choisissez un mois.
+Lisez à propos de la journée.
+Activez un rappel si vous voulez.
+@bilgikarti
+Des fiches d'information imprimables sur la cataracte, le glaucome, la sécheresse oculaire et plus, à montrer aux clients ou aux patients.
+Fiches prêtes: Les sujets que vous expliquez souvent.
+Mes fiches: Créez vos propres fiches (PRO).
+Imprimer et partager: Montrez une fiche en plein écran ou partagez-la en PDF.
+Choisissez un sujet.
+Affichez la fiche en plein écran.
+Imprimez-la ou partagez-la si besoin.
+@gozlukyap
+Réalisez une paire de lunettes en sept étapes, du client à la livraison : interpréter l'ordonnance, choisir la monture, mesurer, commander les verres et livrer.
+Scénarios réels: Chaque client a des besoins différents.
+Sept étapes: Ordonnance, monture, mesures, atelier et livraison.
+Score: Des points pour les bonnes décisions à chaque étape.
+Écoutez le client.
+Terminez les étapes dans l'ordre.
+Lisez le résultat et les explications.
+@gorselsoru
+Des questions sur des dessins d'ordonnances, de mires de frontofocomètre, de cotes de monture et de prismes.
+Questions visuelles: Des dessins de ce que vous voyez chaque jour en magasin.
+Sans calculatrice: Utilisez les nombres du dessin.
+Score: Les réponses rapides et les séries donnent des points bonus.
+Lancez une manche.
+Regardez le dessin et choisissez votre réponse.
+Lisez l'explication.
+@gunvaka
+Un nouveau cas chaque jour. Résolvez-le et gardez votre série.
+Cas du jour: Une question par jour.
+Série: Le nombre de jours de suite résolus.
+Pour s'entraîner: Ne remplace pas une évaluation réelle.
+Ouvrez le cas du jour.
+Choisissez votre réponse.
+Lisez l'explication ; un nouveau cas arrive demain.
+@hatabul
+Le contrôle final avant livraison : comparez l'ordonnance à la lecture du frontofocomètre et trouvez l'erreur.
+Scénario réaliste: Ordonnance et mesure côte à côte.
+Types d'erreur: Sphère, cylindre, axe et écart pupillaire.
+Explication: Pourquoi l'erreur compte.
+Examinez l'ordonnance et la lecture.
+Choisissez la valeur erronée.
+Lisez l'explication.
+@fokoyaris
+Lisez la mire du frontofocomètre et écrivez la correction avant la fin du temps.
+Chronométré: Lecture contre la montre.
+Mire réaliste: Une vue de frontofocomètre.
+Score: Pour les lectures justes et rapides.
+Lancez la course.
+Lisez la mire et écrivez la correction.
+Voyez votre score.
+@transpoze
+Transposez la correction dans l'autre forme de cylindre avant votre adversaire.
+À deux ou seul: Affrontez un ami.
+Manches rapides: Une nouvelle correction à chaque manche.
+Explication: Les étapes de la transposition.
+Lancez une manche.
+Transposez la correction.
+Voyez la bonne réponse et les étapes.
+@musteri
+Moments délicats en magasin : choisissez la meilleure de trois réponses à la phrase du client et gardez sa confiance.
+Communication: Des phrases de clients réalistes.
+Jauge de confiance: Les mauvaises réponses font baisser la confiance.
+Explication: Pourquoi la bonne réponse est la bonne.
+Écoutez le client.
+Choisissez votre réponse.
+Lisez l'explication.
+@cerceveusta
+Écoutez le client, regardez l'ordonnance et choisissez la meilleure de trois montures.
+Épaisseur et ajustement: Comment la taille de la monture influe sur le résultat pour cette correction.
+Justification: Chaque choix est expliqué.
+Cas réalistes: Des corrections et des souhaits différents.
+Lisez le souhait et l'ordonnance du client.
+Choisissez une des montures.
+Lisez l'explication.
+@fundusavci
+Lisez les signes sur un dessin schématique du fond d'œil et choisissez le diagnostic le plus probable.
+Aspects classiques: Treize images de fond d'œil différentes.
+Chaque manche différente: Les questions arrivent dans un ordre aléatoire.
+Pour s'entraîner: Des dessins schématiques.
+Observez le dessin.
+Choisissez le diagnostic.
+Lisez l'explication.
+@retino
+Observez le reflet de la skiascopie et neutralisez-le.
+Mouvement du reflet: Dans le même sens ou en sens inverse de la fente.
+Neutralisation: Ajoutez des verres jusqu'au point neutre.
+Correction: Calculez le résultat pour la distance de travail.
+Balayez la fente sur la pupille.
+Ajoutez des verres selon le reflet.
+Calculez la correction au point neutre.
+@sasidedektif
+Trouvez la déviation et son côté à partir du reflet cornéen et du test de l'écran.
+Reflet lumineux: Où se trouve le reflet sur la pupille.
+Test de l'écran: Quel œil bouge.
+Explication: Chaque cas expliqué, y compris le pseudo-strabisme.
+Regardez les reflets.
+Faites le test de l'écran.
+Choisissez la déviation et le côté.
+@pupilvaka
+Lisez les signes pupillaires à la lumière, dans l'obscurité et avec une lampe, et trouvez le diagnostic.
+Trois conditions: Lumière, obscurité et réponse à la lumière.
+Cas: Des tableaux pupillaires classiques.
+Explication: Le raisonnement de chaque diagnostic.
+Examinez le cas.
+Choisissez le diagnostic.
+Lisez l'explication.
+@alanesle
+Regardez les dessins du champ visuel des deux yeux et choisissez le siège de la lésion qui explique le mieux le déficit.
+Voies optiques: Du nerf optique au lobe occipital.
+Déficits classiques: Hémianopsie, quadranopsie et autres.
+Pour s'entraîner: Des dessins schématiques.
+Observez le dessin du champ visuel.
+Choisissez le siège de la lésion.
+Lisez l'explication.
+@icdkod
+Voyez le diagnostic, trouvez le code ; voyez le code, trouvez le diagnostic. Apprenez en jouant les codes oculaires courants.
+Dans les deux sens: Du diagnostic au code et du code au diagnostic.
+Manches rapides: Des questions courtes.
+Score: Pour les bonnes réponses.
+Lancez une manche.
+Choisissez le code ou le diagnostic.
+Voyez votre score.
+@duello
+Deux joueurs, un écran : posez le téléphone entre vous ; la même question apparaît des deux côtés et le premier qui touche la bonne réponse gagne.
+Deux joueurs: Avec un ami sur le même appareil.
+Questions d'optique: Corrections, calculs et termes.
+Amusant: Pour les pauses entre les cours et en magasin.
+Posez le téléphone sur la table entre vous.
+Lisez la question et soyez le premier à toucher la bonne réponse.
+Voyez le score.
+@kelime
+Une chasse aux mots avec les termes du glossaire et un jeu de tabou à jouer en équipes.
+Chasse aux mots: Trouvez des termes à partir des lettres.
+Tabou des termes: Décrivez le terme sans utiliser les mots interdits.
+En équipes: En classe ou entre amis.
+Choisissez un jeu.
+Jouez seul ou en équipes.
+Voyez les scores.

@@ -1,0 +1,176 @@
+@studyo
+Muestre la lente en lugar de describirla. Compare en vivo en la pantalla los tratamientos, el espesor, las zonas de una lente progresiva y las lentes tintadas y fotocromáticas.
+Tratamientos lado a lado: Muestre en una misma escena la diferencia visible entre antirreflejante, filtro de luz azul y otros tratamientos arrastrando el control amarillo.
+Progresivas y ocupacionales: Muestre las zonas de lejos, intermedia y cerca, y pasillos estrechos y anchos, en una escena de escritorio con pantalla y texto.
+Tintes y fotocromáticas: Gris, marrón, verde y tintes de color, y una animación del oscurecimiento de una lente fotocromática.
+Abra la herramienta y elija un tema: tratamientos, espesor, progresivas o tintes.
+Gire la tableta hacia el cliente y cambien juntos la escena y las opciones.
+Comparta con el cliente un resumen de la elección.
+@simulator
+Introduzca la graduación y la montura para ver en una sola pantalla la posición de la lente, la DP y la altura de montaje, el prisma que produce el descentramiento y el espesor de borde.
+Efecto prismático: Al desplazar el centro óptico, el prisma se calcula con la regla de Prentice, teniendo en cuenta cilindro y eje.
+Espesor de borde: Vea el borde más fino y el más grueso, con valores aproximados según el índice.
+Progresivas en la montura: Muestre las zonas de una lente progresiva dentro de la montura según la altura de montaje.
+Introduzca la graduación, la DP y el calibre de la montura.
+Desplace la lente dentro de la montura; el prisma y el espesor se actualizan al instante.
+Guarde el resultado o añádalo a la ficha del cliente.
+@musteridosya
+Registre graduaciones, medidas y pedidos por cliente. Siga el estado del pedido, reciba un recordatorio cuando toque la entrega y prepare un PDF para el cliente.
+Fichas de cliente y graduación: Nombre, contacto, graduación, medidas y datos opcionales en una sola ficha.
+Seguimiento de pedidos: Siga cada pedido por sus etapas y controle la fecha de entrega con un recordatorio.
+En el dispositivo: Los registros se guardan solo en su dispositivo, con protección de archivos.
+Añada un cliente e introduzca su graduación y medidas.
+Abra un pedido y actualice su estado paso a paso.
+En la entrega, prepare un PDF para el cliente o exporte los registros.
+@kalinlikkarsi
+Muestre lado a lado cuánto espesor y peso tendrá la misma graduación en índice 1,50, 1,60, 1,67 y 1,74. El cliente ve la diferencia con sus propios ojos.
+Índices lado a lado: Espesor de borde y de centro, y diferencia de peso aproximada de un vistazo.
+Esférica y asférica: Compare el efecto del diseño asférico en el espesor.
+Según la montura: Con el calibre y la DP también se calculan el descentramiento y el diámetro mínimo.
+Introduzca la graduación; añada el calibre y la DP si lo desea.
+Compare los índices lado a lado.
+Gire la pantalla hacia el cliente y elijan juntos.
+@pdolcer
+Mida con la cámara la DP, la altura de montaje y los ángulos de uso de la montura mientras el cliente lleva puestas las gafas. Una guía por voz le ayuda a situar la cámara a la altura de los ojos.
+DP y altura de montaje: Las marcas de pupila, puente y borde inferior se pueden corregir tras la toma.
+Ángulos de uso: Ayuda con el ángulo pantoscópico, el ángulo facial y la distancia al vértice.
+Escala: En dispositivos con Face ID la escala procede del sensor de profundidad de la cámara frontal; con la cámara trasera se introduce el ancho de la montura.
+Ajuste la montura en la cara del cliente y sostenga el teléfono en vertical a la altura de los ojos.
+El cliente mira a la cámara; la foto se toma sola al alinearse.
+Revise las marcas, corríjalas si hace falta y guarde el resultado.
+@tarayici
+Obtenga la forma de la lente a partir de una foto frontal de la montura. Introduzca el calibre y la graduación para ver en 3D sobre un modelo de cabeza el espesor que tendrá la lente.
+Forma desde una foto: Toque el aro; la forma se traza y puede corregirse a mano.
+Mapa de espesor: El espesor del borde en cada punto, en colores.
+Vista 3D: Gire el resultado con la montura y el modelo de cabeza para verlo desde todos los ángulos.
+Coloque la montura sobre un fondo liso, de un solo color y que contraste, y fotografíela de frente.
+Toque el aro e introduzca el calibre y la graduación.
+Revise el espesor y la vista 3D con el cliente.
+@deneme
+Elija modelo, color y tamaño; la montura se coloca sobre su cara en la cámara frontal a un tamaño cercano al real. Gire la cabeza para ver cómo quedan las varillas.
+Cerca del tamaño real: La montura se ajusta a la cara con el tamaño elegido.
+Ángulos: Ajuste la inclinación de la montura para cambiar cómo se asienta.
+Privacidad: La imagen no sale del dispositivo; solo se guarda si usted toma y comparte una foto.
+Abra la herramienta y elija modelo, color y tamaño de la montura.
+Sostenga el teléfono a la altura de la cara, a un brazo de distancia.
+Gire la cabeza a ambos lados y fotografíe el aspecto que le guste.
+@gorus
+Muestre con imágenes representativas cómo puede cambiar la visión con miopía, hipermetropía, astigmatismo, catarata, glaucoma y otras condiciones.
+Condición por condición: Cómo aparece el desenfoque o la pérdida de visión, con una explicación sencilla.
+Lado a lado: Muestre la visión normal y la afectada en la misma escena.
+Compartir: Comparta la imagen comparativa con el cliente o el paciente.
+Elija la condición que quiere mostrar.
+Cambie su intensidad para mostrar la diferencia.
+Comparta la imagen si hace falta.
+@miyopikontrol
+Todo sobre las lentes de control de miopía en un solo lugar: explique las tecnologías a los padres, haga una breve valoración de los hábitos del niño, revise la adaptación paso a paso y lleve una ficha de seguimiento.
+Presente las lentes: Tecnologías como DIMS, HALT, CARE y DOT lado a lado con esquemas.
+Asistente de montaje: Lista de control de montura, medidas, ajuste y entrega, con un informe final.
+Seguimiento y página para padres: Guarde por fechas los valores que da el médico y reciba recordatorios de revisión.
+Muestre a los padres las lentes y cómo se usan.
+Elija la montura y complete medidas y entrega con el asistente de montaje.
+Abra una ficha de seguimiento y añada los valores del médico en cada revisión.
+@mksimulator
+Muestra en 2D y 3D la zona central nítida y la zona de tratamiento de una lente de control de miopía en la montura que introduzca, y enumera los puntos a vigilar.
+Según la montura: Introduzca el calibre y la posición de la pupila para ver cómo quedan las zonas.
+Nota de idoneidad: Una valoración breve como "parece adecuada", "revise estos puntos" o "no parece adecuada".
+2D y 3D: Las zonas de la lente en un dibujo y en una vista 3D que se puede girar.
+Elija el diseño de la lente.
+Introduzca el calibre y la posición de la pupila.
+Revise la valoración y el dibujo; decida finalmente con una comprobación con las gafas puestas.
+@mavi
+Muestre la diferencia que produce en pantalla una lente con filtro de luz azul. El cliente compara lado a lado la vista con y sin filtro.
+Lado a lado: Arrastre el control amarillo para comparar con y sin filtro.
+Escenas de pantalla: Escenas de uso de ordenador y teléfono.
+Explicación sencilla: Qué hace el filtro, en palabras que el cliente entiende.
+Elija una escena.
+Arrastre el control para mostrar la diferencia.
+Responda a las preguntas del cliente con el texto explicativo.
+@surucu
+Muestre con escenas representativas el deslumbramiento de los faros de noche y el efecto de las lentes para conducir en el contraste.
+Carretera de noche: Cómo afectan a la visión el deslumbramiento y los reflejos.
+Comparación: Lente con y sin tratamiento lado a lado en la misma escena.
+Contraste: La diferencia al anochecer y con lluvia.
+Elija una escena.
+Arrastre el control para comparar las lentes.
+Hable de los hábitos de conducción del cliente y elijan juntos.
+@polarize
+Muestre en segundos, con la pantalla, si unas gafas de sol son realmente polarizadas. Que la pantalla se oscurezca al girar las gafas 90 grados delante de ella es típico de un filtro polarizado.
+Prueba rápida: Abra la pantalla blanca de prueba y gire las gafas delante.
+Explique el resultado: Notas breves sobre qué significa oscurecerse, cambiar de color o no cambiar.
+Comparación: Muestre una lente normal y una polarizada lado a lado.
+Abra la pantalla blanca de prueba.
+Sostenga las gafas delante de la pantalla y gírelas lentamente 90 grados.
+Compruebe si la pantalla se oscurece; repita en otra pantalla para asegurarse.
+@yuzsekli
+Explique qué formas de montura pueden equilibrar cada forma de cara. Unas preguntas breves determinan la forma de la cara y se muestran las formas adecuadas.
+Formas de cara: Sugerencias de montura para cara ovalada, redonda, cuadrada, de corazón y otras.
+Explicación visual: Formas adecuadas y formas a evitar, con dibujos.
+Con el cliente: Gire la pantalla y elijan juntos.
+Determinen juntos la forma de la cara del cliente.
+Vea las formas de montura sugeridas.
+Pasen juntos a los modelos adecuados de la óptica.
+@guneskat
+Elija las gafas de sol adecuadas para cada uso: conducción, mar, nieve, ciudad, deporte o niños. Categoría 0–4, tintes y tratamientos, prueba de polarización y opciones graduadas en un solo lugar.
+Elección por uso: Categoría, tinte y tratamiento adecuados para cada uso.
+Tintes y tratamientos: Vea el mismo paisaje a través de lentes gris, marrón, verde, polarizada y espejada.
+Lista de control: Revise con el cliente etiqueta, UV, CE, calidad de la lente y montura.
+Elija el uso del cliente.
+Compare las categorías y tintes sugeridos.
+Haga la prueba de polarización si hace falta y complete la lista.
+@formuller
+Introduzca la graduación una vez; los resultados de transposición, vértice, equivalente esférico, descentramiento, espesor y prisma aparecen al instante debajo.
+Una sola pantalla: Los cálculos ópticos habituales a partir de la misma graduación.
+Vea la fórmula: Toque un resultado para ver la fórmula y los pasos.
+Con la montura: Con la DP y el calibre se calculan el descentramiento y el espesor.
+Introduzca la graduación.
+Añada la DP y el calibre si hace falta.
+Toque un resultado para ver la fórmula y la explicación.
+@lensmetre
+Estime con fines formativos la potencia de una lente oftálmica con la cámara y una cuadrícula de puntos. La cuadrícula está en una segunda pantalla o en un papel impreso al 100 %.
+Lectura automática: El resultado aparece cuando la lente queda estable en el centro de la cuadrícula.
+Pantalla o papel: Abra la cuadrícula en otro dispositivo o imprímala y compruebe la escala con una regla.
+Con fines formativos: Para lentes monofocales; confirme siempre el resultado con un frontofocómetro.
+Abra la cuadrícula en una segunda pantalla o imprímala.
+Mida primero sin gafas y después coloque la lente en el centro, entre el teléfono y la cuadrícula.
+Vea el resultado cuando la lectura sea estable; repita con la otra lente.
+@cerceve
+Explique con un dibujo qué significan números como 52□18-140 en la varilla o el puente de una montura.
+Sistema boxing: Ancho de la lente, puente y largo de varilla en un dibujo.
+Medida B y diámetro: Para qué sirven los valores que no figuran en la montura.
+Explíquelo al cliente: Gire la pantalla y enséñelo con explicaciones sencillas.
+Introduzca los tres números de la montura.
+Vea el dibujo y las explicaciones.
+Añada la medida B si lo desea.
+@receteoku
+Aprenda qué significan ESF, CIL, EJE, ADD y prisma en una receta y practique cómo escribirla.
+Valor por valor: El significado de cada casilla en palabras sencillas.
+Práctica: Preguntas para leer y escribir correctamente una receta.
+Transposición: Pase de cilindro positivo a negativo y viceversa.
+Introduzca una receta o elija un ejemplo.
+Lea las explicaciones.
+Resuelva las preguntas de práctica.
+@lenskutu
+Explique qué significan BC, DIA, PWR, CYL y AX en una caja de lentes de contacto, sobre una caja 3D sin marca que se puede girar.
+Caja 3D: Gire la caja con el dedo y toque la etiqueta que brilla.
+Explicación sencilla: Qué significa cada valor, breve y claro.
+Sin marca: La caja es representativa y no pertenece a ninguna marca.
+Gire la caja.
+Toque la etiqueta que le interese.
+Lea la explicación con el cliente.
+@mesafe
+Mida con la cámara frontal su distancia de trabajo al teléfono, al libro o al ordenador y compárela con el rango habitual para esa tarea.
+Medición con cámara: Sostenga el dispositivo como siempre; la cámara frontal mide la distancia.
+Según la tarea: Elija teléfono, libro, tableta u ordenador.
+Privacidad: La imagen no sale del dispositivo y no se guarda.
+Elija para qué mide.
+Sostenga el dispositivo en su postura habitual.
+Lea el resultado; recuerde que es una medida aproximada.
+@anizo
+Cuando los dos ojos tienen graduaciones distintas, calcule la diferencia de tamaño de imagen que producen las gafas y el prisma vertical al mirar hacia abajo.
+Diferencia de tamaño de imagen: Un porcentaje aproximado según la distancia al vértice y los datos de la lente.
+Prisma vertical: La diferencia al leer por debajo de los centros ópticos.
+Dibujo: Un dibujo ampliado para que la diferencia se vea fácilmente.
+Introduzca la graduación de los dos ojos.
+Cambie la distancia al vértice y el punto de lectura si hace falta.
+Revise el resultado y la explicación.

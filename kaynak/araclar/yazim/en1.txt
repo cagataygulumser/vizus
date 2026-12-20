@@ -1,0 +1,176 @@
+@studyo
+Show the lens instead of describing it. Compare coatings, lens thickness, the zones of a progressive lens, tinted and photochromic lenses live on screen.
+Coatings side by side: Show the visible difference between anti-reflective, blue-light filter and other coatings in one scene by dragging the yellow handle.
+Progressive and office lenses: Show the distance, intermediate and near zones, narrow and wide corridors, in a desk scene with a screen and reading text.
+Tints and photochromics: Grey, brown, green and colour tints, plus an animation of a photochromic lens darkening.
+Open the tool and pick a topic: coatings, thickness, progressives or tints.
+Turn the tablet to the customer and change the scene and options together.
+Share a summary of the choice with the customer.
+@simulator
+Enter the prescription and the frame to see the lens position in the frame, PD and fitting height, the prism created by decentration and the edge thickness on one screen.
+Prismatic effect: As the optical centre moves, prism is calculated with Prentice's rule, taking cylinder and axis into account.
+Edge thickness: See the thinnest and thickest edge, with approximate values by index.
+Progressive layout: Show the zones of a progressive lens inside the frame according to the fitting height.
+Enter the prescription, PD and frame size.
+Move the lens inside the frame; prism and thickness update instantly.
+Save the result or add it to the customer's file.
+@musteridosya
+Record prescriptions, measurements and orders customer by customer. Track the order status, get a reminder when delivery is due and prepare a PDF for the customer.
+Customer and prescription records: Name, contact, prescription, measurements and optional details in one file.
+Order tracking: Follow each order through its stages and keep the delivery date with a reminder.
+Stored on the device: Records stay only on your device, with file protection.
+Add a new customer and enter the prescription and measurements.
+Open an order and update its status step by step.
+At delivery, prepare a PDF for the customer or export your records.
+@kalinlikkarsi
+Show side by side how thick and heavy the same prescription will be in 1.50, 1.60, 1.67 and 1.74 index. The customer sees the difference with their own eyes.
+Indices side by side: Edge and centre thickness and the approximate weight difference at a glance.
+Spherical and aspheric: Compare the effect of an aspheric design on thickness.
+By frame: Enter the frame size and PD to calculate decentration and the minimum blank size too.
+Enter the prescription; add the frame size and PD if you like.
+Compare the indices side by side.
+Turn the screen to the customer and choose together.
+@pdolcer
+Measure PD, fitting height and the frame's wearing angles with the camera while the customer wears the glasses. Voice guidance helps you bring the camera to eye level.
+PD and fitting height: Pupil, bridge and lens bottom marks can be corrected after the shot.
+Wearing angles: Help with pantoscopic tilt, face form angle and vertex distance.
+Scale: On Face ID devices the scale comes from the front camera's depth sensor; with the rear camera you enter the frame width.
+Adjust the frame on the customer's face and hold the phone upright at eye level.
+The customer looks at the camera; the photo is taken automatically when aligned.
+Check the marks, correct them if needed and save the result.
+@tarayici
+Take the lens shape from a photo of the frame taken from the front. Enter the size and prescription to see how thick the lens will be, in 3D on a head model.
+Shape from a photo: Tap the lens opening; the shape is traced and can be corrected by hand.
+Thickness map: The edge thickness at every point shown in colour.
+3D preview: Turn the result with the frame and head model to see it from every angle.
+Place the frame on a flat, single-colour background that contrasts with it and photograph it straight on.
+Tap the lens opening and enter the size and prescription.
+Review the thickness and the 3D view with the customer.
+@deneme
+Choose a model, colour and size; the frame sits on your face in the front camera at close to real size. Turn your head to check how the temples sit.
+Close to real size: The frame sits on the face at the size you choose.
+Angles: Adjust the tilt of the frame to change how it sits on the face.
+Privacy: The image never leaves the device; it is saved only if you take and share a photo.
+Open the tool and choose the frame model, colour and size.
+Hold the phone at face level, about an arm's length away.
+Turn your head left and right and take a photo of the look you like.
+@gorus
+Show with representative images how vision may change with myopia, hyperopia, astigmatism, cataract, glaucoma and other conditions.
+Condition by condition: How blur or vision loss arises, in a plain explanation for each condition.
+Side by side: Show normal and affected vision in the same scene.
+Sharing: Share the comparison image with the customer or patient.
+Choose the condition you want to show.
+Change its severity to show the difference.
+Share the image if needed.
+@miyopikontrol
+Everything about myopia control lenses in one place: explain the technologies to parents, run a short check of the child's habits, go through fitting step by step and keep a follow-up file.
+Present the lenses: Technologies such as DIMS, HALT, CARE and DOT side by side with diagrams.
+Fitting assistant: A checklist for frame, measurement, adjustment and delivery, ending with a fitting report.
+Follow-up and parent page: Keep the values given by the doctor by date and get reminders for check-ups.
+Show the parents the lenses and how they are worn.
+Choose the frame and complete measurement and delivery with the fitting assistant.
+Open a follow-up file and add the doctor's values at each check-up.
+@mksimulator
+Shows the clear central zone and the treatment zone of a myopia control lens in the frame you enter, in 2D and 3D, and lists the points to watch.
+By frame: Enter the frame size and pupil position to see how the zones sit in the frame.
+Suitability note: A short assessment such as "looks suitable", "check these points" or "does not look suitable".
+2D and 3D: Lens zones on a drawing and in a 3D view you can turn.
+Choose the lens design.
+Enter the frame size and pupil position.
+Review the assessment and the drawing; make the final decision with a check while the glasses are worn.
+@mavi
+Show the difference a blue-light filter lens makes on screen. The customer compares filtered and unfiltered views side by side.
+Side by side: Drag the yellow handle to compare filtered and unfiltered views.
+Screen scenes: Scenes for computer and phone use.
+Plain explanation: What the filter does, in words the customer understands.
+Choose a scene.
+Drag the handle to show the difference.
+Answer the customer's questions with the explanation text.
+@surucu
+Show with representative scenes the glare from oncoming headlights at night and the effect of driving lenses on contrast.
+Night road: How headlight glare and reflections affect the view.
+Comparison: Coated and uncoated lenses side by side in the same scene.
+Contrast: The difference at dusk and in the rain.
+Choose a scene.
+Drag the handle to compare the lenses.
+Talk about the customer's driving habits and choose together.
+@polarize
+Show in seconds whether a pair of sunglasses is really polarised, using the screen. A screen that darkens when the glasses are turned 90 degrees in front of it is typical of a polarising filter.
+Quick test: Open the white test screen and turn the glasses in front of it.
+Explain the result: Short notes on what darkening, a colour change or no change mean.
+Comparison: Show a normal and a polarised lens side by side.
+Open the white test screen.
+Hold the glasses in front of the screen and slowly turn them 90 degrees.
+Check whether the screen darkens; repeat on another screen to be sure.
+@yuzsekli
+Explain which frame shapes may balance a face shape. A few short questions choose the face shape and suitable shapes are shown.
+Face shapes: Frame suggestions for oval, round, square, heart and other shapes.
+Visual explanation: Suitable shapes and those to be careful with, in drawings.
+With the customer: Turn the screen and choose together.
+Work out the customer's face shape together.
+Look at the suggested frame shapes.
+Move on together to suitable models in the shop.
+@guneskat
+Choose the right sunglasses for each use: driving, sea, snow, city, sport or children. Category 0–4, tints and coatings, a polarisation test and prescription options together.
+Choice by use: The right category, tint and coating for each use.
+Tints and coatings: See the same landscape through grey, brown, green, polarised and mirrored lenses.
+Checklist: Go through the label, UV, CE, lens quality and frame with the customer.
+Choose the customer's use.
+Compare the suggested categories and tints.
+Run the polarisation test if needed and complete the checklist.
+@formuller
+Enter the prescription once; transposition, vertex, spherical equivalent, decentration, thickness and prism results appear instantly below.
+One screen: Common optical calculations from the same prescription.
+See the formula: Tap a result to see the formula and the steps.
+With the frame: Enter the PD and frame size to calculate decentration and thickness.
+Enter the prescription.
+Add the PD and frame size if needed.
+Tap a result to see the formula and explanation.
+@lensmetre
+Estimate the power of a spectacle lens for training with the camera and a dotted grid. The grid is on a second screen or on paper printed at 100% scale.
+Automatic reading: The result appears when the lens stays steady in the middle of the grid.
+Screen or paper: Open the grid on another device, or print it and check the scale with a ruler.
+For training: For single vision lenses; always confirm the result with a lensmeter.
+Open the grid on a second screen or print it.
+Measure without glasses first, then bring the lens to the centre between phone and grid.
+See the result when the reading is steady; measure again for the other lens.
+@cerceve
+Explain with a drawing what numbers such as 52□18-140 on the temple or bridge of a frame mean.
+Boxing system: Lens width, bridge and temple length on a drawing.
+B size and diameter: What the values not printed on the frame are for.
+Explain to the customer: Turn the screen and show it with plain explanations.
+Enter the three numbers on the frame.
+Look at the drawing and explanations.
+Add the B size if you like.
+@receteoku
+Learn what SPH, CYL, AXIS, ADD and prism mean on a prescription and practise writing prescriptions.
+Value by value: The meaning of each box in plain words.
+Practice: Questions on reading and correctly writing a prescription.
+Transposition: Switch between plus and minus cylinder notation.
+Enter a prescription or choose a sample.
+Read the explanations.
+Solve the practice questions.
+@lenskutu
+Explain what BC, DIA, PWR, CYL and AX on a contact lens box mean, on an unbranded 3D box you can turn.
+3D box: Turn the box with your finger and tap the glowing label.
+Plain explanation: What each value means, short and clear.
+Unbranded: The box is representative and does not belong to any brand.
+Turn the box.
+Tap the label you are curious about.
+Read the explanation with the customer.
+@mesafe
+Measure your working distance to a phone, book or computer with the front camera and compare it with the usual range for that task.
+Camera measurement: Hold the device as you normally do; the front camera measures the distance.
+By task: Choose phone, book, tablet or computer.
+Privacy: The image never leaves the device and is not saved.
+Choose what you are measuring for.
+Hold the device in your usual posture.
+Read the result; remember it is an approximate measurement.
+@anizo
+When the two eyes have different prescriptions, calculate the difference in image size the spectacle lenses create and the vertical prism when looking down.
+Image size difference: An approximate percentage, using vertex distance and lens data.
+Vertical prism: The difference when reading below the optical centres.
+Drawing: An enlarged drawing so the difference is easy to see.
+Enter the prescription for both eyes.
+Change the vertex distance and reading point if needed.
+Review the result and the explanation.

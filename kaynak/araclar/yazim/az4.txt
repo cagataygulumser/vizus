@@ -1,0 +1,248 @@
+@kitap
+Optiklər və tələbələr üçün tətbiqin içində sahə bələdçisi: 18 fəsil və əlavələr, fəsil sonu sualları, yoxlama siyahıları və oxu alətləri.
+Oxuyucu: Gündüz, sepiya və gecə temaları, tənzimlənən şrift və sətir aralığı.
+Qeydlər və vurğular: Əlfəcinlər, qeydlər və vurğular bir yerdə.
+Fəsil testləri: Hər fəslin sonunda 10 suallıq test.
+Kitabı açın; mündəricat və 1-ci fəsil pulsuzdur.
+Oxuyarkən qeyd edin və vurğulayın.
+Fəslin sonundakı testi həll edin.
+@anatomi
+Gözün hissələrini yerinə qoyaraq göz anatomiyasını öyrənin.
+Sürüşdür və burax: Hissələri sxemdə düzgün yerə aparın.
+İzahlı: Hər hissənin adı və funksiyası.
+Yenidən cəhd: Səhv yerləşdirdiyiniz hissələri təkrarlayın.
+Tapmacaya başlayın.
+Hissələri yerinə sürüşdürün.
+Nəticəni və izahları nəzərdən keçirin.
+@torik
+Torik kontakt linzanın necə fırlandığını və oxun necə kompensasiya edildiyini addım-addım görün. LARS qaydasını məşq edin.
+Fırladıla bilən linza: Linzanı barmağınızla çevirin.
+Qaydalar: LARS və CAAS qaydaları izah olunur.
+Təlim üçün: Kontakt linza seçimi və təyini göz həkiminin işidir.
+Reseptin oxunu daxil edin.
+Linzanın fırlanma miqdarını və istiqamətini qurun.
+Kompensasiya olunmuş oxu hesablayın və yoxlayın.
+@prentice
+Optik mərkəz sürüşdükdə yaranan prizmanı və onun əsas istiqamətini hesablamağı məşq edin. Prentice qaydası: prizma = desentrasiya (sm) × linza gücü (D).
+Sual generatoru: Hər raundda yeni resept və desentrasiya.
+Silindrli: Silindr və ox nəzərə alınır.
+Çertyoj: Linza və desentrasiyanın sxemi.
+Resepti və desentrasiyanı oxuyun.
+Prizmanı və əsas istiqamətini hesablayın.
+Cavabınızı yoxlayın və izahı oxuyun.
+@atolye
+Montajdan əvvəlki hesablamanı məşq edin: çərçivə və ölçülərdən optik mərkəzin nə qədər və hansı istiqamətə sürüşdürüləcəyini və lazım olan xam linza diametrini tapın.
+Desentrasiya: Boxing sistemi ilə üfüqi və şaquli.
+Xam linza diametri: Effektiv diametrdən və desentrasiyadan.
+Addım-addım həll: Hər sualın hesablaması izah olunur.
+Sualı oxuyun.
+Desentrasiyanı və diametri hesablayın.
+Həlli addım-addım yoxlayın.
+@foko
+Linzametr oxuma məşqi. Nazik və qalın xətləri fokuslayın, iki oxumadan və ox çarxından linzanın reseptini tapın.
+Real hədəf: Linzametr hədəfi və güc çarxı.
+Silindr və ox: İki oxumadan silindri hesablayın.
+İzah: Hər sualın həlli.
+Nazik xətləri fokuslamaq üçün güc çarxını çevirin.
+Sonra qalın xətləri fokuslayın və oxu oxuyun.
+Resepti yazın və yoxlayın.
+@isin
+İşığın yolunu linzalar, prizmalar və göz modeli ilə interaktiv görün.
+Mövzular: Sınma, linzalar, göz modeli, astiqmatizm, verteks və teleskoplar.
+Tənzimlənən: Obyekti və linza gücünü dəyişin.
+Tədris: Tələbələr üçün vizual izah.
+Mövzu seçin.
+Qiymətləri dəyişin və şüa diaqramına baxın.
+Düsturu və izahı oxuyun.
+@formulkart
+Optikada ən çox istifadə olunan 26 düstur kartlarda. Mövzu-mövzu çevirin və təkrar edin.
+Mövzu kartları: Düsturlar mövzulara görə qruplaşdırılıb.
+Kartlarla öyrənin: Kartı çevirib özünüzü yoxlayın.
+İzahlı: Hər düsturun mənası və vahidləri.
+Mövzu seçin.
+Kartları çevirərək öyrənin.
+Çətin gələnləri təkrar edin.
+@sinav
+Optika təhsilinin fənlərindən çoxseçimli imtahanlar və qısa dərslər. Hər səviyyədə 20 sual; qiymət cədvəliniz getdikcə dolur.
+Fənlər: 1.600-dən çox sual.
+İzahlı: Hər sualdan sonra düzgün cavab və izah.
+Qiymət cədvəli: İrəliləyişiniz cihazda saxlanılır.
+Fənni və səviyyəni seçin.
+Suallara cavab verin.
+Qiymət cədvəlinizi və izahları yoxlayın.
+@defter
+Qeydləriniz, yadda saxlanılan suallar, düsturlar, məqalələr və terminlər bir yerdə. Yazın, çəkin, təkrar edin və PDF kimi ixrac edin.
+Dəftərlər: Hər mövzu üçün ayrı dəftər.
+Yazmaq və çəkmək: Barmaqla və ya Apple Pencil ilə.
+Təkrar: Saxlanılan suallar və terminlər kart-kart.
+Yeni dəftər yaradın.
+Qeyd edin və ya alətlərdən sual və terminləri saxlayın.
+Təkrar edin, lazım olsa PDF kimi ixrac edin.
+@sozluk
+Optika və göz sağlamlığı terminləri sadə izahlarla.
+Axtarış: Terminə görə sürətli axtarış.
+Sadə dil: Tələbələr və müştərilərə izah üçün.
+Dəftərə saxla: Termini dəftərinizə əlavə edin.
+Termin axtarın.
+İzahı oxuyun.
+İstəsəniz dəftərinizə saxlayın.
+@atlas3b
+Gözü 3D-də fırladın, kəsiyi açın və qatları ayırın; adını və funksiyasını görmək üçün hissəyə toxunun.
+Qatlar: Göz alması, göz xarici əzələləri və görmə siniri.
+Kəsik: Gözün içini görün.
+Mənbələr: Açıq lisenziyalı anatomik məlumatlara əsaslanır; təlim üçün və sxematikdir.
+Modeli barmaqla fırladın, iki barmaqla yaxınlaşdırın.
+Qatları ayırın və ya kəsiyi açın.
+Hissəyə toxunun, adını və funksiyasını oxuyun.
+@tarih
+Optika, eynək, kontakt linza və oftalmologiyanın tarixi zaman xəttində, Qədim Misir papiruslarından bu günə qədər.
+Zaman xətti: Dövrləri gəzin.
+Axtarış: İxtiraya və ya ada görə.
+Qısa hekayələr: Hər hadisə üçün qısa izah.
+Zaman xəttini sürüşdürün.
+Nöqtəyə toxunun.
+İzahı oxuyun.
+@gunler
+Göz sağlamlığı ilə bağlı maarifləndirmə günləri və həftələri təqvimi, istəyə bağlı xatırlatma bildirişləri ilə.
+Təqvim: Maarifləndirmə günləri ay-ay.
+Qısa məlumat: Hər günün mövzusu və mənası.
+Xatırlatmalar: Yaxınlaşan günlər üçün bildirişlər.
+Ay seçin.
+Gün haqqında oxuyun.
+İstəsəniz xatırlatmanı açın.
+@bilgikarti
+Katarakta, qlaukoma, quru göz və daha çoxu üzrə müştəri və ya pasiyentə göstərmək üçün çap edilə bilən məlumat kartları.
+Hazır kartlar: Tez-tez izah etdiyiniz mövzular.
+Kartlarım: Öz kartlarınızı yaradın (PRO).
+Çap və paylaşma: Kartı tam ekranda göstərin və ya PDF kimi paylaşın.
+Mövzu seçin.
+Kartı tam ekranda göstərin.
+Lazım olsa çap edin və ya paylaşın.
+@gozlukyap
+Müştəridən təhvilə yeddi mərhələdə eynək hazırlayın: resepti şərh edin, çərçivə seçin, ölçün, linza sifariş edin və təhvil verin.
+Real ssenarilər: Hər müştərinin ehtiyacı fərqlidir.
+Yeddi mərhələ: Resept, çərçivə, ölçmə, emalatxana və təhvil.
+Bal: Hər mərhələdə düzgün qərarlara görə bal.
+Müştərini dinləyin.
+Mərhələləri ardıcıl tamamlayın.
+Nəticəni və izahları oxuyun.
+@gorselsoru
+Resept, linzametr hədəfi, çərçivə ölçüləri və prizma çertyojları üzərindən suallar.
+Şəkilli suallar: Salonda hər gün gördüyünüz şeylərin çertyojları.
+Kalkulyator lazım deyil: Çertyojdakı rəqəmlərdən istifadə edin.
+Bal: Sürətli cavablar və seriyalar əlavə bal qazandırır.
+Raunda başlayın.
+Çertyoja baxın və cavabınızı seçin.
+İzahı oxuyun.
+@gunvaka
+Hər gün yeni vəziyyət. Həll edin və seriyanızı qoruyun.
+Günün vəziyyəti: Gündə bir sual.
+Seriya: Ardıcıl neçə gün həll etdiyiniz.
+Təlim üçün: Real qiymətləndirməni əvəz etmir.
+Bugünkü vəziyyəti açın.
+Cavabınızı seçin.
+İzahı oxuyun; sabah yenisi gəlir.
+@hatabul
+Təhvildən əvvəl son yoxlama: resepti linzametr oxuması ilə müqayisə edin və səhvi tapın.
+Real ssenari: Resept və ölçmə yan-yana.
+Səhv növləri: Sfera, silindr, ox və PD.
+İzah: Səhvin niyə vacib olduğu.
+Resepti və oxumanı nəzərdən keçirin.
+Səhv qiyməti seçin.
+İzahı oxuyun.
+@fokoyaris
+Linzametr hədəfini oxuyun və vaxt bitmədən resepti yazın.
+Vaxta qarşı: Saatla yarışaraq oxuma.
+Real hədəf: Linzametr görünüşü.
+Bal: Düzgün və sürətli oxumalara görə.
+Yarışa başlayın.
+Hədəfi oxuyun və resepti yazın.
+Balınıza baxın.
+@transpoze
+Resepti rəqibinizdən əvvəl digər silindr yazılışına çevirin.
+İki nəfər və ya tək: Dostunuzla yarışın.
+Sürətli raundlar: Hər raundda yeni resept.
+İzah: Transpozisiya addımları.
+Raunda başlayın.
+Resepti çevirin.
+Düzgün cavabı və addımları görün.
+@musteri
+Salonda çətin anlar: müştərinin cümləsinə üç cavabdan ən yaxşısını seçin və etimadını qoruyun.
+Ünsiyyət: Real müştəri cümlələri.
+Etimad göstəricisi: Səhv cavablar etimadı azaldır.
+İzah: Düzgün cavabın niyə düzgün olduğu.
+Müştərini dinləyin.
+Cavabınızı seçin.
+İzahı oxuyun.
+@cerceveusta
+Müştərini dinləyin, reseptə baxın və üç çərçivədən ən yaxşısını seçin.
+Qalınlıq və oturuş: Çərçivə ölçüsünün bu reseptdə nəticəyə necə təsir etdiyi.
+Əsaslandırma: Hər seçim izah olunur.
+Real vəziyyətlər: Müxtəlif reseptlər və istəklər.
+Müştərinin istəyini və reseptini oxuyun.
+Çərçivələrdən birini seçin.
+İzahı oxuyun.
+@fundusavci
+Sxematik göz dibi çertyojundakı tapıntıları oxuyun və ən ehtimal olunan diaqnozu seçin.
+Klassik görünüşlər: On üç fərqli göz dibi şəkli.
+Hər raund fərqli: Suallar təsadüfi ardıcıllıqla gəlir.
+Təlim üçün: Sxematik çertyojlar.
+Çertyoja baxın.
+Diaqnozu seçin.
+İzahı oxuyun.
+@retino
+Retinoskopiya refleksini izləyin və neytrallaşdırın.
+Refleks hərəkəti: Zolaqla eyni və ya əks istiqamətdə.
+Neytrallaşdırma: Neytral nöqtəyə qədər linza əlavə edin.
+Resept: İş məsafəsinə görə nəticəni hesablayın.
+Zolağı bəbəyin üzərindən keçirin.
+Reflekse görə linza əlavə edin.
+Neytralda resepti hesablayın.
+@sasidedektif
+Buynuz qişa işıq refleksindən və örtmə testindən sürüşməni və tərəfini tapın.
+İşıq refleksi: Refleksin bəbəkdə harada olduğu.
+Örtmə testi: Hansı gözün hərəkət etdiyi.
+İzah: Psevdoçəplik daxil hər vəziyyət izah olunur.
+Reflekslərə baxın.
+Örtmə testini edin.
+Sürüşməni və tərəfi seçin.
+@pupilvaka
+Bəbək tapıntılarını işıqda, qaranlıqda və işıqla oxuyun və diaqnozu tapın.
+Üç şərait: İşıq, qaranlıq və işığa cavab.
+Vəziyyətlər: Klassik bəbək mənzərələri.
+İzah: Hər diaqnozun əsaslandırması.
+Vəziyyəti nəzərdən keçirin.
+Diaqnozu seçin.
+İzahı oxuyun.
+@alanesle
+Hər iki gözün görmə sahəsi çertyojlarına baxın və defekti ən yaxşı izah edən zədə yerini seçin.
+Görmə yolu: Görmə sinirindən ənsə payına qədər.
+Klassik defektlər: Hemianopsiya, kvadrantanopsiya və digərləri.
+Təlim üçün: Sxematik çertyojlar.
+Görmə sahəsi çertyojuna baxın.
+Zədə yerini seçin.
+İzahı oxuyun.
+@icdkod
+Diaqnozu görün, kodu tapın; kodu görün, diaqnozu tapın. Ən çox istifadə olunan göz kodlarını oyunla öyrənin.
+İki istiqamətdə: Diaqnozdan koda və koddan diaqnoza.
+Sürətli raundlar: Qısa suallar.
+Bal: Düzgün cavablara görə.
+Raunda başlayın.
+Kodu və ya diaqnozu seçin.
+Balınıza baxın.
+@duello
+İki oyunçu, bir ekran: telefonu aranıza qoyun; eyni sual hər iki tərəfdə görünür, düzgün cavaba ilk toxunan qalib gəlir.
+İki oyunçu: Eyni cihazda dostunuzla.
+Optika sualları: Reseptlər, hesablamalar və terminlər.
+Əyləncə: Dərs fasilələri və salon üçün.
+Telefonu masanın üstünə, aranıza qoyun.
+Sualı oxuyun və düzgün cavaba ilk siz toxunun.
+Hesaba baxın.
+@kelime
+Lüğət terminləri ilə söz ovu və komanda ilə oynanan tabu oyunu.
+Söz ovu: Hərflərdən terminləri tapın.
+Termin tabusu: Qadağan sözləri işlətmədən termini təsvir edin.
+Komanda ilə: Sinifdə və ya dostlarla.
+Oyun seçin.
+Tək və ya komanda ilə oynayın.
+Ballara baxın.

@@ -1,0 +1,2180 @@
+{
+ "studyo": {
+  "ne": "Tunjukkan kanta, jangan hanya menjelaskannya. Bandingkan lapisan, ketebalan, zon kanta progresif, kanta berwarna, dan kanta fotokromik secara langsung di skrin.",
+  "ozellik": [
+   [
+    "Lapisan bersebelahan",
+    "Tunjukkan perbezaan antirefleksi, penapis cahaya biru, dan lapisan lain dalam satu adegan dengan meleret pemegang kuning."
+   ],
+   [
+    "Kanta progresif dan pejabat",
+    "Tunjukkan zon jauh, menengah, dan dekat, koridor sempit dan lebar, dalam adegan meja kerja dengan skrin dan teks."
+   ],
+   [
+    "Warna dan fotokromik",
+    "Abu-abu, coklat, hijau, dan warna lain, serta animasi kanta fotokromik yang menggelap."
+   ]
+  ],
+  "nasil": [
+   "Buka alat dan pilih topik: lapisan, ketebalan, progresif, atau warna.",
+   "Halakan tablet ke pelanggan dan ubah adegan serta pilihan bersama.",
+   "Kongsi ringkasan pilihan kepada pelanggan."
+  ]
+ },
+ "simulator": {
+  "ne": "Masukkan preskripsi dan bingkai untuk melihat kedudukan kanta di bingkai, PD dan tinggi fitting, prisma akibat desentrasi, serta ketebalan tepi dalam satu skrin.",
+  "ozellik": [
+   [
+    "Kesan prismatik",
+    "Apabila pusat optik beralih, prisma dikira dengan peraturan Prentice, mengambil kira silinder dan aksis."
+   ],
+   [
+    "Ketebalan tepi",
+    "Lihat tepi tertipis dan tertebal, dengan nilai anggaran per indeks."
+   ],
+   [
+    "Tata letak progresif",
+    "Tunjukkan zon kanta progresif di dalam bingkai sesuai tinggi fitting."
+   ]
+  ],
+  "nasil": [
+   "Masukkan preskripsi, PD, dan ukuran bingkai.",
+   "Leret kanta di dalam bingkai; prisma dan ketebalan langsung diperbarui.",
+   "Simpan hasilnya atau tambahkan ke fail pelanggan."
+  ]
+ },
+ "musteridosya": {
+  "ne": "Catat preskripsi, ukuran, dan tempahan per pelanggan. Pantau status tempahan, dapatkan peringatan semasa jadual penyerahan, dan siapkan PDF untuk pelanggan.",
+  "ozellik": [
+   [
+    "Nota pelanggan dan preskripsi",
+    "Nama, kontak, preskripsi, ukuran, dan detail opsional dalam satu fail."
+   ],
+   [
+    "Penjejakan tempahan",
+    "Ikuti setiap tempahan per tahap dan simpan tarikh penyerahan dengan peringatan."
+   ],
+   [
+    "Tersimpan di peranti",
+    "Nota hanya ada di peranti anda, dengan perlindungan fail."
+   ]
+  ],
+  "nasil": [
+   "Tambahkan pelanggan baharu serta masukkan preskripsi dan ukuran.",
+   "Buka tempahan dan perbarui statusnya langkah demi langkah.",
+   "Apabila penyerahan, siapkan PDF untuk pelanggan atau eksport nota anda."
+  ]
+ },
+ "kalinlikkarsi": {
+  "ne": "Tunjukkan bersebelahan seberapa tebal dan berat preskripsi yang sama pada indeks 1.50, 1.60, 1.67, dan 1.74. Pelanggan melihat perbedaannya sendiri.",
+  "ozellik": [
+   [
+    "Indeks bersebelahan",
+    "Ketebalan tepi dan tengah serta anggaran perbezaan berat sekilas."
+   ],
+   [
+    "Sferis dan asferis",
+    "Bandingkan pengaruh desain asferis terhadap ketebalan."
+   ],
+   [
+    "Berdasarkan bingkai",
+    "Masukkan ukuran bingkai dan PD untuk mengira desentrasi dan diameter kanta minimum."
+   ]
+  ],
+  "nasil": [
+   "Masukkan preskripsi; jika perlu tambahkan ukuran bingkai dan PD.",
+   "Bandingkan indeks bersebelahan.",
+   "Halakan skrin ke pelanggan dan pilih bersama."
+  ]
+ },
+ "pdolcer": {
+  "ne": "Ukur PD, tinggi fitting, dan sudut pemakaian bingkai dengan kamera semasa pelanggan memakai cermin mata. Panduan suara membantu membawa kamera pada paras mata.",
+  "ozellik": [
+   [
+    "PD dan tinggi fitting",
+    "Tanda pupil, jambatan, dan tepi bawah kanta boleh dibetulkan setelah foto diambil."
+   ],
+   [
+    "Sudut pemakaian",
+    "Bantuan untuk sudut pantoskopik, lengkung bingkai, dan jarak verteks."
+   ],
+   [
+    "Skala",
+    "Pada peranti dengan Face ID, skala berasal dari sensor kedalaman kamera hadapan; dengan kamera belakang anda memasukkan lebar bingkai."
+   ]
+  ],
+  "nasil": [
+   "Laraskan bingkai di wajah pelanggan dan pegang telefon tegak pada paras mata.",
+   "Pelanggan melihat kamera; foto diambil automatik semasa sudah sejajar.",
+   "Semak tanda, pembetulan jika perlu, dan simpan hasilnya."
+  ]
+ },
+ "tarayici": {
+  "ne": "Ambil bentuk kanta dari foto bingkai yang diambil dari depan. Masukkan ukuran dan preskripsi untuk melihat ketebalan kanta dalam 3D pada model kepala.",
+  "ozellik": [
+   [
+    "Bentuk dari foto",
+    "Ketik bukaan kanta; kontur dilacak dan boleh dibetulkan manual."
+   ],
+   [
+    "Peta ketebalan",
+    "Ketebalan tepi di setiap titik dipaparkan dengan warna."
+   ],
+   [
+    "Pratonton 3D",
+    "Putar hasil bersama bingkai dan model kepala untuk melihat dari segala sudut."
+   ]
+  ],
+  "nasil": [
+   "Letakkan bingkai di latar belakang rata, satu warna, dan kontras, lalu foto lurus dari depan.",
+   "Ketik bukaan kanta, lalu masukkan ukuran dan preskripsi.",
+   "Semak ketebalan dan paparan 3D bersama pelanggan."
+  ]
+ },
+ "deneme": {
+  "ne": "Pilih model, warna, dan ukuran; bingkai muncul di wajah anda pada kamera hadapan dengan ukuran menghampiri nyata. Putar kepala untuk melihat kedudukan kaki.",
+  "ozellik": [
+   [
+    "Mendekati ukuran nyata",
+    "Bingkai duduk di wajah sesuai ukuran yang dipilih."
+   ],
+   [
+    "Sudut",
+    "Laraskan kecondongan bingkai untuk mengubah posisinya di wajah."
+   ],
+   [
+    "Privasi",
+    "Gambar tidak keluar dari peranti; hanya disimpan jika anda mengambil dan berkongsi foto."
+   ]
+  ],
+  "nasil": [
+   "Buka alat dan pilih model, warna, dan ukuran bingkai.",
+   "Pegang telefon setinggi wajah, kira-kira sepanjang lengan.",
+   "Putar kepala ke kiri dan kanan, lalu ambil foto paparan yang anda suka."
+  ]
+ },
+ "gorus": {
+  "ne": "Tunjukkan dengan gambar ilustratif bagaimana penglihatan boleh berubah pada miopia, hipermetropia, astigmatisme, katarak, glaukoma, dan kondisi lain.",
+  "ozellik": [
+   [
+    "Per kondisi",
+    "Bagaimana kabur atau hilangnya penglihatan terjadi, dengan penjelasan ringkas untuk tiap kondisi."
+   ],
+   [
+    "Bersebelahan",
+    "Tunjukkan penglihatan normal dan yang terdampak dalam adegan yang sama."
+   ],
+   [
+    "Perkongsian",
+    "Kongsi gambar perbandingan kepada pelanggan atau pesakit."
+   ]
+  ],
+  "nasil": [
+   "Pilih kondisi yang ingin ditunjukkan.",
+   "Ubah tahap keterukan untuk menunjukkan perbezaan.",
+   "Kongsi gambar jika perlu."
+  ]
+ },
+ "miyopikontrol": {
+  "ne": "Semua tentang kanta pemeriksaan susulan miopia di satu tempat: jelaskan teknologinya kepada ibu bapa, cek singkat tabiat kanak-kanak, ikuti pemasangan langkah demi langkah, dan simpan fail pemantauan.",
+  "ozellik": [
+   [
+    "Perkenalkan kanta",
+    "Teknologi seperti DIMS, HALT, CARE, dan DOT bersebelahan dengan diagram."
+   ],
+   [
+    "Asisten pemasangan",
+    "Senarai semak bingkai, pengukuran, penyetelan, dan penyerahan, diakhiri laporan pemasangan."
+   ],
+   [
+    "Pemantauan dan halaman ibu bapa",
+    "Simpan nilai dari doktor per tarikh dan dapatkan peringatan pemeriksaan susulan."
+   ]
+  ],
+  "nasil": [
+   "Tunjukkan kanta dan cara pemakaiannya kepada ibu bapa.",
+   "Pilih bingkai, lalu selesaikan pengukuran dan penyerahan dengan asisten.",
+   "Buka fail pemantauan dan tambahkan nilai dari doktor di setiap pemeriksaan susulan."
+  ]
+ },
+ "mksimulator": {
+  "ne": "Memaparkan zon tengah jernih dan zon penjagaan kanta pemeriksaan susulan miopia pada bingkai yang dimasukkan, dalam 2D dan 3D, serta mencantumkan hal yang perlu diperhatikan.",
+  "ozellik": [
+   [
+    "Berdasarkan bingkai",
+    "Masukkan ukuran bingkai dan kedudukan pupil untuk melihat letak zon di bingkai."
+   ],
+   [
+    "Nota kesesuaian",
+    "Penilaian singkat seperti \"kelihatan sesuai\", \"semak hal ini\", atau \"kelihatan tidak sesuai\"."
+   ],
+   [
+    "2D dan 3D",
+    "Zon kanta pada gambar dan pada paparan 3D yang boleh diputar."
+   ]
+  ],
+  "nasil": [
+   "Pilih desain kanta.",
+   "Masukkan ukuran bingkai dan kedudukan pupil.",
+   "Semak penilaian dan gambar; keputusan akhir diambil setelah pemeriksaan semasa cermin mata digunakan."
+  ]
+ },
+ "mavi": {
+  "ne": "Tunjukkan di skrin perbezaan yang dihasilkan kanta penapis cahaya biru. Pelanggan membandingkan paparan dengan dan tanpa penapis bersebelahan.",
+  "ozellik": [
+   [
+    "Bersebelahan",
+    "Leret pemegang kuning untuk membandingkan dengan dan tanpa penapis."
+   ],
+   [
+    "Adegan skrin",
+    "Adegan penggunaan komputer dan telefon."
+   ],
+   [
+    "Penjelasan ringkas",
+    "Apa fungsi penapis, dengan kata-kata yang mudah difahami pelanggan."
+   ]
+  ],
+  "nasil": [
+   "Pilih adegan.",
+   "Leret pemegang untuk menunjukkan perbezaan.",
+   "Jawab pertanyaan pelanggan dengan teks penjelasan."
+  ]
+ },
+ "surucu": {
+  "ne": "Tunjukkan dengan adegan ilustratif silau lampu kenderaan dari depan di malam hari dan pengaruh kanta memandu terhadap kontras.",
+  "ozellik": [
+   [
+    "Jalan malam",
+    "Bagaimana silau dan pantulan lampu memengaruhi penglihatan."
+   ],
+   [
+    "Perbandingan",
+    "Kanta berlapis dan tanpa lapisan bersebelahan dalam adegan yang sama."
+   ],
+   [
+    "Kontras",
+    "Perbezaan semasa senja dan hujan."
+   ]
+  ],
+  "nasil": [
+   "Pilih adegan.",
+   "Leret pemegang untuk membandingkan kanta.",
+   "Bicarakan tabiat memandu pelanggan dan pilih bersama."
+  ]
+ },
+ "polarize": {
+  "ne": "Tunjukkan dalam hitungan semasa dengan skrin apakah cermin mata hitam benar-benar terpolarisasi. Skrin yang menggelap semasa cermin mata diputar 90 derajat di depannya adalah ciri penapis polarisasi.",
+  "ozellik": [
+   [
+    "Ujian pantas",
+    "Buka skrin uji putih dan putar cermin mata di depannya."
+   ],
+   [
+    "Jelaskan hasil",
+    "Nota singkat arti menggelap, perubahan warna, atau tidak ada perubahan."
+   ],
+   [
+    "Perbandingan",
+    "Tunjukkan kanta biasa dan kanta polarisasi bersebelahan."
+   ]
+  ],
+  "nasil": [
+   "Buka skrin uji putih.",
+   "Pegang cermin mata di depan skrin dan putar perlahan-lahan 90 derajat.",
+   "Lihat apakah skrin menggelap; ulangi di skrin lain untuk memastikan."
+  ]
+ },
+ "yuzsekli": {
+  "ne": "Jelaskan bentuk bingkai mana yang boleh menyeimbangkan bentuk wajah. Beberapa pertanyaan singkat menentukan bentuk wajah dan memaparkan bentuk yang sesuai.",
+  "ozellik": [
+   [
+    "Bentuk wajah",
+    "Saran bingkai untuk wajah oval, bulat, segi empat sama, hati, dan lainnya."
+   ],
+   [
+    "Penjelasan visual",
+    "Bentuk yang sesuai dan yang perlu dipilih dengan hati-hati, dalam gambar."
+   ],
+   [
+    "Bersama pelanggan",
+    "Halakan skrin dan pilih bersama."
+   ]
+  ],
+  "nasil": [
+   "Tentukan bentuk wajah pelanggan bersama.",
+   "Lihat bentuk bingkai yang disarankan.",
+   "Lanjutkan bersama ke model yang sesuai di kedai."
+  ]
+ },
+ "guneskat": {
+  "ne": "Pilih cermin mata hitam yang tepat untuk setiap penggunaan: memandu, pantai, salju, kota, olahraga, atau kanak-kanak. Kategori 0–4, warna dan lapisan, uji polarisasi, serta pilihan berukuran dalam satu tempat.",
+  "ozellik": [
+   [
+    "Pilihan per penggunaan",
+    "Kategori, warna, dan lapisan yang tepat untuk setiap penggunaan."
+   ],
+   [
+    "Warna dan lapisan",
+    "Lihat pemandangan yang sama dengan kanta abu-abu, coklat, hijau, polarisasi, dan cermin."
+   ],
+   [
+    "Senarai semak",
+    "Semak label, UV, CE, kualiti kanta, dan bingkai bersama pelanggan."
+   ]
+  ],
+  "nasil": [
+   "Pilih penggunaan pelanggan.",
+   "Bandingkan kategori dan warna yang disarankan.",
+   "Lakukan uji polarisasi jika perlu dan lengkapi senarai semak."
+  ]
+ },
+ "formuller": {
+  "ne": "Masukkan preskripsi sekali; transposisi, verteks, ekuivalen sferis, desentrasi, ketebalan, dan prisma langsung muncul di bawahnya.",
+  "ozellik": [
+   [
+    "Satu skrin",
+    "Pengiraan optik umum dari preskripsi yang sama."
+   ],
+   [
+    "Lihat formula",
+    "Ketik hasil untuk melihat formula dan langkahnya."
+   ],
+   [
+    "Dengan bingkai",
+    "Masukkan PD dan ukuran bingkai untuk mengira desentrasi dan ketebalan."
+   ]
+  ],
+  "nasil": [
+   "Masukkan preskripsi.",
+   "Tambahkan PD dan ukuran bingkai jika perlu.",
+   "Ketik hasil untuk melihat formula dan penjelasan."
+  ]
+ },
+ "lensmetre": {
+  "ne": "Perkirakan kuasa kanta cermin mata untuk latihan dengan kamera dan grid titik. Grid dipaparkan di skrin kedua atau di kertas yang dicetak skala 100%.",
+  "ozellik": [
+   [
+    "Pembacaan automatik",
+    "Hasil muncul semasa kanta pegun di tengah grid."
+   ],
+   [
+    "Skrin atau kertas",
+    "Buka grid di peranti lain, atau cetak dan semak skalanya dengan penggaris."
+   ],
+   [
+    "Untuk latihan",
+    "Untuk kanta fokus tunggal; selalu konfirmasi hasil dengan lensmeter."
+   ]
+  ],
+  "nasil": [
+   "Buka grid di skrin kedua atau cetak.",
+   "Ukur dulu tanpa cermin mata, lalu bawa kanta ke tengah antara telefon dan grid.",
+   "Lihat hasil semasa pembacaan stabil; ukur lagi untuk kanta lainnya."
+  ]
+ },
+ "cerceve": {
+  "ne": "Jelaskan dengan gambar arti nombor seperti 52□18-140 pada kaki atau jambatan bingkai.",
+  "ozellik": [
+   [
+    "Sistem boxing",
+    "Lebar kanta, jambatan, dan panjang kaki dalam gambar."
+   ],
+   [
+    "Ukuran B dan diameter",
+    "Kegunaan nilai yang tidak dicetak di bingkai."
+   ],
+   [
+    "Jelaskan ke pelanggan",
+    "Halakan skrin dan tunjukkan dengan penjelasan ringkas."
+   ]
+  ],
+  "nasil": [
+   "Masukkan tiga nombor pada bingkai.",
+   "Lihat gambar dan penjelasannya.",
+   "Tambahkan ukuran B jika perlu."
+  ]
+ },
+ "receteoku": {
+  "ne": "Pelajari arti SPH, CYL, AXIS, ADD, dan prisma pada preskripsi, lalu berlatih menulis preskripsi.",
+  "ozellik": [
+   [
+    "Nilai per nilai",
+    "Arti setiap kolom dengan kata-kata ringkas."
+   ],
+   [
+    "Latihan",
+    "Soalan membaca dan menulis preskripsi dengan benar."
+   ],
+   [
+    "Transposisi",
+    "Beralih antara penulisan silinder plus dan minus."
+   ]
+  ],
+  "nasil": [
+   "Masukkan preskripsi atau pilih contoh.",
+   "Baca penjelasannya.",
+   "Kerjakan soalan latihan."
+  ]
+ },
+ "lenskutu": {
+  "ne": "Jelaskan arti BC, DIA, PWR, CYL, dan AX pada kotak kanta sentuh, pada kotak 3D tanpa merek yang boleh diputar.",
+  "ozellik": [
+   [
+    "Kotak 3D",
+    "Putar kotak dengan jari dan ketik label yang menyala."
+   ],
+   [
+    "Penjelasan ringkas",
+    "Arti setiap nilai, singkat dan jelas."
+   ],
+   [
+    "Tanpa merek",
+    "Kotak bersifat ilustratif dan bukan milik merek mana pun."
+   ]
+  ],
+  "nasil": [
+   "Putar kotak.",
+   "Ketik label yang ingin diketahui.",
+   "Baca penjelasan bersama pelanggan."
+  ]
+ },
+ "mesafe": {
+  "ne": "Ukur jarak kerja anda ke telefon, buku, atau komputer dengan kamera hadapan dan bandingkan dengan rentang biasa untuk aktiviti itu.",
+  "ozellik": [
+   [
+    "Pengukuran kamera",
+    "Pegang peranti seperti biasa; kamera hadapan mengukur jaraknya."
+   ],
+   [
+    "Per aktiviti",
+    "Pilih telefon, buku, tablet, atau komputer."
+   ],
+   [
+    "Privasi",
+    "Gambar tidak keluar dari peranti dan tidak disimpan."
+   ]
+  ],
+  "nasil": [
+   "Pilih untuk apa anda mengukur.",
+   "Pegang peranti dalam kedudukan biasa anda.",
+   "Baca hasilnya; ingat ini pengukuran anggaran."
+  ]
+ },
+ "anizo": {
+  "ne": "Apabila kedua mata memiliki preskripsi berbeza, kira perbezaan ukuran bayangan yang dihasilkan kanta cermin mata dan prisma vertikal semasa melihat ke bawah.",
+  "ozellik": [
+   [
+    "Perbezaan ukuran bayangan",
+    "Peratusan anggaran dengan jarak verteks dan data kanta."
+   ],
+   [
+    "Prisma vertikal",
+    "Perbezaan semasa membaca di bawah pusat optik."
+   ],
+   [
+    "Gambar",
+    "Gambar diperbesar agar perbedaannya mudah dilihat."
+   ]
+  ],
+  "nasil": [
+   "Masukkan preskripsi kedua mata.",
+   "Ubah jarak verteks dan titik baca jika perlu.",
+   "Semak hasil dan penjelasannya."
+  ]
+ },
+ "t-renk": {
+  "ne": "Ujian saringan penglihatan warna dalam satu tempat: saringan merah-hijau dengan plat Ishihara asli, membaca nombor dengan plat Stilling, bentuk untuk kanak-kanak, dan penyusunan warna D-15.",
+  "ozellik": [
+   [
+    "Plat asli",
+    "Plat Ishihara dan Stilling bersejarah."
+   ],
+   [
+    "Untuk kanak-kanak",
+    "Bulatan, segi empat sama, segitiga, dan bintang bagi yang belum boleh membaca."
+   ],
+   [
+    "Penyusunan D-15",
+    "Panel standard dan pudar; paksi kekeliruan dan tahap keterukan."
+   ]
+  ],
+  "nasil": [
+   "Gunakan bilik tanpa silau dengan cahaya menghampiri siang hari.",
+   "Pilih ujian dan tunjukkan plat mengikut urutan.",
+   "Baca hasilnya dan ingat bahawa ini ujian saringan."
+  ]
+ },
+ "t-astigmat": {
+  "ne": "Saringan astigmatisme dengan garisan jam. Jika beberapa garisan kelihatan lebih gelap atau tajam, itu petunjuk kemungkinan astigmatisme.",
+  "ozellik": [
+   [
+    "Satu mata pada satu masa",
+    "Setiap mata diuji dengan mata lain ditutup."
+   ],
+   [
+    "Arah jam",
+    "Tandai di antara jam berapa garisan tergelap berada."
+   ],
+   [
+    "Hasil ringkas",
+    "Hasil ditulis dengan kata-kata ringkas."
+   ]
+  ],
+  "nasil": [
+   "Lihat skrin dari jarak kira-kira 1–1,5 meter dengan pencahayaan yang baik.",
+   "Tutup satu mata dan lihat tengah jam, lalu ulangi dengan mata lain.",
+   "Tandai garisan yang kelihatan berbeza dan baca hasilnya."
+  ]
+ },
+ "t-amsler": {
+  "ne": "Grid Amsler untuk makula. Sambil melihat titik tengah, tandai kotak yang kelihatan bergelombang, pudar, atau hilang.",
+  "ozellik": [
+   [
+    "Satu mata pada satu masa",
+    "Dengan cermin mata baca, satu mata ditutup."
+   ],
+   [
+    "Penandaan",
+    "Tandai kawasan yang herot pada grid dengan jari."
+   ],
+   [
+    "Pemantauan",
+    "Simpan hasil dan bandingkan dari masa ke masa."
+   ]
+  ],
+  "nasil": [
+   "Pegang pada jarak baca dengan pencahayaan yang baik.",
+   "Tutup satu mata dan lihat titik tengah.",
+   "Tandai kotak yang berbeza dan ulangi dengan mata lain."
+  ]
+ },
+ "t-keskinlik": {
+  "ne": "Saringan penglihatan jauh dengan huruf E. Kamera hadapan mengukur jarak, dan ukuran huruf berubah sendiri semasa orang mendekat atau menjauh.",
+  "ozellik": [
+   [
+    "Jarak automatik",
+    "Tidak perlu melaraskan jarak."
+   ],
+   [
+    "Arah",
+    "Tandai arah kaki huruf E dengan anak panah."
+   ],
+   [
+    "Satu mata pada satu masa",
+    "Mata kanan dan kiri bergilir-gilir."
+   ]
+  ],
+  "nasil": [
+   "Letakkan peranti pada paras mata dan undur kira-kira 1–2 meter.",
+   "Tutup satu mata dan tandai arah huruf E.",
+   "Ulangi dengan mata lain dan baca hasilnya."
+  ]
+ },
+ "t-sesli": {
+  "ne": "Sebut nombor di skrin dengan keras; kamera hadapan mengukur jarak dan ukuran nombor menyesuaikan. Saringan penglihatan tanpa menyentuh skrin.",
+  "ozellik": [
+   [
+    "Jawab dengan suara",
+    "Mikrofon mendengar nombor; jika tidak tersedia, jawab dengan mengetik."
+   ],
+   [
+    "Pengukuran jarak",
+    "Kamera hadapan mengukur seberapa jauh wajah."
+   ],
+   [
+    "Kawalan jauh",
+    "Telefon kedua boleh digunakan sebagai alat kawalan jauh."
+   ]
+  ],
+  "nasil": [
+   "Letakkan peranti pada paras mata lalu undur.",
+   "Tutup satu mata dan sebut nombor yang muncul.",
+   "Ulangi dengan mata lain dan baca hasilnya."
+  ]
+ },
+ "t-yakin": {
+  "ne": "Kad baca dekat yang menyesuaikan ukuran teks dengan jarak baca. Pilih jarak atau biarkan kamera hadapan mengukurnya.",
+  "ozellik": [
+   [
+    "Ukuran sesuai jarak",
+    "Teks berubah ukuran semasa peranti mendekat atau menjauh."
+   ],
+   [
+    "Nilai baris",
+    "Nilai anggaran tiap baris (misalnya 6/12) dipaparkan."
+   ],
+   [
+    "Dengan atau tanpa cermin mata",
+    "Jika punya cermin mata baca, cuba dengan memakainya."
+   ]
+  ],
+  "nasil": [
+   "Pilih jarak baca atau hidupkan mode automatik.",
+   "Pegang peranti pada jarak baca yang nyaman.",
+   "Tandai baris terkecil yang boleh anda baca."
+  ]
+ },
+ "t-kontrast": {
+  "ne": "Huruf makin pudar tahap demi tahap; huruf terpudar yang masih boleh anda kenali memberi gambaran sensitiviti kontras.",
+  "ozellik": [
+   [
+    "Huruf memudar",
+    "Kontras turun di setiap tahap."
+   ],
+   [
+    "Jawapan ringkas",
+    "Pilih huruf yang kelihatan; ketik \"Tidak nampak\" bila tidak boleh."
+   ],
+   [
+    "Kondisi tepat",
+    "Disarankan skrin terang dan bilik bercahaya baik."
+   ]
+  ],
+  "nasil": [
+   "Tingkatkan kecerahan skrin dan pegang peranti sejauh lengan (kira-kira 50 cm) pada paras mata.",
+   "Pilih huruf yang anda lihat.",
+   "Apabila tidak boleh memilih huruf lagi, selesaikan dan baca hasilnya."
+  ]
+ },
+ "t-duokrom": {
+  "ne": "Melihat apakah huruf lebih tajam di latar belakang merah atau hijau memberi gambaran keseimbangan preskripsi.",
+  "ozellik": [
+   [
+    "Latar belakang merah-hijau",
+    "Huruf pada dua warna bersebelahan."
+   ],
+   [
+    "Satu mata pada satu masa",
+    "Diuji dengan satu mata ditutup."
+   ],
+   [
+    "Penjelasan",
+    "Nota singkat arti sisi yang lebih tajam."
+   ]
+  ],
+  "nasil": [
+   "Dengan cermin mata, lihat skrin dari beberapa meter.",
+   "Tutup satu mata dan pilih sisi yang lebih tajam.",
+   "Ulangi dengan mata lain."
+  ]
+ },
+ "t-kornokta": {
+  "ne": "Setiap mata memiliki titik buta kecil tempat saraf optik keluar. Eksperimen ini membuat anda menyadari titik buta sendiri dengan menutup satu mata dan mendekat ke skrin.",
+  "ozellik": [
+   [
+    "Eksperimen ringkas",
+    "Apabila melihat tanda silang, bulatan di sebelahnya hilang pada jarak tertentu."
+   ],
+   [
+    "Pendidikan",
+    "Mengapa titik buta ada dan bahawa itu normal sepenuhnya."
+   ],
+   [
+    "Satu mata pada satu masa",
+    "Cuba dengan kedua mata."
+   ]
+  ],
+  "nasil": [
+   "Tutup mata kiri dan lihat tanda silang dengan mata kanan.",
+   "Tanpa mengalihkan pandangan, perlahan-lahan dekati dan jauhi skrin.",
+   "Perhatikan semasa bulatan hilang; ulangi dengan mata lain."
+  ]
+ },
+ "t-baskin": {
+  "ne": "Temukan mata dominan anda dengan dua cara ringkas: segitiga tangan dan jari menunjuk.",
+  "ozellik": [
+   [
+    "Dua cara",
+    "Dengan sasaran kecil sejauh 3–5 meter, dijelaskan langkah demi langkah dengan gambar."
+   ],
+   [
+    "Hasil",
+    "Dominan mata kanan atau kiri; cuba cara lain untuk memastikan."
+   ],
+   [
+    "Mengapa penting",
+    "Dominansi mata digunakan dalam fotografi, menembak, dan perencanaan monovisi."
+   ]
+  ],
+  "nasil": [
+   "Pilih sasaran kecil di kejauhan (soket, tombol pintu, atau jam).",
+   "Dengan kedua mata terbuka, sejajarkan sasaran dengan tangan atau jari, lalu tutup mata bergantian.",
+   "Tandai mata mana yang terbuka semasa sasaran tetap di tempat."
+  ]
+ },
+ "t-ardil": {
+  "ne": "Eksperimen bayangan susulan dengan warna berlawanan: tatap titik di tengah gambar berwarna selama 25 saat, lalu bayangan berwarna berlawanan muncul di kawasan putih.",
+  "ozellik": [
+   [
+    "Eksperimen warna",
+    "Cara menyeronokkan menunjukkan bagaimana mata menangkap warna."
+   ],
+   [
+    "Beberapa gambar",
+    "Ulangi dengan hati, pelangi, dan gambar lain."
+   ],
+   [
+    "Pendidikan",
+    "Penjelasan singkat mengapa bayangan susulan muncul."
+   ]
+  ],
+  "nasil": [
+   "Tatap titik tengah sambil berusaha tidak berkedip.",
+   "Apabila masa habis, perhatikan bayangan yang muncul di kawasan putih.",
+   "Baca penjelasan dan cuba gambar lain."
+  ]
+ },
+ "t-siralama": {
+  "ne": "Susun penutup warna berdasarkan warna. Dinilai dengan format D-15 yang digunakan di klinik.",
+  "ozellik": [
+   [
+    "Permainan menyusun",
+    "Leret penutup warna ke urutannya."
+   ],
+   [
+    "Skor D-15",
+    "Sumbu kekeliruan dan tahap keterukan dikira."
+   ],
+   [
+    "Hanya saringan",
+    "Hasil ditafsirkan oleh doktor mata."
+   ]
+  ],
+  "nasil": [
+   "Mulakan dari tutup acuan.",
+   "Susun dengan memilih warna terdekat.",
+   "Semak hasil dan diagramnya."
+  ]
+ },
+ "t-yarisma": {
+  "ne": "Kuiz kesehatan mata: mitos, anatomi, cermin mata, dan kanta, dari bank 40 soalan.",
+  "ozellik": [
+   [
+    "Menyeronokkan",
+    "Untuk pelanggan di ruang tunggu atau pelajar."
+   ],
+   [
+    "Dengan penjelasan",
+    "Jawapan benar setiap soalan dijelaskan singkat."
+   ],
+   [
+    "Skor",
+    "Total anda di akhir."
+   ]
+  ],
+  "nasil": [
+   "Mulakan kuiz.",
+   "Jawab pertanyaan.",
+   "Baca penjelasan dan lihat skor anda."
+  ]
+ },
+ "t-kuru": {
+  "ne": "Soalan selidik singkat tentang gejala mata kering. Seberapa kerap gejala muncul diubah menjadi skor.",
+  "ozellik": [
+   [
+    "Pertanyaan singkat",
+    "Dijawab dengan memikirkan seminggu lalu."
+   ],
+   [
+    "Skor",
+    "Gambaran tahap gejala."
+   ],
+   [
+    "Informasi",
+    "Nota ringkas bila perlu ke doktor mata."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan mengikut urutan.",
+   "Lihat skor anda.",
+   "Baca nota hasil."
+  ]
+ },
+ "t-yorgunluk": {
+  "ne": "Soalan selidik kelelahan mata digital yang memberi skor berdasarkan penggunaan skrin dan gejala.",
+  "ozellik": [
+   [
+    "Gejala dan tabiat",
+    "Pertanyaan merangkumi aduan dan tabiat di depan skrin."
+   ],
+   [
+    "Skor",
+    "Gambaran tahap kelelahan."
+   ],
+   [
+    "Petua",
+    "Petua singkat untuk mata di depan skrin."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan.",
+   "Lihat skor anda.",
+   "Baca tipsnya."
+  ]
+ },
+ "t-miyopi": {
+  "ne": "Memberi gambaran tahap risiko miopia kanak-kanak berdasarkan umur, riwayat keluarga, dan tabiat sehari-hari.",
+  "ozellik": [
+   [
+    "Untuk ibu bapa",
+    "Pertanyaan ringkas dan hasil yang jelas."
+   ],
+   [
+    "Tabiat",
+    "Masa di luar bilik, aktiviti dekat, dan skrin."
+   ],
+   [
+    "Informasi",
+    "Tidak menggantikan pemeriksaan; mengingatkan pentingnya pemeriksaan berkala."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan bersama ibu bapa.",
+   "Lihat tahap risikonya.",
+   "Kongsi nota hasil kepada ibu bapa."
+  ]
+ },
+ "t-glokom": {
+  "ne": "Glaukoma kerap tidak bergejala. Soalan selidik ini menyemak faktor risiko yang diketahui dengan pertanyaan singkat.",
+  "ozellik": [
+   [
+    "Faktor risiko",
+    "Usia, riwayat keluarga, dan faktor lain."
+   ],
+   [
+    "Hasil ringkas",
+    "Gambaran tahap risiko."
+   ],
+   [
+    "Peringatan",
+    "Mengapa pemeriksaan mata rutin penting."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan.",
+   "Lihat hasilnya.",
+   "Catat bila harus melakukan pemeriksaan mata."
+  ]
+ },
+ "t-gece": {
+  "ne": "Soalan selidik singkat tentang silau lampu kenderaan semasa memandu di malam hari.",
+  "ozellik": [
+   [
+    "Penglihatan malam",
+    "Kesulitan dalam gelap dan semasa ada lampu kenderaan."
+   ],
+   [
+    "Skor",
+    "Tahap aduan."
+   ],
+   [
+    "Informasi",
+    "Nota singkat tentang kanta memandu dan pemeriksaan."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan.",
+   "Lihat skor anda.",
+   "Baca nota hasil."
+  ]
+ },
+ "t-alerji": {
+  "ne": "Soalan selidik alergi mata yang merangkumi gatal, berair, dan aduan musiman.",
+  "ozellik": [
+   [
+    "Gejala",
+    "Gatal, kemerahan, dan berair."
+   ],
+   [
+    "Musim",
+    "Bila aduan bertambah teruk."
+   ],
+   [
+    "Informasi",
+    "Hasil bukan diagnosis."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan.",
+   "Lihat skor anda.",
+   "Baca nota hasil."
+  ]
+ },
+ "t-lens": {
+  "ne": "Menyemak kebersihan kanta sentuh dan tabiat yang meningkatkan risiko infeksi.",
+  "ozellik": [
+   [
+    "Tabiat",
+    "Tempoh pemakaian, penjagaan, dan kontak dengan air."
+   ],
+   [
+    "Tingkah laku berisiko",
+    "Tabiat mana yang perlu diubah."
+   ],
+   [
+    "Informasi",
+    "Petua singkat bagi pengguna kanta."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan.",
+   "Lihat hasilnya.",
+   "Kongsi petua kepada pengguna kanta."
+  ]
+ },
+ "t-okuma": {
+  "ne": "Soalan selidik tentang aduan penglihatan dekat setelah umur 40 tahun.",
+  "ozellik": [
+   [
+    "Penglihatan dekat",
+    "Aduan semasa membaca, memakai telefon, dan skrin."
+   ],
+   [
+    "Skor",
+    "Gambaran tahap aduan."
+   ],
+   [
+    "Informasi",
+    "Nota ringkas tentang pilihan pembetulan dekat."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan.",
+   "Lihat skor anda.",
+   "Baca nota hasil."
+  ]
+ },
+ "t-diyabet": {
+  "ne": "Pemeriksaan singkat yang mengingatkan penghidap diabetes bila pemeriksaan retina perlu dilakukan.",
+  "ozellik": [
+   [
+    "Pemantauan",
+    "Tanggal pemeriksaan mata terakhir dan tempoh menghidap diabetes."
+   ],
+   [
+    "Peringatan",
+    "Gambaran bila pemeriksaan berikutnya."
+   ],
+   [
+    "Bahasa ringkas",
+    "Mudah diikuti pesakit dan keluarga."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan.",
+   "Lihat hasilnya.",
+   "Catat tarikh pemeriksaan."
+  ]
+ },
+ "t-uv": {
+  "ne": "Menyemak seberapa banyak sinar UV yang diterima mata anda dan tabiat perlindungan anda.",
+  "ozellik": [
+   [
+    "Pendedahan",
+    "Masa di luar bilik dan lingkungan."
+   ],
+   [
+    "Perlindungan",
+    "Tabiat memakai cermin mata hitam dan topi."
+   ],
+   [
+    "Petua",
+    "Nota singkat memilih cermin mata hitam."
+   ]
+  ],
+  "nasil": [
+   "Jawab pertanyaan.",
+   "Lihat hasilnya.",
+   "Baca tipsnya."
+  ]
+ },
+ "t-ergonomi": {
+  "ne": "Senarai semak yang menilai meja, skrin, dan pencahayaan anda dari sudut pandang mata.",
+  "ozellik": [
+   [
+    "Kedudukan skrin",
+    "Jarak, tinggi, dan sudut."
+   ],
+   [
+    "Cahaya",
+    "Pantulan dan pencahayaan bilik."
+   ],
+   [
+    "Skor dan petua",
+    "Nota singkat tentang apa yang boleh diubah."
+   ]
+  ],
+  "nasil": [
+   "Semak senarai di tempat kerja anda.",
+   "Lihat skor anda.",
+   "Ubah susun laraskan sesuai petua."
+  ]
+ },
+ "t-muayene": {
+  "ne": "Memaparkan selang pemeriksaan mata yang disarankan menurut umur dan risiko.",
+  "ozellik": [
+   [
+    "Menurut umur",
+    "Interval yang disarankan dari kanak-kanak hingga dewasa."
+   ],
+   [
+    "Risiko",
+    "Diabetes, riwayat keluarga, dan faktor lain."
+   ],
+   [
+    "Hasil ringkas",
+    "Masa yang disarankan untuk pemeriksaan berikutnya."
+   ]
+  ],
+  "nasil": [
+   "Masukkan umur dan kondisi.",
+   "Lihat selang yang disarankan.",
+   "Catat bila pemeriksaan dijadwalkan."
+  ]
+ },
+ "esel": {
+  "ne": "Jadikan tablet atau monitor sebagai carta visus. Optotipe dikira untuk jarak pemeriksaan yang dimasukkan dan untuk skrin anda; setiap baris memaparkan nilai desimal, Snellen, dan logMAR.",
+  "ozellik": [
+   [
+    "Ditentukur sesuai jarak",
+    "Masukkan jarak pemeriksaan; tinggi optotipe dikira untuknya."
+   ],
+   [
+    "Pelbagai optotipe",
+    "Huruf dan bentuk untuk kanak-kanak yang belum boleh membaca; latar belakang merah-hijau."
+   ],
+   [
+    "Kawalan jauh",
+    "Telefon kedua sebagai alat kawalan jauh menukar baris dari sisi pesakit (PRO)."
+   ]
+  ],
+  "nasil": [
+   "Buka carta dan masukkan jarak pemeriksaan.",
+   "Letakkan peranti pada jarak itu, pada paras mata pesakit.",
+   "Tukar baris semasa membaca; jika perlu gunakan telefon kedua sebagai alat kawalan jauh."
+  ]
+ },
+ "fiks": {
+  "ne": "Sasaran fiksasi yang menarik dan bergerak untuk menjaga perhatian semasa pemeriksaan, terutama pada kanak-kanak. Membantu mengamati fiksasi, pengikutan, dan sakade.",
+  "ozellik": [
+   [
+    "Pelbagai gerakan",
+    "Pegun, horizontal, vertikal, melingkar, angka lapan, dan melompat."
+   ],
+   [
+    "Refleks dekat",
+    "Sasaran yang membesar dan mengecil."
+   ],
+   [
+    "Isyarat suara",
+    "Bunyi singkat setiap sasaran melompat."
+   ]
+  ],
+  "nasil": [
+   "Pilih sasaran dan gerakan.",
+   "Pegang peranti di depan pesakit.",
+   "Amati pengikutan dan gerakan mata."
+  ]
+ },
+ "pupil": {
+  "ne": "Cahaya pemeriksaan dan penggaris pupil. Masukkan diameter kedua pupil dalam cahaya terang dan redup, lalu lihat pada cahaya mana anisokoria bertambah.",
+  "ozellik": [
+   [
+    "Penggaris pupil",
+    "Bulatan berukuran nyata di skrin."
+   ],
+   [
+    "Cahaya pemeriksaan",
+    "Skrin sebagai sumber cahaya."
+   ],
+   [
+    "Nota anisokoria",
+    "Petunjuk singkat apakah perbezaan bertambah di terang atau gelap."
+   ]
+  ],
+  "nasil": [
+   "Buka penggaris dan pegang di samping pupil.",
+   "Masukkan kedua diameter dalam cahaya terang dan redup.",
+   "Baca nota dan nilai bersama pemeriksaan klinis."
+  ]
+ },
+ "alan": {
+  "ne": "Saringan lapang pandang suprathreshold di tablet. Pesakit melihat tanda tengah dan mengetik semasa melihat cahaya di tepi.",
+  "ozellik": [
+   [
+    "Stimulus tetap",
+    "Ukuran dan durasi stimulus tetap; titik yang terlewat diuji ulang."
+   ],
+   [
+    "Mata demi mata",
+    "Mata lain ditutup; jarak dipaparkan di skrin."
+   ],
+   [
+    "Peta hasil",
+    "Titik yang kelihatan dan terlewat pada peta."
+   ]
+  ],
+  "nasil": [
+   "Dudukkan pesakit pada jarak yang ditunjukkan dan tutup satu mata.",
+   "Minta pesakit melihat tanda tengah dan mengetik semasa melihat cahaya.",
+   "Semak hasilnya; ini adalah saringan."
+  ]
+ },
+ "gonyo": {
+  "ne": "Belajar menilai sudut bilik mata depan pada mata parametrik: ubah insersi iris, lebar sudut, dan profil iris, lalu bandingkan potongan dengan paparan gonioskopi.",
+  "ozellik": [
+   [
+    "Penilaian",
+    "Sistem Spaeth, Shaffer, dan Scheie."
+   ],
+   [
+    "Indentasi",
+    "Lihat bagaimana gambaran gonioskopi berubah dengan indentasi."
+   ],
+   [
+    "Latihan",
+    "Nilai paparan, pilih derajat, dan semak jawapan."
+   ]
+  ],
+  "nasil": [
+   "Lihat paparan gonioskopi.",
+   "Lakukan indentasi jika perlu.",
+   "Pilih derajat dan semak jawapan; potongan akan terbuka."
+  ]
+ },
+ "damar": {
+  "ne": "Pengolahan gambar yang menonjolkan pembuluh darah permukaan pada gambar kamera. Untuk tujuan pendidikan; tidak digunakan untuk diagnosis atau tindakan.",
+  "ozellik": [
+   [
+    "Kanal dan kontras",
+    "Laraskan kanal warna, kontras, dan ketebalan garisan."
+   ],
+   [
+    "Cahaya dan bekukan",
+    "Hidupkan lampu, bekukan gambar, dan simpan."
+   ],
+   [
+    "Perbandingan",
+    "Gambar yang diperjelas dan asli bersebelahan."
+   ]
+  ],
+  "nasil": [
+   "Buka kamera belakang.",
+   "Pegang kamera tegak lurus kulit pada jarak 10–20 cm.",
+   "Laraskan kanal dan kontras hingga gambar paling jelas."
+  ]
+ },
+ "nistagmus": {
+  "ne": "Rakam gerakan mata dengan kamera atau buka video; dari kedudukan iris dihasilkan grafik kedudukan mata serta nilai fasa pantas dan kecepatan fasa lambat.",
+  "ozellik": [
+   [
+    "Grafik kedudukan mata",
+    "Gerakan dari masa ke masa."
+   ],
+   [
+    "Ukuran",
+    "Kekerapan denyut, fasa pantas, dan kecepatan fasa lambat."
+   ],
+   [
+    "Rakaman atau video",
+    "Rakaman langsung atau video dari galeri."
+   ]
+  ],
+  "nasil": [
+   "Pegang telefon 25–35 cm dari wajah, pada paras mata, dengan pencahayaan yang baik.",
+   "Dengan kepala pegun, rakam sekurang-kurangnya 5 saat.",
+   "Nilai grafik dan nombor bersama pemeriksaan klinis."
+  ]
+ },
+ "kirpma": {
+  "ne": "Mengira kedipan spontan dengan kamera: kedipan per minit dan jeda antar-kedipan. Bermanfaat dalam penilaian mata kering.",
+  "ozellik": [
+   [
+    "Kira kedipan",
+    "Kedipan per minit dan jeda di antaranya."
+   ],
+   [
+    "Nilai rujukan",
+    "Dengan sumber yang dicantumkan."
+   ],
+   [
+    "Privasi",
+    "Gambar diproses di peranti."
+   ]
+  ],
+  "nasil": [
+   "Dudukkan orang menghadap kamera.",
+   "Ukur sekurang-kurangnya 2 minit.",
+   "Ulangi dalam kondisi sama dan bandingkan."
+  ]
+ },
+ "okn": {
+  "ne": "Gunakan skrin sebagai drum optokinetik: laraskan arah, kecepatan, dan lebar garisan, beralih ke skrin penuh, dan amati responsnya.",
+  "ozellik": [
+   [
+    "Garis yang boleh dilaraskan",
+    "Arah, kecepatan, dan lebar garisan."
+   ],
+   [
+    "Tindak balas yang diharapkan",
+    "Arah fasa lambat dan pantas di skrin."
+   ],
+   [
+    "Skrin penuh",
+    "Pegang tablet di depan pesakit seperti drum."
+   ]
+  ],
+  "nasil": [
+   "Pilih arah dan kecepatan.",
+   "Beralih ke skrin penuh dan pegang tablet di depan pesakit.",
+   "Bandingkan tindak balas di kedua arah."
+  ]
+ },
+ "worth": {
+  "ne": "Ujian 4 titik Worth di skrin. Pesakit memakai cermin mata merah-hijau dan menyebutkan berapa titik yang kelihatan; arti setiap jawapan dijelaskan.",
+  "ozellik": [
+   [
+    "Sasaran di skrin",
+    "Empat titik merah dan hijau."
+   ],
+   [
+    "Jawapan",
+    "Penjelasan tentang fusi, supresi, dan diplopia."
+   ],
+   [
+    "Jarak",
+    "Untuk jauh dan dekat."
+   ]
+  ],
+  "nasil": [
+   "Pakaikan cermin mata merah-hijau pada pesakit (kanta merah di kanan).",
+   "Tanyakan berapa titik dan warna apa yang kelihatan.",
+   "Pilih jawapan dan baca penjelasannya."
+  ]
+ },
+ "parks": {
+  "ne": "Bantuan ujian tiga langkah Parks-Bielschowsky untuk menemukan otot paretik pada deviasi vertikal akibat kelumpuhan satu otot.",
+  "ozellik": [
+   [
+    "Tiga langkah",
+    "Setiap jawapan menyingkirkan otot tertentu."
+   ],
+   [
+    "Penyingkiran visual",
+    "Delapan otot siklovertikal memudar pada skema."
+   ],
+   [
+    "Nota",
+    "Bila ujian berlaku dan bila tidak."
+   ]
+  ],
+  "nasil": [
+   "Pilih mata mana yang lebih tinggi pada kedudukan primer.",
+   "Pilih arah pandang tempat deviasi bertambah.",
+   "Pilih tindak balas terhadap kecondongan kepala dan baca hasilnya."
+  ]
+ },
+ "sasilik": {
+  "ne": "Pelajari ujian tutup dan tutup-buka pada skema serta jelaskan kepada pesakit.",
+  "ozellik": [
+   [
+    "Tropia dan foria",
+    "Gerakan mata semasa ditutup dipaparkan sebagai animasi."
+   ],
+   [
+    "Langkah demi langkah",
+    "Mata mana yang bergerak dan bagaimana, dijelaskan setiap kali ditutup."
+   ],
+   [
+    "Pendidikan",
+    "Untuk pelajar dan penjelasan kepada pesakit."
+   ]
+  ],
+  "nasil": [
+   "Pilih jenis deviasi.",
+   "Gantikan penutup antara kedua mata.",
+   "Amati gerakan dan baca penjelasannya."
+  ]
+ },
+ "desat": {
+  "ne": "Ujian desaturasi merah: bandingkan ketepuan warna merah antara kedua mata atau antara dua bagian lapang pandang.",
+  "ozellik": [
+   [
+    "Tiga cara",
+    "Sasaran tunggal, dua kotak, dan perbandingan dengan acuan."
+   ],
+   [
+    "Penggunaan",
+    "Nota untuk setiap cara."
+   ],
+   [
+    "Perbandingan subjektif",
+    "Warna skrin tidak diseragamkan; hasil bersifat pelengkap."
+   ]
+  ],
+  "nasil": [
+   "Pilih cara.",
+   "Minta pesakit menutup mata bergantian dan membandingkan warna merah.",
+   "Catat jawabannya."
+  ]
+ },
+ "iol": {
+  "ne": "Tunjukkan kepada pesakit bagaimana berbagai kanta intraokular memengaruhi penglihatan: monofokal, EDOF, trifokal, dan lainnya.",
+  "ozellik": [
+   [
+    "Per jarak",
+    "Ketajaman untuk jauh, menengah, dan dekat."
+   ],
+   [
+    "Paparan malam",
+    "Gambaran ilustratif halo dan silau."
+   ],
+   [
+    "Perbandingan",
+    "Di samping penglihatan dengan katarak dan kanta lain."
+   ]
+  ],
+  "nasil": [
+   "Pilih jenis kanta.",
+   "Ubah jarak untuk menunjukkan tampilannya.",
+   "Diskusikan pilihan sesuai harapan pesakit."
+  ]
+ },
+ "defokus": {
+  "ne": "Tunjukkan pada carta baca seperti apa penglihatan pada jarak kerja yang dipilih, menggunakan kurva defokus terpublikasi dari berbagai desain kanta intraokular.",
+  "ozellik": [
+   [
+    "Data terpublikasi",
+    "Kurva dari dokumen resmi."
+   ],
+   [
+    "Pilih jarak",
+    "Kamera hadapan boleh mengukur jarak telefon ke wajah."
+   ],
+   [
+    "Perbandingan",
+    "Kanta lain dipaparkan pudar pada grafik yang sama."
+   ]
+  ],
+  "nasil": [
+   "Pilih desain kanta.",
+   "Pilih jarak atau biarkan kamera hadapan mengukurnya.",
+   "Semak paparan carta dan kurvanya."
+  ]
+ },
+ "reksis": {
+  "ne": "Latihan keterampilan tangan untuk kapsuloreksis. Gambar bulatan tertutup yang terpusat dengan diameter sasaran; diameter, kebulatan, dan desentrasi dinilai.",
+  "ozellik": [
+   [
+    "Skor",
+    "Dari 100, untuk diameter, kebulatan, dan desentrasi."
+   ],
+   [
+    "Umpan balik",
+    "Risiko reksis yang kecil atau melebar ke tepi."
+   ],
+   [
+    "Ulangi",
+    "Berlatih dengan diameter sasaran berbeza."
+   ]
+  ],
+  "nasil": [
+   "Pilih diameter sasaran.",
+   "Gambar bulatan dengan jari atau pen.",
+   "Baca skor dan umpan baliknya."
+  ]
+ },
+ "indirekt": {
+  "ne": "Belajar membaca bayangan terbalik oftalmoskopi indirek. Condongkan telefon untuk meneroka bagian tepi.",
+  "ozellik": [
+   [
+    "Bayangan terbalik",
+    "Gambar diputar 180° pada kanta pembesar."
+   ],
+   [
+    "Kedudukan jam",
+    "Relatif terhadap arah pandang pemeriksa."
+   ],
+   [
+    "Latihan",
+    "Beralih antara bayangan tegak dan terbalik."
+   ]
+  ],
+  "nasil": [
+   "Buka alat dan pilih kawasan.",
+   "Condongkan telefon untuk meneroka bagian tepi.",
+   "Temukan kedudukan sebenarnya dari struktur yang kelihatan."
+  ]
+ },
+ "kamera": {
+  "ne": "Lekapkan telefon ke okuler slit lamp untuk mengambil foto segmen anterior. Cincin penyelarasan, zoom, lampu, dan foto dengan label mata dan tarikh.",
+  "ozellik": [
+   [
+    "Penyelarasan",
+    "Cincin untuk memusatkan dengan tepat pada okuler."
+   ],
+   [
+    "Pengambilan",
+    "Foto diberi label mata dan tarikh."
+   ],
+   [
+    "Privasi",
+    "Foto dihapus semasa keluar dari alat; kongsi untuk menyimpannya."
+   ]
+  ],
+  "nasil": [
+   "Fokuskan slit lamp terlebih dahulu dengan mata anda sendiri.",
+   "Bawa kamera telefon ke tengah okuler, kira-kira 1–2 cm.",
+   "Ambil foto dan kongsi untuk menyimpannya."
+  ]
+ },
+ "cizim": {
+  "ne": "Gambar temuan dengan jari pada skema kornea atau fundus. Kedudukan jam serta tanda nasal–temporal memudahkan penentuan lokasi.",
+  "ozellik": [
+   [
+    "Kode warna",
+    "Warna gambar yang lazim sudah tersedia."
+   ],
+   [
+    "Skema",
+    "Kornea dan fundus."
+   ],
+   [
+    "Perkongsian",
+    "Kongsi gambar untuk menyimpannya."
+   ]
+  ],
+  "nasil": [
+   "Pilih skema.",
+   "Pilih warna dan ketebalan, lalu gambar temuannya.",
+   "Kongsi gambar; jangan tambahkan nama pesakit."
+  ]
+ },
+ "muayenenotu": {
+  "ne": "Nota pemeriksaan pantas dengan templat untuk tajam penglihatan, refraksi, tekanan intraokular, serta temuan segmen anterior dan posterior. Kongsi sebagai PDF atau cetak.",
+  "ozellik": [
+   [
+    "Templat",
+    "Kolom yang lazim sudah tersedia."
+   ],
+   [
+    "PDF",
+    "Kongsi nota sebagai PDF atau cetak."
+   ],
+   [
+    "Di peranti",
+    "Nota hanya ada di peranti ini, dengan perlindungan fail."
+   ]
+  ],
+  "nasil": [
+   "Buat nota baharu.",
+   "Isi temuan pada templat.",
+   "Kongsi sebagai PDF atau cetak."
+  ]
+ },
+ "icd": {
+  "ne": "Cari kode diagnosis ICD-10 untuk penyakit mata. Ketik kode untuk menyalinnya.",
+  "ozellik": [
+   [
+    "Pencarian",
+    "Berdasarkan diagnosis atau kode."
+   ],
+   [
+    "Bab",
+    "Kode disusun per bab."
+   ],
+   [
+    "Salin pantas",
+    "Satu ketikan menyalin ke papan klip."
+   ]
+  ],
+  "nasil": [
+   "Ketik diagnosis atau karakter awal kode.",
+   "Temukan kode di senarai.",
+   "Ketik untuk menyalin."
+  ]
+ },
+ "kitap": {
+  "ne": "Panduan lapangan bagi optisien dan pelajar di dalam aplikasi: 18 bab dan lampiran, soalan akhir bab, senarai semak, dan alat baca.",
+  "ozellik": [
+   [
+    "Pembaca",
+    "Tema siang, sepia, dan malam, huruf dan spasi baris boleh dilaraskan."
+   ],
+   [
+    "Nota dan serlahan",
+    "Penanda, nota, dan serlahan di satu tempat."
+   ],
+   [
+    "Kuiz bab",
+    "Kuiz 10 soalan di akhir setiap bab."
+   ]
+  ],
+  "nasil": [
+   "Buka buku; senarai isi dan Bab 1 percuma.",
+   "Buat nota dan serlahan semasa membaca.",
+   "Kerjakan kuiz di akhir bab."
+  ]
+ },
+ "anatomi": {
+  "ne": "Pelajari anatomi mata dengan menempatkan bagian-bagiannya di tempat yang benar.",
+  "ozellik": [
+   [
+    "Seret dan lepas",
+    "Pindahkan bagian ke tempat yang benar pada skema."
+   ],
+   [
+    "Dengan penjelasan",
+    "Nama dan fungsi setiap bagian."
+   ],
+   [
+    "Cuba lagi",
+    "Ulangi bagian yang salah tempat."
+   ]
+  ],
+  "nasil": [
+   "Mulakan teka-teki.",
+   "Seret bagian ke tempatnya.",
+   "Semak hasil dan penjelasannya."
+  ]
+ },
+ "torik": {
+  "ne": "Lihat langkah demi langkah bagaimana kanta sentuh torik berputar dan bagaimana aksis dikompensasi. Latih peraturan LARS.",
+  "ozellik": [
+   [
+    "Kanta boleh diputar",
+    "Putar kanta dengan jari."
+   ],
+   [
+    "Peraturan",
+    "Peraturan LARS dan CAAS dijelaskan."
+   ],
+   [
+    "Untuk latihan",
+    "Pemasangan dan peresepan kanta sentuh adalah tugas doktor mata."
+   ]
+  ],
+  "nasil": [
+   "Masukkan aksis preskripsi.",
+   "Laraskan besar dan arah putaran kanta.",
+   "Kira aksis yang dikompensasi dan semak."
+  ]
+ },
+ "prentice": {
+  "ne": "Latih pengiraan prisma dan arah basis yang timbul semasa pusat optik didesentrasi. Peraturan Prentice: prisma = desentrasi (cm) × kuasa kanta (D).",
+  "ozellik": [
+   [
+    "Pembuat soalan",
+    "Preskripsi dan desentrasi baharu setiap pusingan."
+   ],
+   [
+    "Dengan silinder",
+    "Silinder dan aksis diperhitungkan."
+   ],
+   [
+    "Gambar",
+    "Skema kanta dan desentrasi."
+   ]
+  ],
+  "nasil": [
+   "Baca preskripsi dan desentrasi.",
+   "Kira prisma dan arah basis.",
+   "Semak jawapan dan baca penjelasannya."
+  ]
+ },
+ "atolye": {
+  "ne": "Latih pengiraan sebelum pemasangan kanta: dari bingkai dan ukuran, temukan seberapa jauh dan ke arah mana pusat optik digeser serta diameter blank yang dibutuhkan.",
+  "ozellik": [
+   [
+    "Desentrasi",
+    "Horizontal dan vertikal, dengan sistem boxing."
+   ],
+   [
+    "Diameter blank",
+    "Dari diameter efektif dan desentrasi."
+   ],
+   [
+    "Solusi langkah demi langkah",
+    "Pengiraan setiap soalan dijelaskan."
+   ]
+  ],
+  "nasil": [
+   "Baca soalan.",
+   "Kira desentrasi dan diameter.",
+   "Semak solusi langkah demi langkah."
+  ]
+ },
+ "foko": {
+  "ne": "Latihan membaca lensmeter. Fokuskan garisan tipis dan tebal, lalu temukan preskripsi kanta dari dua pembacaan dan roda aksis.",
+  "ozellik": [
+   [
+    "Sasaran realistik",
+    "Sasaran dan roda kuasa lensmeter."
+   ],
+   [
+    "Silinder dan aksis",
+    "Kira silinder dari dua pembacaan."
+   ],
+   [
+    "Penjelasan",
+    "Solusi setiap soalan."
+   ]
+  ],
+  "nasil": [
+   "Putar roda kuasa hingga garisan tipis tajam.",
+   "Lalu fokuskan garisan tebal dan baca aksisnya.",
+   "Tulis preskripsi dan semak."
+  ]
+ },
+ "isin": {
+  "ne": "Lihat laluan cahaya secara interaktif dengan kanta, prisma, dan model mata.",
+  "ozellik": [
+   [
+    "Topik",
+    "Pembiasan, kanta, model mata, astigmatisme, verteks, dan teleskop."
+   ],
+   [
+    "Boleh dilaraskan",
+    "Ubah objek dan kuasa kanta."
+   ],
+   [
+    "Pengajaran",
+    "Penjelasan visual untuk pelajar."
+   ]
+  ],
+  "nasil": [
+   "Pilih topik.",
+   "Ubah nilai dan amati diagram sinar.",
+   "Baca formula dan penjelasannya."
+  ]
+ },
+ "formulkart": {
+  "ne": "26 formula yang paling kerap digunakan dalam optik, dalam bentuk kad. Balik dan ulangi per topik.",
+  "ozellik": [
+   [
+    "Kad topik",
+    "Formula dikumpulkan per topik."
+   ],
+   [
+    "Belajar dengan kad",
+    "Balik kad untuk menguji diri."
+   ],
+   [
+    "Dengan penjelasan",
+    "Arti dan satuan setiap formula."
+   ]
+  ],
+  "nasil": [
+   "Pilih topik.",
+   "Belajar dengan membalik kad.",
+   "Ulangi kad yang sulit."
+  ]
+ },
+ "sinav": {
+  "ne": "Ujian pilihan ganda dan pelajaran singkat dari subjek pendidikan optik. 20 soalan per tahap; kad laporan anda diisi seiring masa.",
+  "ozellik": [
+   [
+    "Subjek",
+    "Lebih daripada 1.600 soalan."
+   ],
+   [
+    "Dengan penjelasan",
+    "Jawapan benar dan penjelasan setelah setiap soalan."
+   ],
+   [
+    "Kad laporan",
+    "Kemajuan anda tersimpan di peranti."
+   ]
+  ],
+  "nasil": [
+   "Pilih subjek dan tahap.",
+   "Jawab soalan.",
+   "Semak kad laporan dan penjelasannya."
+  ]
+ },
+ "defter": {
+  "ne": "Nota, soalan tersimpan, formula, artikel, dan istilah anda di satu tempat. Tulis, gambar, ulangi, dan eksport sebagai PDF.",
+  "ozellik": [
+   [
+    "Buku nota",
+    "Buku nota terpisah untuk setiap topik."
+   ],
+   [
+    "Menulis dan menggambar",
+    "Dengan jari atau Apple Pencil."
+   ],
+   [
+    "Pengulangan",
+    "Soalan dan istilah tersimpan, kad demi kad."
+   ]
+  ],
+  "nasil": [
+   "Buat buku nota baharu.",
+   "Buat nota atau simpan soalan dan istilah dari alat.",
+   "Ulangi, dan eksport sebagai PDF jika perlu."
+  ]
+ },
+ "sozluk": {
+  "ne": "Istilah optik dan kesehatan mata dengan penjelasan ringkas.",
+  "ozellik": [
+   [
+    "Pencarian",
+    "Pencarian pantas berdasarkan istilah."
+   ],
+   [
+    "Bahasa ringkas",
+    "Untuk pelajar dan untuk menjelaskan kepada pelanggan."
+   ],
+   [
+    "Simpan ke nota",
+    "Tambahkan istilah ke buku nota."
+   ]
+  ],
+  "nasil": [
+   "Cari istilah.",
+   "Baca penjelasannya.",
+   "Simpan ke buku nota bila ingin."
+  ]
+ },
+ "atlas3b": {
+  "ne": "Putar mata dalam 3D, buka potongan, dan pisahkan lapisannya; ketik bagian untuk melihat nama dan fungsinya.",
+  "ozellik": [
+   [
+    "Lapisan",
+    "Bola mata, otot ekstraokular, dan saraf optik."
+   ],
+   [
+    "Potongan",
+    "Lihat bagian dalam mata."
+   ],
+   [
+    "Sumber",
+    "Berdasarkan data anatomi berlesen terbuka; untuk pendidikan dan bersifat skematis."
+   ]
+  ],
+  "nasil": [
+   "Putar model dengan jari dan cubit untuk memperbesar.",
+   "Pisahkan lapisan atau buka potongan.",
+   "Ketik bagian dan baca nama serta fungsinya."
+  ]
+ },
+ "tarih": {
+  "ne": "Sejarah optik, cermin mata, kanta sentuh, dan oftalmologi pada garisan masa, dari papirus Mesir purba hingga kini.",
+  "ozellik": [
+   [
+    "Garis masa",
+    "Terokai berbagai zaman."
+   ],
+   [
+    "Pencarian",
+    "Berdasarkan penemuan atau nama."
+   ],
+   [
+    "Kisah singkat",
+    "Penjelasan singkat untuk setiap peristiwa."
+   ]
+  ],
+  "nasil": [
+   "Tatal garisan masa.",
+   "Ketik satu titik.",
+   "Baca penjelasannya."
+  ]
+ },
+ "gunler": {
+  "ne": "Kalendar hari dan minggu kesadaran kesehatan mata, dengan pemberitahuan peringatan opsional.",
+  "ozellik": [
+   [
+    "Kalendar",
+    "Hari kesadaran bulan demi bulan."
+   ],
+   [
+    "Info singkat",
+    "Topik dan makna setiap hari."
+   ],
+   [
+    "Peringatan",
+    "Notifikasi untuk hari-hari mendatang."
+   ]
+  ],
+  "nasil": [
+   "Pilih bulan.",
+   "Baca tentang hari tersebut.",
+   "Hidupkan peringatan bila ingin."
+  ]
+ },
+ "bilgikarti": {
+  "ne": "Kad informasi yang boleh dicetak tentang katarak, glaukoma, mata kering, dan lainnya, untuk ditunjukkan kepada pelanggan atau pesakit.",
+  "ozellik": [
+   [
+    "Kad siap pakai",
+    "Topik yang kerap anda jelaskan."
+   ],
+   [
+    "Kad saya",
+    "Buat kad anda sendiri (PRO)."
+   ],
+   [
+    "Cetak dan kongsi",
+    "Paparkan kad skrin penuh atau kongsi sebagai PDF."
+   ]
+  ],
+  "nasil": [
+   "Pilih topik.",
+   "Paparkan kad skrin penuh.",
+   "Cetak atau kongsi jika perlu."
+  ]
+ },
+ "gozlukyap": {
+  "ne": "Buat cermin mata dalam tujuh tahap, dari pelanggan hingga penyerahan: tafsirkan preskripsi, pilih bingkai, ukur, tempah kanta, dan serahkan.",
+  "ozellik": [
+   [
+    "Skenario nyata",
+    "Setiap pelanggan punya kebutuhan berbeza."
+   ],
+   [
+    "Tujuh tahap",
+    "Preskripsi, bingkai, pengukuran, bengkel, dan penyerahan."
+   ],
+   [
+    "Skor",
+    "Poin untuk keputusan yang tepat di setiap tahap."
+   ]
+  ],
+  "nasil": [
+   "Dengar pelanggan.",
+   "Selesaikan tahap mengikut urutan.",
+   "Baca hasil dan penjelasannya."
+  ]
+ },
+ "gorselsoru": {
+  "ne": "Soalan berbasis gambar preskripsi, sasaran lensmeter, ukuran bingkai, dan prisma.",
+  "ozellik": [
+   [
+    "Soalan bergambar",
+    "Gambar hal yang anda lihat setiap hari di kedai."
+   ],
+   [
+    "Tanpa kalkulator",
+    "Gunakan nombor pada gambar."
+   ],
+   [
+    "Skor",
+    "Jawapan pantas dan beruntun memberi poin bonus."
+   ]
+  ],
+  "nasil": [
+   "Mulakan pusingan.",
+   "Lihat gambar dan pilih jawapan.",
+   "Baca penjelasannya."
+  ]
+ },
+ "gunvaka": {
+  "ne": "Kasus baharu setiap hari. Selesaikan dan pertahankan rentetan anda.",
+  "ozellik": [
+   [
+    "Kasus harian",
+    "Satu soalan per hari."
+   ],
+   [
+    "Rentetan",
+    "Berapa hari berturut-turut anda menyelesaikannya."
+   ],
+   [
+    "Untuk latihan",
+    "Tidak menggantikan penilaian nyata."
+   ]
+  ],
+  "nasil": [
+   "Buka kasus hari ini.",
+   "Pilih jawapan anda.",
+   "Baca penjelasannya; besok ada kasus baharu."
+  ]
+ },
+ "hatabul": {
+  "ne": "Pemeriksaan akhir sebelum penyerahan: bandingkan preskripsi dengan pembacaan lensmeter dan temukan kesalahannya.",
+  "ozellik": [
+   [
+    "Skenario realistik",
+    "Preskripsi dan pengukuran bersebelahan."
+   ],
+   [
+    "Jenis kesalahan",
+    "Sferis, silinder, aksis, dan PD."
+   ],
+   [
+    "Penjelasan",
+    "Mengapa kesalahan itu penting."
+   ]
+  ],
+  "nasil": [
+   "Semak preskripsi dan pembacaan.",
+   "Pilih nilai yang salah.",
+   "Baca penjelasannya."
+  ]
+ },
+ "fokoyaris": {
+  "ne": "Baca sasaran lensmeter dan tulis preskripsi sebelum masa habis.",
+  "ozellik": [
+   [
+    "Berpacu masa",
+    "Membaca melawan jam."
+   ],
+   [
+    "Sasaran realistik",
+    "Paparan lensmeter."
+   ],
+   [
+    "Skor",
+    "Untuk pembacaan yang benar dan pantas."
+   ]
+  ],
+  "nasil": [
+   "Mulakan balapan.",
+   "Baca sasaran dan tulis preskripsi.",
+   "Lihat skor anda."
+  ]
+ },
+ "transpoze": {
+  "ne": "Transposisikan preskripsi ke bentuk silinder lainnya sebelum lawan anda.",
+  "ozellik": [
+   [
+    "Berdua atau sendiri",
+    "Bertanding dengan rakan."
+   ],
+   [
+    "Pusingan pantas",
+    "Preskripsi baharu setiap pusingan."
+   ],
+   [
+    "Penjelasan",
+    "Langkah-langkah transposisi."
+   ]
+  ],
+  "nasil": [
+   "Mulakan pusingan.",
+   "Transposisikan preskripsi.",
+   "Lihat jawapan benar dan langkahnya."
+  ]
+ },
+ "musteri": {
+  "ne": "Saat sukar di kedai: pilih yang terbaik dari tiga jawapan atas ayat pelanggan dan jaga kepercayaannya.",
+  "ozellik": [
+   [
+    "Komunikasi",
+    "Kalimat pelanggan yang realistik."
+   ],
+   [
+    "Meteran kepercayaan",
+    "Jawapan salah menurunkan kepercayaan."
+   ],
+   [
+    "Penjelasan",
+    "Mengapa jawapan benar itu benar."
+   ]
+  ],
+  "nasil": [
+   "Dengar pelanggan.",
+   "Pilih jawapan anda.",
+   "Baca penjelasannya."
+  ]
+ },
+ "cerceveusta": {
+  "ne": "Dengar pelanggan, lihat preskripsi, dan pilih yang terbaik dari tiga bingkai.",
+  "ozellik": [
+   [
+    "Ketebalan dan kesesuaian",
+    "Bagaimana ukuran bingkai memengaruhi hasil untuk preskripsi tersebut."
+   ],
+   [
+    "Sebab",
+    "Setiap pilihan dijelaskan."
+   ],
+   [
+    "Kasus realistik",
+    "Preskripsi dan keinginan yang berbeza."
+   ]
+  ],
+  "nasil": [
+   "Baca keinginan dan preskripsi pelanggan.",
+   "Pilih salah satu bingkai.",
+   "Baca penjelasannya."
+  ]
+ },
+ "fundusavci": {
+  "ne": "Baca temuan pada gambar skematis fundus dan pilih diagnosis yang paling mungkin.",
+  "ozellik": [
+   [
+    "Gambaran klasik",
+    "Tiga belas gambaran fundus berbeza."
+   ],
+   [
+    "Setiap pusingan berbeza",
+    "Soalan muncul dalam urutan rawak."
+   ],
+   [
+    "Untuk latihan",
+    "Gambar skematis."
+   ]
+  ],
+  "nasil": [
+   "Amati gambarnya.",
+   "Pilih diagnosis.",
+   "Baca penjelasannya."
+  ]
+ },
+ "retino": {
+  "ne": "Amati refleks retinoskopi dan neutralkan.",
+  "ozellik": [
+   [
+    "Gerakan refleks",
+    "Sama arah atau berlawanan dengan garisan cahaya."
+   ],
+   [
+    "Peneutralan",
+    "Tambahkan kanta hingga titik neutral."
+   ],
+   [
+    "Preskripsi",
+    "Kira hasil untuk jarak kerja."
+   ]
+  ],
+  "nasil": [
+   "Sapukan garisan cahaya melintasi pupil.",
+   "Tambahkan kanta sesuai refleks.",
+   "Kira preskripsi pada titik neutral."
+  ]
+ },
+ "sasidedektif": {
+  "ne": "Temukan deviasi dan sisinya dari refleks cahaya kornea dan ujian tutup.",
+  "ozellik": [
+   [
+    "Refleks cahaya",
+    "Letak refleks pada pupil."
+   ],
+   [
+    "Ujian tutup",
+    "Mata mana yang bergerak."
+   ],
+   [
+    "Penjelasan",
+    "Setiap kasus dijelaskan, termasuk pseudostrabismus."
+   ]
+  ],
+  "nasil": [
+   "Lihat refleksnya.",
+   "Lakukan ujian tutup.",
+   "Pilih deviasi dan sisinya."
+  ]
+ },
+ "pupilvaka": {
+  "ne": "Baca temuan pupil dalam cahaya terang, gelap, dan dengan lampu suluh, lalu temukan diagnosisnya.",
+  "ozellik": [
+   [
+    "Tiga kondisi",
+    "Terang, gelap, dan tindak balas cahaya."
+   ],
+   [
+    "Kasus",
+    "Gambaran pupil klasik."
+   ],
+   [
+    "Penjelasan",
+    "Sebab setiap diagnosis."
+   ]
+  ],
+  "nasil": [
+   "Semak kasusnya.",
+   "Pilih diagnosis.",
+   "Baca penjelasannya."
+  ]
+ },
+ "alanesle": {
+  "ne": "Lihat gambar lapang pandang kedua mata dan pilih lokasi lesi yang paling menjelaskan defek tersebut.",
+  "ozellik": [
+   [
+    "Laluan visual",
+    "Dari saraf optik hingga lobus oksipital."
+   ],
+   [
+    "Defek klasik",
+    "Hemianopia, kuadrantanopia, dan lainnya."
+   ],
+   [
+    "Untuk latihan",
+    "Gambar skematis."
+   ]
+  ],
+  "nasil": [
+   "Amati gambar lapang pandang.",
+   "Pilih lokasi lesi.",
+   "Baca penjelasannya."
+  ]
+ },
+ "icdkod": {
+  "ne": "Lihat diagnosis, temukan kodenya; lihat kode, temukan diagnosisnya. Pelajari kode mata umum sambil bermain.",
+  "ozellik": [
+   [
+    "Dua arah",
+    "Dari diagnosis ke kode dan dari kode ke diagnosis."
+   ],
+   [
+    "Pusingan pantas",
+    "Soalan singkat."
+   ],
+   [
+    "Skor",
+    "Untuk jawapan benar."
+   ]
+  ],
+  "nasil": [
+   "Mulakan pusingan.",
+   "Pilih kode atau diagnosis.",
+   "Lihat skor anda."
+  ]
+ },
+ "duello": {
+  "ne": "Dua pemain, satu skrin: letakkan telefon di antara anda berdua; soalan yang sama muncul di kedua sisi dan yang pertama mengetik jawapan benar menang.",
+  "ozellik": [
+   [
+    "Dua pemain",
+    "Bersama rakan di peranti yang sama."
+   ],
+   [
+    "Soalan optik",
+    "Preskripsi, pengiraan, dan istilah."
+   ],
+   [
+    "Menyeronokkan",
+    "Untuk rehat kelas dan di kedai."
+   ]
+  ],
+  "nasil": [
+   "Letakkan telefon di meja di antara anda berdua.",
+   "Baca soalan dan jadilah yang pertama mengetik jawapan benar.",
+   "Lihat skornya."
+  ]
+ },
+ "kelime": {
+  "ne": "Memburu perkataan dengan istilah kamus dan permainan tabu untuk dimainkan berkelompok.",
+  "ozellik": [
+   [
+    "Memburu perkataan",
+    "Temukan istilah dari huruf-huruf."
+   ],
+   [
+    "Tabu istilah",
+    "Jelaskan istilah tanpa memakai perkataan larangan."
+   ],
+   [
+    "Berkelompok",
+    "Di kelas atau bersama rakan."
+   ]
+  ],
+  "nasil": [
+   "Pilih permainan.",
+   "Bermain sendiri atau berkelompok.",
+   "Lihat skornya."
+  ]
+ }
+}

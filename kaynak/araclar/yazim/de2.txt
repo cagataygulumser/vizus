@@ -1,0 +1,200 @@
+@t-renk
+Screeningtests für das Farbensehen an einem Ort: Rot-Grün-Screening mit echten Ishihara-Tafeln, Zahlenlesen mit Stilling-Tafeln, Formen für Kinder und das Farblegen D-15.
+Echte Tafeln: Historische Ishihara- und Stilling-Tafeln.
+Für Kinder: Kreis, Quadrat, Dreieck und Stern für Kinder, die noch nicht lesen.
+D-15-Legetest: Standard- und entsättigtes Panel; Verwechslungsachse und Ausprägung.
+Sorgen Sie für einen blendfreien Raum mit tageslichtähnlichem Licht.
+Wählen Sie einen Test und zeigen Sie die Tafeln der Reihe nach.
+Lesen Sie das Ergebnis; es ist ein Screeningtest.
+@t-astigmat
+Astigmatismus-Screening mit den Linien eines Zifferblatts. Wirken einige Linien dunkler oder schärfer, ist das ein Hinweis auf einen möglichen Astigmatismus.
+Ein Auge nach dem anderen: Jedes Auge wird mit abgedecktem Partnerauge geprüft.
+Uhrzeitrichtung: Markieren Sie, zwischen welchen Uhrzeiten die dunkelsten Linien liegen.
+Einfaches Ergebnis: In verständlichen Worten.
+Betrachten Sie den Bildschirm aus etwa 1–1,5 Metern bei gutem Licht.
+Decken Sie ein Auge ab und schauen Sie in die Mitte; wiederholen Sie es mit dem anderen Auge.
+Markieren Sie abweichende Linien und lesen Sie das Ergebnis.
+@t-amsler
+Amsler-Gitter für die Makula. Markieren Sie beim Blick auf den Mittelpunkt Kästchen, die wellig, blass oder fehlend wirken.
+Ein Auge nach dem anderen: Mit Lesebrille, ein Auge abgedeckt.
+Markieren: Verzerrte Bereiche mit dem Finger im Gitter markieren.
+Verlauf: Ergebnis speichern und über die Zeit vergleichen.
+Halten Sie es in Leseabstand bei gutem Licht.
+Decken Sie ein Auge ab und schauen Sie auf den Mittelpunkt.
+Markieren Sie abweichende Kästchen und wiederholen Sie es mit dem anderen Auge.
+@t-keskinlik
+Fernvisus-Screening mit dem Snellen-E. Die Frontkamera misst den Abstand, das Zeichen passt sich beim Näherkommen oder Entfernen selbst an.
+Automatischer Abstand: Kein Einstellen des Abstands nötig.
+Richtung: Markieren Sie mit Pfeilen, wohin das E zeigt.
+Ein Auge nach dem anderen: Rechtes und linkes Auge nacheinander.
+Fixieren Sie das Gerät auf Augenhöhe und treten Sie etwa 1–2 Meter zurück.
+Decken Sie ein Auge ab und markieren Sie die Richtung des E.
+Wiederholen Sie es mit dem anderen Auge und lesen Sie das Ergebnis.
+@t-sesli
+Sprechen Sie die angezeigte Ziffer laut aus; die Frontkamera misst den Abstand, die Ziffergröße passt sich an. Ein Sehscreening ohne Berührung.
+Antwort per Sprache: Das Mikrofon hört die Ziffer; ohne Mikrofon wird durch Tippen geantwortet.
+Abstandsmessung: Die Frontkamera misst den Abstand zum Gesicht.
+Fernbedienung: Ein zweites Telefon kann als Fernbedienung dienen.
+Stellen Sie das Gerät auf Augenhöhe ab und treten Sie zurück.
+Decken Sie ein Auge ab und sprechen Sie die Ziffer aus.
+Wiederholen Sie es mit dem anderen Auge und lesen Sie das Ergebnis.
+@t-yakin
+Eine Nahlesetafel, die die Schriftgröße an den Leseabstand anpasst. Wählen Sie den Abstand oder lassen Sie ihn von der Frontkamera messen.
+Größe nach Abstand: Der Text ändert seine Größe, wenn das Gerät näher oder weiter weg ist.
+Zeilenwerte: Der ungefähre Wert jeder Zeile (z. B. 6/12) wird angezeigt.
+Mit oder ohne Brille: Testen Sie mit Lesebrille, falls vorhanden.
+Wählen Sie den Leseabstand oder den automatischen Modus.
+Halten Sie das Gerät in angenehmem Leseabstand.
+Markieren Sie die kleinste lesbare Zeile.
+@t-kontrast
+Die Buchstaben werden Schritt für Schritt blasser; der blasseste erkennbare Buchstabe gibt einen Eindruck von der Kontrastempfindlichkeit.
+Verblassende Buchstaben: Der Kontrast sinkt mit jeder Stufe.
+Einfache Antwort: Wählen Sie den erkannten Buchstaben; tippen Sie auf "Nicht erkennbar", wenn es nicht mehr geht.
+Richtige Bedingungen: Heller Bildschirm und heller Raum empfohlen.
+Erhöhen Sie die Helligkeit und halten Sie das Gerät auf Armlänge (etwa 50 cm) auf Augenhöhe.
+Wählen Sie den erkannten Buchstaben.
+Wenn nichts mehr erkennbar ist, beenden Sie und lesen Sie das Ergebnis.
+@t-duokrom
+Ob die Buchstaben auf rotem oder grünem Grund schärfer wirken, gibt einen Hinweis auf den Abgleich der Korrektion.
+Rot-Grün-Hintergrund: Buchstaben in zwei Farben nebeneinander.
+Ein Auge nach dem anderen: Mit abgedecktem Partnerauge.
+Erklärung: Kurzer Hinweis, was eine schärfere Seite bedeuten kann.
+Schauen Sie mit Brille aus einigen Metern auf den Bildschirm.
+Decken Sie ein Auge ab und wählen Sie die schärfere Seite.
+Wiederholen Sie es mit dem anderen Auge.
+@t-kornokta
+Jedes Auge hat dort, wo der Sehnerv austritt, einen kleinen blinden Fleck. Mit diesem Versuch bemerken Sie Ihren eigenen, indem Sie ein Auge abdecken und sich dem Bildschirm nähern.
+Einfacher Versuch: Beim Blick auf das Kreuz verschwindet der Kreis daneben im richtigen Abstand.
+Lehrreich: Warum es den blinden Fleck gibt und dass er völlig normal ist.
+Ein Auge nach dem anderen: Mit beiden Augen ausprobieren.
+Decken Sie das linke Auge ab und schauen Sie mit dem rechten auf das Kreuz.
+Nähern und entfernen Sie sich langsam, ohne wegzuschauen.
+Achten Sie auf den Moment, in dem der Kreis verschwindet; wiederholen Sie es mit dem anderen Auge.
+@t-baskin
+Finden Sie Ihr dominantes Auge mit zwei einfachen Methoden: dem Hand-Dreieck und dem Zeigefinger.
+Zwei Methoden: Mit einem kleinen Ziel in 3–5 Metern, Schritt für Schritt mit Zeichnungen erklärt.
+Ergebnis: Rechts- oder Linksdominanz; zur Bestätigung die andere Methode probieren.
+Warum wichtig: Genutzt in Fotografie, Schießsport und Monovision-Planung.
+Wählen Sie ein kleines Ziel in der Ferne (Steckdose, Türgriff, Uhr).
+Peilen Sie es mit beiden offenen Augen mit Händen oder Finger an und schließen Sie die Augen abwechselnd.
+Markieren Sie, mit welchem offenen Auge das Ziel an seinem Platz bleibt.
+@t-ardil
+Ein Nachbild-Versuch in Gegenfarben: Schauen Sie 25 Sekunden auf den Punkt in der Mitte eines farbigen Bildes; auf der weißen Fläche erscheint dann ein Bild in Gegenfarben.
+Farbversuch: Eine unterhaltsame Art zu zeigen, wie das Auge Farben wahrnimmt.
+Mehrere Bilder: Wiederholen Sie es mit Herz, Regenbogen und weiteren Bildern.
+Lehrreich: Kurze Erklärung, warum Nachbilder entstehen.
+Schauen Sie auf den Mittelpunkt und versuchen Sie, nicht zu blinzeln.
+Achten Sie nach Ablauf der Zeit auf das Bild auf der weißen Fläche.
+Lesen Sie die Erklärung und probieren Sie ein anderes Bild.
+@t-siralama
+Ordnen Sie die Farbkappen nach Farbton. Ausgewertet wird im D-15-Schema, das in der Klinik verwendet wird.
+Legespiel: Ziehen Sie die Kappen in die richtige Reihenfolge.
+D-15-Auswertung: Verwechslungsachse und Ausprägung werden berechnet.
+Nur Screening: Das Ergebnis beurteilt ein Augenarzt.
+Beginnen Sie bei der Referenzkappe.
+Legen Sie jeweils den ähnlichsten Farbton an.
+Prüfen Sie Ergebnis und Diagramm.
+@t-yarisma
+Ein Quiz zur Augengesundheit: Mythen, Anatomie, Brillen und Linsen, aus einem Pool von 40 Fragen.
+Unterhaltsam: Für wartende Kunden oder Lernende.
+Mit Erklärungen: Die richtige Antwort jeder Frage, kurz erklärt.
+Punkte: Ihre Gesamtpunktzahl am Ende.
+Starten Sie das Quiz.
+Beantworten Sie die Fragen.
+Lesen Sie die Erklärungen und sehen Sie Ihre Punkte.
+@t-kuru
+Ein kurzer Fragebogen zu Symptomen trockener Augen. Die Häufigkeit der Beschwerden wird in eine Punktzahl umgerechnet.
+Kurze Fragen: Bezogen auf die letzte Woche.
+Punktzahl: Ein Eindruck vom Ausmaß der Beschwerden.
+Information: Ein einfacher Hinweis, wann ein Augenarztbesuch sinnvoll ist.
+Beantworten Sie die Fragen der Reihe nach.
+Sehen Sie Ihre Punktzahl.
+Lesen Sie den Ergebnishinweis.
+@t-yorgunluk
+Ein Fragebogen zur digitalen Augenbelastung, der aus Bildschirmnutzung und Beschwerden eine Punktzahl ermittelt.
+Beschwerden und Gewohnheiten: Die Fragen umfassen beides.
+Punktzahl: Ein Eindruck vom Ausmaß der Belastung.
+Tipps: Kurze Tipps für die Augen am Bildschirm.
+Beantworten Sie die Fragen.
+Sehen Sie Ihre Punktzahl.
+Lesen Sie die Tipps.
+@t-miyopi
+Gibt anhand von Alter, Familiengeschichte und Alltagsgewohnheiten einen Eindruck vom Myopierisiko eines Kindes.
+Für Eltern: Einfache Fragen und ein klares Ergebnis.
+Gewohnheiten: Zeit im Freien, Naharbeit und Bildschirme.
+Information: Ersetzt keine Untersuchung; erinnert an regelmäßige Kontrollen.
+Beantworten Sie die Fragen gemeinsam mit den Eltern.
+Sehen Sie die Risikostufe.
+Teilen Sie den Ergebnishinweis mit den Eltern.
+@t-glokom
+Ein Glaukom verursacht oft keine Beschwerden. Dieser Fragebogen erfasst bekannte Risikofaktoren mit kurzen Fragen.
+Risikofaktoren: Alter, Familiengeschichte und weitere Faktoren.
+Einfaches Ergebnis: Ein Eindruck von der Risikostufe.
+Erinnerung: Warum regelmäßige Augenuntersuchungen wichtig sind.
+Beantworten Sie die Fragen.
+Sehen Sie das Ergebnis.
+Notieren Sie, wann eine Augenuntersuchung ansteht.
+@t-gece
+Ein kurzer Fragebogen zu Blendung durch Scheinwerfer und Beschwerden beim Fahren in der Nacht.
+Nachtsehen: Schwierigkeiten im Dunkeln und mit Scheinwerfern.
+Punktzahl: Das Ausmaß der Beschwerden.
+Information: Kurzer Hinweis zu Autofahrergläsern und Untersuchungen.
+Beantworten Sie die Fragen.
+Sehen Sie Ihre Punktzahl.
+Lesen Sie den Ergebnishinweis.
+@t-alerji
+Ein Fragebogen zu Augenallergie mit Juckreiz, Tränen und saisonalen Beschwerden.
+Symptome: Juckreiz, Rötung und Tränen.
+Jahreszeit: Wann die Beschwerden zunehmen.
+Information: Das Ergebnis ist keine Diagnose.
+Beantworten Sie die Fragen.
+Sehen Sie Ihre Punktzahl.
+Lesen Sie den Ergebnishinweis.
+@t-lens
+Prüft die Kontaktlinsenhygiene und Gewohnheiten, die das Infektionsrisiko erhöhen.
+Gewohnheiten: Tragezeit, Reinigung und Kontakt mit Wasser.
+Riskantes Verhalten: Welche Gewohnheiten sich ändern sollten.
+Information: Kurze Tipps für Linsenträger.
+Beantworten Sie die Fragen.
+Sehen Sie das Ergebnis.
+Teilen Sie die Tipps mit dem Linsenträger.
+@t-okuma
+Ein Fragebogen zu Beschwerden beim Nahsehen ab 40 Jahren.
+Nahsehen: Beschwerden beim Lesen, am Telefon und am Bildschirm.
+Punktzahl: Ein Eindruck vom Ausmaß der Beschwerden.
+Information: Ein einfacher Hinweis zu Möglichkeiten der Nahkorrektion.
+Beantworten Sie die Fragen.
+Sehen Sie Ihre Punktzahl.
+Lesen Sie den Ergebnishinweis.
+@t-diyabet
+Eine kurze Abfrage, die Menschen mit Diabetes daran erinnert, wann die Netzhautuntersuchung fällig ist.
+Verlauf: Datum der letzten Augenuntersuchung und Diabetesdauer.
+Erinnerung: Ein Eindruck, wann die nächste Untersuchung fällig ist.
+Einfache Sprache: Gut verständlich für Patienten und Angehörige.
+Beantworten Sie die Fragen.
+Sehen Sie das Ergebnis.
+Notieren Sie den Untersuchungstermin.
+@t-uv
+Prüft, wie viel UV-Licht Ihre Augen abbekommen und wie Sie sich schützen.
+Belastung: Zeit im Freien und Umgebung.
+Schutz: Gewohnheiten mit Sonnenbrille und Kopfbedeckung.
+Tipps: Kurze Hinweise zur Wahl der Sonnenbrille.
+Beantworten Sie die Fragen.
+Sehen Sie das Ergebnis.
+Lesen Sie die Tipps.
+@t-ergonomi
+Eine Checkliste, die Schreibtisch, Bildschirm und Beleuchtung aus Sicht der Augen bewertet.
+Bildschirmposition: Abstand, Höhe und Winkel.
+Licht: Spiegelungen und Raumlicht.
+Punktzahl und Tipps: Kurze Hinweise, was Sie ändern können.
+Gehen Sie die Liste an Ihrem Arbeitsplatz durch.
+Sehen Sie Ihre Punktzahl.
+Ändern Sie die Einrichtung nach den Tipps.
+@t-muayene
+Zeigt das empfohlene Intervall für Augenuntersuchungen nach Alter und Risiko.
+Nach Alter: Empfohlene Intervalle vom Kind bis zum Erwachsenen.
+Risiko: Diabetes, Familiengeschichte und weitere Faktoren.
+Einfaches Ergebnis: Ein Vorschlag für die nächste Untersuchung.
+Geben Sie Alter und Situation ein.
+Sehen Sie das empfohlene Intervall.
+Notieren Sie, wann die Untersuchung fällig ist.

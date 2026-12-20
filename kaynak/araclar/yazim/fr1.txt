@@ -1,0 +1,176 @@
+@studyo
+Montrez le verre au lieu de le décrire. Comparez traitements, épaisseur, zones d'un verre progressif, verres teintés et photochromiques en direct à l'écran.
+Traitements côte à côte: Montrez la différence visible entre antireflet, filtre lumière bleue et autres traitements dans une seule scène en faisant glisser la poignée jaune.
+Progressifs et verres de bureau: Montrez les zones de loin, intermédiaire et près, couloirs étroits et larges, dans une scène de bureau avec écran et texte.
+Teintes et photochromiques: Gris, brun, vert et teintes de couleur, plus une animation d'un verre photochromique qui fonce.
+Ouvrez l'outil et choisissez un thème : traitements, épaisseur, progressifs ou teintes.
+Tournez la tablette vers le client et changez ensemble la scène et les options.
+Partagez un résumé du choix avec le client.
+@simulator
+Saisissez l'ordonnance et la monture pour voir sur un seul écran la position du verre dans la monture, l'écart pupillaire et la hauteur de montage, le prisme dû au décentrement et l'épaisseur au bord.
+Effet prismatique: Quand le centre optique se déplace, le prisme est calculé avec la règle de Prentice, en tenant compte du cylindre et de l'axe.
+Épaisseur au bord: Voyez le bord le plus fin et le plus épais, avec des valeurs approximatives par indice.
+Implantation progressive: Montrez les zones du verre progressif dans la monture selon la hauteur de montage.
+Saisissez l'ordonnance, l'écart pupillaire et la taille de la monture.
+Déplacez le verre dans la monture ; prisme et épaisseur se mettent à jour aussitôt.
+Enregistrez le résultat ou ajoutez-le à la fiche du client.
+@musteridosya
+Enregistrez ordonnances, mesures et commandes client par client. Suivez l'état de la commande, recevez un rappel à la date de livraison et préparez un PDF pour le client.
+Fiches clients et ordonnances: Nom, contact, ordonnance, mesures et détails facultatifs dans une seule fiche.
+Suivi des commandes: Suivez chaque commande étape par étape et gardez la date de livraison avec un rappel.
+Sur l'appareil: Les données restent uniquement sur votre appareil, avec protection des fichiers.
+Ajoutez un client et saisissez l'ordonnance et les mesures.
+Ouvrez une commande et mettez son état à jour étape par étape.
+À la livraison, préparez un PDF pour le client ou exportez vos données.
+@kalinlikkarsi
+Montrez côte à côte l'épaisseur et le poids d'une même ordonnance en indice 1.50, 1.60, 1.67 et 1.74. Le client voit la différence de ses propres yeux.
+Indices côte à côte: Épaisseur au bord et au centre et différence de poids approximative en un coup d'œil.
+Sphérique et asphérique: Comparez l'effet d'une géométrie asphérique sur l'épaisseur.
+Selon la monture: Saisissez la taille de la monture et l'écart pupillaire pour calculer aussi le décentrement et le diamètre minimal du verre.
+Saisissez l'ordonnance ; ajoutez si vous voulez la taille de la monture et l'écart pupillaire.
+Comparez les indices côte à côte.
+Tournez l'écran vers le client et choisissez ensemble.
+@pdolcer
+Mesurez l'écart pupillaire, la hauteur de montage et les angles de port de la monture avec la caméra pendant que le client porte les lunettes. Le guidage vocal aide à amener la caméra à hauteur des yeux.
+Écart pupillaire et hauteur: Les repères de pupille, de pont et de bas du verre peuvent être corrigés après la prise de vue.
+Angles de port: Aide pour l'angle pantoscopique, le galbe et la distance verre-œil.
+Échelle: Sur les appareils Face ID, l'échelle vient du capteur de profondeur de la caméra avant ; avec la caméra arrière, vous saisissez la largeur de la monture.
+Ajustez la monture sur le visage du client et tenez le téléphone droit à hauteur des yeux.
+Le client regarde la caméra ; la photo est prise automatiquement une fois alignée.
+Vérifiez les repères, corrigez-les si besoin et enregistrez le résultat.
+@tarayici
+Obtenez la forme du verre à partir d'une photo de face de la monture. Saisissez la taille et l'ordonnance pour voir l'épaisseur du verre en 3D sur un modèle de tête.
+Forme à partir d'une photo: Touchez l'ouverture du verre ; le contour est tracé et peut être corrigé à la main.
+Carte d'épaisseur: L'épaisseur au bord en chaque point, en couleurs.
+Aperçu 3D: Faites tourner le résultat avec la monture et le modèle de tête pour le voir sous tous les angles.
+Posez la monture sur un fond plat, uni et contrasté, et photographiez-la de face.
+Touchez l'ouverture du verre et saisissez la taille et l'ordonnance.
+Examinez l'épaisseur et la vue 3D avec le client.
+@deneme
+Choisissez un modèle, une couleur et une taille ; la monture se place sur votre visage dans la caméra avant, à une taille proche du réel. Tournez la tête pour voir comment tombent les branches.
+Proche de la taille réelle: La monture se place sur le visage à la taille choisie.
+Angles: Réglez l'inclinaison de la monture pour changer son assise sur le visage.
+Confidentialité: L'image ne quitte pas l'appareil ; elle n'est enregistrée que si vous prenez et partagez une photo.
+Ouvrez l'outil et choisissez le modèle, la couleur et la taille de la monture.
+Tenez le téléphone à hauteur du visage, à environ une longueur de bras.
+Tournez la tête à gauche et à droite et prenez une photo du style qui vous plaît.
+@gorus
+Montrez avec des images représentatives comment la vision peut changer avec la myopie, l'hypermétropie, l'astigmatisme, la cataracte, le glaucome et d'autres affections.
+Affection par affection: Comment apparaît le flou ou la perte de vision, avec une explication simple pour chacune.
+Côte à côte: Montrez la vision normale et la vision touchée dans la même scène.
+Partage: Partagez l'image comparative avec le client ou le patient.
+Choisissez l'affection à montrer.
+Modifiez l'intensité pour montrer la différence.
+Partagez l'image si besoin.
+@miyopikontrol
+Tout sur les verres de freination de la myopie au même endroit : expliquez les technologies aux parents, faites un court bilan des habitudes de l'enfant, suivez l'adaptation pas à pas et tenez une fiche de suivi.
+Présenter les verres: Des technologies comme DIMS, HALT, CARE et DOT côte à côte, avec des schémas.
+Assistant d'adaptation: Une liste pour la monture, les mesures, l'ajustage et la livraison, avec un rapport final.
+Suivi et page parents: Conservez par date les valeurs données par le médecin et recevez des rappels de contrôle.
+Montrez aux parents les verres et comment ils se portent.
+Choisissez la monture et terminez mesures et livraison avec l'assistant.
+Ouvrez une fiche de suivi et ajoutez les valeurs du médecin à chaque contrôle.
+@mksimulator
+Montre en 2D et en 3D la zone centrale nette et la zone de traitement d'un verre de freination de la myopie dans la monture saisie, et liste les points à vérifier.
+Selon la monture: Saisissez la taille de la monture et la position de la pupille pour voir comment les zones s'y placent.
+Note d'adéquation: Une courte évaluation comme « semble adapté », « vérifiez ces points » ou « ne semble pas adapté ».
+2D et 3D: Les zones du verre sur un dessin et dans une vue 3D orientable.
+Choisissez la géométrie du verre.
+Saisissez la taille de la monture et la position de la pupille.
+Examinez l'évaluation et le dessin ; la décision finale se prend après un contrôle lunettes portées.
+@mavi
+Montrez à l'écran la différence qu'apporte un verre avec filtre lumière bleue. Le client compare côte à côte les vues avec et sans filtre.
+Côte à côte: Faites glisser la poignée jaune pour comparer avec et sans filtre.
+Scènes d'écran: Scènes d'usage d'ordinateur et de téléphone.
+Explication simple: Ce que fait le filtre, avec des mots que le client comprend.
+Choisissez une scène.
+Faites glisser la poignée pour montrer la différence.
+Répondez aux questions du client avec le texte explicatif.
+@surucu
+Montrez avec des scènes représentatives l'éblouissement des phares la nuit et l'effet des verres de conduite sur le contraste.
+Route de nuit: Comment l'éblouissement et les reflets des phares affectent la vision.
+Comparaison: Verres avec et sans traitement côte à côte dans la même scène.
+Contraste: La différence au crépuscule et sous la pluie.
+Choisissez une scène.
+Faites glisser la poignée pour comparer les verres.
+Parlez des habitudes de conduite du client et choisissez ensemble.
+@polarize
+Montrez en quelques secondes, avec l'écran, si des lunettes de soleil sont vraiment polarisantes. Un écran qui s'assombrit quand on tourne les lunettes de 90 degrés devant lui est typique d'un filtre polarisant.
+Test rapide: Ouvrez l'écran blanc de test et tournez les lunettes devant.
+Expliquer le résultat: Courtes notes sur ce que signifient un assombrissement, un changement de couleur ou aucun changement.
+Comparaison: Montrez côte à côte un verre normal et un verre polarisant.
+Ouvrez l'écran blanc de test.
+Tenez les lunettes devant l'écran et tournez-les lentement de 90 degrés.
+Regardez si l'écran s'assombrit ; répétez sur un autre écran pour confirmer.
+@yuzsekli
+Expliquez quelles formes de monture peuvent équilibrer une forme de visage. Quelques questions courtes déterminent la forme du visage et montrent les formes adaptées.
+Formes de visage: Suggestions de montures pour visage ovale, rond, carré, en cœur et autres.
+Explication visuelle: Les formes adaptées et celles à choisir avec prudence, en dessins.
+Avec le client: Tournez l'écran et choisissez ensemble.
+Déterminez ensemble la forme du visage du client.
+Regardez les formes de monture proposées.
+Passez ensemble aux modèles adaptés du magasin.
+@guneskat
+Choisissez les bonnes lunettes de soleil pour chaque usage : conduite, mer, neige, ville, sport ou enfants. Catégorie 0–4, teintes et traitements, test de polarisation et options correctrices réunis.
+Choix par usage: La bonne catégorie, teinte et traitement pour chaque usage.
+Teintes et traitements: Voyez le même paysage avec des verres gris, bruns, verts, polarisants et miroirs.
+Liste de contrôle: Vérifiez avec le client l'étiquette, les UV, le marquage CE, la qualité du verre et la monture.
+Choisissez l'usage du client.
+Comparez les catégories et teintes proposées.
+Faites le test de polarisation si besoin et complétez la liste.
+@formuller
+Saisissez l'ordonnance une fois ; transposition, distance verre-œil, équivalent sphérique, décentrement, épaisseur et prisme s'affichent aussitôt en dessous.
+Un seul écran: Les calculs optiques courants à partir de la même ordonnance.
+Voir la formule: Touchez un résultat pour voir la formule et les étapes.
+Avec la monture: Saisissez l'écart pupillaire et la taille de la monture pour calculer décentrement et épaisseur.
+Saisissez l'ordonnance.
+Ajoutez l'écart pupillaire et la taille de la monture si besoin.
+Touchez un résultat pour voir la formule et l'explication.
+@lensmetre
+Estimez, pour s'entraîner, la puissance d'un verre de lunettes avec la caméra et une grille de points. La grille s'affiche sur un second écran ou sur papier imprimé à l'échelle 100 %.
+Lecture automatique: Le résultat s'affiche quand le verre reste stable au milieu de la grille.
+Écran ou papier: Ouvrez la grille sur un autre appareil, ou imprimez-la et vérifiez l'échelle avec une règle.
+Pour s'entraîner: Pour les verres unifocaux ; confirmez toujours le résultat avec un frontofocomètre.
+Ouvrez la grille sur un second écran ou imprimez-la.
+Mesurez d'abord sans lunettes, puis amenez le verre au centre entre le téléphone et la grille.
+Lisez le résultat quand la lecture est stable ; mesurez à nouveau pour l'autre verre.
+@cerceve
+Expliquez avec un dessin ce que signifient des nombres comme 52□18-140 sur la branche ou le pont d'une monture.
+Système boxing: Largeur du verre, pont et longueur de branche sur un dessin.
+Cote B et diamètre: À quoi servent les valeurs non imprimées sur la monture.
+Expliquer au client: Tournez l'écran et montrez-le avec des explications simples.
+Saisissez les trois nombres de la monture.
+Regardez le dessin et les explications.
+Ajoutez la cote B si vous voulez.
+@receteoku
+Apprenez ce que signifient SPH, CYL, AXE, ADD et prisme sur une ordonnance et entraînez-vous à écrire des ordonnances.
+Valeur par valeur: Le sens de chaque case, en mots simples.
+Exercices: Questions sur la lecture et l'écriture correcte d'une ordonnance.
+Transposition: Passez de la notation en cylindre positif à la notation en cylindre négatif.
+Saisissez une ordonnance ou choisissez un exemple.
+Lisez les explications.
+Résolvez les exercices.
+@lenskutu
+Expliquez ce que signifient BC, DIA, PWR, CYL et AX sur une boîte de lentilles de contact, avec une boîte 3D sans marque que vous pouvez tourner.
+Boîte 3D: Tournez la boîte avec le doigt et touchez l'étiquette lumineuse.
+Explication simple: Ce que signifie chaque valeur, court et clair.
+Sans marque: La boîte est illustrative et n'appartient à aucune marque.
+Tournez la boîte.
+Touchez l'étiquette qui vous intéresse.
+Lisez l'explication avec le client.
+@mesafe
+Mesurez avec la caméra avant votre distance de travail avec un téléphone, un livre ou un ordinateur et comparez-la à la plage habituelle pour cette activité.
+Mesure par caméra: Tenez l'appareil comme d'habitude ; la caméra avant mesure la distance.
+Par activité: Choisissez téléphone, livre, tablette ou ordinateur.
+Confidentialité: L'image ne quitte pas l'appareil et n'est pas enregistrée.
+Choisissez pour quoi vous mesurez.
+Tenez l'appareil dans votre posture habituelle.
+Lisez le résultat ; c'est une mesure approximative.
+@anizo
+Quand les deux yeux ont des corrections différentes, calculez la différence de taille d'image créée par les verres et le prisme vertical en regardant vers le bas.
+Différence de taille d'image: Un pourcentage approximatif, avec la distance verre-œil et les données du verre.
+Prisme vertical: La différence en lisant sous les centres optiques.
+Dessin: Un dessin agrandi pour voir facilement la différence.
+Saisissez la correction des deux yeux.
+Modifiez la distance verre-œil et le point de lecture si besoin.
+Examinez le résultat et l'explication.

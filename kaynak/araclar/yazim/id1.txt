@@ -1,0 +1,176 @@
+@studyo
+Tunjukkan lensa, jangan hanya menjelaskannya. Bandingkan lapisan, ketebalan, zona lensa progresif, lensa berwarna, dan lensa fotokromik secara langsung di layar.
+Lapisan berdampingan: Tunjukkan perbedaan antirefleksi, filter cahaya biru, dan lapisan lain dalam satu adegan dengan menggeser pegangan kuning.
+Lensa progresif dan kantor: Tunjukkan zona jauh, menengah, dan dekat, koridor sempit dan lebar, dalam adegan meja kerja dengan layar dan teks.
+Warna dan fotokromik: Abu-abu, cokelat, hijau, dan warna lain, serta animasi lensa fotokromik yang menggelap.
+Buka alat dan pilih topik: lapisan, ketebalan, progresif, atau warna.
+Hadapkan tablet ke pelanggan dan ubah adegan serta pilihan bersama.
+Bagikan ringkasan pilihan kepada pelanggan.
+@simulator
+Masukkan resep dan bingkai untuk melihat posisi lensa di bingkai, PD dan tinggi fitting, prisma akibat desentrasi, serta ketebalan tepi dalam satu layar.
+Efek prismatik: Saat pusat optik bergeser, prisma dihitung dengan aturan Prentice, memperhitungkan silinder dan aksis.
+Ketebalan tepi: Lihat tepi tertipis dan tertebal, dengan nilai perkiraan per indeks.
+Tata letak progresif: Tunjukkan zona lensa progresif di dalam bingkai sesuai tinggi fitting.
+Masukkan resep, PD, dan ukuran bingkai.
+Geser lensa di dalam bingkai; prisma dan ketebalan langsung diperbarui.
+Simpan hasilnya atau tambahkan ke berkas pelanggan.
+@musteridosya
+Catat resep, ukuran, dan pesanan per pelanggan. Pantau status pesanan, dapatkan pengingat saat jadwal penyerahan, dan siapkan PDF untuk pelanggan.
+Catatan pelanggan dan resep: Nama, kontak, resep, ukuran, dan detail opsional dalam satu berkas.
+Pelacakan pesanan: Ikuti setiap pesanan per tahap dan simpan tanggal penyerahan dengan pengingat.
+Tersimpan di perangkat: Catatan hanya ada di perangkat Anda, dengan perlindungan berkas.
+Tambahkan pelanggan baru serta masukkan resep dan ukuran.
+Buka pesanan dan perbarui statusnya langkah demi langkah.
+Saat penyerahan, siapkan PDF untuk pelanggan atau ekspor catatan Anda.
+@kalinlikkarsi
+Tunjukkan berdampingan seberapa tebal dan berat resep yang sama pada indeks 1.50, 1.60, 1.67, dan 1.74. Pelanggan melihat perbedaannya sendiri.
+Indeks berdampingan: Ketebalan tepi dan tengah serta perkiraan perbedaan berat sekilas.
+Sferis dan asferis: Bandingkan pengaruh desain asferis terhadap ketebalan.
+Berdasarkan bingkai: Masukkan ukuran bingkai dan PD untuk menghitung desentrasi dan diameter lensa minimum.
+Masukkan resep; jika perlu tambahkan ukuran bingkai dan PD.
+Bandingkan indeks berdampingan.
+Hadapkan layar ke pelanggan dan pilih bersama.
+@pdolcer
+Ukur PD, tinggi fitting, dan sudut pemakaian bingkai dengan kamera saat pelanggan memakai kacamata. Panduan suara membantu membawa kamera sejajar mata.
+PD dan tinggi fitting: Tanda pupil, jembatan, dan tepi bawah lensa dapat dikoreksi setelah foto diambil.
+Sudut pemakaian: Bantuan untuk sudut pantoskopik, lengkung bingkai, dan jarak verteks.
+Skala: Pada perangkat dengan Face ID, skala berasal dari sensor kedalaman kamera depan; dengan kamera belakang Anda memasukkan lebar bingkai.
+Atur bingkai di wajah pelanggan dan pegang ponsel tegak sejajar mata.
+Pelanggan melihat kamera; foto diambil otomatis saat sudah sejajar.
+Periksa tanda, koreksi bila perlu, dan simpan hasilnya.
+@tarayici
+Ambil bentuk lensa dari foto bingkai yang diambil dari depan. Masukkan ukuran dan resep untuk melihat ketebalan lensa dalam 3D pada model kepala.
+Bentuk dari foto: Ketuk bukaan lensa; kontur dilacak dan dapat dikoreksi manual.
+Peta ketebalan: Ketebalan tepi di setiap titik ditampilkan dengan warna.
+Pratinjau 3D: Putar hasil bersama bingkai dan model kepala untuk melihat dari segala sudut.
+Letakkan bingkai di latar datar, satu warna, dan kontras, lalu foto lurus dari depan.
+Ketuk bukaan lensa, lalu masukkan ukuran dan resep.
+Tinjau ketebalan dan tampilan 3D bersama pelanggan.
+@deneme
+Pilih model, warna, dan ukuran; bingkai muncul di wajah Anda pada kamera depan dengan ukuran mendekati nyata. Putar kepala untuk melihat posisi gagang.
+Mendekati ukuran nyata: Bingkai duduk di wajah sesuai ukuran yang dipilih.
+Sudut: Atur kemiringan bingkai untuk mengubah posisinya di wajah.
+Privasi: Gambar tidak keluar dari perangkat; hanya disimpan jika Anda mengambil dan membagikan foto.
+Buka alat dan pilih model, warna, dan ukuran bingkai.
+Pegang ponsel setinggi wajah, sekitar satu lengan jauhnya.
+Putar kepala ke kiri dan kanan, lalu ambil foto tampilan yang Anda suka.
+@gorus
+Tunjukkan dengan gambar ilustratif bagaimana penglihatan bisa berubah pada miopia, hipermetropia, astigmatisme, katarak, glaukoma, dan kondisi lain.
+Per kondisi: Bagaimana buram atau hilangnya penglihatan terjadi, dengan penjelasan sederhana untuk tiap kondisi.
+Berdampingan: Tunjukkan penglihatan normal dan yang terdampak dalam adegan yang sama.
+Berbagi: Bagikan gambar perbandingan kepada pelanggan atau pasien.
+Pilih kondisi yang ingin ditunjukkan.
+Ubah tingkat keparahan untuk menunjukkan perbedaan.
+Bagikan gambar bila perlu.
+@miyopikontrol
+Semua tentang lensa kontrol miopia di satu tempat: jelaskan teknologinya kepada orang tua, cek singkat kebiasaan anak, ikuti pemasangan langkah demi langkah, dan simpan berkas pemantauan.
+Perkenalkan lensa: Teknologi seperti DIMS, HALT, CARE, dan DOT berdampingan dengan diagram.
+Asisten pemasangan: Daftar periksa bingkai, pengukuran, penyetelan, dan penyerahan, diakhiri laporan pemasangan.
+Pemantauan dan halaman orang tua: Simpan nilai dari dokter per tanggal dan dapatkan pengingat kontrol.
+Tunjukkan lensa dan cara pemakaiannya kepada orang tua.
+Pilih bingkai, lalu selesaikan pengukuran dan penyerahan dengan asisten.
+Buka berkas pemantauan dan tambahkan nilai dari dokter di setiap kontrol.
+@mksimulator
+Menampilkan zona tengah jernih dan zona perawatan lensa kontrol miopia pada bingkai yang dimasukkan, dalam 2D dan 3D, serta mencantumkan hal yang perlu diperhatikan.
+Berdasarkan bingkai: Masukkan ukuran bingkai dan posisi pupil untuk melihat letak zona di bingkai.
+Catatan kesesuaian: Penilaian singkat seperti "tampak sesuai", "periksa hal ini", atau "tampak tidak sesuai".
+2D dan 3D: Zona lensa pada gambar dan pada tampilan 3D yang dapat diputar.
+Pilih desain lensa.
+Masukkan ukuran bingkai dan posisi pupil.
+Tinjau penilaian dan gambar; keputusan akhir diambil setelah pemeriksaan saat kacamata dipakai.
+@mavi
+Tunjukkan di layar perbedaan yang dihasilkan lensa filter cahaya biru. Pelanggan membandingkan tampilan dengan dan tanpa filter berdampingan.
+Berdampingan: Geser pegangan kuning untuk membandingkan dengan dan tanpa filter.
+Adegan layar: Adegan penggunaan komputer dan ponsel.
+Penjelasan sederhana: Apa fungsi filter, dengan kata-kata yang mudah dipahami pelanggan.
+Pilih adegan.
+Geser pegangan untuk menunjukkan perbedaan.
+Jawab pertanyaan pelanggan dengan teks penjelasan.
+@surucu
+Tunjukkan dengan adegan ilustratif silau lampu kendaraan dari depan di malam hari dan pengaruh lensa mengemudi terhadap kontras.
+Jalan malam: Bagaimana silau dan pantulan lampu memengaruhi penglihatan.
+Perbandingan: Lensa berlapis dan tanpa lapisan berdampingan dalam adegan yang sama.
+Kontras: Perbedaan saat senja dan hujan.
+Pilih adegan.
+Geser pegangan untuk membandingkan lensa.
+Bicarakan kebiasaan mengemudi pelanggan dan pilih bersama.
+@polarize
+Tunjukkan dalam hitungan detik dengan layar apakah kacamata hitam benar-benar terpolarisasi. Layar yang menggelap saat kacamata diputar 90 derajat di depannya adalah ciri filter polarisasi.
+Uji cepat: Buka layar uji putih dan putar kacamata di depannya.
+Jelaskan hasil: Catatan singkat arti menggelap, perubahan warna, atau tidak ada perubahan.
+Perbandingan: Tunjukkan lensa biasa dan lensa polarisasi berdampingan.
+Buka layar uji putih.
+Pegang kacamata di depan layar dan putar perlahan 90 derajat.
+Lihat apakah layar menggelap; ulangi di layar lain untuk memastikan.
+@yuzsekli
+Jelaskan bentuk bingkai mana yang dapat menyeimbangkan bentuk wajah. Beberapa pertanyaan singkat menentukan bentuk wajah dan menampilkan bentuk yang sesuai.
+Bentuk wajah: Saran bingkai untuk wajah oval, bulat, persegi, hati, dan lainnya.
+Penjelasan visual: Bentuk yang sesuai dan yang perlu dipilih dengan hati-hati, dalam gambar.
+Bersama pelanggan: Hadapkan layar dan pilih bersama.
+Tentukan bentuk wajah pelanggan bersama.
+Lihat bentuk bingkai yang disarankan.
+Lanjutkan bersama ke model yang sesuai di toko.
+@guneskat
+Pilih kacamata hitam yang tepat untuk setiap penggunaan: mengemudi, pantai, salju, kota, olahraga, atau anak-anak. Kategori 0–4, warna dan lapisan, uji polarisasi, serta pilihan berukuran dalam satu tempat.
+Pilihan per penggunaan: Kategori, warna, dan lapisan yang tepat untuk setiap penggunaan.
+Warna dan lapisan: Lihat pemandangan yang sama dengan lensa abu-abu, cokelat, hijau, polarisasi, dan cermin.
+Daftar periksa: Tinjau label, UV, CE, kualitas lensa, dan bingkai bersama pelanggan.
+Pilih penggunaan pelanggan.
+Bandingkan kategori dan warna yang disarankan.
+Lakukan uji polarisasi bila perlu dan lengkapi daftar periksa.
+@formuller
+Masukkan resep sekali; transposisi, verteks, ekuivalen sferis, desentrasi, ketebalan, dan prisma langsung muncul di bawahnya.
+Satu layar: Perhitungan optik umum dari resep yang sama.
+Lihat rumus: Ketuk hasil untuk melihat rumus dan langkahnya.
+Dengan bingkai: Masukkan PD dan ukuran bingkai untuk menghitung desentrasi dan ketebalan.
+Masukkan resep.
+Tambahkan PD dan ukuran bingkai bila perlu.
+Ketuk hasil untuk melihat rumus dan penjelasan.
+@lensmetre
+Perkirakan kekuatan lensa kacamata untuk latihan dengan kamera dan kisi titik. Kisi ditampilkan di layar kedua atau di kertas yang dicetak skala 100%.
+Pembacaan otomatis: Hasil muncul saat lensa diam di tengah kisi.
+Layar atau kertas: Buka kisi di perangkat lain, atau cetak dan periksa skalanya dengan penggaris.
+Untuk latihan: Untuk lensa fokus tunggal; selalu konfirmasi hasil dengan lensmeter.
+Buka kisi di layar kedua atau cetak.
+Ukur dulu tanpa kacamata, lalu bawa lensa ke tengah antara ponsel dan kisi.
+Lihat hasil saat pembacaan stabil; ukur lagi untuk lensa lainnya.
+@cerceve
+Jelaskan dengan gambar arti angka seperti 52□18-140 pada gagang atau jembatan bingkai.
+Sistem boxing: Lebar lensa, jembatan, dan panjang gagang dalam gambar.
+Ukuran B dan diameter: Kegunaan nilai yang tidak tercetak di bingkai.
+Jelaskan ke pelanggan: Hadapkan layar dan tunjukkan dengan penjelasan sederhana.
+Masukkan tiga angka pada bingkai.
+Lihat gambar dan penjelasannya.
+Tambahkan ukuran B bila perlu.
+@receteoku
+Pelajari arti SPH, CYL, AXIS, ADD, dan prisma pada resep, lalu berlatih menulis resep.
+Nilai per nilai: Arti setiap kolom dengan kata-kata sederhana.
+Latihan: Soal membaca dan menulis resep dengan benar.
+Transposisi: Beralih antara penulisan silinder plus dan minus.
+Masukkan resep atau pilih contoh.
+Baca penjelasannya.
+Kerjakan soal latihan.
+@lenskutu
+Jelaskan arti BC, DIA, PWR, CYL, dan AX pada kotak lensa kontak, pada kotak 3D tanpa merek yang dapat diputar.
+Kotak 3D: Putar kotak dengan jari dan ketuk label yang menyala.
+Penjelasan sederhana: Arti setiap nilai, singkat dan jelas.
+Tanpa merek: Kotak bersifat ilustratif dan bukan milik merek mana pun.
+Putar kotak.
+Ketuk label yang ingin diketahui.
+Baca penjelasan bersama pelanggan.
+@mesafe
+Ukur jarak kerja Anda ke ponsel, buku, atau komputer dengan kamera depan dan bandingkan dengan rentang biasa untuk aktivitas itu.
+Pengukuran kamera: Pegang perangkat seperti biasa; kamera depan mengukur jaraknya.
+Per aktivitas: Pilih ponsel, buku, tablet, atau komputer.
+Privasi: Gambar tidak keluar dari perangkat dan tidak disimpan.
+Pilih untuk apa Anda mengukur.
+Pegang perangkat dalam posisi biasa Anda.
+Baca hasilnya; ingat ini pengukuran perkiraan.
+@anizo
+Bila kedua mata memiliki resep berbeda, hitung perbedaan ukuran bayangan yang dihasilkan lensa kacamata dan prisma vertikal saat melihat ke bawah.
+Perbedaan ukuran bayangan: Persentase perkiraan dengan jarak verteks dan data lensa.
+Prisma vertikal: Perbedaan saat membaca di bawah pusat optik.
+Gambar: Gambar diperbesar agar perbedaannya mudah dilihat.
+Masukkan resep kedua mata.
+Ubah jarak verteks dan titik baca bila perlu.
+Tinjau hasil dan penjelasannya.

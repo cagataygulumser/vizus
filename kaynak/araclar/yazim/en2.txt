@@ -1,0 +1,200 @@
+@t-renk
+Colour vision screening tests together: red-green screening with genuine Ishihara plates, number reading with Stilling plates, shapes for children and D-15 colour arrangement.
+Genuine plates: Historical Ishihara and Stilling plates.
+For children: Circle, square, triangle and star for those who cannot read.
+D-15 arrangement: Standard and desaturated panels; confusion axis and severity.
+Use a glare-free room with light close to daylight.
+Choose a test and show the plates in order.
+Read the result and remember it is a screening test.
+@t-astigmat
+Astigmatism screening with clock-dial lines. If some lines look darker or sharper, that is a hint of possible astigmatism.
+One eye at a time: Each eye is tested with the other covered.
+Clock direction: Mark between which hours the darkest lines are.
+Plain result: The result is written in plain words.
+Look at the screen from about 1–1.5 metres in good light.
+Cover one eye and look at the centre of the dial, then repeat with the other eye.
+Mark the lines that look different and read the result.
+@t-amsler
+Amsler grid for the macula. While looking at the central dot, mark the squares that look wavy, faded or missing.
+One eye at a time: With reading glasses, one eye covered.
+Marking: Mark distorted areas on the grid with your finger.
+Follow-up: Save the result and compare over time.
+Hold it at reading distance in good light.
+Cover one eye and look at the central dot.
+Mark squares that look different and repeat with the other eye.
+@t-keskinlik
+Distance vision screening with the tumbling E. The front camera measures the distance and the letter resizes itself as the person moves closer or further away.
+Automatic distance: No need to set the distance.
+Direction: Mark the direction the arms of the E point to with arrows.
+One eye at a time: Right and left eyes in turn.
+Fix the device at eye level and step back about 1–2 metres.
+Cover one eye and mark the direction of the E.
+Repeat with the other eye and read the result.
+@t-sesli
+Say the digit on screen out loud; the front camera measures the distance and the digit size adjusts to it. A vision screening without touching the screen.
+Answer by voice: The microphone listens for the digit; if it is unavailable, answer by tapping.
+Distance measurement: The front camera measures how far the face is.
+Remote control: A second phone can serve as a remote.
+Rest the device at eye level and step back.
+Cover one eye and say the digit that appears.
+Repeat with the other eye and read the result.
+@t-yakin
+A near reading card that sizes the text for the reading distance. Choose the distance or let the front camera measure it.
+Size by distance: Text resizes as the device moves closer or further away.
+Line values: The approximate value of each line (such as 6/12) is shown.
+With or without glasses: Try it with reading glasses on if you have them.
+Choose the reading distance or turn on automatic mode.
+Hold the device at a comfortable reading distance.
+Mark the smallest line you can read.
+@t-kontrast
+Letters get fainter step by step; the faintest letter you can pick gives an idea of contrast sensitivity.
+Fading letters: Contrast drops at every level.
+Simple answer: Choose the letter you see; tap "I can't see it" when you can't.
+Right conditions: A bright screen and a well-lit room are recommended.
+Turn up the screen brightness and hold the device at arm's length (about 50 cm) at eye level.
+Choose the letter you see.
+When you can't pick a letter, finish and read the result.
+@t-duokrom
+Seeing whether the letters look sharper on the red or the green background gives an idea of the balance of the prescription.
+Red-green background: Letters in two colours side by side.
+One eye at a time: Tested with one eye covered.
+Explanation: A short note on what a sharper side may mean.
+Wearing glasses, look at the screen from a few metres away.
+Cover one eye and choose which side looks sharper.
+Repeat with the other eye.
+@t-kornokta
+Every eye has a small blind spot where the optic nerve leaves it. This experiment lets you notice your own blind spot by covering one eye and moving closer to the screen.
+Simple experiment: While looking at the cross, the circle beside it disappears at the right distance.
+Educational: Why the blind spot exists and that it is completely normal.
+One eye at a time: Try it with both eyes.
+Cover the left eye and look at the cross with the right eye.
+Without looking away, slowly move closer to and away from the screen.
+Notice the moment the circle disappears; repeat with the other eye.
+@t-baskin
+Find which of your eyes is dominant with two simple methods: the hand triangle and the pointing finger.
+Two methods: With a small target 3–5 metres away, explained step by step with drawings.
+Result: Right or left eye dominance; try the other method to confirm.
+Why it matters: Eye dominance is used in photography, shooting and monovision planning.
+Choose a small target in the distance (a socket, door handle or clock).
+With both eyes open, line up the target with your hands or finger, then close each eye in turn.
+Mark with which eye open the target stays in place.
+@t-ardil
+An afterimage experiment in opposite colours: look at the dot in the middle of a coloured picture for 25 seconds, then on the white area an image appears in opposite colours.
+Colour experiment: A fun way to show how the eye perceives colour.
+Several pictures: Repeat with a heart, a rainbow and other pictures.
+Educational: A short explanation of why afterimages appear.
+Look at the central dot, trying not to blink.
+When the time is up, notice the image that appears on the white area.
+Read the explanation and try another picture.
+@t-siralama
+Arrange the colour caps by hue. Scored in the D-15 layout used in clinics.
+Arrangement game: Drag the caps into order.
+D-15 score: Confusion axis and severity are calculated.
+Screening only: The result is interpreted by an eye doctor.
+Start from the reference cap.
+Arrange the caps by choosing the closest hue.
+Review the result and the diagram.
+@t-yarisma
+An eye health quiz: myths, anatomy, glasses and lenses, from a pool of 40 questions.
+Fun: For customers in the waiting area or for students.
+With explanations: The right answer to each question, briefly explained.
+Score: Your total at the end.
+Start the quiz.
+Answer the questions.
+Read the explanations and see your score.
+@t-kuru
+A short questionnaire about dry eye symptoms. How often symptoms occur is turned into a score.
+Short questions: Answered thinking of the past week.
+Score: An idea of the level of symptoms.
+Information: A plain note on when to see an eye doctor.
+Answer the questions in order.
+See your score.
+Read the result note.
+@t-yorgunluk
+A digital eye strain questionnaire that gives a score based on screen use and symptoms.
+Symptoms and habits: Questions cover both complaints and screen habits.
+Score: An idea of the level of strain.
+Tips: Short tips for the eyes at the screen.
+Answer the questions.
+See your score.
+Read the tips.
+@t-miyopi
+Gives an idea of a child's myopia risk level based on age, family history and daily habits.
+For parents: Simple questions and a clear result.
+Habits: Time outdoors, near work and screens.
+Information: It does not replace an examination; it reminds about regular check-ups.
+Answer the questions together with the parent.
+See the risk level.
+Share the result note with the parent.
+@t-glokom
+Glaucoma often has no symptoms. This questionnaire checks known risk factors with short questions.
+Risk factors: Age, family history and other factors.
+Plain result: An idea of the risk level.
+Reminder: Why regular eye examinations matter.
+Answer the questions.
+See the result.
+Note when to have an eye examination.
+@t-gece
+A short questionnaire about headlight glare and dazzle when driving at night.
+Night vision: Difficulties in the dark and with headlights.
+Score: The level of complaints.
+Information: A short note on driving lenses and examinations.
+Answer the questions.
+See your score.
+Read the result note.
+@t-alerji
+An eye allergy questionnaire covering itching, watering and seasonal complaints.
+Symptoms: Itching, redness and watering.
+Season: When complaints get worse.
+Information: The result is not a diagnosis.
+Answer the questions.
+See your score.
+Read the result note.
+@t-lens
+Checks contact lens hygiene and habits that increase the risk of infection.
+Habits: Wearing time, cleaning and contact with water.
+Risky behaviour: Which habits should change.
+Information: Short tips for lens wearers.
+Answer the questions.
+See the result.
+Share the tips with the lens wearer.
+@t-okuma
+A questionnaire about near vision complaints after the age of 40.
+Near vision: Complaints with reading, phones and screens.
+Score: An idea of the level of complaints.
+Information: A plain note on near correction options.
+Answer the questions.
+See your score.
+Read the result note.
+@t-diyabet
+A short check that reminds people with diabetes when their retinal examination is due.
+Follow-up: Date of the last eye examination and how long diabetes has been present.
+Reminder: An idea of when the next examination is due.
+Plain language: Easy to follow for patients and families.
+Answer the questions.
+See the result.
+Note the examination date.
+@t-uv
+Checks how much UV light your eyes get and your protection habits.
+Exposure: Time outdoors and the environment.
+Protection: Sunglasses and hat habits.
+Tips: Short notes on choosing sunglasses.
+Answer the questions.
+See the result.
+Read the tips.
+@t-ergonomi
+A checklist that scores your desk, screen and lighting from the eyes' point of view.
+Screen position: Distance, height and angle.
+Light: Reflections and room light.
+Score and tips: Short notes on what you can change.
+Go through the list at your workplace.
+See your score.
+Change your setup based on the tips.
+@t-muayene
+Shows the recommended interval for an eye examination by age and risk.
+By age: Recommended intervals from children to adults.
+Risk: Diabetes, family history and other factors.
+Plain result: A suggested time for the next examination.
+Enter age and situation.
+See the recommended interval.
+Note when the examination is due.

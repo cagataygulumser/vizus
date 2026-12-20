@@ -1,0 +1,176 @@
+@studyo
+Linzanı təsvir etmək əvəzinə göstərin. Örtükləri, qalınlığı, proqressiv linzanın zonalarını, rəngli və fotoxrom linzaları ekranda canlı müqayisə edin.
+Örtüklər yan-yana: Sarı tutacağı sürüşdürərək antirefleks, mavi işıq filtri və digər örtüklər arasındakı görünən fərqi bir səhnədə göstərin.
+Proqressiv və ofis linzaları: Uzaq, ara və yaxın zonaları, dar və geniş dəhlizləri ekran və mətn olan iş masası səhnəsində göstərin.
+Rənglər və fotoxromlar: Boz, qəhvəyi, yaşıl və rəngli tonlar, həmçinin fotoxrom linzanın tündləşmə animasiyası.
+Aləti açın və mövzu seçin: örtüklər, qalınlıq, proqressiv və ya rənglər.
+Planşeti müştəriyə çevirin, səhnəni və seçimləri birlikdə dəyişin.
+Seçimin xülasəsini müştəri ilə paylaşın.
+@simulator
+Resepti və çərçivəni daxil edin; linzanın çərçivədəki yerini, PD və montaj hündürlüyünü, desentrasiyanın yaratdığı prizmanı və kənar qalınlığını bir ekranda görün.
+Prizmatik təsir: Optik mərkəz sürüşdükdə prizma silindr və ox nəzərə alınmaqla Prentice qaydası ilə hesablanır.
+Kənar qalınlığı: Ən nazik və ən qalın kənarı, indeksə görə təxmini qiymətlərlə görün.
+Proqressiv yerləşmə: Proqressiv linzanın zonalarını montaj hündürlüyünə görə çərçivənin içində göstərin.
+Resepti, PD-ni və çərçivə ölçüsünü daxil edin.
+Linzanı çərçivənin içində sürüşdürün; prizma və qalınlıq dərhal yenilənir.
+Nəticəni yadda saxlayın və ya müştəri faylına əlavə edin.
+@musteridosya
+Reseptləri, ölçüləri və sifarişləri müştəri-müştəri qeyd edin. Sifarişin vəziyyətini izləyin, təhvil günü xatırlatma alın və müştəri üçün PDF hazırlayın.
+Müştəri və resept qeydləri: Ad, əlaqə, resept, ölçülər və istəyə bağlı məlumatlar bir faylda.
+Sifariş izləmə: Hər sifarişi mərhələlərlə izləyin, təhvil tarixini xatırlatma ilə saxlayın.
+Cihazda saxlanılır: Qeydlər yalnız cihazınızda, fayl qorunması ilə qalır.
+Yeni müştəri əlavə edin, resepti və ölçüləri daxil edin.
+Sifariş açın və vəziyyəti addım-addım yeniləyin.
+Təhvildə müştəri üçün PDF hazırlayın və ya qeydlərinizi ixrac edin.
+@kalinlikkarsi
+Eyni reseptin 1.50, 1.60, 1.67 və 1.74 indeksdə nə qədər qalın və ağır olacağını yan-yana göstərin. Müştəri fərqi öz gözü ilə görür.
+İndekslər yan-yana: Kənar və mərkəz qalınlığı və təxmini çəki fərqi bir baxışda.
+Sferik və asferik: Asferik dizaynın qalınlığa təsirini müqayisə edin.
+Çərçivəyə görə: Çərçivə ölçüsünü və PD-ni daxil edərək desentrasiyanı və minimum linza diametrini də hesablayın.
+Resepti daxil edin; istəsəniz çərçivə ölçüsünü və PD-ni əlavə edin.
+İndeksləri yan-yana müqayisə edin.
+Ekranı müştəriyə çevirin və birlikdə seçin.
+@pdolcer
+Müştəri eynəyi taxarkən PD-ni, montaj hündürlüyünü və çərçivənin taxılma bucaqlarını kamera ilə ölçün. Səsli istiqamətləndirmə kameranı göz səviyyəsinə gətirməyə kömək edir.
+PD və montaj hündürlüyü: Bəbək, körpü və linza alt xətti işarələri çəkilişdən sonra düzəldilə bilər.
+Taxılma bucaqları: Pantoskopik bucaq, çərçivə əyriliyi və verteks məsafəsi üçün köməkçi.
+Miqyas: Face ID olan cihazlarda miqyas ön kameranın dərinlik sensorundan gəlir; arxa kamerada çərçivə enini daxil edirsiniz.
+Çərçivəni müştərinin üzünə düzəldin, telefonu göz səviyyəsində dik tutun.
+Müştəri kameraya baxır; düzləndikdə foto avtomatik çəkilir.
+İşarələri yoxlayın, lazım olsa düzəldin və nəticəni yadda saxlayın.
+@tarayici
+Çərçivənin öndən çəkilmiş fotosundan linza formasını alın. Ölçünü və resepti daxil edərək linzanın nə qədər qalın olacağını baş modelində 3D görün.
+Fotodan forma: Linza boşluğuna toxunun; kontur çəkilir və əllə düzəldilə bilər.
+Qalınlıq xəritəsi: Hər nöqtədəki kənar qalınlığı rənglə göstərilir.
+3D önizləmə: Nəticəni çərçivə və baş modeli ilə fırladaraq hər bucaqdan görün.
+Çərçivəni düz, tək rəngli və ziddiyyətli fona qoyub düz öndən çəkin.
+Linza boşluğuna toxunun, ölçünü və resepti daxil edin.
+Qalınlığı və 3D görünüşü müştəri ilə birlikdə nəzərdən keçirin.
+@deneme
+Model, rəng və ölçü seçin; çərçivə ön kamerada üzünüzə real ölçüyə yaxın oturur. Qolların necə oturduğunu görmək üçün başınızı çevirin.
+Real ölçüyə yaxın: Çərçivə üzə seçdiyiniz ölçüdə oturur.
+Bucaqlar: Çərçivənin meylini tənzimləyərək üzdə oturuşunu dəyişin.
+Məxfilik: Görüntü cihazdan çıxmır; yalnız foto çəkib paylaşsanız saxlanılır.
+Aləti açın, çərçivə modelini, rəngini və ölçüsünü seçin.
+Telefonu üz səviyyəsində, təxminən bir qol məsafəsində tutun.
+Başınızı sağa-sola çevirin və bəyəndiyiniz görünüşün fotosunu çəkin.
+@gorus
+Miopiya, hipermetropiya, astiqmatizm, katarakta, qlaukoma və digər vəziyyətlərdə görmənin necə dəyişə biləcəyini nümunəvi təsvirlərlə göstərin.
+Vəziyyət-vəziyyət: Bulanıqlığın və ya görmə itkisinin necə yarandığı, hər vəziyyət üçün sadə izahla.
+Yan-yana: Normal və təsirlənmiş görməni eyni səhnədə göstərin.
+Paylaşma: Müqayisə təsvirini müştəri və ya pasiyentlə paylaşın.
+Göstərmək istədiyiniz vəziyyəti seçin.
+Fərqi göstərmək üçün şiddəti dəyişin.
+Lazım olsa təsviri paylaşın.
+@miyopikontrol
+Miopiya nəzarəti linzaları haqqında hər şey bir yerdə: texnologiyaları valideynlərə izah edin, uşağın vərdişlərini qısa yoxlayın, montajı addım-addım aparın və izləmə faylı saxlayın.
+Linzaları təqdim edin: DIMS, HALT, CARE və DOT kimi texnologiyalar sxemlərlə yan-yana.
+Montaj köməkçisi: Çərçivə, ölçmə, tənzimləmə və təhvil üçün siyahı və sonda montaj hesabatı.
+İzləmə və valideyn səhifəsi: Həkimin verdiyi qiymətləri tarixə görə saxlayın, yoxlama xatırlatmaları alın.
+Valideynlərə linzaları və necə taxıldığını göstərin.
+Çərçivəni seçin, ölçmə və təhvili köməkçi ilə tamamlayın.
+İzləmə faylı açın və hər yoxlamada həkimin qiymətlərini əlavə edin.
+@mksimulator
+Miopiya nəzarəti linzasının aydın mərkəzi zonasını və müalicə zonasını daxil etdiyiniz çərçivədə 2D və 3D göstərir, diqqət ediləcək məqamları sadalayır.
+Çərçivəyə görə: Çərçivə ölçüsünü və bəbəyin yerini daxil edin, zonaların çərçivədə necə yerləşdiyini görün.
+Uyğunluq qeydi: "Uyğun görünür", "bu məqamları yoxlayın" və ya "uyğun görünmür" kimi qısa qiymətləndirmə.
+2D və 3D: Linza zonaları çertyojda və fırladıla bilən 3D görünüşdə.
+Linza dizaynını seçin.
+Çərçivə ölçüsünü və bəbəyin yerini daxil edin.
+Qiymətləndirməni və çertyoju nəzərdən keçirin; son qərarı eynək taxılı halda yoxlama ilə verin.
+@mavi
+Mavi işıq filtrli linzanın yaratdığı fərqi ekranda göstərin. Müştəri filtrli və filtrsiz görünüşü yan-yana müqayisə edir.
+Yan-yana: Sarı tutacağı sürüşdürüb filtrli və filtrsizi müqayisə edin.
+Ekran səhnələri: Kompüter və telefon istifadəsi səhnələri.
+Sadə izah: Filtrin nə etdiyi müştərinin anlayacağı sözlərlə.
+Səhnə seçin.
+Fərqi göstərmək üçün tutacağı sürüşdürün.
+Müştərinin suallarını izah mətni ilə cavablandırın.
+@surucu
+Gecə qarşıdan gələn faraların parıltısını və sürücü linzalarının kontrasta təsirini nümunəvi səhnələrlə göstərin.
+Gecə yolu: Fara parıltısı və əkslərin görməyə necə təsir etdiyi.
+Müqayisə: Örtüklü və örtüksüz linzalar eyni səhnədə yan-yana.
+Kontrast: Alaqaranlıqda və yağışda fərq.
+Səhnə seçin.
+Linzaları müqayisə etmək üçün tutacağı sürüşdürün.
+Müştərinin sürücülük vərdişlərindən danışın və birlikdə seçin.
+@polarize
+Günəş eynəyinin həqiqətən polyarizə olub-olmadığını ekran vasitəsilə saniyələr içində göstərin. Eynək ekranın qarşısında 90 dərəcə çevrildikdə ekranın tündləşməsi polyarizə filtri üçün xarakterikdir.
+Sürətli test: Ağ test ekranını açın və eynəyi onun qarşısında çevirin.
+Nəticəni izah edin: Tündləşmə, rəng dəyişməsi və ya dəyişiklik olmamasının nə demək olduğuna dair qısa qeydlər.
+Müqayisə: Adi və polyarizə linzanı yan-yana göstərin.
+Ağ test ekranını açın.
+Eynəyi ekranın qarşısında tutun və yavaşca 90 dərəcə çevirin.
+Ekranın tündləşib-tündləşmədiyinə baxın; əmin olmaq üçün başqa ekranda təkrarlayın.
+@yuzsekli
+Hansı çərçivə formalarının üz formasını tarazlaya biləcəyini izah edin. Bir neçə qısa sual üz formasını müəyyən edir və uyğun formaları göstərir.
+Üz formaları: Oval, dəyirmi, kvadrat, ürək və digər formalar üçün çərçivə təklifləri.
+Vizual izah: Uyğun və diqqətlə seçilməli formalar çertyojlarla.
+Müştəri ilə: Ekranı çevirin və birlikdə seçin.
+Müştərinin üz formasını birlikdə müəyyən edin.
+Təklif olunan çərçivə formalarına baxın.
+Salondakı uyğun modellərə birlikdə keçin.
+@guneskat
+Hər istifadə üçün düzgün günəş eynəyini seçin: sürücülük, dəniz, qar, şəhər, idman və ya uşaqlar. Kateqoriya 0–4, rənglər və örtüklər, polyarizə testi və dərəcəli seçimlər bir yerdə.
+İstifadəyə görə seçim: Hər istifadə üçün düzgün kateqoriya, rəng və örtük.
+Rənglər və örtüklər: Eyni mənzərəni boz, qəhvəyi, yaşıl, polyarizə və güzgülü linzalarla görün.
+Yoxlama siyahısı: Etiket, UV, CE, linza keyfiyyəti və çərçivəni müştəri ilə nəzərdən keçirin.
+Müştərinin istifadəsini seçin.
+Təklif olunan kateqoriya və rəngləri müqayisə edin.
+Lazım olsa polyarizə testini edin və siyahını tamamlayın.
+@formuller
+Resepti bir dəfə daxil edin; transpozisiya, verteks, sferik ekvivalent, desentrasiya, qalınlıq və prizma nəticələri dərhal aşağıda görünür.
+Bir ekran: Eyni reseptdən ən çox istifadə olunan optik hesablamalar.
+Düsturu görün: Düsturu və addımları görmək üçün nəticəyə toxunun.
+Çərçivə ilə: PD və çərçivə ölçüsünü daxil edərək desentrasiyanı və qalınlığı hesablayın.
+Resepti daxil edin.
+Lazım olsa PD və çərçivə ölçüsünü əlavə edin.
+Düsturu və izahı görmək üçün nəticəyə toxunun.
+@lensmetre
+Eynək linzasının dərəcəsini təlim məqsədilə kamera və nöqtəli torla təxmin edin. Tor ikinci ekranda və ya 100% miqyasda çap olunmuş kağızdadır.
+Avtomatik oxuma: Linza torun ortasında sabit qaldıqda nəticə görünür.
+Ekran və ya kağız: Toru başqa cihazda açın və ya çap edib miqyası xətkeşlə yoxlayın.
+Təlim üçün: Tək fokuslu linzalar üçündür; nəticəni həmişə linzametrlə təsdiqləyin.
+Toru ikinci ekranda açın və ya çap edin.
+Əvvəlcə eynəksiz ölçün, sonra linzanı telefonla tor arasında mərkəzə gətirin.
+Oxuma sabitləşəndə nəticəni görün; digər linza üçün yenidən ölçün.
+@cerceve
+Çərçivənin qolunda və ya körpüsündə olan 52□18-140 kimi rəqəmlərin nə demək olduğunu çertyojla izah edin.
+Boxing sistemi: Linza eni, körpü və qol uzunluğu çertyojda.
+B ölçüsü və diametr: Çərçivədə yazılmayan qiymətlər nə üçündür.
+Müştəriyə izah: Ekranı çevirin və sadə izahlarla göstərin.
+Çərçivədəki üç rəqəmi daxil edin.
+Çertyoja və izahlara baxın.
+İstəsəniz B ölçüsünü əlavə edin.
+@receteoku
+Reseptdəki SPH, CYL, AXIS, ADD və prizmanın nə demək olduğunu öyrənin və resept yazmağı məşq edin.
+Qiymət-qiymət: Hər xananın mənası sadə sözlərlə.
+Məşq: Resepti oxumaq və düzgün yazmaq üzrə suallar.
+Transpozisiya: Müsbət və mənfi silindr yazılışı arasında keçin.
+Resept daxil edin və ya nümunə seçin.
+İzahları oxuyun.
+Məşq suallarını həll edin.
+@lenskutu
+Kontakt linza qutusundakı BC, DIA, PWR, CYL və AX-ın nə demək olduğunu fırladıla bilən markasız 3D qutu üzərində izah edin.
+3D qutu: Qutunu barmağınızla çevirin və işıqlanan etiketə toxunun.
+Sadə izah: Hər qiymətin mənası qısa və aydın.
+Markasız: Qutu nümunəvidir və heç bir markaya aid deyil.
+Qutunu çevirin.
+Maraqlandığınız etiketə toxunun.
+İzahı müştəri ilə birlikdə oxuyun.
+@mesafe
+Telefona, kitaba və ya kompüterə iş məsafənizi ön kamera ilə ölçün və həmin iş üçün adi aralıqla müqayisə edin.
+Kamera ilə ölçmə: Cihazı adətən tutduğunuz kimi tutun; ön kamera məsafəni ölçür.
+İşə görə: Telefon, kitab, planşet və ya kompüter seçin.
+Məxfilik: Görüntü cihazdan çıxmır və saxlanılmır.
+Nə üçün ölçdüyünüzü seçin.
+Cihazı adi duruşunuzda tutun.
+Nəticəni oxuyun; bunun təxmini ölçmə olduğunu unutmayın.
+@anizo
+İki gözün resepti fərqli olduqda eynək linzalarının yaratdığı təsvir ölçüsü fərqini və aşağı baxarkən şaquli prizmanı hesablayın.
+Təsvir ölçüsü fərqi: Verteks məsafəsi və linza məlumatları ilə təxmini faiz.
+Şaquli prizma: Optik mərkəzlərin altından oxuyarkən fərq.
+Çertyoj: Fərqi asan görmək üçün böyüdülmüş çertyoj.
+Hər iki gözün reseptini daxil edin.
+Lazım olsa verteks məsafəsini və oxu nöqtəsini dəyişin.
+Nəticəni və izahı nəzərdən keçirin.

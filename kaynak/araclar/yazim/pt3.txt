@@ -1,0 +1,168 @@
+@esel
+Transforme um tablet ou monitor em tabela de acuidade. Os optotipos são calculados para a distância de teste informada e para a sua tela; cada linha mostra os valores decimal, Snellen e logMAR.
+Calibrada pela distância: Informe a distância de teste; a altura dos optotipos é calculada para ela.
+Vários optotipos: Letras e formas para crianças que ainda não leem; fundo vermelho-verde.
+Controle remoto: Um segundo celular como controle muda a linha ao lado do paciente (PRO).
+Abra a tabela e informe a distância de teste.
+Posicione o aparelho a essa distância, na altura dos olhos do paciente.
+Mude as linhas durante a leitura; se precisar, use um segundo celular como controle.
+@fiks
+Alvos de fixação chamativos e em movimento para manter a atenção no exame, principalmente com crianças. Ajudam a observar fixação, seguimento e sacadas.
+Vários movimentos: Parado, horizontal, vertical, circular, em oito e saltando.
+Reflexo de perto: Um alvo que cresce e diminui.
+Sinal sonoro: Um bipe curto a cada salto do alvo.
+Escolha o alvo e o movimento.
+Segure o aparelho diante do paciente.
+Observe o seguimento e os movimentos oculares.
+@pupil
+Luz de exame e régua de pupila. Informe o diâmetro das duas pupilas na luz e na penumbra e veja em qual luz a anisocoria aumenta.
+Régua de pupila: Círculos em tamanho real na tela.
+Luz de exame: A tela como fonte de luz.
+Nota sobre anisocoria: Uma indicação curta de se a diferença aumenta no claro ou no escuro.
+Abra a régua e segure-a ao lado da pupila.
+Informe os dois diâmetros na luz e na penumbra.
+Leia a nota e avalie junto com o exame clínico.
+@alan
+Triagem supralimiar do campo visual no tablet. O paciente olha para a marca central e toca ao ver uma luz na periferia.
+Estímulo definido: Tamanho e duração do estímulo são fixos; pontos perdidos são testados de novo.
+Olho por olho: O outro olho é coberto; a distância aparece na tela.
+Mapa de resultado: Pontos vistos e perdidos em um mapa.
+Posicione o paciente na distância indicada e cubra um olho.
+Peça que olhe para a marca central e toque ao ver a luz.
+Analise o resultado; é uma triagem.
+@gonyo
+Aprenda a graduar o ângulo da câmara anterior em um olho paramétrico: mude a inserção da íris, a abertura do ângulo e o perfil da íris e compare o corte com a vista gonioscópica.
+Graduação: Sistemas de Spaeth, Shaffer e Scheie.
+Indentação: Veja como a imagem gonioscópica muda com a indentação.
+Prática: Avalie a vista, escolha o grau e confira a resposta.
+Observe a vista gonioscópica.
+Faça a indentação se necessário.
+Escolha o grau e confira a resposta; o corte se abre.
+@damar
+Processamento de imagem que destaca vasos superficiais na imagem da câmera. Para fins de ensino; não é usado para diagnóstico ou procedimentos.
+Canal e contraste: Ajuste canal de cor, contraste e espessura das linhas.
+Luz e congelar: Acenda a luz, congele a imagem e salve.
+Comparação: Imagem realçada e original lado a lado.
+Abra a câmera traseira.
+Segure a câmera perpendicular à pele, a 10–20 cm.
+Ajuste canal e contraste até a imagem mais clara.
+@nistagmus
+Grave os movimentos oculares com a câmera ou abra um vídeo; a partir da posição da íris são gerados um gráfico de posição ocular e valores de fases rápidas e velocidade da fase lenta.
+Gráfico de posição ocular: O movimento ao longo do tempo.
+Medidas: Frequência dos batimentos, fases rápidas e velocidade da fase lenta.
+Gravação ou vídeo: Gravação ao vivo ou vídeo da galeria.
+Segure o celular a 25–35 cm do rosto, na altura dos olhos e com boa luz.
+Com a cabeça parada, grave por pelo menos 5 segundos.
+Analise o gráfico e os valores junto com o exame clínico.
+@kirpma
+Conta as piscadas espontâneas com a câmera: piscadas por minuto e tempo entre piscadas. Útil na avaliação do olho seco.
+Contagem de piscadas: Piscadas por minuto e intervalo entre elas.
+Valores de referência: Com fontes citadas.
+Privacidade: A imagem é processada no aparelho.
+Posicione a pessoa de frente para a câmera.
+Meça por pelo menos 2 minutos.
+Repita nas mesmas condições e compare.
+@okn
+Use a tela como tambor optocinético: ajuste direção, velocidade e largura das faixas, passe para tela cheia e observe a resposta.
+Faixas ajustáveis: Direção, velocidade e largura das faixas.
+Resposta esperada: A direção das fases lenta e rápida na tela.
+Tela cheia: Segure o tablet diante do paciente como um tambor.
+Escolha direção e velocidade.
+Passe para tela cheia e segure o tablet diante do paciente.
+Compare a resposta nas duas direções.
+@worth
+O teste das 4 luzes de Worth na tela. O paciente usa óculos vermelho-verde e diz quantos pontos vê; o significado de cada resposta possível é explicado.
+Alvo na tela: Quatro pontos, vermelhos e verdes.
+Respostas: Explicações sobre fusão, supressão e diplopia.
+Distância: Para longe e perto.
+Coloque os óculos vermelho-verde no paciente (lente vermelha à direita).
+Pergunte quantos pontos e de quais cores ele vê.
+Escolha a resposta e leia a explicação.
+@parks
+Ajuda para o teste dos três passos de Parks-Bielschowsky, para encontrar o músculo parético no desvio vertical por paralisia de um único músculo.
+Três passos: Cada resposta exclui músculos.
+Exclusão visual: Os oito músculos cicloverticais esmaecem no esquema.
+Notas: Quando o teste vale e quando não vale.
+Escolha qual olho está mais alto na posição primária.
+Escolha a direção do olhar em que o desvio aumenta.
+Escolha a resposta à inclinação da cabeça e leia o resultado.
+@sasilik
+Aprenda o teste de cobertura e o de cobertura-descobertura em esquema e explique-os aos pacientes.
+Tropia e foria: Os movimentos dos olhos ao cobrir são animados.
+Passo a passo: Qual olho se move e como, explicado a cada cobertura.
+Ensino: Para estudantes e para orientar pacientes.
+Escolha o tipo de desvio.
+Alterne a cobertura entre os olhos.
+Observe os movimentos e leia a explicação.
+@desat
+Teste de dessaturação do vermelho: compare a saturação do vermelho entre os dois olhos ou entre as duas metades do campo visual.
+Três métodos: Alvo único, dois quadrados e comparação com referência.
+Uso: Notas sobre cada método.
+Comparação subjetiva: As cores da tela não são padronizadas; o resultado é complementar.
+Escolha um método.
+Peça ao paciente que cubra um olho de cada vez e compare o vermelho.
+Anote a resposta.
+@iol
+Mostre aos pacientes como diferentes lentes intraoculares afetam a visão: monofocal, EDOF, trifocal e outras.
+Distância por distância: Nitidez para longe, intermediária e perto.
+Vista noturna: Uma representação ilustrativa de halos e ofuscamento.
+Comparação: Ao lado da visão com catarata e de outras lentes.
+Escolha o tipo de lente.
+Mude a distância para mostrar a vista.
+Converse sobre as opções conforme as expectativas do paciente.
+@defokus
+Mostre em uma tabela de leitura como fica a visão na distância de trabalho escolhida, com curvas de desfoco publicadas de diferentes desenhos de lentes intraoculares.
+Dados publicados: Curvas de documentos oficiais.
+Escolha a distância: A câmera frontal pode medir a distância do celular ao rosto.
+Comparação: Outras lentes, esmaecidas, no mesmo gráfico.
+Escolha o desenho da lente.
+Escolha a distância ou deixe a câmera frontal medir.
+Analise a vista da tabela e a curva.
+@reksis
+Treino de destreza para capsulorrexe. Desenhe um círculo centrado e fechado com o diâmetro-alvo; diâmetro, circularidade e descentramento são avaliados.
+Pontuação: Até 100, por diâmetro, circularidade e descentramento.
+Retorno: Riscos de uma rexe pequena ou que escapa para a periferia.
+Repetir: Treine com diferentes diâmetros-alvo.
+Escolha o diâmetro-alvo.
+Desenhe o círculo com o dedo ou uma caneta.
+Leia a pontuação e o retorno.
+@indirekt
+Aprenda a ler a imagem invertida e espelhada da oftalmoscopia indireta. Incline o celular para explorar a periferia.
+Imagem invertida: A imagem girada 180° na lupa.
+Posições do relógio: Relativas à direção do olhar do examinador.
+Prática: Alterne entre imagem direita e invertida.
+Abra a ferramenta e escolha uma região.
+Incline o celular para explorar a periferia.
+Encontre a posição real da estrutura vista.
+@kamera
+Encoste o celular na ocular da lâmpada de fenda para fotografar o segmento anterior. Anel de alinhamento, zoom, luz e fotos com olho e data.
+Alinhamento: Um anel para centralizar com precisão na ocular.
+Captura: Fotos identificadas com olho e data.
+Privacidade: As fotos são apagadas ao sair da ferramenta; compartilhe para guardá-las.
+Primeiro foque a lâmpada de fenda com seu próprio olho.
+Leve a câmera do celular ao centro da ocular, a cerca de 1–2 cm.
+Tire a foto e compartilhe para guardá-la.
+@cizim
+Desenhe achados com o dedo em um esquema de córnea ou fundo de olho. Posições do relógio e marcas nasal–temporal facilitam a localização.
+Códigos de cor: As cores usuais de desenho estão prontas.
+Esquemas: Córnea e fundo de olho.
+Compartilhar: Compartilhe o desenho para guardá-lo.
+Escolha o esquema.
+Escolha cor e espessura e desenhe o achado.
+Compartilhe o desenho; não adicione o nome do paciente.
+@muayenenotu
+Uma nota rápida de exame com modelo para acuidade visual, refração, pressão intraocular e achados dos segmentos anterior e posterior. Compartilhe como PDF ou imprima.
+Modelo: Os campos usuais estão prontos.
+PDF: Compartilhe a nota como PDF ou imprima.
+No aparelho: As notas ficam só neste aparelho, com proteção de arquivos.
+Crie uma nova nota.
+Preencha os achados no modelo.
+Compartilhe como PDF ou imprima.
+@icd
+Procure códigos de diagnóstico CID-10 para doenças oculares. Toque em um código para copiá-lo.
+Busca: Por diagnóstico ou código.
+Capítulos: Códigos organizados por capítulo.
+Cópia rápida: Um toque copia para a área de transferência.
+Digite o diagnóstico ou os primeiros caracteres do código.
+Encontre o código na lista.
+Toque para copiar.

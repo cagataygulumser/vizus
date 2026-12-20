@@ -1,0 +1,168 @@
+@esel
+Transformez une tablette ou un écran en échelle d'acuité. Les optotypes sont calculés pour la distance d'examen saisie et pour votre écran ; chaque ligne affiche les valeurs décimale, Snellen et logMAR.
+Calibrée sur la distance: Saisissez la distance d'examen ; la hauteur des optotypes est calculée pour elle.
+Plusieurs optotypes: Lettres et formes pour les enfants qui ne lisent pas encore ; fond rouge-vert.
+Télécommande: Un second téléphone en télécommande change la ligne depuis le côté du patient (PRO).
+Ouvrez l'échelle et saisissez la distance d'examen.
+Placez l'appareil à cette distance, à hauteur des yeux du patient.
+Changez de ligne pendant la lecture ; utilisez si besoin un second téléphone comme télécommande.
+@fiks
+Des cibles de fixation attrayantes et mobiles pour garder l'attention pendant l'examen, surtout chez l'enfant. Elles aident à observer la fixation, la poursuite et les saccades.
+Mouvements variés: Immobile, horizontal, vertical, circulaire, en huit et par sauts.
+Réflexe de près: Une cible qui grandit et rétrécit.
+Signal sonore: Un bip court à chaque saut de la cible.
+Choisissez la cible et le mouvement.
+Tenez l'appareil devant le patient.
+Observez la poursuite et les mouvements oculaires.
+@pupil
+Lumière d'examen et réglette pupillaire. Saisissez le diamètre des deux pupilles en lumière vive et en lumière tamisée et voyez dans quelle lumière l'anisocorie augmente.
+Réglette pupillaire: Des cercles en taille réelle à l'écran.
+Lumière d'examen: L'écran comme source de lumière.
+Note sur l'anisocorie: Une courte indication si la différence augmente à la lumière ou dans l'obscurité.
+Ouvrez la réglette et tenez-la à côté de la pupille.
+Saisissez les deux diamètres en lumière vive et tamisée.
+Lisez la note et interprétez-la avec l'examen clinique.
+@alan
+Dépistage supraliminaire du champ visuel sur tablette. Le patient regarde le repère central et touche l'écran dès qu'il voit une lumière en périphérie.
+Stimulus défini: Taille et durée du stimulus fixes ; les points manqués sont retestés.
+Œil par œil: L'autre œil est caché ; la distance est indiquée à l'écran.
+Carte de résultat: Points vus et manqués sur une carte.
+Installez le patient à la distance indiquée et cachez un œil.
+Demandez-lui de regarder le repère central et de toucher dès qu'il voit la lumière.
+Examinez le résultat ; il s'agit d'un dépistage.
+@gonyo
+Apprenez à grader l'angle irido-cornéen sur un œil paramétrique : modifiez l'insertion de l'iris, l'ouverture de l'angle et le profil de l'iris et comparez la coupe à la vue gonioscopique.
+Gradation: Systèmes de Spaeth, Shaffer et Scheie.
+Indentation: Voyez comment l'image gonioscopique change avec l'indentation.
+Entraînement: Évaluez la vue, choisissez le grade et vérifiez la réponse.
+Regardez la vue gonioscopique.
+Indentez si besoin.
+Choisissez le grade et vérifiez la réponse ; la coupe s'ouvre.
+@damar
+Un traitement d'image qui fait ressortir les vaisseaux superficiels dans l'image de la caméra. À visée pédagogique ; ne sert ni au diagnostic ni aux gestes.
+Canal et contraste: Réglez le canal de couleur, le contraste et l'épaisseur des traits.
+Lumière et arrêt sur image: Allumez la lampe, figez l'image et enregistrez-la.
+Comparaison: Image traitée et originale côte à côte.
+Ouvrez la caméra arrière.
+Tenez la caméra perpendiculaire à la peau, à 10–20 cm.
+Réglez canal et contraste pour obtenir l'image la plus nette.
+@nistagmus
+Enregistrez les mouvements oculaires avec la caméra ou ouvrez une vidéo ; la position de l'iris donne un graphique de position oculaire et des valeurs sur les phases rapides et la vitesse de la phase lente.
+Graphique de position: Le mouvement dans le temps.
+Mesures: Fréquence des secousses, phases rapides et vitesse de la phase lente.
+Enregistrement ou vidéo: Enregistrement en direct ou vidéo de la photothèque.
+Tenez le téléphone à 25–35 cm du visage, à hauteur des yeux et avec un bon éclairage.
+Tête immobile, enregistrez au moins 5 secondes.
+Examinez le graphique et les valeurs avec l'examen clinique.
+@kirpma
+Compte les clignements spontanés avec la caméra : clignements par minute et temps entre deux clignements. Utile pour évaluer la sécheresse oculaire.
+Comptage: Clignements par minute et intervalle entre eux.
+Valeurs de référence: Avec les sources citées.
+Confidentialité: L'image est traitée sur l'appareil.
+Installez la personne face à la caméra.
+Mesurez pendant au moins 2 minutes.
+Recommencez dans les mêmes conditions et comparez.
+@okn
+Utilisez l'écran comme tambour optocinétique : réglez la direction, la vitesse et la largeur des bandes, passez en plein écran et observez la réponse.
+Bandes réglables: Direction, vitesse et largeur des bandes.
+Réponse attendue: La direction des phases lente et rapide à l'écran.
+Plein écran: Tenez la tablette devant le patient comme un tambour.
+Choisissez la direction et la vitesse.
+Passez en plein écran et tenez la tablette devant le patient.
+Comparez la réponse dans les deux directions.
+@worth
+Le test des 4 points de Worth à l'écran. Le patient porte des lunettes rouge-vert et dit combien de points il voit ; le sens de chaque réponse possible est expliqué.
+Cible à l'écran: Quatre points, rouges et verts.
+Réponses: Explications sur la fusion, la neutralisation et la diplopie.
+Distance: Pour la vision de loin et de près.
+Faites porter au patient les lunettes rouge-vert (verre rouge à droite).
+Demandez combien de points il voit et de quelles couleurs.
+Choisissez la réponse et lisez l'explication.
+@parks
+Une aide pour le test en trois étapes de Parks-Bielschowsky, afin de trouver le muscle parétique dans une déviation verticale due à la paralysie d'un seul muscle.
+Trois étapes: Chaque réponse élimine des muscles.
+Élimination visuelle: Les huit muscles cyclo-verticaux s'estompent sur le schéma.
+Remarques: Quand le test s'applique et quand il ne s'applique pas.
+Choisissez quel œil est le plus haut en position primaire.
+Choisissez la direction du regard où la déviation augmente.
+Choisissez la réponse à l'inclinaison de la tête et lisez le résultat.
+@sasilik
+Apprenez le test de l'écran unilatéral et alterné sur un schéma et expliquez-les aux patients.
+Tropie et phorie: Les mouvements des yeux pendant l'occlusion sont animés.
+Pas à pas: Quel œil bouge et comment, expliqué à chaque occlusion.
+Enseignement: Pour les étudiants et pour informer les patients.
+Choisissez le type de déviation.
+Alternez l'occlusion entre les yeux.
+Observez les mouvements et lisez l'explication.
+@desat
+Test de désaturation du rouge : comparez la saturation du rouge entre les deux yeux ou entre les deux moitiés du champ visuel.
+Trois méthodes: Cible unique, deux carrés et comparaison avec une référence.
+Utilisation: Des notes sur chaque méthode.
+Comparaison subjective: Les couleurs d'écran ne sont pas normalisées ; le résultat est complémentaire.
+Choisissez une méthode.
+Demandez au patient de cacher un œil après l'autre et de comparer le rouge.
+Notez la réponse.
+@iol
+Montrez aux patients comment différents implants intraoculaires influencent la vision : monofocal, EDOF, trifocal et autres.
+Distance par distance: Netteté de loin, en intermédiaire et de près.
+Vue de nuit: Une représentation indicative des halos et de l'éblouissement.
+Comparaison: À côté de la vision avec cataracte et d'autres implants.
+Choisissez le type d'implant.
+Changez la distance pour montrer la vue.
+Discutez des options selon les attentes du patient.
+@defokus
+Montrez sur une échelle de lecture à quoi ressemble la vision à la distance de travail choisie, à partir de courbes de défocalisation publiées pour différents modèles d'implants.
+Données publiées: Courbes issues de documents officiels.
+Choix de la distance: La caméra avant peut mesurer la distance entre le téléphone et le visage.
+Comparaison: Les autres implants, estompés, sur le même graphique.
+Choisissez le modèle d'implant.
+Choisissez la distance ou laissez la caméra avant la mesurer.
+Examinez la vue de l'échelle et la courbe.
+@reksis
+Entraînement à la dextérité pour le capsulorhexis. Tracez un cercle centré et fermé au diamètre cible ; diamètre, circularité et décentrement sont évalués.
+Score: Sur 100, pour le diamètre, la circularité et le décentrement.
+Retour: Risques d'un rhexis trop petit ou qui file vers la périphérie.
+Répéter: Entraînez-vous avec différents diamètres cibles.
+Choisissez le diamètre cible.
+Tracez le cercle au doigt ou au stylet.
+Lisez le score et le retour.
+@indirekt
+Apprenez à lire l'image inversée de l'ophtalmoscopie indirecte. Inclinez le téléphone pour explorer la périphérie.
+Image inversée: L'image tournée de 180° dans la lentille.
+Positions horaires: Par rapport à la direction du regard de l'examinateur.
+Entraînement: Basculez entre image droite et inversée.
+Ouvrez l'outil et choisissez une zone.
+Inclinez le téléphone pour explorer la périphérie.
+Trouvez la position réelle de la structure observée.
+@kamera
+Placez le téléphone sur l'oculaire de la lampe à fente pour photographier le segment antérieur. Anneau d'alignement, zoom, lumière et photos avec œil et date.
+Alignement: Un anneau pour centrer précisément sur l'oculaire.
+Prise de vue: Photos marquées de l'œil et de la date.
+Confidentialité: Les photos sont supprimées à la sortie de l'outil ; partagez-les pour les garder.
+Faites d'abord la mise au point de la lampe à fente avec votre propre œil.
+Placez la caméra du téléphone au centre de l'oculaire, à environ 1–2 cm.
+Prenez la photo et partagez-la pour la garder.
+@cizim
+Dessinez les observations au doigt sur un schéma de cornée ou de fond d'œil. Les positions horaires et les repères nasal–temporal facilitent la localisation.
+Codes couleur: Les couleurs de dessin habituelles sont prêtes.
+Schémas: Cornée et fond d'œil.
+Partager: Partagez le dessin pour le garder.
+Choisissez le schéma.
+Choisissez la couleur et l'épaisseur et dessinez l'observation.
+Partagez le dessin ; n'ajoutez pas le nom du patient.
+@muayenenotu
+Une note d'examen rapide avec un modèle pour l'acuité visuelle, la réfraction, la pression intraoculaire et les observations des segments antérieur et postérieur. Partage en PDF ou impression.
+Modèle: Les champs habituels sont prêts.
+PDF: Partagez la note en PDF ou imprimez-la.
+Sur l'appareil: Les notes restent sur cet appareil, avec protection des fichiers.
+Créez une nouvelle note.
+Remplissez le modèle avec les observations.
+Partagez-la en PDF ou imprimez-la.
+@icd
+Recherchez les codes diagnostiques CIM-10 des maladies oculaires. Touchez un code pour le copier.
+Recherche: Par diagnostic ou par code.
+Chapitres: Codes classés par chapitre.
+Copie rapide: Un toucher copie dans le presse-papiers.
+Saisissez le diagnostic ou les premiers caractères du code.
+Trouvez le code dans la liste.
+Touchez pour copier.

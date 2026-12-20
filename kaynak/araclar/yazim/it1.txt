@@ -1,0 +1,176 @@
+@studyo
+Mostra la lente invece di descriverla. Confronta trattamenti, spessore, le zone di una lente progressiva, lenti colorate e fotocromatiche dal vivo sullo schermo.
+Trattamenti a confronto: Mostra la differenza visibile tra antiriflesso, filtro luce blu e altri trattamenti in un'unica scena, trascinando la maniglia gialla.
+Progressive e da ufficio: Mostra le zone per lontano, intermedio e vicino, corridoi stretti e larghi, in una scena da scrivania con schermo e testo.
+Colorazioni e fotocromatiche: Grigio, marrone, verde e colori, più un'animazione della lente fotocromatica che si scurisce.
+Apri lo strumento e scegli un argomento: trattamenti, spessore, progressive o colorazioni.
+Gira il tablet verso il cliente e cambiate insieme scena e opzioni.
+Condividi con il cliente un riepilogo della scelta.
+@simulator
+Inserisci la prescrizione e la montatura per vedere su un'unica schermata la posizione della lente nella montatura, DP e altezza di montaggio, il prisma dovuto al decentramento e lo spessore del bordo.
+Effetto prismatico: Quando il centro ottico si sposta, il prisma è calcolato con la regola di Prentice, tenendo conto di cilindro e asse.
+Spessore del bordo: Vedi il bordo più sottile e quello più spesso, con valori approssimativi per indice.
+Schema progressivo: Mostra le zone della lente progressiva nella montatura in base all'altezza di montaggio.
+Inserisci prescrizione, DP e misura della montatura.
+Sposta la lente nella montatura; prisma e spessore si aggiornano subito.
+Salva il risultato o aggiungilo alla scheda del cliente.
+@musteridosya
+Registra prescrizioni, misure e ordini cliente per cliente. Segui lo stato dell'ordine, ricevi un promemoria alla data di consegna e prepara un PDF per il cliente.
+Schede clienti e prescrizioni: Nome, contatti, prescrizione, misure e dettagli facoltativi in un'unica scheda.
+Gestione ordini: Segui ogni ordine nelle sue fasi e tieni la data di consegna con un promemoria.
+Sul dispositivo: I dati restano solo sul tuo dispositivo, con protezione dei file.
+Aggiungi un cliente e inserisci prescrizione e misure.
+Apri un ordine e aggiorna lo stato passo dopo passo.
+Alla consegna prepara un PDF per il cliente o esporta i tuoi dati.
+@kalinlikkarsi
+Mostra affiancati spessore e peso della stessa prescrizione con indici 1.50, 1.60, 1.67 e 1.74. Il cliente vede la differenza con i propri occhi.
+Indici affiancati: Spessore al bordo e al centro e differenza di peso approssimativa a colpo d'occhio.
+Sferica e asferica: Confronta l'effetto del disegno asferico sullo spessore.
+In base alla montatura: Inserisci misura della montatura e DP per calcolare anche decentramento e diametro minimo della lente.
+Inserisci la prescrizione; se vuoi aggiungi misura della montatura e DP.
+Confronta gli indici affiancati.
+Gira lo schermo verso il cliente e scegliete insieme.
+@pdolcer
+Misura DP, altezza di montaggio e angoli di calzata della montatura con la fotocamera mentre il cliente indossa gli occhiali. La guida vocale aiuta a portare la fotocamera all'altezza degli occhi.
+DP e altezza di montaggio: I segni di pupilla, ponte e bordo inferiore della lente si possono correggere dopo lo scatto.
+Angoli di calzata: Aiuto per angolo pantoscopico, curvatura della montatura e distanza apice-cornea.
+Scala: Sui dispositivi con Face ID la scala viene dal sensore di profondità della fotocamera frontale; con la fotocamera posteriore inserisci la larghezza della montatura.
+Sistema la montatura sul viso del cliente e tieni il telefono dritto all'altezza degli occhi.
+Il cliente guarda la fotocamera; la foto si scatta da sola quando è allineata.
+Controlla i segni, correggili se serve e salva il risultato.
+@tarayici
+Ricava la forma della lente da una foto frontale della montatura. Inserisci misura e prescrizione per vedere lo spessore della lente in 3D su un modello di testa.
+Forma dalla foto: Tocca l'apertura della lente; il contorno viene tracciato e si può correggere a mano.
+Mappa dello spessore: Lo spessore del bordo in ogni punto, mostrato a colori.
+Anteprima 3D: Ruota il risultato con montatura e modello di testa per vederlo da ogni lato.
+Appoggia la montatura su uno sfondo piatto, di un solo colore e a contrasto, e fotografala di fronte.
+Tocca l'apertura della lente e inserisci misura e prescrizione.
+Esamina spessore e vista 3D con il cliente.
+@deneme
+Scegli modello, colore e misura; la montatura appare sul tuo viso nella fotocamera frontale a una dimensione vicina al reale. Gira la testa per vedere come stanno le aste.
+Vicino alla misura reale: La montatura sta sul viso nella misura scelta.
+Angoli: Regola l'inclinazione della montatura per cambiare come appoggia sul viso.
+Privacy: L'immagine non lascia il dispositivo; viene salvata solo se scatti e condividi una foto.
+Apri lo strumento e scegli modello, colore e misura della montatura.
+Tieni il telefono all'altezza del viso, a circa un braccio di distanza.
+Gira la testa a destra e a sinistra e scatta una foto del look che ti piace.
+@gorus
+Mostra con immagini rappresentative come può cambiare la visione con miopia, ipermetropia, astigmatismo, cataratta, glaucoma e altre condizioni.
+Condizione per condizione: Come nasce lo sfocamento o la perdita visiva, con una spiegazione semplice per ognuna.
+Affiancate: Mostra visione normale e alterata nella stessa scena.
+Condivisione: Condividi l'immagine di confronto con il cliente o il paziente.
+Scegli la condizione da mostrare.
+Cambia l'intensità per mostrare la differenza.
+Condividi l'immagine se serve.
+@miyopikontrol
+Tutto sulle lenti per il controllo della miopia in un unico posto: spiega le tecnologie ai genitori, fai un breve controllo delle abitudini del bambino, segui l'applicazione passo per passo e tieni una scheda di controllo.
+Presenta le lenti: Tecnologie come DIMS, HALT, CARE e DOT affiancate, con schemi.
+Assistente di applicazione: Una lista per montatura, misure, regolazione e consegna, con un report finale.
+Controlli e pagina genitori: Conserva per data i valori indicati dal medico e ricevi promemoria per i controlli.
+Mostra ai genitori le lenti e come si portano.
+Scegli la montatura e completa misure e consegna con l'assistente.
+Apri una scheda di controllo e aggiungi i valori del medico a ogni visita.
+@mksimulator
+Mostra in 2D e 3D la zona centrale nitida e la zona di trattamento di una lente per il controllo della miopia nella montatura inserita, ed elenca i punti a cui fare attenzione.
+In base alla montatura: Inserisci misura della montatura e posizione della pupilla per vedere come si dispongono le zone.
+Nota di idoneità: Una breve valutazione come "sembra adatta", "verifica questi punti" o "non sembra adatta".
+2D e 3D: Le zone della lente in un disegno e in una vista 3D ruotabile.
+Scegli il disegno della lente.
+Inserisci misura della montatura e posizione della pupilla.
+Esamina valutazione e disegno; la decisione finale si prende con un controllo a occhiali indossati.
+@mavi
+Mostra sullo schermo la differenza che fa una lente con filtro luce blu. Il cliente confronta affiancate le viste con e senza filtro.
+Affiancate: Trascina la maniglia gialla per confrontare con e senza filtro.
+Scene di schermo: Scene di uso di computer e telefono.
+Spiegazione semplice: Cosa fa il filtro, con parole che il cliente capisce.
+Scegli una scena.
+Trascina la maniglia per mostrare la differenza.
+Rispondi alle domande del cliente con il testo esplicativo.
+@surucu
+Mostra con scene rappresentative l'abbagliamento dei fari di notte e l'effetto delle lenti da guida sul contrasto.
+Strada di notte: Come abbagliamento e riflessi dei fari influenzano la visione.
+Confronto: Lenti con e senza trattamento affiancate nella stessa scena.
+Contrasto: La differenza al crepuscolo e sotto la pioggia.
+Scegli una scena.
+Trascina la maniglia per confrontare le lenti.
+Parla delle abitudini di guida del cliente e scegliete insieme.
+@polarize
+Mostra in pochi secondi, usando lo schermo, se un occhiale da sole è davvero polarizzato. Uno schermo che si scurisce quando gli occhiali vengono ruotati di 90 gradi davanti è tipico di un filtro polarizzante.
+Test rapido: Apri la schermata bianca di prova e ruota gli occhiali davanti.
+Spiega il risultato: Brevi note su cosa significano scurimento, cambio di colore o nessun cambiamento.
+Confronto: Mostra affiancate una lente normale e una polarizzata.
+Apri la schermata bianca di prova.
+Tieni gli occhiali davanti allo schermo e ruotali lentamente di 90 gradi.
+Controlla se lo schermo si scurisce; ripeti su un altro schermo per conferma.
+@yuzsekli
+Spiega quali forme di montatura possono armonizzare una forma del viso. Poche domande brevi individuano la forma del viso e mostrano le forme adatte.
+Forme del viso: Suggerimenti di montatura per viso ovale, rotondo, quadrato, a cuore e altri.
+Spiegazione visiva: Forme adatte e da valutare con attenzione, con disegni.
+Con il cliente: Gira lo schermo e scegliete insieme.
+Individuate insieme la forma del viso del cliente.
+Guardate le forme di montatura suggerite.
+Passate insieme ai modelli adatti in negozio.
+@guneskat
+Scegli l'occhiale da sole giusto per ogni uso: guida, mare, neve, città, sport o bambini. Categoria 0–4, colorazioni e trattamenti, test di polarizzazione e opzioni graduate insieme.
+Scelta per uso: Categoria, colore e trattamento giusti per ogni uso.
+Colorazioni e trattamenti: Guarda lo stesso paesaggio con lenti grigie, marroni, verdi, polarizzate e a specchio.
+Lista di controllo: Verifica con il cliente etichetta, UV, CE, qualità della lente e montatura.
+Scegli l'uso del cliente.
+Confronta categorie e colorazioni suggerite.
+Fai il test di polarizzazione se serve e completa la lista.
+@formuller
+Inserisci la prescrizione una volta; trasposizione, distanza apice-cornea, equivalente sferico, decentramento, spessore e prisma compaiono subito sotto.
+Una schermata: I calcoli ottici più comuni dalla stessa prescrizione.
+Vedi la formula: Tocca un risultato per vedere formula e passaggi.
+Con la montatura: Inserisci DP e misura della montatura per calcolare decentramento e spessore.
+Inserisci la prescrizione.
+Aggiungi DP e misura della montatura se serve.
+Tocca un risultato per vedere formula e spiegazione.
+@lensmetre
+Stima, a scopo didattico, il potere di una lente oftalmica con la fotocamera e una griglia di punti. La griglia è su un secondo schermo o su carta stampata in scala 100%.
+Lettura automatica: Il risultato compare quando la lente resta ferma al centro della griglia.
+Schermo o carta: Apri la griglia su un altro dispositivo, oppure stampala e controlla la scala con un righello.
+Didattico: Per lenti monofocali; conferma sempre il risultato con un frontifocometro.
+Apri la griglia su un secondo schermo o stampala.
+Misura prima senza occhiali, poi porta la lente al centro tra telefono e griglia.
+Leggi il risultato quando la lettura è stabile; ripeti per l'altra lente.
+@cerceve
+Spiega con un disegno cosa significano numeri come 52□18-140 sull'asta o sul ponte di una montatura.
+Sistema boxing: Larghezza della lente, ponte e lunghezza dell'asta in un disegno.
+Misura B e diametro: A cosa servono i valori non stampati sulla montatura.
+Spiega al cliente: Gira lo schermo e mostralo con spiegazioni semplici.
+Inserisci i tre numeri della montatura.
+Guarda il disegno e le spiegazioni.
+Se vuoi, aggiungi la misura B.
+@receteoku
+Impara cosa significano SFERA, CIL, ASSE, ADD e prisma in una prescrizione ed esercitati a scrivere prescrizioni.
+Valore per valore: Il significato di ogni campo con parole semplici.
+Esercizi: Domande su come leggere e scrivere correttamente una prescrizione.
+Trasposizione: Passa dalla notazione a cilindro positivo a quella negativa e viceversa.
+Inserisci una prescrizione o scegli un esempio.
+Leggi le spiegazioni.
+Risolvi gli esercizi.
+@lenskutu
+Spiega cosa significano BC, DIA, PWR, CYL e AX sulla confezione di una lente a contatto, su una confezione 3D senza marchio che puoi ruotare.
+Confezione 3D: Ruota la confezione con il dito e tocca l'etichetta illuminata.
+Spiegazione semplice: Cosa significa ogni valore, in modo breve e chiaro.
+Senza marchio: La confezione è illustrativa e non appartiene ad alcun marchio.
+Ruota la confezione.
+Tocca l'etichetta che ti interessa.
+Leggi la spiegazione con il cliente.
+@mesafe
+Misura con la fotocamera frontale la tua distanza di lavoro da telefono, libro o computer e confrontala con l'intervallo abituale per quell'attività.
+Misura con la fotocamera: Tieni il dispositivo come fai di solito; la fotocamera frontale misura la distanza.
+Per attività: Scegli telefono, libro, tablet o computer.
+Privacy: L'immagine non lascia il dispositivo e non viene salvata.
+Scegli per cosa stai misurando.
+Tieni il dispositivo nella tua postura abituale.
+Leggi il risultato; ricorda che è una misura approssimativa.
+@anizo
+Quando i due occhi hanno prescrizioni diverse, calcola la differenza di dimensione dell'immagine creata dalle lenti e il prisma verticale guardando in basso.
+Differenza di immagine: Una percentuale approssimativa, con distanza apice-cornea e dati della lente.
+Prisma verticale: La differenza leggendo sotto i centri ottici.
+Disegno: Un disegno ingrandito per vedere facilmente la differenza.
+Inserisci la prescrizione di entrambi gli occhi.
+Cambia distanza apice-cornea e punto di lettura se serve.
+Esamina il risultato e la spiegazione.

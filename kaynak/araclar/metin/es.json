@@ -1,0 +1,2180 @@
+{
+ "studyo": {
+  "ne": "Muestre la lente en lugar de describirla. Compare en vivo en la pantalla los tratamientos, el espesor, las zonas de una lente progresiva y las lentes tintadas y fotocromáticas.",
+  "ozellik": [
+   [
+    "Tratamientos lado a lado",
+    "Muestre en una misma escena la diferencia visible entre antirreflejante, filtro de luz azul y otros tratamientos arrastrando el control amarillo."
+   ],
+   [
+    "Progresivas y ocupacionales",
+    "Muestre las zonas de lejos, intermedia y cerca, y pasillos estrechos y anchos, en una escena de escritorio con pantalla y texto."
+   ],
+   [
+    "Tintes y fotocromáticas",
+    "Gris, marrón, verde y tintes de color, y una animación del oscurecimiento de una lente fotocromática."
+   ]
+  ],
+  "nasil": [
+   "Abra la herramienta y elija un tema: tratamientos, espesor, progresivas o tintes.",
+   "Gire la tableta hacia el cliente y cambien juntos la escena y las opciones.",
+   "Comparta con el cliente un resumen de la elección."
+  ]
+ },
+ "simulator": {
+  "ne": "Introduzca la graduación y la montura para ver en una sola pantalla la posición de la lente, la DP y la altura de montaje, el prisma que produce el descentramiento y el espesor de borde.",
+  "ozellik": [
+   [
+    "Efecto prismático",
+    "Al desplazar el centro óptico, el prisma se calcula con la regla de Prentice, teniendo en cuenta cilindro y eje."
+   ],
+   [
+    "Espesor de borde",
+    "Vea el borde más fino y el más grueso, con valores aproximados según el índice."
+   ],
+   [
+    "Progresivas en la montura",
+    "Muestre las zonas de una lente progresiva dentro de la montura según la altura de montaje."
+   ]
+  ],
+  "nasil": [
+   "Introduzca la graduación, la DP y el calibre de la montura.",
+   "Desplace la lente dentro de la montura; el prisma y el espesor se actualizan al instante.",
+   "Guarde el resultado o añádalo a la ficha del cliente."
+  ]
+ },
+ "musteridosya": {
+  "ne": "Registre graduaciones, medidas y pedidos por cliente. Siga el estado del pedido, reciba un recordatorio cuando toque la entrega y prepare un PDF para el cliente.",
+  "ozellik": [
+   [
+    "Fichas de cliente y graduación",
+    "Nombre, contacto, graduación, medidas y datos opcionales en una sola ficha."
+   ],
+   [
+    "Seguimiento de pedidos",
+    "Siga cada pedido por sus etapas y controle la fecha de entrega con un recordatorio."
+   ],
+   [
+    "En el dispositivo",
+    "Los registros se guardan solo en su dispositivo, con protección de archivos."
+   ]
+  ],
+  "nasil": [
+   "Añada un cliente e introduzca su graduación y medidas.",
+   "Abra un pedido y actualice su estado paso a paso.",
+   "En la entrega, prepare un PDF para el cliente o exporte los registros."
+  ]
+ },
+ "kalinlikkarsi": {
+  "ne": "Muestre lado a lado cuánto espesor y peso tendrá la misma graduación en índice 1,50, 1,60, 1,67 y 1,74. El cliente ve la diferencia con sus propios ojos.",
+  "ozellik": [
+   [
+    "Índices lado a lado",
+    "Espesor de borde y de centro, y diferencia de peso aproximada de un vistazo."
+   ],
+   [
+    "Esférica y asférica",
+    "Compare el efecto del diseño asférico en el espesor."
+   ],
+   [
+    "Según la montura",
+    "Con el calibre y la DP también se calculan el descentramiento y el diámetro mínimo."
+   ]
+  ],
+  "nasil": [
+   "Introduzca la graduación; añada el calibre y la DP si lo desea.",
+   "Compare los índices lado a lado.",
+   "Gire la pantalla hacia el cliente y elijan juntos."
+  ]
+ },
+ "pdolcer": {
+  "ne": "Mida con la cámara la DP, la altura de montaje y los ángulos de uso de la montura mientras el cliente lleva puestas las gafas. Una guía por voz le ayuda a situar la cámara a la altura de los ojos.",
+  "ozellik": [
+   [
+    "DP y altura de montaje",
+    "Las marcas de pupila, puente y borde inferior se pueden corregir tras la toma."
+   ],
+   [
+    "Ángulos de uso",
+    "Ayuda con el ángulo pantoscópico, el ángulo facial y la distancia al vértice."
+   ],
+   [
+    "Escala",
+    "En dispositivos con Face ID la escala procede del sensor de profundidad de la cámara frontal; con la cámara trasera se introduce el ancho de la montura."
+   ]
+  ],
+  "nasil": [
+   "Ajuste la montura en la cara del cliente y sostenga el teléfono en vertical a la altura de los ojos.",
+   "El cliente mira a la cámara; la foto se toma sola al alinearse.",
+   "Revise las marcas, corríjalas si hace falta y guarde el resultado."
+  ]
+ },
+ "tarayici": {
+  "ne": "Obtenga la forma de la lente a partir de una foto frontal de la montura. Introduzca el calibre y la graduación para ver en 3D sobre un modelo de cabeza el espesor que tendrá la lente.",
+  "ozellik": [
+   [
+    "Forma desde una foto",
+    "Toque el aro; la forma se traza y puede corregirse a mano."
+   ],
+   [
+    "Mapa de espesor",
+    "El espesor del borde en cada punto, en colores."
+   ],
+   [
+    "Vista 3D",
+    "Gire el resultado con la montura y el modelo de cabeza para verlo desde todos los ángulos."
+   ]
+  ],
+  "nasil": [
+   "Coloque la montura sobre un fondo liso, de un solo color y que contraste, y fotografíela de frente.",
+   "Toque el aro e introduzca el calibre y la graduación.",
+   "Revise el espesor y la vista 3D con el cliente."
+  ]
+ },
+ "deneme": {
+  "ne": "Elija modelo, color y tamaño; la montura se coloca sobre su cara en la cámara frontal a un tamaño cercano al real. Gire la cabeza para ver cómo quedan las varillas.",
+  "ozellik": [
+   [
+    "Cerca del tamaño real",
+    "La montura se ajusta a la cara con el tamaño elegido."
+   ],
+   [
+    "Ángulos",
+    "Ajuste la inclinación de la montura para cambiar cómo se asienta."
+   ],
+   [
+    "Privacidad",
+    "La imagen no sale del dispositivo; solo se guarda si usted toma y comparte una foto."
+   ]
+  ],
+  "nasil": [
+   "Abra la herramienta y elija modelo, color y tamaño de la montura.",
+   "Sostenga el teléfono a la altura de la cara, a un brazo de distancia.",
+   "Gire la cabeza a ambos lados y fotografíe el aspecto que le guste."
+  ]
+ },
+ "gorus": {
+  "ne": "Muestre con imágenes representativas cómo puede cambiar la visión con miopía, hipermetropía, astigmatismo, catarata, glaucoma y otras condiciones.",
+  "ozellik": [
+   [
+    "Condición por condición",
+    "Cómo aparece el desenfoque o la pérdida de visión, con una explicación sencilla."
+   ],
+   [
+    "Lado a lado",
+    "Muestre la visión normal y la afectada en la misma escena."
+   ],
+   [
+    "Compartir",
+    "Comparta la imagen comparativa con el cliente o el paciente."
+   ]
+  ],
+  "nasil": [
+   "Elija la condición que quiere mostrar.",
+   "Cambie su intensidad para mostrar la diferencia.",
+   "Comparta la imagen si hace falta."
+  ]
+ },
+ "miyopikontrol": {
+  "ne": "Todo sobre las lentes de control de miopía en un solo lugar: explique las tecnologías a los padres, haga una breve valoración de los hábitos del niño, revise la adaptación paso a paso y lleve una ficha de seguimiento.",
+  "ozellik": [
+   [
+    "Presente las lentes",
+    "Tecnologías como DIMS, HALT, CARE y DOT lado a lado con esquemas."
+   ],
+   [
+    "Asistente de montaje",
+    "Lista de control de montura, medidas, ajuste y entrega, con un informe final."
+   ],
+   [
+    "Seguimiento y página para padres",
+    "Guarde por fechas los valores que da el médico y reciba recordatorios de revisión."
+   ]
+  ],
+  "nasil": [
+   "Muestre a los padres las lentes y cómo se usan.",
+   "Elija la montura y complete medidas y entrega con el asistente de montaje.",
+   "Abra una ficha de seguimiento y añada los valores del médico en cada revisión."
+  ]
+ },
+ "mksimulator": {
+  "ne": "Muestra en 2D y 3D la zona central nítida y la zona de tratamiento de una lente de control de miopía en la montura que introduzca, y enumera los puntos a vigilar.",
+  "ozellik": [
+   [
+    "Según la montura",
+    "Introduzca el calibre y la posición de la pupila para ver cómo quedan las zonas."
+   ],
+   [
+    "Nota de idoneidad",
+    "Una valoración breve como \"parece adecuada\", \"revise estos puntos\" o \"no parece adecuada\"."
+   ],
+   [
+    "2D y 3D",
+    "Las zonas de la lente en un dibujo y en una vista 3D que se puede girar."
+   ]
+  ],
+  "nasil": [
+   "Elija el diseño de la lente.",
+   "Introduzca el calibre y la posición de la pupila.",
+   "Revise la valoración y el dibujo; decida finalmente con una comprobación con las gafas puestas."
+  ]
+ },
+ "mavi": {
+  "ne": "Muestre la diferencia que produce en pantalla una lente con filtro de luz azul. El cliente compara lado a lado la vista con y sin filtro.",
+  "ozellik": [
+   [
+    "Lado a lado",
+    "Arrastre el control amarillo para comparar con y sin filtro."
+   ],
+   [
+    "Escenas de pantalla",
+    "Escenas de uso de ordenador y teléfono."
+   ],
+   [
+    "Explicación sencilla",
+    "Qué hace el filtro, en palabras que el cliente entiende."
+   ]
+  ],
+  "nasil": [
+   "Elija una escena.",
+   "Arrastre el control para mostrar la diferencia.",
+   "Responda a las preguntas del cliente con el texto explicativo."
+  ]
+ },
+ "surucu": {
+  "ne": "Muestre con escenas representativas el deslumbramiento de los faros de noche y el efecto de las lentes para conducir en el contraste.",
+  "ozellik": [
+   [
+    "Carretera de noche",
+    "Cómo afectan a la visión el deslumbramiento y los reflejos."
+   ],
+   [
+    "Comparación",
+    "Lente con y sin tratamiento lado a lado en la misma escena."
+   ],
+   [
+    "Contraste",
+    "La diferencia al anochecer y con lluvia."
+   ]
+  ],
+  "nasil": [
+   "Elija una escena.",
+   "Arrastre el control para comparar las lentes.",
+   "Hable de los hábitos de conducción del cliente y elijan juntos."
+  ]
+ },
+ "polarize": {
+  "ne": "Muestre en segundos, con la pantalla, si unas gafas de sol son realmente polarizadas. Que la pantalla se oscurezca al girar las gafas 90 grados delante de ella es típico de un filtro polarizado.",
+  "ozellik": [
+   [
+    "Prueba rápida",
+    "Abra la pantalla blanca de prueba y gire las gafas delante."
+   ],
+   [
+    "Explique el resultado",
+    "Notas breves sobre qué significa oscurecerse, cambiar de color o no cambiar."
+   ],
+   [
+    "Comparación",
+    "Muestre una lente normal y una polarizada lado a lado."
+   ]
+  ],
+  "nasil": [
+   "Abra la pantalla blanca de prueba.",
+   "Sostenga las gafas delante de la pantalla y gírelas lentamente 90 grados.",
+   "Compruebe si la pantalla se oscurece; repita en otra pantalla para asegurarse."
+  ]
+ },
+ "yuzsekli": {
+  "ne": "Explique qué formas de montura pueden equilibrar cada forma de cara. Unas preguntas breves determinan la forma de la cara y se muestran las formas adecuadas.",
+  "ozellik": [
+   [
+    "Formas de cara",
+    "Sugerencias de montura para cara ovalada, redonda, cuadrada, de corazón y otras."
+   ],
+   [
+    "Explicación visual",
+    "Formas adecuadas y formas a evitar, con dibujos."
+   ],
+   [
+    "Con el cliente",
+    "Gire la pantalla y elijan juntos."
+   ]
+  ],
+  "nasil": [
+   "Determinen juntos la forma de la cara del cliente.",
+   "Vea las formas de montura sugeridas.",
+   "Pasen juntos a los modelos adecuados de la óptica."
+  ]
+ },
+ "guneskat": {
+  "ne": "Elija las gafas de sol adecuadas para cada uso: conducción, mar, nieve, ciudad, deporte o niños. Categoría 0–4, tintes y tratamientos, prueba de polarización y opciones graduadas en un solo lugar.",
+  "ozellik": [
+   [
+    "Elección por uso",
+    "Categoría, tinte y tratamiento adecuados para cada uso."
+   ],
+   [
+    "Tintes y tratamientos",
+    "Vea el mismo paisaje a través de lentes gris, marrón, verde, polarizada y espejada."
+   ],
+   [
+    "Lista de control",
+    "Revise con el cliente etiqueta, UV, CE, calidad de la lente y montura."
+   ]
+  ],
+  "nasil": [
+   "Elija el uso del cliente.",
+   "Compare las categorías y tintes sugeridos.",
+   "Haga la prueba de polarización si hace falta y complete la lista."
+  ]
+ },
+ "formuller": {
+  "ne": "Introduzca la graduación una vez; los resultados de transposición, vértice, equivalente esférico, descentramiento, espesor y prisma aparecen al instante debajo.",
+  "ozellik": [
+   [
+    "Una sola pantalla",
+    "Los cálculos ópticos habituales a partir de la misma graduación."
+   ],
+   [
+    "Vea la fórmula",
+    "Toque un resultado para ver la fórmula y los pasos."
+   ],
+   [
+    "Con la montura",
+    "Con la DP y el calibre se calculan el descentramiento y el espesor."
+   ]
+  ],
+  "nasil": [
+   "Introduzca la graduación.",
+   "Añada la DP y el calibre si hace falta.",
+   "Toque un resultado para ver la fórmula y la explicación."
+  ]
+ },
+ "lensmetre": {
+  "ne": "Estime con fines formativos la potencia de una lente oftálmica con la cámara y una cuadrícula de puntos. La cuadrícula está en una segunda pantalla o en un papel impreso al 100 %.",
+  "ozellik": [
+   [
+    "Lectura automática",
+    "El resultado aparece cuando la lente queda estable en el centro de la cuadrícula."
+   ],
+   [
+    "Pantalla o papel",
+    "Abra la cuadrícula en otro dispositivo o imprímala y compruebe la escala con una regla."
+   ],
+   [
+    "Con fines formativos",
+    "Para lentes monofocales; confirme siempre el resultado con un frontofocómetro."
+   ]
+  ],
+  "nasil": [
+   "Abra la cuadrícula en una segunda pantalla o imprímala.",
+   "Mida primero sin gafas y después coloque la lente en el centro, entre el teléfono y la cuadrícula.",
+   "Vea el resultado cuando la lectura sea estable; repita con la otra lente."
+  ]
+ },
+ "cerceve": {
+  "ne": "Explique con un dibujo qué significan números como 52□18-140 en la varilla o el puente de una montura.",
+  "ozellik": [
+   [
+    "Sistema boxing",
+    "Ancho de la lente, puente y largo de varilla en un dibujo."
+   ],
+   [
+    "Medida B y diámetro",
+    "Para qué sirven los valores que no figuran en la montura."
+   ],
+   [
+    "Explíquelo al cliente",
+    "Gire la pantalla y enséñelo con explicaciones sencillas."
+   ]
+  ],
+  "nasil": [
+   "Introduzca los tres números de la montura.",
+   "Vea el dibujo y las explicaciones.",
+   "Añada la medida B si lo desea."
+  ]
+ },
+ "receteoku": {
+  "ne": "Aprenda qué significan ESF, CIL, EJE, ADD y prisma en una receta y practique cómo escribirla.",
+  "ozellik": [
+   [
+    "Valor por valor",
+    "El significado de cada casilla en palabras sencillas."
+   ],
+   [
+    "Práctica",
+    "Preguntas para leer y escribir correctamente una receta."
+   ],
+   [
+    "Transposición",
+    "Pase de cilindro positivo a negativo y viceversa."
+   ]
+  ],
+  "nasil": [
+   "Introduzca una receta o elija un ejemplo.",
+   "Lea las explicaciones.",
+   "Resuelva las preguntas de práctica."
+  ]
+ },
+ "lenskutu": {
+  "ne": "Explique qué significan BC, DIA, PWR, CYL y AX en una caja de lentes de contacto, sobre una caja 3D sin marca que se puede girar.",
+  "ozellik": [
+   [
+    "Caja 3D",
+    "Gire la caja con el dedo y toque la etiqueta que brilla."
+   ],
+   [
+    "Explicación sencilla",
+    "Qué significa cada valor, breve y claro."
+   ],
+   [
+    "Sin marca",
+    "La caja es representativa y no pertenece a ninguna marca."
+   ]
+  ],
+  "nasil": [
+   "Gire la caja.",
+   "Toque la etiqueta que le interese.",
+   "Lea la explicación con el cliente."
+  ]
+ },
+ "mesafe": {
+  "ne": "Mida con la cámara frontal su distancia de trabajo al teléfono, al libro o al ordenador y compárela con el rango habitual para esa tarea.",
+  "ozellik": [
+   [
+    "Medición con cámara",
+    "Sostenga el dispositivo como siempre; la cámara frontal mide la distancia."
+   ],
+   [
+    "Según la tarea",
+    "Elija teléfono, libro, tableta u ordenador."
+   ],
+   [
+    "Privacidad",
+    "La imagen no sale del dispositivo y no se guarda."
+   ]
+  ],
+  "nasil": [
+   "Elija para qué mide.",
+   "Sostenga el dispositivo en su postura habitual.",
+   "Lea el resultado; recuerde que es una medida aproximada."
+  ]
+ },
+ "anizo": {
+  "ne": "Cuando los dos ojos tienen graduaciones distintas, calcule la diferencia de tamaño de imagen que producen las gafas y el prisma vertical al mirar hacia abajo.",
+  "ozellik": [
+   [
+    "Diferencia de tamaño de imagen",
+    "Un porcentaje aproximado según la distancia al vértice y los datos de la lente."
+   ],
+   [
+    "Prisma vertical",
+    "La diferencia al leer por debajo de los centros ópticos."
+   ],
+   [
+    "Dibujo",
+    "Un dibujo ampliado para que la diferencia se vea fácilmente."
+   ]
+  ],
+  "nasil": [
+   "Introduzca la graduación de los dos ojos.",
+   "Cambie la distancia al vértice y el punto de lectura si hace falta.",
+   "Revise el resultado y la explicación."
+  ]
+ },
+ "t-renk": {
+  "ne": "Pruebas de cribado de la visión del color en un solo lugar: cribado rojo-verde con láminas Ishihara auténticas, lectura de números con láminas de Stilling, figuras para niños y ordenación de colores D-15.",
+  "ozellik": [
+   [
+    "Láminas auténticas",
+    "Láminas históricas de Ishihara y Stilling."
+   ],
+   [
+    "Para niños",
+    "Círculo, cuadrado, triángulo y estrella para quien no sabe leer."
+   ],
+   [
+    "Ordenación D-15",
+    "Panel estándar y desaturado; eje y grado de confusión."
+   ]
+  ],
+  "nasil": [
+   "Prepare una sala sin reflejos y con luz parecida a la del día.",
+   "Elija la prueba y muestre las láminas en orden.",
+   "Lea el resultado y recuerde que es una prueba de cribado."
+  ]
+ },
+ "t-astigmat": {
+  "ne": "Cribado del astigmatismo con las líneas de una esfera de reloj. Si algunas líneas se ven más oscuras o nítidas, es un indicio de posible astigmatismo.",
+  "ozellik": [
+   [
+    "Un ojo cada vez",
+    "Cada ojo se evalúa con el otro tapado."
+   ],
+   [
+    "Dirección horaria",
+    "Marque entre qué horas están las líneas más oscuras."
+   ],
+   [
+    "Resultado sencillo",
+    "El resultado se explica con palabras sencillas."
+   ]
+  ],
+  "nasil": [
+   "Mire la pantalla desde 1–1,5 metros con buena luz.",
+   "Tape un ojo y mire el centro de la esfera; repita con el otro ojo.",
+   "Marque las líneas que se ven distintas y lea el resultado."
+  ]
+ },
+ "t-amsler": {
+  "ne": "Rejilla de Amsler para la mácula. Mirando el punto central, marque los cuadros que se ven ondulados, borrosos o que faltan.",
+  "ozellik": [
+   [
+    "Un ojo cada vez",
+    "Con gafas de cerca y un ojo tapado."
+   ],
+   [
+    "Marcado",
+    "Marque con el dedo las zonas deformadas en la rejilla."
+   ],
+   [
+    "Seguimiento",
+    "Guarde el resultado y compárelo con el tiempo."
+   ]
+  ],
+  "nasil": [
+   "Sosténgala a distancia de lectura y con buena luz.",
+   "Tape un ojo y mire el punto central.",
+   "Marque los cuadros que se ven distintos y repita con el otro ojo."
+  ]
+ },
+ "t-keskinlik": {
+  "ne": "Cribado de la visión de lejos con la E de Snellen. La cámara frontal mide la distancia y la letra se ajusta sola cuando la persona se acerca o se aleja.",
+  "ozellik": [
+   [
+    "Distancia automática",
+    "No hace falta ajustar la distancia."
+   ],
+   [
+    "Dirección",
+    "Marque con flechas hacia dónde apuntan los brazos de la E."
+   ],
+   [
+    "Un ojo cada vez",
+    "Ojo derecho e izquierdo por turnos."
+   ]
+  ],
+  "nasil": [
+   "Fije el dispositivo a la altura de los ojos y aléjese 1–2 metros.",
+   "Tape un ojo y marque la dirección de la E.",
+   "Repita con el otro ojo y lea el resultado."
+  ]
+ },
+ "t-sesli": {
+  "ne": "Diga en voz alta el número que aparece en pantalla; la cámara frontal mide la distancia y el tamaño se ajusta a ella. Un cribado visual sin tocar la pantalla.",
+  "ozellik": [
+   [
+    "Respuesta por voz",
+    "El micrófono escucha el número; si no está disponible, se responde tocando."
+   ],
+   [
+    "Medición de distancia",
+    "La cámara frontal mide a qué distancia está la cara."
+   ],
+   [
+    "Control remoto",
+    "Un segundo teléfono puede servir de mando."
+   ]
+  ],
+  "nasil": [
+   "Apoye el dispositivo a la altura de los ojos y aléjese.",
+   "Tape un ojo y diga el número que aparece.",
+   "Repita con el otro ojo y lea el resultado."
+  ]
+ },
+ "t-yakin": {
+  "ne": "Una tarjeta de lectura de cerca que ajusta el tamaño del texto a la distancia de lectura. Elija la distancia o deje que la mida la cámara frontal.",
+  "ozellik": [
+   [
+    "Tamaño según la distancia",
+    "El texto cambia de tamaño al acercar o alejar el dispositivo."
+   ],
+   [
+    "Valores por línea",
+    "Se muestra el valor aproximado de cada línea (como 6/12)."
+   ],
+   [
+    "Con o sin gafas",
+    "Pruébela con las gafas de cerca puestas si las tiene."
+   ]
+  ],
+  "nasil": [
+   "Elija la distancia de lectura o active el modo automático.",
+   "Sostenga el dispositivo a una distancia cómoda.",
+   "Marque la línea más pequeña que pueda leer."
+  ]
+ },
+ "t-kontrast": {
+  "ne": "Las letras se vuelven más tenues paso a paso; la letra más tenue que se distingue da una idea de la sensibilidad al contraste.",
+  "ozellik": [
+   [
+    "Letras que se desvanecen",
+    "El contraste baja en cada nivel."
+   ],
+   [
+    "Respuesta sencilla",
+    "Elija la letra que ve; toque \"No la veo\" cuando no pueda."
+   ],
+   [
+    "Condiciones adecuadas",
+    "Se recomienda pantalla brillante y sala iluminada."
+   ]
+  ],
+  "nasil": [
+   "Suba el brillo y sostenga el dispositivo a un brazo de distancia (unos 50 cm) a la altura de los ojos.",
+   "Elija la letra que ve.",
+   "Cuando no distinga la letra, termine y lea el resultado."
+  ]
+ },
+ "t-duokrom": {
+  "ne": "Ver si las letras se ven más nítidas sobre el fondo rojo o el verde da una idea del equilibrio de la graduación.",
+  "ozellik": [
+   [
+    "Fondo rojo-verde",
+    "Letras en dos colores lado a lado."
+   ],
+   [
+    "Un ojo cada vez",
+    "Con un ojo tapado."
+   ],
+   [
+    "Explicación",
+    "Una nota breve sobre lo que puede significar el lado más nítido."
+   ]
+  ],
+  "nasil": [
+   "Con las gafas puestas, mire la pantalla desde unos metros.",
+   "Tape un ojo y elija qué lado se ve más nítido.",
+   "Repita con el otro ojo."
+  ]
+ },
+ "t-kornokta": {
+  "ne": "Todo ojo tiene una pequeña mancha ciega donde sale el nervio óptico. Este experimento le permite notar la suya tapando un ojo y acercándose a la pantalla.",
+  "ozellik": [
+   [
+    "Experimento sencillo",
+    "Mirando la cruz, el círculo de al lado desaparece a la distancia adecuada."
+   ],
+   [
+    "Educativo",
+    "Por qué existe la mancha ciega y que es totalmente normal."
+   ],
+   [
+    "Un ojo cada vez",
+    "Pruébelo con los dos ojos."
+   ]
+  ],
+  "nasil": [
+   "Tape el ojo izquierdo y mire la cruz con el derecho.",
+   "Sin dejar de mirarla, acérquese y aléjese despacio de la pantalla.",
+   "Note cuándo desaparece el círculo; repita con el otro ojo."
+  ]
+ },
+ "t-baskin": {
+  "ne": "Descubra cuál es su ojo dominante con dos métodos sencillos: el triángulo con las manos y el dedo índice.",
+  "ozellik": [
+   [
+    "Dos métodos",
+    "Con un objetivo pequeño a 3–5 metros, explicado paso a paso con dibujos."
+   ],
+   [
+    "Resultado",
+    "Dominancia del ojo derecho o izquierdo; pruebe el otro método para confirmar."
+   ],
+   [
+    "Por qué importa",
+    "Se usa en fotografía, tiro y planificación de monovisión."
+   ]
+  ],
+  "nasil": [
+   "Elija un objetivo pequeño a lo lejos (un enchufe, un pomo, un reloj).",
+   "Con los dos ojos abiertos, alinee el objetivo con las manos o el dedo y cierre cada ojo por turnos.",
+   "Marque con qué ojo abierto el objetivo se queda en su sitio."
+  ]
+ },
+ "t-ardil": {
+  "ne": "Experimento de posimagen en colores opuestos: mire durante 25 segundos el punto central de una imagen de color y, al pasar a la zona blanca, aparecerá una imagen en colores opuestos.",
+  "ozellik": [
+   [
+    "Experimento de color",
+    "Una forma divertida de mostrar cómo percibe el ojo el color."
+   ],
+   [
+    "Varias imágenes",
+    "Repita con un corazón, un arcoíris y otras imágenes."
+   ],
+   [
+    "Educativo",
+    "Una breve explicación de por qué aparece la posimagen."
+   ]
+  ],
+  "nasil": [
+   "Mire el punto central intentando no parpadear.",
+   "Al acabar el tiempo, fíjese en la imagen que aparece en la zona blanca.",
+   "Lea la explicación y pruebe otra imagen."
+  ]
+ },
+ "t-siralama": {
+  "ne": "Ordene las fichas de color por tono. Se puntúa con el esquema D-15 que se usa en clínica.",
+  "ozellik": [
+   [
+    "Juego de ordenar",
+    "Arrastre las fichas para ordenarlas."
+   ],
+   [
+    "Puntuación D-15",
+    "Se calculan el eje y el grado de confusión."
+   ],
+   [
+    "Solo cribado",
+    "El resultado lo interpreta un oftalmólogo."
+   ]
+  ],
+  "nasil": [
+   "Empiece por la ficha de referencia.",
+   "Ordene las fichas eligiendo el tono más parecido.",
+   "Revise el resultado y el diagrama."
+  ]
+ },
+ "t-yarisma": {
+  "ne": "Un concurso sobre salud ocular: mitos, anatomía, gafas y lentes, con un banco de 40 preguntas.",
+  "ozellik": [
+   [
+    "Divertido",
+    "Para clientes en espera o para estudiantes."
+   ],
+   [
+    "Con explicaciones",
+    "La respuesta correcta de cada pregunta, explicada brevemente."
+   ],
+   [
+    "Puntuación",
+    "Su total al final."
+   ]
+  ],
+  "nasil": [
+   "Empiece el concurso.",
+   "Responda a las preguntas.",
+   "Lea las explicaciones y vea su puntuación."
+  ]
+ },
+ "t-kuru": {
+  "ne": "Un cuestionario breve sobre los síntomas de ojo seco. La frecuencia de los síntomas se convierte en una puntuación.",
+  "ozellik": [
+   [
+    "Preguntas breves",
+    "Se responden pensando en la última semana."
+   ],
+   [
+    "Puntuación",
+    "Una idea del nivel de síntomas."
+   ],
+   [
+    "Información",
+    "Una nota sencilla sobre cuándo acudir al oftalmólogo."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas en orden.",
+   "Vea su puntuación.",
+   "Lea la nota del resultado."
+  ]
+ },
+ "t-yorgunluk": {
+  "ne": "Un cuestionario de fatiga visual digital que da una puntuación según el uso de pantallas y los síntomas.",
+  "ozellik": [
+   [
+    "Síntomas y hábitos",
+    "Las preguntas abarcan molestias y hábitos de pantalla."
+   ],
+   [
+    "Puntuación",
+    "Una idea del nivel de fatiga."
+   ],
+   [
+    "Consejos",
+    "Consejos breves para los ojos frente a la pantalla."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas.",
+   "Vea su puntuación.",
+   "Lea los consejos."
+  ]
+ },
+ "t-miyopi": {
+  "ne": "Da una idea del nivel de riesgo de miopía de un niño según la edad, los antecedentes familiares y los hábitos diarios.",
+  "ozellik": [
+   [
+    "Para padres",
+    "Preguntas sencillas y un resultado claro."
+   ],
+   [
+    "Hábitos",
+    "Tiempo al aire libre, trabajo de cerca y pantallas."
+   ],
+   [
+    "Información",
+    "No sustituye a un examen; recuerda las revisiones periódicas."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas junto con los padres.",
+   "Vea el nivel de riesgo.",
+   "Comparta la nota del resultado con los padres."
+  ]
+ },
+ "t-glokom": {
+  "ne": "El glaucoma a menudo no da síntomas. Este cuestionario repasa con preguntas breves los factores de riesgo conocidos.",
+  "ozellik": [
+   [
+    "Factores de riesgo",
+    "Edad, antecedentes familiares y otros factores."
+   ],
+   [
+    "Resultado sencillo",
+    "Una idea del nivel de riesgo."
+   ],
+   [
+    "Recordatorio",
+    "Por qué importan los exámenes oculares periódicos."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas.",
+   "Vea el resultado.",
+   "Anote cuándo hacerse un examen ocular."
+  ]
+ },
+ "t-gece": {
+  "ne": "Un cuestionario breve sobre deslumbramiento por faros y molestias al conducir de noche.",
+  "ozellik": [
+   [
+    "Visión nocturna",
+    "Dificultades en la oscuridad y con los faros."
+   ],
+   [
+    "Puntuación",
+    "El nivel de molestias."
+   ],
+   [
+    "Información",
+    "Una nota breve sobre lentes para conducir y exámenes."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas.",
+   "Vea su puntuación.",
+   "Lea la nota del resultado."
+  ]
+ },
+ "t-alerji": {
+  "ne": "Un cuestionario de alergia ocular sobre picor, lagrimeo y molestias estacionales.",
+  "ozellik": [
+   [
+    "Síntomas",
+    "Picor, enrojecimiento y lagrimeo."
+   ],
+   [
+    "Temporada",
+    "Cuándo empeoran las molestias."
+   ],
+   [
+    "Información",
+    "El resultado no es un diagnóstico."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas.",
+   "Vea su puntuación.",
+   "Lea la nota del resultado."
+  ]
+ },
+ "t-lens": {
+  "ne": "Repasa la higiene de las lentes de contacto y los hábitos que aumentan el riesgo de infección.",
+  "ozellik": [
+   [
+    "Hábitos",
+    "Tiempo de uso, limpieza y contacto con el agua."
+   ],
+   [
+    "Conductas de riesgo",
+    "Qué hábitos conviene cambiar."
+   ],
+   [
+    "Información",
+    "Consejos breves para usuarios de lentes."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas.",
+   "Vea el resultado.",
+   "Comparta los consejos con el usuario de lentes."
+  ]
+ },
+ "t-okuma": {
+  "ne": "Un cuestionario sobre las molestias de visión de cerca a partir de los 40 años.",
+  "ozellik": [
+   [
+    "Visión de cerca",
+    "Molestias al leer, con el teléfono y con pantallas."
+   ],
+   [
+    "Puntuación",
+    "Una idea del nivel de molestias."
+   ],
+   [
+    "Información",
+    "Una nota sencilla sobre las opciones de corrección de cerca."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas.",
+   "Vea su puntuación.",
+   "Lea la nota del resultado."
+  ]
+ },
+ "t-diyabet": {
+  "ne": "Una comprobación breve que recuerda a las personas con diabetes cuándo les toca el examen de fondo de ojo.",
+  "ozellik": [
+   [
+    "Seguimiento",
+    "Fecha del último examen ocular y tiempo con diabetes."
+   ],
+   [
+    "Recordatorio",
+    "Una idea de cuándo toca el próximo examen."
+   ],
+   [
+    "Lenguaje sencillo",
+    "Fácil de seguir para pacientes y familiares."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas.",
+   "Vea el resultado.",
+   "Anote la fecha del examen."
+  ]
+ },
+ "t-uv": {
+  "ne": "Repasa cuánta luz UV reciben sus ojos y sus hábitos de protección.",
+  "ozellik": [
+   [
+    "Exposición",
+    "Tiempo al aire libre y entorno."
+   ],
+   [
+    "Protección",
+    "Hábitos con gafas de sol y gorra."
+   ],
+   [
+    "Consejos",
+    "Notas breves para elegir gafas de sol."
+   ]
+  ],
+  "nasil": [
+   "Responda a las preguntas.",
+   "Vea el resultado.",
+   "Lea los consejos."
+  ]
+ },
+ "t-ergonomi": {
+  "ne": "Una lista de control que puntúa su escritorio, su pantalla y la iluminación desde el punto de vista de los ojos.",
+  "ozellik": [
+   [
+    "Posición de la pantalla",
+    "Distancia, altura y ángulo."
+   ],
+   [
+    "Luz",
+    "Reflejos y luz ambiente."
+   ],
+   [
+    "Puntuación y consejos",
+    "Notas breves sobre lo que puede cambiar."
+   ]
+  ],
+  "nasil": [
+   "Recorra la lista en su puesto de trabajo.",
+   "Vea su puntuación.",
+   "Cambie la disposición según los consejos."
+  ]
+ },
+ "t-muayene": {
+  "ne": "Muestra el intervalo recomendado para el examen ocular según la edad y el riesgo.",
+  "ozellik": [
+   [
+    "Según la edad",
+    "Intervalos recomendados desde la infancia hasta la edad adulta."
+   ],
+   [
+    "Riesgo",
+    "Diabetes, antecedentes familiares y otros factores."
+   ],
+   [
+    "Resultado sencillo",
+    "Un momento sugerido para el próximo examen."
+   ]
+  ],
+  "nasil": [
+   "Introduzca la edad y la situación.",
+   "Vea el intervalo recomendado.",
+   "Anote cuándo toca el examen."
+  ]
+ },
+ "esel": {
+  "ne": "Convierta una tableta o pantalla en un optotipo de agudeza visual. Los optotipos se dimensionan según la distancia de examen y su pantalla; cada línea muestra su valor decimal, Snellen y logMAR.",
+  "ozellik": [
+   [
+    "Calibrado según la distancia",
+    "Introduzca la distancia de examen; la altura del optotipo se calcula para ella."
+   ],
+   [
+    "Distintos optotipos",
+    "Letras, y figuras para niños que aún no leen; fondo bicromático."
+   ],
+   [
+    "Control remoto",
+    "Use un segundo teléfono como mando y cambie la línea desde el lado del paciente (PRO)."
+   ]
+  ],
+  "nasil": [
+   "Abra el optotipo e introduzca la distancia de examen.",
+   "Coloque el dispositivo a la altura de los ojos del paciente, a esa distancia.",
+   "Cambie de línea mientras el paciente lee; use un segundo teléfono como mando si lo desea."
+  ]
+ },
+ "fiks": {
+  "ne": "Estímulos llamativos y en movimiento para mantener la atención durante la exploración, sobre todo en niños. Ayudan a observar la fijación, los seguimientos y los movimientos sacádicos.",
+  "ozellik": [
+   [
+    "Distintos movimientos",
+    "Estímulo fijo, horizontal, vertical, circular, en ocho y a saltos."
+   ],
+   [
+    "Reflejo de cerca",
+    "Un estímulo que crece y se encoge."
+   ],
+   [
+    "Señal sonora",
+    "Un pitido breve cada vez que el estímulo salta."
+   ]
+  ],
+  "nasil": [
+   "Elija el estímulo y el movimiento.",
+   "Sostenga el dispositivo delante del paciente.",
+   "Observe cómo siguen y se mueven los ojos."
+  ]
+ },
+ "pupil": {
+  "ne": "Luz de exploración y pupilómetro. Introduzca el diámetro de ambas pupilas con luz intensa y tenue para ver con qué luz aumenta la anisocoria.",
+  "ozellik": [
+   [
+    "Pupilómetro",
+    "Círculos de diámetro a tamaño real en pantalla."
+   ],
+   [
+    "Luz de exploración",
+    "Use la pantalla como fuente de luz."
+   ],
+   [
+    "Nota de anisocoria",
+    "Una nota breve según si la diferencia aumenta con luz intensa o tenue."
+   ]
+  ],
+  "nasil": [
+   "Abra el pupilómetro y colóquelo junto a la pupila.",
+   "Introduzca ambos diámetros con luz intensa y tenue.",
+   "Lea la nota e interprétela junto con la exploración clínica."
+  ]
+ },
+ "alan": {
+  "ne": "Campimetría de cribado supraumbral en una tableta. El paciente mira la marca central y toca la pantalla cada vez que ve una luz en la periferia.",
+  "ozellik": [
+   [
+    "Estímulo definido",
+    "Tamaño y duración del estímulo definidos; los puntos no vistos se repiten."
+   ],
+   [
+    "Ojo por ojo",
+    "El otro ojo se tapa; la distancia se indica en pantalla."
+   ],
+   [
+    "Mapa de resultados",
+    "Puntos vistos y no vistos en un mapa."
+   ]
+  ],
+  "nasil": [
+   "Siente al paciente a la distancia indicada y tápele un ojo.",
+   "Pídale que mire la marca central y toque al ver una luz.",
+   "Revise el resultado; recuerde que es un cribado."
+  ]
+ },
+ "gonyo": {
+  "ne": "Aprenda a leer el ángulo en un ojo paramétrico: cambie la inserción del iris, la amplitud angular y el contorno del iris, y compare el corte con la vista gonioscópica.",
+  "ozellik": [
+   [
+    "Clasificación",
+    "Sistemas de Spaeth, Shaffer y Scheie."
+   ],
+   [
+    "Indentación",
+    "Vea cómo cambia la vista gonioscópica con la indentación."
+   ],
+   [
+    "Práctica",
+    "Lea la vista, elija el grado y compruebe su respuesta."
+   ]
+  ],
+  "nasil": [
+   "Estudie la vista gonioscópica.",
+   "Haga indentación si hace falta.",
+   "Elija el grado y compruebe su respuesta; se abre el corte."
+  ]
+ },
+ "damar": {
+  "ne": "Procesamiento de imagen que hace más visibles los vasos superficiales en la imagen de la cámara. Con fines formativos; no para diagnóstico ni procedimientos.",
+  "ozellik": [
+   [
+    "Canal y contraste",
+    "Ajuste el canal de color, el contraste y el grosor de línea."
+   ],
+   [
+    "Linterna y congelar",
+    "Encienda la linterna, congele la imagen y guárdela."
+   ],
+   [
+    "Comparación",
+    "Vea la imagen realzada y la original lado a lado."
+   ]
+  ],
+  "nasil": [
+   "Abra la cámara trasera.",
+   "Sostenga la cámara perpendicular a 10–20 cm de la piel.",
+   "Ajuste canal y contraste para la imagen más clara."
+  ]
+ },
+ "nistagmus": {
+  "ne": "Grabe los movimientos oculares con la cámara o abra un vídeo; siguiendo la posición del iris, la herramienta traza un gráfico de posición ocular y calcula fases rápidas y velocidad de fase lenta.",
+  "ozellik": [
+   [
+    "Gráfico de posición ocular",
+    "El movimiento representado en el tiempo."
+   ],
+   [
+    "Mediciones",
+    "Frecuencia de batida, fases rápidas y velocidad de fase lenta."
+   ],
+   [
+    "Grabación o vídeo",
+    "Grabación en directo o vídeo de la fototeca."
+   ]
+  ],
+  "nasil": [
+   "Sostenga el teléfono a 25–35 cm de la cara, a la altura de los ojos y con buena luz.",
+   "Con la cabeza quieta, grabe al menos 5 segundos.",
+   "Revise el gráfico y las mediciones e interprételos con la exploración clínica."
+  ]
+ },
+ "kirpma": {
+  "ne": "Cuenta con la cámara los parpadeos espontáneos: parpadeos por minuto y tiempo entre parpadeos. Útil en la valoración del ojo seco.",
+  "ozellik": [
+   [
+    "Recuento de parpadeos",
+    "Parpadeos por minuto e intervalo entre ellos."
+   ],
+   [
+    "Valores de referencia",
+    "Con sus fuentes."
+   ],
+   [
+    "Privacidad",
+    "La imagen se procesa en el dispositivo."
+   ]
+  ],
+  "nasil": [
+   "Siente a la persona mirando a la cámara.",
+   "Mida durante al menos 2 minutos.",
+   "Repita en las mismas condiciones y compare."
+  ]
+ },
+ "okn": {
+  "ne": "Use la pantalla como tambor optocinético: ajuste la dirección, la velocidad y el ancho de las franjas, pase a pantalla completa y observe la respuesta.",
+  "ozellik": [
+   [
+    "Franjas ajustables",
+    "Dirección, velocidad y ancho de franja."
+   ],
+   [
+    "Respuesta esperada",
+    "La dirección de las fases lenta y rápida se indica en pantalla."
+   ],
+   [
+    "Pantalla completa",
+    "Sostenga la tableta delante del paciente como un tambor."
+   ]
+  ],
+  "nasil": [
+   "Elija dirección y velocidad.",
+   "Pase a pantalla completa y sosténgala delante del paciente.",
+   "Compare la respuesta en ambas direcciones."
+  ]
+ },
+ "worth": {
+  "ne": "La prueba de las 4 luces de Worth en pantalla. El paciente lleva gafas rojo-verde y dice cuántos puntos ve; se explica el significado de cada posible respuesta.",
+  "ozellik": [
+   [
+    "Estímulo en pantalla",
+    "Cuatro puntos, rojos y verdes."
+   ],
+   [
+    "Respuestas",
+    "Explicaciones para fusión, supresión y diplopía."
+   ],
+   [
+    "Distancia",
+    "Para lejos y cerca."
+   ]
+  ],
+  "nasil": [
+   "Ponga al paciente las gafas rojo-verde (cristal rojo en el ojo derecho).",
+   "Pregúntele cuántos puntos ve y de qué colores.",
+   "Elija la respuesta y lea la explicación."
+  ]
+ },
+ "parks": {
+  "ne": "Ayuda para la prueba de tres pasos de Parks-Bielschowsky, para hallar el músculo parético en un estrabismo vertical por parálisis de un solo músculo.",
+  "ozellik": [
+   [
+    "Tres pasos",
+    "Con cada respuesta se descartan músculos."
+   ],
+   [
+    "Descarte visual",
+    "Los ocho músculos cicloverticales se atenúan en el esquema."
+   ],
+   [
+    "Notas",
+    "Cuándo es válida la prueba y cuándo no."
+   ]
+  ],
+  "nasil": [
+   "Elija qué ojo está más alto en posición primaria.",
+   "Elija la dirección de la mirada en la que aumenta la desviación.",
+   "Elija la respuesta a la inclinación de la cabeza y lea el resultado."
+  ]
+ },
+ "sasilik": {
+  "ne": "Aprenda las pruebas de oclusión y oclusión-desoclusión en un esquema y explíquelas a los pacientes.",
+  "ozellik": [
+   [
+    "Tropia y foria",
+    "Se animan los movimientos de los ojos al ocluir."
+   ],
+   [
+    "Paso a paso",
+    "Qué ojo se mueve y cómo, explicado en cada oclusión."
+   ],
+   [
+    "Formación",
+    "Para estudiantes y para explicar al paciente."
+   ]
+  ],
+  "nasil": [
+   "Elija el tipo de desviación.",
+   "Pase el oclusor de un ojo a otro.",
+   "Observe los movimientos y lea la explicación."
+  ]
+ },
+ "desat": {
+  "ne": "Prueba de desaturación al rojo: compare la saturación del rojo entre los dos ojos o entre las dos mitades del campo visual.",
+  "ozellik": [
+   [
+    "Tres métodos",
+    "Estímulo único, dos cuadrados y comparación con una referencia."
+   ],
+   [
+    "Cómo aplicarla",
+    "Notas sobre cada método."
+   ],
+   [
+    "Comparación subjetiva",
+    "El color de la pantalla no está estandarizado; el resultado es complementario."
+   ]
+  ],
+  "nasil": [
+   "Elija un método.",
+   "Pida al paciente que tape cada ojo por turnos y compare el rojo.",
+   "Anote la respuesta."
+  ]
+ },
+ "iol": {
+  "ne": "Muestre a los pacientes cómo afectan a la visión los distintos tipos de lente intraocular: monofocal, EDOF, trifocal y otras.",
+  "ozellik": [
+   [
+    "Distancia por distancia",
+    "Nitidez de lejos, intermedia y de cerca."
+   ],
+   [
+    "Vista nocturna",
+    "Una vista representativa de halos y deslumbramiento."
+   ],
+   [
+    "Comparación",
+    "Junto a la visión con catarata y otras lentes."
+   ]
+  ],
+  "nasil": [
+   "Elija el tipo de lente.",
+   "Cambie la distancia para mostrar la vista.",
+   "Hable de las opciones según las expectativas del paciente."
+  ]
+ },
+ "defokus": {
+  "ne": "Muestre en un optotipo cómo es la visión a la distancia de trabajo elegida, según las curvas de desenfoque publicadas de distintos diseños de lente intraocular.",
+  "ozellik": [
+   [
+    "Datos publicados",
+    "Curvas de documentos oficiales."
+   ],
+   [
+    "Elección de distancia",
+    "La cámara frontal puede medir la distancia del teléfono a la cara."
+   ],
+   [
+    "Comparación",
+    "Otras lentes, en tono suave, en el mismo gráfico."
+   ]
+  ],
+  "nasil": [
+   "Elija el diseño de la lente.",
+   "Elija la distancia o deje que la mida la cámara frontal.",
+   "Revise la vista del optotipo y la curva."
+  ]
+ },
+ "reksis": {
+  "ne": "Práctica de destreza para la capsulorrexis. Dibuje un círculo cerrado y centrado del diámetro objetivo; se puntúan diámetro, redondez y descentramiento.",
+  "ozellik": [
+   [
+    "Puntuación",
+    "Sobre 100 por diámetro, redondez y descentramiento."
+   ],
+   [
+    "Comentarios",
+    "Riesgos de una rexis pequeña o que se extiende a la periferia."
+   ],
+   [
+    "Repetición",
+    "Practique con distintos diámetros objetivo."
+   ]
+  ],
+  "nasil": [
+   "Elija el diámetro objetivo.",
+   "Dibuje el círculo con el dedo o con un lápiz.",
+   "Lea la puntuación y los comentarios."
+  ]
+ },
+ "indirekt": {
+  "ne": "Aprenda a leer la imagen invertida de la oftalmoscopia indirecta. Incline el teléfono para explorar la periferia.",
+  "ozellik": [
+   [
+    "Imagen invertida",
+    "La imagen girada 180° en la lente."
+   ],
+   [
+    "Posiciones horarias",
+    "Referidas a la vista del explorador."
+   ],
+   [
+    "Práctica",
+    "Cambie entre la vista directa y la invertida."
+   ]
+  ],
+  "nasil": [
+   "Abra la herramienta y elija una región.",
+   "Incline el teléfono para explorar la periferia.",
+   "Encuentre la ubicación real de la estructura que ve."
+  ]
+ },
+ "kamera": {
+  "ne": "Acerque el teléfono al ocular de la lámpara de hendidura para tomar fotos del segmento anterior. Anillo de alineación, zoom, linterna y fotos etiquetadas con ojo y fecha.",
+  "ozellik": [
+   [
+    "Alineación",
+    "Un anillo para centrar exactamente en el ocular."
+   ],
+   [
+    "Captura",
+    "Fotos etiquetadas con el ojo y la fecha."
+   ],
+   [
+    "Privacidad",
+    "Las fotos se borran al salir de la herramienta; compártalas para conservarlas."
+   ]
+  ],
+  "nasil": [
+   "Enfoque primero la lámpara con su propio ojo.",
+   "Lleve la cámara del teléfono al centro del ocular, a 1–2 cm.",
+   "Tome la foto y compártala para guardarla."
+  ]
+ },
+ "cizim": {
+  "ne": "Dibuje con el dedo los hallazgos sobre un esquema de córnea o de fondo de ojo. Las posiciones horarias y las marcas nasal–temporal facilitan describir la localización.",
+  "ozellik": [
+   [
+    "Códigos de color",
+    "Colores de dibujo habituales listos para usar."
+   ],
+   [
+    "Esquemas",
+    "Córnea y fondo de ojo."
+   ],
+   [
+    "Compartir",
+    "Comparta el dibujo para conservarlo."
+   ]
+  ],
+  "nasil": [
+   "Elija el esquema.",
+   "Elija color y grosor y dibuje el hallazgo.",
+   "Comparta el dibujo; no añada el nombre del paciente."
+  ]
+ },
+ "muayenenotu": {
+  "ne": "Una nota de exploración rápida con plantilla para agudeza visual, refracción, presión intraocular y hallazgos del segmento anterior y posterior. Compártala en PDF o imprímala.",
+  "ozellik": [
+   [
+    "Plantilla",
+    "Campos habituales ya preparados."
+   ],
+   [
+    "PDF",
+    "Comparta o imprima la nota en PDF."
+   ],
+   [
+    "En el dispositivo",
+    "Las notas se guardan solo en este dispositivo, con protección de archivos."
+   ]
+  ],
+  "nasil": [
+   "Cree una nota nueva.",
+   "Introduzca los hallazgos en la plantilla.",
+   "Compártala en PDF o imprímala."
+  ]
+ },
+ "icd": {
+  "ne": "Busque códigos diagnósticos CIE-10 de enfermedades oculares. Toque un código para copiarlo.",
+  "ozellik": [
+   [
+    "Búsqueda",
+    "Por nombre del diagnóstico o por código."
+   ],
+   [
+    "Capítulos",
+    "Códigos ordenados por capítulos."
+   ],
+   [
+    "Copia rápida",
+    "Toque un código para copiarlo al portapapeles."
+   ]
+  ],
+  "nasil": [
+   "Escriba el diagnóstico o los primeros caracteres del código.",
+   "Busque el código en la lista.",
+   "Tóquelo para copiarlo."
+  ]
+ },
+ "kitap": {
+  "ne": "Una guía de campo para ópticos y estudiantes, dentro de la app: 18 capítulos y anexos, preguntas al final de cada capítulo, listas de control y herramientas de lectura.",
+  "ozellik": [
+   [
+    "Lector",
+    "Temas día, sepia y noche; tipo de letra e interlineado ajustables."
+   ],
+   [
+    "Notas y subrayados",
+    "Marcadores, notas y subrayados en un solo lugar."
+   ],
+   [
+    "Exámenes por capítulo",
+    "Un examen de 10 preguntas al final de cada capítulo."
+   ]
+  ],
+  "nasil": [
+   "Abra el libro; el índice y el capítulo 1 son gratuitos.",
+   "Tome notas y subraye mientras lee.",
+   "Haga el examen al final del capítulo."
+  ]
+ },
+ "anatomi": {
+  "ne": "Aprenda la anatomía del ojo colocando cada parte en su sitio.",
+  "ozellik": [
+   [
+    "Arrastrar y soltar",
+    "Lleve las partes al lugar correcto del esquema."
+   ],
+   [
+    "Con explicaciones",
+    "Nombre y función de cada parte."
+   ],
+   [
+    "Reintentar",
+    "Vuelva a intentar las partes mal colocadas."
+   ]
+  ],
+  "nasil": [
+   "Empiece el rompecabezas.",
+   "Arrastre las partes a su sitio.",
+   "Revise el resultado y las explicaciones."
+  ]
+ },
+ "torik": {
+  "ne": "Vea paso a paso cómo rota una lente de contacto tórica y cómo se compensa el eje. Practique la regla LARS.",
+  "ozellik": [
+   [
+    "Lente que gira",
+    "Gire la lente con el dedo."
+   ],
+   [
+    "Reglas",
+    "LARS y CAAS explicadas."
+   ],
+   [
+    "Con fines formativos",
+    "La adaptación y prescripción de lentes de contacto corresponden al oftalmólogo."
+   ]
+  ],
+  "nasil": [
+   "Introduzca el eje de la receta.",
+   "Ajuste la cantidad y el sentido de la rotación.",
+   "Calcule el eje compensado y compruébelo."
+  ]
+ },
+ "prentice": {
+  "ne": "Practique el cálculo del prisma y la dirección de la base que se producen al descentrar el centro óptico. Regla de Prentice: prisma = descentramiento (cm) × potencia (D).",
+  "ozellik": [
+   [
+    "Generador de preguntas",
+    "Una graduación y un descentramiento nuevos en cada ronda."
+   ],
+   [
+    "Con cilindro",
+    "Se tienen en cuenta cilindro y eje."
+   ],
+   [
+    "Dibujo",
+    "Un esquema de la lente y del descentramiento."
+   ]
+  ],
+  "nasil": [
+   "Lea la graduación y el descentramiento.",
+   "Calcule el prisma y la dirección de la base.",
+   "Compruebe su respuesta y lea la explicación."
+  ]
+ },
+ "atolye": {
+  "ne": "Practique el cálculo previo al montaje: a partir de la montura y las medidas, halle cuánto y hacia dónde descentrar el centro óptico y el diámetro de lente necesario.",
+  "ozellik": [
+   [
+    "Descentramiento",
+    "Horizontal y vertical, según el sistema boxing."
+   ],
+   [
+    "Diámetro de la lente",
+    "Según el diámetro efectivo y el descentramiento."
+   ],
+   [
+    "Solución paso a paso",
+    "El cálculo de cada pregunta explicado."
+   ]
+  ],
+  "nasil": [
+   "Lea la pregunta.",
+   "Calcule el descentramiento y el diámetro.",
+   "Compruebe la solución paso a paso."
+  ]
+ },
+ "foko": {
+  "ne": "Práctica de lectura del frontofocómetro. Enfoque las líneas finas y gruesas y obtenga la graduación de la lente con las dos lecturas y la rueda del eje.",
+  "ozellik": [
+   [
+    "Mira realista",
+    "Mira del frontofocómetro y rueda de potencia."
+   ],
+   [
+    "Cilindro y eje",
+    "Calcule el cilindro con las dos lecturas."
+   ],
+   [
+    "Explicación",
+    "La solución de cada pregunta."
+   ]
+  ],
+  "nasil": [
+   "Gire la rueda de potencia hasta enfocar las líneas finas.",
+   "Después enfoque las gruesas y lea el eje.",
+   "Escriba la graduación y compruébela."
+  ]
+ },
+ "isin": {
+  "ne": "Vea de forma interactiva la trayectoria de la luz con lentes, prismas y un modelo de ojo.",
+  "ozellik": [
+   [
+    "Temas",
+    "Refracción, lentes, modelo de ojo, astigmatismo, vértice y telescopios."
+   ],
+   [
+    "Ajustable",
+    "Cambie el objeto y la potencia de la lente."
+   ],
+   [
+    "Docencia",
+    "Una explicación visual para estudiantes."
+   ]
+  ],
+  "nasil": [
+   "Elija un tema.",
+   "Cambie los valores y observe el diagrama de rayos.",
+   "Lea la fórmula y la explicación."
+  ]
+ },
+ "formulkart": {
+  "ne": "Las 26 fórmulas más usadas en óptica, en tarjetas. Gírelas y repáselas por temas.",
+  "ozellik": [
+   [
+    "Tarjetas por temas",
+    "Fórmulas agrupadas por tema."
+   ],
+   [
+    "Estudio con tarjetas",
+    "Gire una tarjeta para ponerse a prueba."
+   ],
+   [
+    "Explicadas",
+    "Significado y unidades de cada fórmula."
+   ]
+  ],
+  "nasil": [
+   "Elija un tema.",
+   "Estudie girando las tarjetas.",
+   "Repase las que le cuesten."
+  ]
+ },
+ "sinav": {
+  "ne": "Exámenes tipo test y lecciones breves de asignaturas de óptica. 20 preguntas por nivel; su boletín se va llenando a medida que avanza.",
+  "ozellik": [
+   [
+    "Asignaturas",
+    "Más de 1600 preguntas."
+   ],
+   [
+    "Con explicaciones",
+    "La respuesta correcta y una explicación tras cada pregunta."
+   ],
+   [
+    "Boletín",
+    "Su progreso se guarda en el dispositivo."
+   ]
+  ],
+  "nasil": [
+   "Elija asignatura y nivel.",
+   "Responda a las preguntas.",
+   "Consulte su boletín y las explicaciones."
+  ]
+ },
+ "defter": {
+  "ne": "Sus notas, preguntas guardadas, fórmulas, artículos y términos en un solo lugar. Escriba, dibuje, repase y exporte en PDF.",
+  "ozellik": [
+   [
+    "Cuadernos",
+    "Un cuaderno para cada tema."
+   ],
+   [
+    "Escritura y dibujo",
+    "Con el dedo o con Apple Pencil."
+   ],
+   [
+    "Repaso",
+    "Repaso tarjeta a tarjeta de preguntas y términos guardados."
+   ]
+  ],
+  "nasil": [
+   "Cree un cuaderno nuevo.",
+   "Tome notas o guarde preguntas y términos desde las herramientas.",
+   "Repase y exporte en PDF cuando lo necesite."
+  ]
+ },
+ "sozluk": {
+  "ne": "Términos de óptica y salud ocular con explicaciones sencillas.",
+  "ozellik": [
+   [
+    "Búsqueda",
+    "Búsqueda rápida por término."
+   ],
+   [
+    "Lenguaje sencillo",
+    "Para estudiantes y para explicar a los clientes."
+   ],
+   [
+    "Guardar en el cuaderno",
+    "Añada un término a su cuaderno."
+   ]
+  ],
+  "nasil": [
+   "Busque un término.",
+   "Lea la explicación.",
+   "Guárdelo en el cuaderno si lo desea."
+  ]
+ },
+ "atlas3b": {
+  "ne": "Gire el ojo en 3D, abra un corte y separe las capas; toque una parte para ver su nombre y su función.",
+  "ozellik": [
+   [
+    "Capas",
+    "Globo ocular, músculos extraoculares y nervio óptico."
+   ],
+   [
+    "Corte",
+    "Vea el interior del ojo."
+   ],
+   [
+    "Fuentes",
+    "Basado en datos anatómicos con licencia abierta; formativo y esquemático."
+   ]
+  ],
+  "nasil": [
+   "Gire el modelo con el dedo y pellizque para ampliar.",
+   "Separe las capas o abra el corte.",
+   "Toque una parte para leer su nombre y su función."
+  ]
+ },
+ "tarih": {
+  "ne": "La historia de la óptica, las gafas, las lentes de contacto y la oftalmología en una línea de tiempo, desde los papiros del antiguo Egipto hasta hoy.",
+  "ozellik": [
+   [
+    "Línea de tiempo",
+    "Desplácese por las épocas."
+   ],
+   [
+    "Búsqueda",
+    "Por invento o por nombre."
+   ],
+   [
+    "Historias breves",
+    "Una explicación breve de cada hecho."
+   ]
+  ],
+  "nasil": [
+   "Desplace la línea de tiempo.",
+   "Toque un punto.",
+   "Lea la explicación."
+  ]
+ },
+ "gunler": {
+  "ne": "Un calendario de días y semanas de concienciación sobre salud ocular, con recordatorios opcionales.",
+  "ozellik": [
+   [
+    "Calendario",
+    "Días de concienciación mes a mes."
+   ],
+   [
+    "Información breve",
+    "El tema y el sentido de cada día."
+   ],
+   [
+    "Recordatorios",
+    "Avisos de los días próximos."
+   ]
+  ],
+  "nasil": [
+   "Elija un mes.",
+   "Lea sobre el día.",
+   "Active un recordatorio si lo desea."
+  ]
+ },
+ "bilgikarti": {
+  "ne": "Tarjetas informativas imprimibles sobre catarata, glaucoma, ojo seco y más, para enseñar a clientes o pacientes.",
+  "ozellik": [
+   [
+    "Tarjetas listas",
+    "Temas que explica a menudo."
+   ],
+   [
+    "Mis tarjetas",
+    "Cree sus propias tarjetas (PRO)."
+   ],
+   [
+    "Imprimir y compartir",
+    "Muestre una tarjeta a pantalla completa o compártala en PDF."
+   ]
+  ],
+  "nasil": [
+   "Elija un tema.",
+   "Muestre la tarjeta a pantalla completa.",
+   "Imprímala o compártala si hace falta."
+  ]
+ },
+ "gozlukyap": {
+  "ne": "Haga unas gafas en siete etapas, del cliente a la entrega: interprete la receta, elija la montura, mida, pida las lentes y entregue.",
+  "ozellik": [
+   [
+    "Casos reales",
+    "Cada cliente tiene necesidades distintas."
+   ],
+   [
+    "Siete etapas",
+    "Receta, montura, medidas, taller y entrega."
+   ],
+   [
+    "Puntuación",
+    "Puntos por las decisiones correctas en cada etapa."
+   ]
+  ],
+  "nasil": [
+   "Escuche al cliente.",
+   "Complete las etapas en orden.",
+   "Lea el resultado y las explicaciones."
+  ]
+ },
+ "gorselsoru": {
+  "ne": "Preguntas basadas en dibujos de recetas, miras de frontofocómetro, calibres de montura y prismas.",
+  "ozellik": [
+   [
+    "Preguntas visuales",
+    "Dibujos de lo que ve cada día en la óptica."
+   ],
+   [
+    "Sin calculadora",
+    "Use los números del dibujo."
+   ],
+   [
+    "Puntuación",
+    "Las respuestas rápidas y las rachas suman puntos extra."
+   ]
+  ],
+  "nasil": [
+   "Empiece una ronda.",
+   "Mire el dibujo y elija su respuesta.",
+   "Lea la explicación."
+  ]
+ },
+ "gunvaka": {
+  "ne": "Un caso nuevo cada día. Resuélvalo y mantenga su racha.",
+  "ozellik": [
+   [
+    "Caso diario",
+    "Una pregunta al día."
+   ],
+   [
+    "Racha",
+    "Cuántos días seguidos ha resuelto."
+   ],
+   [
+    "Con fines formativos",
+    "No sustituye a una valoración real."
+   ]
+  ],
+  "nasil": [
+   "Abra el caso de hoy.",
+   "Elija su respuesta.",
+   "Lea la explicación; mañana habrá otro."
+  ]
+ },
+ "hatabul": {
+  "ne": "La última comprobación antes de la entrega: compare la receta con la lectura del frontofocómetro y encuentre el error.",
+  "ozellik": [
+   [
+    "Caso realista",
+    "Receta y medición lado a lado."
+   ],
+   [
+    "Tipos de error",
+    "Esfera, cilindro, eje y DP."
+   ],
+   [
+    "Explicación",
+    "Por qué importa el error."
+   ]
+  ],
+  "nasil": [
+   "Revise la receta y la lectura.",
+   "Elija el valor erróneo.",
+   "Lea la explicación."
+  ]
+ },
+ "fokoyaris": {
+  "ne": "Lea la mira del frontofocómetro y escriba la graduación antes de que se acabe el tiempo.",
+  "ozellik": [
+   [
+    "Contrarreloj",
+    "Lectura contra el reloj."
+   ],
+   [
+    "Mira realista",
+    "Una vista de frontofocómetro."
+   ],
+   [
+    "Puntuación",
+    "Por lecturas correctas y rápidas."
+   ]
+  ],
+  "nasil": [
+   "Empiece la carrera.",
+   "Lea la mira y escriba la graduación.",
+   "Vea su puntuación."
+  ]
+ },
+ "transpoze": {
+  "ne": "Transponga la receta a la otra forma de cilindro antes que su rival.",
+  "ozellik": [
+   [
+    "Dos jugadores o solo",
+    "Compita con un amigo."
+   ],
+   [
+    "Rondas rápidas",
+    "Una receta nueva en cada ronda."
+   ],
+   [
+    "Explicación",
+    "Los pasos de la transposición."
+   ]
+  ],
+  "nasil": [
+   "Empiece una ronda.",
+   "Transponga la receta.",
+   "Vea la respuesta correcta y los pasos."
+  ]
+ },
+ "musteri": {
+  "ne": "Momentos difíciles en la óptica: elija la mejor de tres respuestas a la frase del cliente y mantenga su confianza.",
+  "ozellik": [
+   [
+    "Comunicación",
+    "Frases realistas de clientes."
+   ],
+   [
+    "Medidor de confianza",
+    "Las respuestas erróneas restan confianza."
+   ],
+   [
+    "Explicación",
+    "Por qué la respuesta correcta es la correcta."
+   ]
+  ],
+  "nasil": [
+   "Escuche al cliente.",
+   "Elija su respuesta.",
+   "Lea la explicación."
+  ]
+ },
+ "cerceveusta": {
+  "ne": "Escuche al cliente, mire la receta y elija la mejor de tres monturas.",
+  "ozellik": [
+   [
+    "Espesor y ajuste",
+    "Cómo influye el tamaño de la montura según la graduación."
+   ],
+   [
+    "Razonamiento",
+    "Cada elección se explica."
+   ],
+   [
+    "Casos realistas",
+    "Distintas graduaciones y deseos."
+   ]
+  ],
+  "nasil": [
+   "Lea el deseo del cliente y su receta.",
+   "Elija una de las monturas.",
+   "Lea la explicación."
+  ]
+ },
+ "fundusavci": {
+  "ne": "Lea los hallazgos de un dibujo esquemático de fondo de ojo y elija el diagnóstico más probable.",
+  "ozellik": [
+   [
+    "Imágenes clásicas",
+    "Trece cuadros de fondo de ojo distintos."
+   ],
+   [
+    "Cada ronda distinta",
+    "Las preguntas salen en orden aleatorio."
+   ],
+   [
+    "Con fines formativos",
+    "Dibujos esquemáticos."
+   ]
+  ],
+  "nasil": [
+   "Estudie el dibujo.",
+   "Elija el diagnóstico.",
+   "Lea la explicación."
+  ]
+ },
+ "retino": {
+  "ne": "Observe el reflejo retinoscópico y neutralícelo.",
+  "ozellik": [
+   [
+    "Movimiento del reflejo",
+    "A favor o en contra de la franja."
+   ],
+   [
+    "Neutralización",
+    "Añada lentes hasta el punto neutro."
+   ],
+   [
+    "Graduación",
+    "Calcule el resultado según la distancia de trabajo."
+   ]
+  ],
+  "nasil": [
+   "Pase la franja por la pupila.",
+   "Añada lentes según el reflejo.",
+   "Calcule la graduación en el punto neutro."
+  ]
+ },
+ "sasidedektif": {
+  "ne": "Halle la desviación y su lado a partir del reflejo corneal y la prueba de oclusión.",
+  "ozellik": [
+   [
+    "Reflejo de luz",
+    "Dónde queda el reflejo en la pupila."
+   ],
+   [
+    "Prueba de oclusión",
+    "Qué ojo se mueve."
+   ],
+   [
+    "Explicación",
+    "Cada caso explicado, también el seudoestrabismo."
+   ]
+  ],
+  "nasil": [
+   "Observe los reflejos.",
+   "Haga la prueba de oclusión.",
+   "Elija la desviación y el lado."
+  ]
+ },
+ "pupilvaka": {
+  "ne": "Interprete los hallazgos pupilares con luz, en oscuridad y al iluminar, y halle el diagnóstico.",
+  "ozellik": [
+   [
+    "Tres condiciones",
+    "Luz, oscuridad y respuesta a la luz."
+   ],
+   [
+    "Casos",
+    "Cuadros pupilares clásicos."
+   ],
+   [
+    "Explicación",
+    "El razonamiento de cada diagnóstico."
+   ]
+  ],
+  "nasil": [
+   "Estudie el caso.",
+   "Elija el diagnóstico.",
+   "Lea la explicación."
+  ]
+ },
+ "alanesle": {
+  "ne": "Mire los dibujos del campo visual de ambos ojos y elija la localización de la lesión que mejor explica el defecto.",
+  "ozellik": [
+   [
+    "Vía visual",
+    "Del nervio óptico al lóbulo occipital."
+   ],
+   [
+    "Defectos clásicos",
+    "Hemianopsia, cuadrantanopsia y otros."
+   ],
+   [
+    "Con fines formativos",
+    "Dibujos esquemáticos."
+   ]
+  ],
+  "nasil": [
+   "Estudie el dibujo del campo visual.",
+   "Elija la localización de la lesión.",
+   "Lea la explicación."
+  ]
+ },
+ "icdkod": {
+  "ne": "Vea el diagnóstico y halle su código; vea el código y halle el diagnóstico. Aprenda jugando los códigos oculares más frecuentes.",
+  "ozellik": [
+   [
+    "En los dos sentidos",
+    "Del diagnóstico al código y del código al diagnóstico."
+   ],
+   [
+    "Rondas rápidas",
+    "Preguntas breves."
+   ],
+   [
+    "Puntuación",
+    "Por respuestas correctas."
+   ]
+  ],
+  "nasil": [
+   "Empiece una ronda.",
+   "Elija el código o el diagnóstico.",
+   "Vea su puntuación."
+  ]
+ },
+ "duello": {
+  "ne": "Dos jugadores, una pantalla: ponga el teléfono entre los dos; la misma pregunta aparece en ambos lados y gana quien toque primero la respuesta correcta.",
+  "ozellik": [
+   [
+    "Dos jugadores",
+    "Con un amigo en el mismo dispositivo."
+   ],
+   [
+    "Preguntas de óptica",
+    "Recetas, cálculos y términos."
+   ],
+   [
+    "Divertido",
+    "Para pausas entre clases y en la óptica."
+   ]
+  ],
+  "nasil": [
+   "Ponga el teléfono en la mesa entre los dos.",
+   "Lea la pregunta y toque primero la respuesta correcta.",
+   "Vea la puntuación."
+  ]
+ },
+ "kelime": {
+  "ne": "Sopa de letras con términos del glosario y un juego de tabú para jugar en equipos.",
+  "ozellik": [
+   [
+    "Sopa de letras",
+    "Encuentre términos entre las letras."
+   ],
+   [
+    "Tabú de términos",
+    "Describa el término sin usar las palabras prohibidas."
+   ],
+   [
+    "En equipos",
+    "En clase o con amigos."
+   ]
+  ],
+  "nasil": [
+   "Elija un juego.",
+   "Juegue solo o en equipos.",
+   "Vea las puntuaciones."
+  ]
+ }
+}

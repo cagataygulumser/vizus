@@ -1,0 +1,200 @@
+@t-renk
+Des tests de dépistage de la vision des couleurs réunis : dépistage rouge-vert avec de vraies planches d'Ishihara, lecture de chiffres avec les planches de Stilling, formes pour enfants et rangement des couleurs D-15.
+Vraies planches: Planches historiques d'Ishihara et de Stilling.
+Pour les enfants: Cercle, carré, triangle et étoile pour ceux qui ne savent pas lire.
+Rangement D-15: Panneaux standard et désaturé ; axe de confusion et sévérité.
+Utilisez une pièce sans reflets, avec une lumière proche de la lumière du jour.
+Choisissez un test et montrez les planches dans l'ordre.
+Lisez le résultat ; il s'agit d'un test de dépistage.
+@t-astigmat
+Dépistage de l'astigmatisme avec un cadran horaire. Si certaines lignes paraissent plus sombres ou plus nettes, c'est un indice d'un possible astigmatisme.
+Un œil à la fois: Chaque œil est testé, l'autre étant caché.
+Direction horaire: Indiquez entre quelles heures se trouvent les lignes les plus sombres.
+Résultat simple: Le résultat est écrit en mots simples.
+Regardez l'écran à environ 1–1,5 mètre, avec un bon éclairage.
+Cachez un œil et regardez le centre du cadran, puis recommencez avec l'autre œil.
+Indiquez les lignes qui paraissent différentes et lisez le résultat.
+@t-amsler
+Grille d'Amsler pour la macula. En regardant le point central, marquez les carrés qui paraissent ondulés, pâles ou manquants.
+Un œil à la fois: Avec les lunettes de lecture, un œil caché.
+Marquage: Marquez du doigt les zones déformées sur la grille.
+Suivi: Enregistrez le résultat et comparez dans le temps.
+Tenez-la à distance de lecture, avec un bon éclairage.
+Cachez un œil et regardez le point central.
+Marquez les carrés différents et recommencez avec l'autre œil.
+@t-keskinlik
+Dépistage de la vision de loin avec le E directionnel. La caméra avant mesure la distance et la lettre change de taille quand la personne s'approche ou s'éloigne.
+Distance automatique: Inutile de régler la distance.
+Direction: Indiquez avec les flèches la direction des branches du E.
+Un œil à la fois: Œil droit puis œil gauche.
+Fixez l'appareil à hauteur des yeux et reculez d'environ 1–2 mètres.
+Cachez un œil et indiquez la direction du E.
+Recommencez avec l'autre œil et lisez le résultat.
+@t-sesli
+Dites à voix haute le chiffre affiché ; la caméra avant mesure la distance et la taille du chiffre s'y adapte. Un dépistage visuel sans toucher l'écran.
+Réponse vocale: Le micro écoute le chiffre ; s'il n'est pas disponible, répondez en touchant l'écran.
+Mesure de distance: La caméra avant mesure l'éloignement du visage.
+Télécommande: Un second téléphone peut servir de télécommande.
+Posez l'appareil à hauteur des yeux et reculez.
+Cachez un œil et dites le chiffre qui apparaît.
+Recommencez avec l'autre œil et lisez le résultat.
+@t-yakin
+Une carte de lecture de près qui adapte le texte à la distance de lecture. Choisissez la distance ou laissez la caméra avant la mesurer.
+Taille selon la distance: Le texte change de taille quand l'appareil s'approche ou s'éloigne.
+Valeurs des lignes: La valeur approximative de chaque ligne (comme 6/12) est affichée.
+Avec ou sans lunettes: Si vous avez des lunettes de lecture, essayez avec.
+Choisissez la distance de lecture ou activez le mode automatique.
+Tenez l'appareil à une distance de lecture confortable.
+Marquez la plus petite ligne que vous pouvez lire.
+@t-kontrast
+Les lettres pâlissent étape par étape ; la lettre la plus pâle que vous reconnaissez donne une idée de la sensibilité aux contrastes.
+Lettres qui pâlissent: Le contraste baisse à chaque niveau.
+Réponse simple: Choisissez la lettre vue ; touchez « Je ne la vois pas » quand vous ne pouvez pas.
+Bonnes conditions: Un écran lumineux et une pièce bien éclairée sont conseillés.
+Augmentez la luminosité et tenez l'appareil à bout de bras (environ 50 cm), à hauteur des yeux.
+Choisissez la lettre que vous voyez.
+Quand vous ne reconnaissez plus de lettre, terminez et lisez le résultat.
+@t-duokrom
+Voir si les lettres sont plus nettes sur le fond rouge ou sur le fond vert donne une idée de l'équilibre de la correction.
+Fond rouge-vert: Lettres sur deux couleurs côte à côte.
+Un œil à la fois: Test avec un œil caché.
+Explication: Une courte note sur ce qu'un côté plus net peut signifier.
+Avec les lunettes, regardez l'écran à quelques mètres.
+Cachez un œil et choisissez le côté le plus net.
+Recommencez avec l'autre œil.
+@t-kornokta
+Chaque œil a une petite tache aveugle à l'endroit où sort le nerf optique. Cette expérience vous fait remarquer la vôtre en cachant un œil et en vous approchant de l'écran.
+Expérience simple: En regardant la croix, le cercle voisin disparaît à la bonne distance.
+Pédagogique: Pourquoi la tache aveugle existe et pourquoi c'est tout à fait normal.
+Un œil à la fois: Essayez avec les deux yeux.
+Cachez l'œil gauche et regardez la croix avec l'œil droit.
+Sans détourner le regard, approchez-vous puis éloignez-vous lentement de l'écran.
+Repérez le moment où le cercle disparaît ; recommencez avec l'autre œil.
+@t-baskin
+Trouvez votre œil directeur avec deux méthodes simples : le triangle avec les mains et le doigt pointé.
+Deux méthodes: Avec une petite cible à 3–5 mètres, expliquées pas à pas avec des dessins.
+Résultat: Œil directeur droit ou gauche ; essayez l'autre méthode pour confirmer.
+Pourquoi c'est utile: L'œil directeur compte en photographie, au tir et pour planifier la monovision.
+Choisissez une petite cible au loin (une prise, une poignée ou une horloge).
+Les deux yeux ouverts, alignez la cible avec les mains ou le doigt, puis fermez un œil après l'autre.
+Indiquez avec quel œil ouvert la cible reste en place.
+@t-ardil
+Une expérience d'image consécutive en couleurs opposées : regardez 25 secondes le point au centre d'une image colorée, puis une image aux couleurs opposées apparaît sur la zone blanche.
+Expérience sur les couleurs: Une façon ludique de montrer comment l'œil perçoit les couleurs.
+Plusieurs images: Recommencez avec un cœur, un arc-en-ciel et d'autres images.
+Pédagogique: Une courte explication de l'apparition de l'image consécutive.
+Regardez le point central en essayant de ne pas cligner.
+Quand le temps est écoulé, observez l'image sur la zone blanche.
+Lisez l'explication et essayez une autre image.
+@t-siralama
+Rangez les pastilles de couleur par teinte. Score selon le format D-15 utilisé en clinique.
+Jeu de rangement: Faites glisser les pastilles pour les mettre en ordre.
+Score D-15: L'axe de confusion et la sévérité sont calculés.
+Dépistage seulement: Le résultat est interprété par un ophtalmologiste.
+Commencez par la pastille de référence.
+Rangez en choisissant la teinte la plus proche.
+Examinez le résultat et le diagramme.
+@t-yarisma
+Un quiz sur la santé des yeux : idées reçues, anatomie, lunettes et verres, à partir de 40 questions.
+Ludique: Pour les clients en salle d'attente ou pour les étudiants.
+Avec explications: La bonne réponse à chaque question, brièvement expliquée.
+Score: Votre total à la fin.
+Lancez le quiz.
+Répondez aux questions.
+Lisez les explications et voyez votre score.
+@t-kuru
+Un court questionnaire sur les symptômes de sécheresse oculaire. La fréquence des symptômes est convertie en score.
+Questions courtes: À répondre en pensant à la semaine passée.
+Score: Une idée du niveau des symptômes.
+Information: Une note simple sur le moment de consulter un ophtalmologiste.
+Répondez aux questions dans l'ordre.
+Voyez votre score.
+Lisez la note de résultat.
+@t-yorgunluk
+Un questionnaire sur la fatigue visuelle numérique qui donne un score selon l'usage des écrans et les symptômes.
+Symptômes et habitudes: Les questions portent sur les gênes et les habitudes d'écran.
+Score: Une idée du niveau de fatigue.
+Conseils: De courts conseils pour les yeux devant l'écran.
+Répondez aux questions.
+Voyez votre score.
+Lisez les conseils.
+@t-miyopi
+Donne une idée du niveau de risque de myopie d'un enfant selon l'âge, les antécédents familiaux et les habitudes quotidiennes.
+Pour les parents: Des questions simples et un résultat clair.
+Habitudes: Temps à l'extérieur, travail de près et écrans.
+Information: Ne remplace pas un examen ; rappelle l'importance des contrôles réguliers.
+Répondez aux questions avec le parent.
+Voyez le niveau de risque.
+Partagez la note de résultat avec le parent.
+@t-glokom
+Le glaucome ne donne souvent aucun symptôme. Ce questionnaire vérifie les facteurs de risque connus avec des questions courtes.
+Facteurs de risque: Âge, antécédents familiaux et autres facteurs.
+Résultat simple: Une idée du niveau de risque.
+Rappel: Pourquoi les examens ophtalmologiques réguliers comptent.
+Répondez aux questions.
+Voyez le résultat.
+Notez quand faire un examen ophtalmologique.
+@t-gece
+Un court questionnaire sur l'éblouissement par les phares en conduite de nuit.
+Vision de nuit: Difficultés dans l'obscurité et face aux phares.
+Score: Le niveau des gênes.
+Information: Une courte note sur les verres de conduite et les examens.
+Répondez aux questions.
+Voyez votre score.
+Lisez la note de résultat.
+@t-alerji
+Un questionnaire sur l'allergie oculaire : démangeaisons, larmoiement et gênes saisonnières.
+Symptômes: Démangeaisons, rougeur et larmoiement.
+Saison: Quand les gênes s'aggravent.
+Information: Le résultat n'est pas un diagnostic.
+Répondez aux questions.
+Voyez votre score.
+Lisez la note de résultat.
+@t-lens
+Vérifie l'hygiène des lentilles de contact et les habitudes qui augmentent le risque d'infection.
+Habitudes: Durée de port, entretien et contact avec l'eau.
+Comportements à risque: Les habitudes à changer.
+Information: De courts conseils pour les porteurs de lentilles.
+Répondez aux questions.
+Voyez le résultat.
+Partagez les conseils avec le porteur de lentilles.
+@t-okuma
+Un questionnaire sur les gênes de vision de près après 40 ans.
+Vision de près: Gênes en lecture, avec le téléphone et les écrans.
+Score: Une idée du niveau des gênes.
+Information: Une note simple sur les solutions de correction de près.
+Répondez aux questions.
+Voyez votre score.
+Lisez la note de résultat.
+@t-diyabet
+Un court bilan qui rappelle aux personnes diabétiques quand leur examen de la rétine est dû.
+Suivi: Date du dernier examen ophtalmologique et ancienneté du diabète.
+Rappel: Une idée de la date du prochain examen.
+Langage simple: Facile à suivre pour les patients et leurs proches.
+Répondez aux questions.
+Voyez le résultat.
+Notez la date de l'examen.
+@t-uv
+Vérifie la quantité d'UV reçue par vos yeux et vos habitudes de protection.
+Exposition: Temps à l'extérieur et environnement.
+Protection: Habitudes de lunettes de soleil et de chapeau.
+Conseils: De courtes notes sur le choix des lunettes de soleil.
+Répondez aux questions.
+Voyez le résultat.
+Lisez les conseils.
+@t-ergonomi
+Une liste qui note votre bureau, votre écran et votre éclairage du point de vue des yeux.
+Position de l'écran: Distance, hauteur et angle.
+Lumière: Reflets et éclairage de la pièce.
+Score et conseils: De courtes notes sur ce que vous pouvez changer.
+Parcourez la liste à votre poste de travail.
+Voyez votre score.
+Modifiez votre poste selon les conseils.
+@t-muayene
+Indique l'intervalle conseillé pour un examen des yeux selon l'âge et le risque.
+Selon l'âge: Intervalles conseillés de l'enfant à l'adulte.
+Risque: Diabète, antécédents familiaux et autres facteurs.
+Résultat simple: Un délai conseillé pour le prochain examen.
+Saisissez l'âge et la situation.
+Voyez l'intervalle conseillé.
+Notez quand l'examen est prévu.

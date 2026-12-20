@@ -1,0 +1,248 @@
+@kitap
+A field guide for opticians and students, inside the app: 18 chapters and appendices, end-of-chapter questions, checklists and reading tools.
+Reader: Day, sepia and night themes, adjustable typeface and line spacing.
+Notes and highlights: Keep bookmarks, notes and highlights in one place.
+Chapter quizzes: A 10-question quiz at the end of every chapter.
+Open the book; the contents and Chapter 1 are free.
+Take notes and highlight as you read.
+Take the quiz at the end of the chapter.
+@anatomi
+Learn eye anatomy by putting the parts of the eye in place.
+Drag and drop: Move the parts to the right place on the diagram.
+With explanations: The name and role of each part.
+Try again: Retry the parts you placed wrongly.
+Start the puzzle.
+Drag the parts into place.
+Review the result and explanations.
+@torik
+See step by step how a toric contact lens rotates and how the axis is compensated. Practise the LARS rule.
+Rotatable lens: Turn the lens with your finger.
+Rules: LARS and CAAS rules explained.
+For training: Contact lens fitting and prescribing are the eye doctor's job.
+Enter the prescription axis.
+Set the amount and direction of lens rotation.
+Calculate the compensated axis and check it.
+@prentice
+Practise calculating the prism and base direction created when the optical centre is decentred. Prentice's rule: prism = decentration (cm) × lens power (D).
+Question generator: A new prescription and decentration every round.
+Cylinder included: Cylinder and axis are taken into account.
+Drawing: A diagram of the lens and the decentration.
+Read the prescription and decentration.
+Calculate the prism and base direction.
+Check your answer and read the explanation.
+@atolye
+Practise the pre-glazing calculation: from the frame and measurements, find how far and in which direction to decentre the optical centre and the blank size needed.
+Decentration: Horizontal and vertical, using the boxing system.
+Blank size: From effective diameter and decentration.
+Step-by-step solution: Every question's calculation explained.
+Read the question.
+Calculate the decentration and diameter.
+Check the solution step by step.
+@foko
+Lensmeter reading practice. Focus the thin and thick lines and find the lens prescription from the two readings and the axis wheel.
+Realistic target: Lensmeter target and power wheel.
+Cylinder and axis: Calculate the cylinder from the two readings.
+Explanation: The solution to every question.
+Turn the power wheel to focus the thin lines.
+Then focus the thick lines and read the axis.
+Write the prescription and check it.
+@isin
+See the path of light interactively with lenses, prisms and an eye model.
+Topics: Refraction, lenses, the eye model, astigmatism, vertex and telescopes.
+Adjustable: Change the object and the lens power.
+Teaching: A visual explanation for students.
+Choose a topic.
+Change the values and watch the ray diagram.
+Read the formula and explanation.
+@formulkart
+The 26 formulas used most in opticianry, on cards. Flip and review them topic by topic.
+Topic cards: Formulas grouped by topic.
+Study with cards: Flip a card to test yourself.
+Explained: The meaning and units of each formula.
+Choose a topic.
+Study by flipping the cards.
+Review the ones you find hard.
+@sinav
+Multiple-choice exams and short lessons from opticianry courses. 20 questions per level; your report card fills up as you go.
+Courses: More than 1,600 questions.
+With explanations: The right answer and an explanation after every question.
+Report card: Your progress is stored on the device.
+Choose a course and level.
+Answer the questions.
+Check your report card and the explanations.
+@defter
+Your notes, saved questions, formulas, articles and terms in one place. Write, draw, review and export as PDF.
+Notebooks: A separate notebook for each topic.
+Writing and drawing: With your finger or Apple Pencil.
+Review: Card-by-card review of saved questions and terms.
+Create a new notebook.
+Take notes or save questions and terms from the tools.
+Review, and export as PDF when needed.
+@sozluk
+Optics and eye health terms with plain explanations.
+Search: Quick search by term.
+Plain language: For students and for explaining to customers.
+Save to notebook: Add a term to your notebook.
+Search for a term.
+Read the explanation.
+Save it to your notebook if you like.
+@atlas3b
+Turn the eye in 3D, open a cross-section and separate the layers; tap a part to see its name and role.
+Layers: The globe, extraocular muscles and optic nerve.
+Cross-section: See inside the eye.
+Sources: Based on openly licensed anatomical data; for training and schematic.
+Turn the model with your finger and pinch to zoom.
+Separate the layers or open the cross-section.
+Tap a part to read its name and role.
+@tarih
+The history of optics, spectacles, contact lenses and ophthalmology on a timeline, from ancient Egyptian papyri to today.
+Timeline: Scroll through the eras.
+Search: By invention or name.
+Short stories: A brief explanation for each event.
+Scroll the timeline.
+Tap a point.
+Read the explanation.
+@gunler
+A calendar of eye health awareness days and weeks, with optional reminder notifications.
+Calendar: Awareness days month by month.
+Short info: The topic and meaning of each day.
+Reminders: Notifications for upcoming days.
+Choose a month.
+Read about the day.
+Turn on a reminder if you like.
+@bilgikarti
+Printable information cards on cataract, glaucoma, dry eye and more, to show customers or patients.
+Ready-made cards: Topics you explain often.
+My cards: Create your own cards (PRO).
+Print and share: Show a card full screen or share it as a PDF.
+Choose a topic.
+Show the card full screen.
+Print or share it if needed.
+@gozlukyap
+Make a pair of glasses in seven stages, from customer to delivery: interpret the prescription, choose the frame, measure, order the lenses and deliver.
+Real scenarios: Every customer has different needs.
+Seven stages: Prescription, frame, measurement, workshop and delivery.
+Score: Points for the right decisions at each stage.
+Listen to the customer.
+Complete the stages in order.
+Read the result and explanations.
+@gorselsoru
+Questions based on drawings of prescriptions, lensmeter targets, frame sizes and prisms.
+Visual questions: Drawings of things you see in the shop every day.
+No calculator needed: Use the numbers in the drawing.
+Score: Fast answers and streaks earn bonus points.
+Start a round.
+Look at the drawing and choose your answer.
+Read the explanation.
+@gunvaka
+A new case every day. Solve it and keep your streak going.
+Daily case: One question a day.
+Streak: How many days in a row you have solved.
+For training: It does not replace a real assessment.
+Open today's case.
+Choose your answer.
+Read the explanation; a new one comes tomorrow.
+@hatabul
+The final check before delivery: compare the prescription with the lensmeter reading and find the error.
+Realistic scenario: Prescription and measurement side by side.
+Error types: Sphere, cylinder, axis and PD.
+Explanation: Why the error matters.
+Review the prescription and the reading.
+Choose the wrong value.
+Read the explanation.
+@fokoyaris
+Read the lensmeter target and write the prescription before time runs out.
+Timed: Reading against the clock.
+Realistic target: A lensmeter view.
+Score: For correct and fast readings.
+Start the race.
+Read the target and write the prescription.
+See your score.
+@transpoze
+Transpose the prescription to the other cylinder form before your opponent.
+Two players or solo: Race a friend.
+Quick rounds: A new prescription each round.
+Explanation: The transposition steps.
+Start a round.
+Transpose the prescription.
+See the right answer and the steps.
+@musteri
+Hard moments in the shop: choose the best of three replies to the customer's sentence and keep their trust.
+Communication: Realistic customer sentences.
+Trust meter: Wrong replies reduce trust.
+Explanation: Why the right reply is right.
+Listen to the customer.
+Choose your reply.
+Read the explanation.
+@cerceveusta
+Listen to the customer, look at the prescription and choose the best of three frames.
+Thickness and fit: How frame size affects the result for the prescription.
+Reasoning: Each choice is explained.
+Realistic cases: Different prescriptions and wishes.
+Read the customer's wish and prescription.
+Choose one of the frames.
+Read the explanation.
+@fundusavci
+Read the findings on a schematic fundus drawing and choose the most likely diagnosis.
+Classic appearances: Thirteen different fundus pictures.
+Every round different: Questions come in random order.
+For training: Schematic drawings.
+Study the drawing.
+Choose the diagnosis.
+Read the explanation.
+@retino
+Watch the retinoscopy reflex and neutralise it.
+Reflex movement: With or against the streak.
+Neutralisation: Add lenses to reach the neutral point.
+Prescription: Calculate the result for the working distance.
+Sweep the streak across the pupil.
+Add lenses according to the reflex.
+Calculate the prescription at neutral.
+@sasidedektif
+Find the deviation and its side from the corneal light reflex and the cover test.
+Light reflex: Where the reflex sits on the pupil.
+Cover test: Which eye moves.
+Explanation: Every case explained, including pseudostrabismus.
+Look at the reflexes.
+Do the cover test.
+Choose the deviation and side.
+@pupilvaka
+Read pupil findings in bright light, in the dark and with a light, and find the diagnosis.
+Three conditions: Bright, dark and light response.
+Cases: Classic pupil pictures.
+Explanation: The reasoning for each diagnosis.
+Study the case.
+Choose the diagnosis.
+Read the explanation.
+@alanesle
+Look at the visual field drawings of both eyes and choose the lesion site that best explains the defect.
+Visual pathway: From the optic nerve to the occipital lobe.
+Classic defects: Hemianopia, quadrantanopia and more.
+For training: Schematic drawings.
+Study the visual field drawing.
+Choose the lesion site.
+Read the explanation.
+@icdkod
+See the diagnosis, find its code; see the code, find the diagnosis. Learn common eye codes through play.
+Both ways: Diagnosis to code and code to diagnosis.
+Quick rounds: Short questions.
+Score: For correct answers.
+Start a round.
+Choose the code or diagnosis.
+See your score.
+@duello
+Two players, one screen: put the phone between you; the same question appears on both sides and the first to tap the right answer wins.
+Two players: With a friend on the same device.
+Optics questions: Prescriptions, calculations and terms.
+Fun: For breaks between classes and in the shop.
+Put the phone on the table between you.
+Read the question and be the first to tap the right answer.
+See the score.
+@kelime
+Word hunt with glossary terms, and a taboo game to play in teams.
+Word hunt: Find terms from letters.
+Term taboo: Describe the term without using the forbidden words.
+In teams: In class or with friends.
+Choose a game.
+Play alone or in teams.
+See the scores.

@@ -1,0 +1,248 @@
+@kitap
+Um guia prático para ópticos e estudantes, dentro do app: 18 capítulos e apêndices, perguntas no fim dos capítulos, listas de verificação e ferramentas de leitura.
+Leitor: Temas dia, sépia e noite, fonte e espaçamento ajustáveis.
+Notas e destaques: Marcadores, notas e destaques em um só lugar.
+Questionários por capítulo: Um teste de 10 perguntas no fim de cada capítulo.
+Abra o livro; o sumário e o Capítulo 1 são gratuitos.
+Faça notas e destaques enquanto lê.
+Faça o teste no fim do capítulo.
+@anatomi
+Aprenda a anatomia do olho colocando as partes no lugar certo.
+Arrastar e soltar: Leve as partes ao lugar certo no esquema.
+Com explicações: Nome e função de cada parte.
+Tente de novo: Repita as partes colocadas no lugar errado.
+Comece o quebra-cabeça.
+Arraste as partes para o lugar.
+Veja o resultado e as explicações.
+@torik
+Veja passo a passo como uma lente de contato tórica gira e como o eixo é compensado. Pratique a regra LARS.
+Lente giratória: Gire a lente com o dedo.
+Regras: Regras LARS e CAAS explicadas.
+Para treinamento: A adaptação e a prescrição de lentes de contato cabem ao oftalmologista.
+Informe o eixo da receita.
+Ajuste o quanto e para onde a lente gira.
+Calcule o eixo compensado e confira.
+@prentice
+Pratique o cálculo do prisma e da direção da base criados quando o centro óptico é descentrado. Regra de Prentice: prisma = descentramento (cm) × poder da lente (D).
+Gerador de questões: Nova receita e novo descentramento a cada rodada.
+Com cilindro: Cilindro e eixo são considerados.
+Desenho: Um esquema da lente e do descentramento.
+Leia a receita e o descentramento.
+Calcule o prisma e a direção da base.
+Confira sua resposta e leia a explicação.
+@atolye
+Pratique o cálculo antes da montagem: a partir da armação e das medidas, descubra quanto e para onde descentrar o centro óptico e o diâmetro de lente necessário.
+Descentramento: Horizontal e vertical, pelo sistema boxing.
+Diâmetro da lente: A partir do diâmetro efetivo e do descentramento.
+Solução passo a passo: O cálculo de cada questão explicado.
+Leia a questão.
+Calcule o descentramento e o diâmetro.
+Confira a solução passo a passo.
+@foko
+Prática de leitura no lensômetro. Foque as linhas finas e grossas e encontre a receita da lente a partir das duas leituras e da roda de eixo.
+Alvo realista: Alvo e roda de poder do lensômetro.
+Cilindro e eixo: Calcule o cilindro a partir das duas leituras.
+Explicação: A solução de cada questão.
+Gire a roda de poder até focar as linhas finas.
+Depois foque as linhas grossas e leia o eixo.
+Escreva a receita e confira.
+@isin
+Veja de forma interativa o caminho da luz com lentes, prismas e um modelo de olho.
+Temas: Refração, lentes, modelo de olho, astigmatismo, distância ao vértice e telescópios.
+Ajustável: Mude o objeto e o poder da lente.
+Ensino: Uma explicação visual para estudantes.
+Escolha um tema.
+Mude os valores e observe o diagrama de raios.
+Leia a fórmula e a explicação.
+@formulkart
+As 26 fórmulas mais usadas em óptica, em cartões. Vire e revise por tema.
+Cartões por tema: Fórmulas agrupadas por tema.
+Estude com cartões: Vire o cartão e teste-se.
+Explicadas: O significado e as unidades de cada fórmula.
+Escolha um tema.
+Estude virando os cartões.
+Revise os que achar difíceis.
+@sinav
+Provas de múltipla escolha e aulas curtas das disciplinas do curso de óptica. 20 perguntas por nível; seu boletim vai se completando.
+Disciplinas: Mais de 1.600 perguntas.
+Com explicações: Resposta certa e explicação após cada pergunta.
+Boletim: Seu progresso fica salvo no aparelho.
+Escolha a disciplina e o nível.
+Responda às perguntas.
+Confira o boletim e as explicações.
+@defter
+Suas notas, perguntas salvas, fórmulas, artigos e termos em um só lugar. Escreva, desenhe, revise e exporte em PDF.
+Cadernos: Um caderno para cada tema.
+Escrever e desenhar: Com o dedo ou o Apple Pencil.
+Revisão: Revisão cartão a cartão das perguntas e termos salvos.
+Crie um novo caderno.
+Faça notas ou salve perguntas e termos das ferramentas.
+Revise e, se precisar, exporte em PDF.
+@sozluk
+Termos de óptica e saúde ocular com explicações simples.
+Busca: Busca rápida por termo.
+Linguagem simples: Para estudantes e para explicar aos clientes.
+Salvar no caderno: Adicione um termo ao seu caderno.
+Procure um termo.
+Leia a explicação.
+Se quiser, salve no seu caderno.
+@atlas3b
+Gire o olho em 3D, abra um corte e separe as camadas; toque em uma parte para ver o nome e a função.
+Camadas: Globo ocular, músculos extraoculares e nervo óptico.
+Corte: Veja o interior do olho.
+Fontes: Baseado em dados anatômicos de licença aberta; para ensino e esquemático.
+Gire o modelo com o dedo e use pinça para ampliar.
+Separe as camadas ou abra o corte.
+Toque em uma parte e leia o nome e a função.
+@tarih
+A história da óptica, dos óculos, das lentes de contato e da oftalmologia em uma linha do tempo, dos papiros do antigo Egito até hoje.
+Linha do tempo: Percorra as épocas.
+Busca: Por invenção ou nome.
+Histórias curtas: Uma breve explicação para cada evento.
+Role a linha do tempo.
+Toque em um ponto.
+Leia a explicação.
+@gunler
+Um calendário de dias e semanas de conscientização em saúde ocular, com lembretes opcionais.
+Calendário: Dias de conscientização mês a mês.
+Informação curta: O tema e o significado de cada dia.
+Lembretes: Notificações para os próximos dias.
+Escolha um mês.
+Leia sobre o dia.
+Ative um lembrete se quiser.
+@bilgikarti
+Cartões informativos imprimíveis sobre catarata, glaucoma, olho seco e mais, para mostrar a clientes ou pacientes.
+Cartões prontos: Temas que você explica com frequência.
+Meus cartões: Crie seus próprios cartões (PRO).
+Imprimir e compartilhar: Mostre o cartão em tela cheia ou compartilhe em PDF.
+Escolha um tema.
+Mostre o cartão em tela cheia.
+Imprima ou compartilhe se necessário.
+@gozlukyap
+Monte um par de óculos em sete etapas, do cliente à entrega: interprete a receita, escolha a armação, meça, peça as lentes e entregue.
+Cenários reais: Cada cliente tem necessidades diferentes.
+Sete etapas: Receita, armação, medidas, laboratório e entrega.
+Pontuação: Pontos pelas decisões certas em cada etapa.
+Ouça o cliente.
+Conclua as etapas em ordem.
+Leia o resultado e as explicações.
+@gorselsoru
+Perguntas com desenhos de receitas, alvos de lensômetro, medidas de armação e prismas.
+Perguntas visuais: Desenhos de coisas que você vê na ótica todos os dias.
+Sem calculadora: Use os números do desenho.
+Pontuação: Respostas rápidas e sequências dão pontos extras.
+Comece uma rodada.
+Olhe o desenho e escolha a resposta.
+Leia a explicação.
+@gunvaka
+Um caso novo por dia. Resolva e mantenha sua sequência.
+Caso do dia: Uma pergunta por dia.
+Sequência: Quantos dias seguidos você resolveu.
+Para treinamento: Não substitui uma avaliação real.
+Abra o caso de hoje.
+Escolha sua resposta.
+Leia a explicação; amanhã vem um novo.
+@hatabul
+A conferência final antes da entrega: compare a receita com a leitura do lensômetro e encontre o erro.
+Cenário realista: Receita e medição lado a lado.
+Tipos de erro: Esfera, cilindro, eixo e DP.
+Explicação: Por que o erro importa.
+Analise a receita e a leitura.
+Escolha o valor errado.
+Leia a explicação.
+@fokoyaris
+Leia o alvo do lensômetro e escreva a receita antes que o tempo acabe.
+Contra o relógio: Leitura cronometrada.
+Alvo realista: Uma vista de lensômetro.
+Pontuação: Por leituras corretas e rápidas.
+Comece a corrida.
+Leia o alvo e escreva a receita.
+Veja sua pontuação.
+@transpoze
+Transponha a receita para a outra forma de cilindro antes do adversário.
+Dois jogadores ou sozinho: Dispute com um amigo.
+Rodadas rápidas: Uma receita nova a cada rodada.
+Explicação: Os passos da transposição.
+Comece uma rodada.
+Transponha a receita.
+Veja a resposta certa e os passos.
+@musteri
+Momentos difíceis na ótica: escolha a melhor de três respostas para a frase do cliente e mantenha a confiança dele.
+Comunicação: Frases realistas de clientes.
+Medidor de confiança: Respostas erradas reduzem a confiança.
+Explicação: Por que a resposta certa é a certa.
+Ouça o cliente.
+Escolha sua resposta.
+Leia a explicação.
+@cerceveusta
+Ouça o cliente, olhe a receita e escolha a melhor de três armações.
+Espessura e ajuste: Como o tamanho da armação afeta o resultado para a receita.
+Justificativa: Cada escolha é explicada.
+Casos realistas: Receitas e desejos diferentes.
+Leia o desejo e a receita do cliente.
+Escolha uma das armações.
+Leia a explicação.
+@fundusavci
+Leia os achados em um desenho esquemático do fundo de olho e escolha o diagnóstico mais provável.
+Aparências clássicas: Treze imagens diferentes de fundo de olho.
+Cada rodada diferente: As perguntas vêm em ordem aleatória.
+Para treinamento: Desenhos esquemáticos.
+Observe o desenho.
+Escolha o diagnóstico.
+Leia a explicação.
+@retino
+Observe o reflexo da retinoscopia e neutralize-o.
+Movimento do reflexo: A favor ou contra a faixa.
+Neutralização: Adicione lentes até o ponto neutro.
+Receita: Calcule o resultado para a distância de trabalho.
+Passe a faixa pela pupila.
+Adicione lentes conforme o reflexo.
+Calcule a receita no ponto neutro.
+@sasidedektif
+Encontre o desvio e o lado pelo reflexo corneano e pelo teste de cobertura.
+Reflexo luminoso: Onde o reflexo fica na pupila.
+Teste de cobertura: Qual olho se move.
+Explicação: Cada caso explicado, inclusive o pseudoestrabismo.
+Observe os reflexos.
+Faça o teste de cobertura.
+Escolha o desvio e o lado.
+@pupilvaka
+Leia os achados pupilares na luz, no escuro e com uma luz e encontre o diagnóstico.
+Três condições: Claro, escuro e resposta à luz.
+Casos: Quadros pupilares clássicos.
+Explicação: O raciocínio de cada diagnóstico.
+Analise o caso.
+Escolha o diagnóstico.
+Leia a explicação.
+@alanesle
+Observe os desenhos de campo visual dos dois olhos e escolha o local da lesão que melhor explica o defeito.
+Via óptica: Do nervo óptico ao lobo occipital.
+Defeitos clássicos: Hemianopsia, quadrantanopsia e outros.
+Para treinamento: Desenhos esquemáticos.
+Observe o desenho do campo visual.
+Escolha o local da lesão.
+Leia a explicação.
+@icdkod
+Veja o diagnóstico, encontre o código; veja o código, encontre o diagnóstico. Aprenda códigos oculares comuns brincando.
+Nos dois sentidos: Do diagnóstico ao código e do código ao diagnóstico.
+Rodadas rápidas: Perguntas curtas.
+Pontuação: Por respostas certas.
+Comece uma rodada.
+Escolha o código ou o diagnóstico.
+Veja sua pontuação.
+@duello
+Dois jogadores, uma tela: coloque o celular entre vocês; a mesma pergunta aparece dos dois lados e vence quem tocar primeiro a resposta certa.
+Dois jogadores: Com um amigo no mesmo aparelho.
+Perguntas de óptica: Receitas, cálculos e termos.
+Diversão: Para intervalos das aulas e na ótica.
+Coloque o celular na mesa, entre vocês.
+Leia a pergunta e seja o primeiro a tocar a resposta certa.
+Veja o placar.
+@kelime
+Caça-palavras com termos do glossário e um jogo de tabu para jogar em equipes.
+Caça-palavras: Encontre termos a partir das letras.
+Tabu de termos: Descreva o termo sem usar as palavras proibidas.
+Em equipes: Na sala de aula ou com amigos.
+Escolha um jogo.
+Jogue sozinho ou em equipes.
+Veja as pontuações.

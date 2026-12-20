@@ -1,0 +1,168 @@
+@esel
+Turn a tablet or screen into a visual acuity chart. Optotypes are sized for the test distance you enter and for your screen; each line shows its decimal, Snellen and logMAR value.
+Calibrated for distance: Enter the test distance; optotype height is calculated for it.
+Different targets: Letters, and shapes for children who cannot read yet; a duochrome background.
+Remote control: Use a second phone as a remote and change the line from the patient's side (PRO).
+Open the chart and enter the test distance.
+Place the device at the patient's eye level at that distance.
+Change lines as the patient reads; use a second phone as a remote if you like.
+@fiks
+Eye-catching moving targets to hold attention during examination, especially in children. Helps you observe fixation, pursuit and saccades.
+Different movements: Still, horizontal, vertical, circular, figure-of-eight and jumping targets.
+Near reflex: A target that grows and shrinks.
+Sound cue: A short beep each time the jumping target moves.
+Choose the target and movement.
+Hold the device in front of the patient.
+Watch how the eyes follow and move.
+@pupil
+An examination light and pupil gauge. Enter both pupil diameters in bright and dim light to see in which light the anisocoria increases.
+Pupil gauge: Real-size diameter circles on screen.
+Examination light: Use the screen as a light source.
+Anisocoria note: A short note depending on whether the difference grows in bright or dim light.
+Open the gauge and hold it next to the pupil.
+Enter both diameters in bright and dim light.
+Read the note and interpret it together with the clinical examination.
+@alan
+Suprathreshold visual field screening on a tablet. The patient looks at the central mark and taps the screen whenever a light appears in the periphery.
+Defined stimulus: Stimulus size and duration are defined; missed points are tested again.
+Eye by eye: The other eye is covered; the distance is shown on screen.
+Result map: Seen and missed points on a map.
+Seat the patient at the stated distance and cover one eye.
+Ask them to look at the central mark and tap when they see a light.
+Review the result; remember it is a screening.
+@gonyo
+Learn to read the angle on a parametric eye: change iris insertion, angular width and iris contour, and compare the cross-section with the gonioscopic view.
+Grading: Spaeth, Shaffer and Scheie systems.
+Indentation: See how the gonioscopic view changes with indentation.
+Practice: Read the view, choose the grade and check your answer.
+Study the gonioscopic view.
+Indent if needed.
+Choose the grade and check your answer; the cross-section opens.
+@damar
+Image processing that makes surface vessels easier to see in the camera image. For training; not for diagnosis or procedures.
+Channel and contrast: Adjust the colour channel, contrast and line thickness.
+Torch and freeze: Turn on the torch, freeze the image and save it.
+Comparison: See the enhanced and original images side by side.
+Open the rear camera.
+Hold the camera upright 10–20 cm from the skin.
+Adjust channel and contrast for the clearest view.
+@nistagmus
+Record eye movements with the camera or open a video; by tracking the iris position, the tool draws an eye position graph and calculates fast phases and slow phase velocity.
+Eye position graph: The movement plotted over time.
+Measurements: Beat frequency, fast phases and slow phase velocity.
+Recording or video: Live recording or a video from the library.
+Hold the phone 25–35 cm from the face, at eye level and in good light.
+With the head still, record for at least 5 seconds.
+Review the graph and measurements and interpret them with the clinical examination.
+@kirpma
+Counts spontaneous blinks with the camera: blinks per minute and the time between blinks. Helpful when assessing dry eye.
+Blink count: Blinks per minute and interval between blinks.
+Reference values: With their sources.
+Privacy: The image is processed on the device.
+Seat the person facing the camera.
+Keep measuring for at least 2 minutes.
+Repeat under the same conditions and compare.
+@okn
+Use the screen as an optokinetic drum: set the direction, speed and width of the stripes, go full screen and watch the response.
+Adjustable stripes: Direction, speed and stripe width.
+Expected response: The direction of the slow and fast phases is shown on screen.
+Full screen: Hold the tablet in front of the patient like a drum.
+Choose direction and speed.
+Go full screen and hold it in front of the patient.
+Compare the response in both directions.
+@worth
+The Worth 4-dot test on screen. The patient wears red-green glasses and says how many dots they see; the meaning of each possible answer is explained.
+On-screen target: Four dots, red and green.
+Answers: Explanations for fusion, suppression and diplopia.
+Distance: Can be used at distance and near.
+Put the red-green glasses on the patient (red lens over the right eye).
+Ask how many dots they see and in which colours.
+Choose the answer and read the explanation.
+@parks
+A helper for the Parks-Bielschowsky three-step test to find the paretic muscle in vertical strabismus caused by a single muscle palsy.
+Three steps: Possible muscles are eliminated with each answer.
+Visual elimination: The eight cyclovertical muscles fade on the diagram.
+Notes: When the test applies and when it does not.
+Choose which eye is higher in primary position.
+Choose the gaze direction in which the deviation increases.
+Choose the head tilt response and read the result.
+@sasilik
+Learn the cover and cover-uncover tests on a diagram and explain them to patients.
+Tropia and phoria: Eye movements during covering are animated.
+Step by step: Which eye moves and how, explained at each cover.
+Training: For students and patient education.
+Choose the type of deviation.
+Move the cover between the eyes.
+Watch the movements and read the explanation.
+@desat
+Red desaturation test: compare the saturation of red between the two eyes or between the two halves of the visual field.
+Three methods: Single target, two squares and comparison with a reference.
+How to apply: Notes on each method.
+Subjective comparison: Screen colour is not standardised; the result is supportive.
+Choose a method.
+Ask the patient to cover each eye in turn and compare the red.
+Note the answer.
+@iol
+Show patients how different intraocular lens types affect vision: monofocal, EDOF, trifocal and more.
+Distance by distance: Clarity at distance, intermediate and near.
+Night view: A representative view of halos and glare.
+Comparison: Side by side with cataract vision and other lenses.
+Choose the lens type.
+Change the distance to show the view.
+Discuss the options based on the patient's expectations.
+@defokus
+Show on an acuity chart how vision looks at your chosen working distance, based on the published defocus curves of different intraocular lens designs.
+Published data: Curves from official documents.
+Choosing the distance: The front camera can measure the phone's distance from the face.
+Comparison: Other lenses shown faintly on the same graph.
+Choose the lens design.
+Choose the distance or let the front camera measure it.
+Review the chart view and the curve.
+@reksis
+Capsulorhexis dexterity practice. Draw a centred, closed circle of the target diameter; diameter, roundness and decentration are scored.
+Score: Out of 100 for diameter, roundness and decentration.
+Feedback: Risks of a small rhexis or one that runs to the periphery.
+Repeat: Practise with different target diameters.
+Choose the target diameter.
+Draw the circle with your finger or a pencil.
+Read the score and feedback.
+@indirekt
+Learn to read the inverted, reversed image of indirect ophthalmoscopy. Tilt the phone to scan the periphery.
+Inverted image: The 180° rotated image in the lens.
+Clock positions: Positions relative to the examiner's view.
+Practice: Switch between upright and inverted views.
+Open the tool and choose a region.
+Tilt the phone to scan the periphery.
+Find the true location of the structure you see.
+@kamera
+Hold your phone to the slit lamp eyepiece to take anterior segment photos. Alignment ring, zoom, torch and photos labelled with eye and date.
+Alignment: A ring to centre exactly on the eyepiece.
+Capture: Photos labelled with the eye and date.
+Privacy: Photos are deleted when you leave the tool; share them to keep them.
+Focus the slit lamp with your own eye first.
+Bring the phone camera to the centre of the eyepiece, about 1–2 cm away.
+Take the photo and share it to keep it.
+@cizim
+Draw findings with your finger on a cornea or fundus diagram. Clock positions and nasal–temporal labels make locations easy to describe.
+Colour codes: Commonly used drawing colours ready to use.
+Diagrams: Cornea and fundus.
+Sharing: Share the drawing to keep it.
+Choose the diagram.
+Choose colour and thickness and draw the finding.
+Share the drawing; do not add the patient's name.
+@muayenenotu
+A quick templated examination note for visual acuity, refraction, intraocular pressure and anterior and posterior segment findings. Share it as a PDF or print it.
+Template: Common fields ready.
+PDF: Share or print the note as a PDF.
+On the device: Notes are stored only on this device, with file protection.
+Start a new note.
+Enter the findings in the template.
+Share it as a PDF or print it.
+@icd
+Search ICD-10 diagnosis codes for eye conditions. Tap a code to copy it.
+Search: By diagnosis name or code.
+Chapters: Codes organised chapter by chapter.
+Quick copy: Tap a code to copy it to the clipboard.
+Type the diagnosis or the first characters of the code.
+Find the code in the list.
+Tap to copy it.

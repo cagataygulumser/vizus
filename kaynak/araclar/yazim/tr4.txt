@@ -1,0 +1,288 @@
+@kitap
+Optisyenler ve öğrenciler için saha rehberi uygulamanın içinde: 18 bölüm ve ekler, bölüm sonu soruları, kontrol listeleri ve okuma araçları.
+Okuyucu: Gündüz, sepya ve gece teması, yazı tipi ve satır aralığı ayarı.
+Not ve vurgu: Yer imi, not ve vurguları tek yerde toplayın.
+Bölüm sınavları: Her bölümün sonunda 10 soruluk sınav.
+Kitabı açın; içindekiler ve 1. bölüm ücretsizdir.
+Okurken not alın, vurgulayın.
+Bölüm sonunda sınavı çözün.
+@anatomi
+Gözün parçalarını yerine yerleştirerek anatomiyi öğrenin.
+Sürükle bırak: Parçaları şema üzerinde doğru yere taşıyın.
+Açıklamalı: Her parçanın adı ve görevi.
+Tekrar: Yanlış yerleştirilenleri yeniden deneyin.
+Bulmacayı başlatın.
+Parçaları yerine sürükleyin.
+Sonucu ve açıklamaları inceleyin.
+@torik
+Torik kontakt lensin dönmesini ve aksın nasıl telafi edildiğini adım adım görün. LARS kuralı alıştırması.
+Döndürülebilir lens: Lensi parmağınızla döndürün.
+Kural: LARS ve CAAS kuralları açıklamalı.
+Eğitim amaçlı: Lens uygulaması ve reçetesi göz hekiminin işidir.
+Reçete aksını girin.
+Lensin dönme miktarını ve yönünü ayarlayın.
+Telafi edilmiş aksı hesaplayıp kontrol edin.
+@prentice
+Optik merkez kayınca oluşan prizmayı ve taban yönünü hesaplama alıştırması. Prentice kuralı: prizma = kayma (cm) × cam gücü (D).
+Soru üretici: Her turda yeni bir reçete ve kayma.
+Silindir dahil: Silindir ve aks da hesaba katılır.
+Çizim: Camın ve kaymanın şeması.
+Reçeteyi ve kaymayı okuyun.
+Prizmayı ve taban yönünü hesaplayın.
+Yanıtı kontrol edip açıklamayı okuyun.
+@atolye
+Montaj öncesi hesabı çalışın: çerçeve ve ölçülere göre optik merkezin ne kadar ve hangi yöne kaydırılacağını ve gereken ham cam çapını bulun.
+Desantrasyon: Yatay ve dikey kaydırma, kutu sistemine göre.
+Ham cam çapı: Etkin çap ve kaydırmaya göre.
+Adım adım çözüm: Her sorunun hesabı açıklamalı.
+Soruyu okuyun.
+Kaydırmayı ve çapı hesaplayın.
+Çözümü adım adım kontrol edin.
+@foko
+Fokometre (lensmetre) okuma alıştırması. İnce ve kalın çizgileri netleştirip iki okuma ve aks tamburundan camın reçetesini bulun.
+Gerçeğe yakın hedef: Fokometre hedefi ve güç tamburu.
+Silindir ve aks: İki okumadan silindiri hesaplayın.
+Açıklama: Her sorunun çözümü.
+Güç tamburunu çevirip ince çizgileri netleştirin.
+Sonra kalın çizgileri netleştirin ve aksı okuyun.
+Reçeteyi yazıp kontrol edin.
+@isin
+Mercek, prizma ve göz modeli ile ışının yolunu etkileşimli olarak görün.
+Konular: Kırılma, mercek, göz modeli, astigmat, verteks ve teleskop.
+Ayarlanabilir: Nesneyi ve mercek gücünü değiştirin.
+Ders anlatımı: Öğrenciler için görsel anlatım.
+Konuyu seçin.
+Değerleri değiştirerek ışın şemasını izleyin.
+Formülü ve açıklamayı okuyun.
+@formulkart
+Optisyenlikte en çok kullanılan 26 formül kartlarda. Konu konu çevirin, tekrar edin.
+Konu kartları: Formüller konulara ayrılmış.
+Kartla çalışma: Kartı çevirip kendinizi sınayın.
+Açıklamalı: Her formülün anlamı ve birimleri.
+Konuyu seçin.
+Kartları çevirerek çalışın.
+Zorlandıklarınızı tekrar edin.
+@sinav
+Optisyenlik derslerinden çoktan seçmeli sınavlar ve kısa dersler. Her seviyede 20 soru; çözdükçe karneniz dolar.
+Dersler: 13 dersten 1.600'den fazla soru.
+Açıklamalı: Her sorudan sonra doğru cevap ve açıklama.
+Karne: İlerlemeniz cihazda saklanır.
+Dersi ve seviyeyi seçin.
+Soruları çözün.
+Karnenize ve açıklamalara bakın.
+@defter
+Notlarınız, kaydettiğiniz sorular, formüller, maddeler ve terimler tek yerde. Yazın, çizin, tekrar edin, PDF olarak dışa aktarın.
+Defterler: Her konu için ayrı defter.
+Yazı ve çizim: Parmakla ya da Apple Pencil ile.
+Tekrar: Kaydedilen sorular ve terimlerle kart kart tekrar.
+Yeni defter açın.
+Not alın ya da araçlardan soru ve terim kaydedin.
+Tekrar edin, gerekince PDF olarak dışa aktarın.
+@sozluk
+Optik ve göz sağlığı terimleri sade açıklamalarla.
+Arama: Terim adıyla hızlı arama.
+Sade dil: Öğrenciler ve müşteri anlatımı için.
+Deftere kaydet: Terimi Defterim'e ekleyin.
+Terimi arayın.
+Açıklamayı okuyun.
+İsterseniz deftere kaydedin.
+@atlas3b
+Gözü 3B olarak döndürün, kesiti açın, katmanları ayırın; bir parçaya dokununca adı ve görevi görünür.
+Katmanlar: Göz küresi, göz dışı kaslar ve optik sinir.
+Kesit: Gözün içini kesit hâlinde görün.
+Kaynaklar: Açık lisanslı anatomi verilerine dayanır; eğitim amaçlı ve şematiktir.
+Modeli parmağınızla döndürün, iki parmakla yaklaştırın.
+Katmanları ayırın ya da kesiti açın.
+Bir parçaya dokunup adını ve görevini okuyun.
+@tarih
+Eski Mısır papirüslerinden günümüze optik biliminin, gözlüğün, kontakt lensin ve göz hekimliğinin tarihi bir zaman çizelgesinde.
+Zaman çizelgesi: Kaydırarak dönemler arasında gezinin.
+Arama: Buluş ya da kişi adıyla.
+Kısa anlatım: Her olay için kısa açıklama.
+Çizelgeyi kaydırın.
+Bir noktaya dokunun.
+Açıklamayı okuyun.
+@gunler
+Göz sağlığıyla ilgili önemli gün ve haftaların takvimi; isterseniz hatırlatma bildirimi.
+Takvim: Ay ay farkındalık günleri.
+Kısa bilgi: Her günün konusu ve anlamı.
+Hatırlatma: Yaklaşan günler için bildirim.
+Ayı seçin.
+Günün açıklamasını okuyun.
+İsterseniz hatırlatmayı açın.
+@bilgikarti
+Katarakt, glokom, kuru göz ve diğer konular için müşteriye ya da hastaya gösterilen, yazdırılabilir bilgilendirme kartları.
+Hazır kartlar: Sık anlatılan konular.
+Kartlarım: Kendi kartlarınızı hazırlayın (PRO).
+Yazdır ve paylaş: Kartı tam ekranda gösterin ya da PDF olarak paylaşın.
+Konuyu seçin.
+Kartı tam ekranda gösterin.
+Gerekirse yazdırın ya da paylaşın.
+@kanun
+Optisyenlik ve göz sağlığıyla ilgili kanun, yönetmelik ve tebliğler: özetler ve güncel metin.
+Güncel metin: Madde madde, aranabilir, tarihli.
+Kitap gibi: Kaldığınız yerden devam edin, maddeleri kaydedin.
+PDF: Metni ya da seçtiğiniz maddeleri PDF olarak kaydedin (PRO).
+Metni seçin.
+Arayın ya da maddeler arasında gezinin.
+Maddeyi kaydedin ya da paylaşın.
+@ehliyet
+Ehliyet sınıflarına göre görme şartlarını kontrol edin ve ehliyetteki göz kodlarının anlamını öğrenin.
+Görme şartı: Sınıfa göre gereken değerler.
+Kodlar: Ehliyetteki gözlük ve lens kodları.
+Hızlı kontrol: Müşteriye anında bilgi.
+Ehliyet sınıfını seçin.
+Görme değerlerini girin.
+Sonucu ve kodları okuyun.
+@meslek
+Mesleklere göre aranan görme koşullarını gösterir.
+Meslek listesi: Sık sorulan meslekler.
+Koşullar: Görme keskinliği ve diğer şartlar.
+Bilgilendirme: Güncel mevzuatı esas alın.
+Mesleği seçin.
+Koşulları okuyun.
+Gerekirse kaynağına bakın.
+@engel
+Görme değerlerine göre görme engel oranını hesaplamaya yardımcı olur.
+Hesaplama: Değerleri girin, oranı görün.
+Açıklama: Hesabın nasıl yapıldığı.
+Bilgilendirme: Resmî oran sağlık kurulunca belirlenir.
+Görme değerlerini girin.
+Hesaplanan oranı görün.
+Açıklamayı okuyun.
+@yakin
+81 ilde optik mağazalar ve göz merkezleri: il il rehber ve harita.
+İl il liste: İnternetsiz de çalışır.
+Harita: Yakınınızdaki yerleri haritada görün.
+Firmanızı ekleyin: Başvuru formuyla rehbere katılın.
+İli seçin ya da bulunduğunuz ili kullanın.
+Listeden ya da haritadan yeri bulun.
+Yol tarifi için harita uygulamasında açın.
+@gozlukyap
+Müşteriden teslime yedi aşamada gözlük yapın: reçeteyi yorumlayın, çerçeveyi seçin, ölçün, camı sipariş edin ve teslim edin.
+Gerçek senaryolar: Her müşterinin farklı ihtiyacı var.
+Yedi aşama: Reçete, çerçeve, ölçüm, atölye, teslim.
+Puan: Her aşamadaki doğru kararlar.
+Müşteriyi dinleyin.
+Aşamaları sırayla tamamlayın.
+Sonucu ve açıklamaları okuyun.
+@gorselsoru
+Reçete kâğıdı, lensmetre hedefi, çerçeve ölçüsü ve prizma çizimleri üzerinden sorular.
+Görsel sorular: Mağazada her gün görülenlerin çizimi.
+Hesap makinesi gerekmez: Çizimdeki sayıları kullanın.
+Puan: Hızlı ve üst üste doğrular ek puan getirir.
+Turu başlatın.
+Çizime bakıp yanıtı seçin.
+Açıklamayı okuyun.
+@gunvaka
+Her gün yeni bir vaka. Çözün, seriyi bozmayın.
+Günlük vaka: Her gün bir soru.
+Seri: Kaç gün üst üste çözdüğünüz.
+Eğitim amaçlı: Gerçek değerlendirmenin yerini tutmaz.
+Günün vakasını açın.
+Yanıtınızı seçin.
+Açıklamayı okuyun; yenisi yarın.
+@hatabul
+Teslimden önce son kontrol: reçete ile fokometre ölçümünü karşılaştırıp hatayı bulun.
+Gerçekçi senaryo: Reçete ve ölçüm yan yana.
+Hata türleri: Sferik, silindir, aks ve PD.
+Açıklama: Hatanın neden önemli olduğu.
+Reçeteyi ve ölçümü inceleyin.
+Hatalı değeri seçin.
+Açıklamayı okuyun.
+@fokoyaris
+Fokometre hedefini okuyun, reçeteyi süre dolmadan yazın.
+Süreli: Zamana karşı okuma.
+Gerçeğe yakın hedef: Fokometre görünümü.
+Puan: Doğru ve hızlı okumalar.
+Yarışı başlatın.
+Hedefi okuyup reçeteyi yazın.
+Puanınızı görün.
+@transpoze
+Reçeteyi rakipten önce öteki silindir yazımına çevirin.
+İki kişilik ya da tek: Arkadaşınızla yarışın.
+Hızlı tur: Her turda yeni reçete.
+Açıklama: Transpozisyonun adımları.
+Turu başlatın.
+Reçeteyi çevirin.
+Doğru yanıtı ve adımları görün.
+@musteri
+Mağazada zor anlar: müşterinin cümlesine üç yanıttan en doğrusunu seçin, güveni koruyun.
+İletişim: Gerçekçi müşteri cümleleri.
+Güven göstergesi: Yanlış yanıtlar güveni azaltır.
+Açıklama: Doğru yanıtın neden doğru olduğu.
+Müşteriyi dinleyin.
+Yanıtınızı seçin.
+Açıklamayı okuyun.
+@cerceveusta
+Müşteriyi dinleyin, reçeteye bakın ve üç çerçeveden en uygununu seçin.
+Kalınlık ve oturuş: Reçeteye göre çerçeve boyutunun etkisi.
+Gerekçe: Her seçimin nedeni açıklanır.
+Gerçekçi vakalar: Farklı reçete ve istekler.
+Müşterinin isteğini ve reçetesini okuyun.
+Çerçevelerden birini seçin.
+Açıklamayı okuyun.
+@fundusavci
+Şematik fundus çizimindeki bulguları okuyun ve en olası tanıyı seçin.
+Klasik görünümler: On üç farklı fundus tablosu.
+Her tur farklı: Sorular karışık gelir.
+Eğitim amaçlı: Şematik çizimlerdir.
+Çizimi inceleyin.
+Tanıyı seçin.
+Açıklamayı okuyun.
+@retino
+Retinoskopi refleksini izleyin, nötralize edin.
+Refle hareketi: Bantla aynı ya da ters yöne gidiş.
+Nötralizasyon: Cam ekleyerek nötr noktaya ulaşın.
+Reçete: Çalışma mesafesine göre sonucu hesaplayın.
+Bandı pupilladan geçirin.
+Refleye göre cam ekleyin.
+Nötr noktada reçeteyi hesaplayın.
+@sasidedektif
+Kornea ışık refleksine ve örtme testine bakarak kaymayı ve tarafını bulun.
+Işık refleksi: Reflenin pupilla üzerindeki yeri.
+Örtme testi: Hangi göz hareket ediyor.
+Açıklama: Psödoşaşılık dahil her vaka açıklamalı.
+Reflelere bakın.
+Örtme testini yapın.
+Kaymayı ve tarafı seçin.
+@pupilvaka
+Aydınlıkta, karanlıkta ve ışıkla pupilla bulgularını okuyun; tanıyı bulun.
+Üç koşul: Aydınlık, karanlık ve ışık yanıtı.
+Vakalar: Klasik pupilla tabloları.
+Açıklama: Her tanının gerekçesi.
+Vakayı inceleyin.
+Tanıyı seçin.
+Açıklamayı okuyun.
+@alanesle
+İki gözün görme alanı çizimine bakın ve defekti en iyi açıklayan lezyon yerini seçin.
+Görme yolu: Optik sinirden oksipital loba.
+Klasik defektler: Hemianopsi, kadranopsi ve diğerleri.
+Eğitim amaçlı: Şematik çizimlerdir.
+Görme alanı çizimini inceleyin.
+Lezyon yerini seçin.
+Açıklamayı okuyun.
+@icdkod
+Tanıyı görün, kodunu bulun; kodu görün, tanıyı bulun. Sık kullanılan göz kodlarını oyunla öğrenin.
+İki yön: Tanıdan koda, koddan tanıya.
+Hızlı tur: Kısa sorular.
+Puan: Doğru yanıtlar.
+Turu başlatın.
+Kodu ya da tanıyı seçin.
+Puanınızı görün.
+@duello
+İki kişi, tek ekran: telefonu ikinizin arasına koyun, aynı soru iki tarafta da görünür; doğruya ilk dokunan kazanır.
+İki kişilik: Arkadaşınızla aynı cihazda.
+Optik soruları: Reçete, hesap ve terimler.
+Eğlenceli: Ders arası ve mağaza için.
+Telefonu masaya ikinizin arasına koyun.
+Soruyu okuyun, doğruya ilk siz dokunun.
+Puanı görün.
+@kelime
+Sözlükteki terimlerle kelime avı ve takımla oynanan terim tabu.
+Kelime avı: Harflerden terimleri bulun.
+Terim tabu: Yasak kelimeleri kullanmadan terimi anlatın.
+Takımla: Sınıfta ya da arkadaşlarla.
+Oyunu seçin.
+Tek başınıza ya da takımla oynayın.
+Puanları görün.

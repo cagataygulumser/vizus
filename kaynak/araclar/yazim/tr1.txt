@@ -1,0 +1,184 @@
+@studyo
+Müşteriye camı anlatmak yerine gösterin. Kaplamaların farkını, camın kalınlığını, progresif camın bölgelerini, renkli ve fotokromik camları ekranda canlı olarak karşılaştırın.
+Kaplamalar yan yana: Antirefle, mavi ışık filtresi ve diğer kaplamaların görünüşteki farkını aynı sahnede, sarı tutamacı kaydırarak gösterin.
+Progresif ve ofis camı: Uzak, ara ve yakın bölgeleri; dar ve geniş kanalı masa sahnesinde, ekran ve okuma metniyle gösterin.
+Renkli ve fotokromik: Füme, kahverengi, yeşil ve renkli tonları; fotokromik camın kararmasını canlandırarak gösterin.
+Aracı açın ve göstermek istediğiniz konuyu seçin: kaplama, kalınlık, progresif ya da renk.
+Tableti müşteriye çevirin; sahneyi ve seçenekleri birlikte değiştirip farkı gösterin.
+Seçimin özetini müşteriyle paylaşın.
+@simulator
+Reçeteyi ve çerçeveyi girin; camın çerçevedeki yerini, PD ve montaj yüksekliğini, kaydırınca oluşan prizmayı ve kenar kalınlığını tek ekranda görün.
+Prizmatik etki: Optik merkez kaydıkça oluşan prizma Prentice kuralıyla, silindir ve aks hesaba katılarak hesaplanır.
+Kenar kalınlığı: Camın en ince ve en kalın kenarını, indekse göre yaklaşık değerlerle görün.
+Progresif yerleşim: Progresif camın bölgelerini montaj yüksekliğine göre çerçevenin içinde gösterin.
+Reçeteyi, PD'yi ve çerçeve ölçülerini girin.
+Camı çerçeve içinde kaydırın; prizma ve kalınlık değerleri anında değişsin.
+Sonucu kaydedin ya da müşteri dosyasına ekleyin.
+@musteridosya
+Reçeteleri, ölçüleri ve siparişleri müşteri müşteri kaydedin. Siparişin durumunu izleyin, teslim zamanı gelince hatırlatma alın, müşteriye PDF hazırlayın.
+Müşteri ve reçete kaydı: Ad, iletişim, reçete, ölçüler ve isteğe bağlı bilgiler tek dosyada.
+Sipariş takibi: Siparişin hangi aşamada olduğunu izleyin, teslim tarihini hatırlatmayla takip edin.
+Cihazda saklanır: Kayıtlar yalnızca cihazınızda, dosya korumasıyla saklanır.
+Yeni müşteri ekleyin, reçetesini ve ölçülerini girin.
+Sipariş açın, durumunu adım adım güncelleyin.
+Teslimde müşteriye PDF hazırlayın ya da kayıtları dışa aktarın.
+@kalinlikkarsi
+Aynı numaranın 1.50, 1.60, 1.67 ve 1.74 indekste ne kadar kalın ve ağır olacağını yan yana gösterin. Müşteri indeks farkını kendi gözüyle görür.
+İndeksler yan yana: Kenar ve merkez kalınlığı, yaklaşık ağırlık farkı tek bakışta.
+Sferik ve asferik: Asferik tasarımın kalınlığa etkisini karşılaştırın.
+Çerçeveye göre: Çerçeve ölçüsü ve PD girildiğinde desantrasyon ve en az kesme çapı da hesaplanır.
+Reçeteyi girin; isterseniz çerçeve ölçüsünü ve PD'yi ekleyin.
+İndeksleri yan yana inceleyin.
+Ekranı müşteriye çevirip seçimi birlikte yapın.
+@pdolcer
+Gözlük müşterinin yüzündeyken PD, montaj yüksekliği ve çerçevenin duruş açılarını kamerayla ölçün. Sesli yönlendirme kamerayı göz hizasına getirmenize yardım eder.
+PD ve montaj yüksekliği: Göz bebeği, köprü ve cam alt kenarı işaretleri ölçümden sonra düzeltilebilir.
+Duruş açıları: Pantoskopik açı, yüz form açısı ve verteks için yardımcı ölçüm.
+Ölçek: Face ID'li cihazlarda ölçek ön kameranın derinlik sensöründen gelir; arka kamerada çerçeve genişliği girilir.
+Çerçeveyi müşterinin yüzüne ayarlayın, telefonu dik ve göz hizasında tutun.
+Müşteri kameraya bakar; hizalanınca fotoğraf kendiliğinden çekilir.
+İşaretleri kontrol edin, gerekirse düzeltin ve sonucu kaydedin.
+@tarayici
+Çerçevenin önden çekilmiş fotoğrafından cam şeklini çıkarın. Ölçüleri ve numarayı girince camın ne kadar kalın olacağını bir kafa modelinde 3B görün.
+Fotoğraftan şekil: Cam yuvasına dokunun; şekil çıkarılır, gerekirse elle düzeltilir.
+Kalınlık haritası: Cam kenarının her noktadaki kalınlığı renklerle gösterilir.
+3B önizleme: Sonuç çerçeve ve kafa modeliyle her açıdan döndürülerek incelenir.
+Çerçeveyi düz, tek renk ve çerçeveyle zıt bir zemine koyup tam karşıdan fotoğraflayın.
+Cam yuvasına dokunun, ölçüleri ve reçeteyi girin.
+Kalınlığı ve 3B görünümü müşteriyle birlikte inceleyin.
+@deneme
+Model, renk ve ölçü seçin; çerçeve ön kamerada yüzünüze gerçek ölçüsüne yakın biçimde yerleşsin. Başınızı çevirerek sapların duruşuna bakın.
+Gerçek ölçüye yakın: Çerçeve, seçtiğiniz ölçüyle yüzün üzerine oturur.
+Açılar: Çerçevenin eğimini ayarlayıp yüzdeki duruşu değiştirin.
+Gizlilik: Görüntü cihazdan çıkmaz; yalnızca siz fotoğraf çekip paylaşırsanız kaydedilir.
+Aracı açın, çerçeve modelini, rengini ve ölçüsünü seçin.
+Telefonu yüz hizasında, bir kol boyu uzakta tutun.
+Başınızı sağa sola çevirin; beğendiğiniz görünümün fotoğrafını çekin.
+@gorus
+Miyopi, hipermetropi, astigmat, katarakt, glokom ve diğer durumlarda görüntünün nasıl değişebileceğini temsilî görsellerle gösterin.
+Durum durum: Her durum için bulanıklığın ya da görme kaybının nasıl oluştuğu sade bir açıklamayla.
+Yan yana karşılaştırma: Sağlıklı ve etkilenmiş görünümü aynı sahnede gösterin.
+Paylaşma: Karşılaştırma görüntüsünü müşteriyle ya da hastayla paylaşın.
+Göstermek istediğiniz durumu seçin.
+Derecesini değiştirerek farkı gösterin.
+Gerekirse görüntüyü paylaşın.
+@miyopikontrol
+Miyopi kontrol camlarıyla ilgili her şey tek yerde: teknolojileri veliye anlatın, çocuğun alışkanlıklarına göre kısa değerlendirme yapın, montajı adım adım kontrol edin, takip dosyası tutun.
+Camları tanıtın: DIMS, HALT, CARE ve DOT gibi teknolojiler şemalarıyla yan yana.
+Montaj asistanı: Çerçeve, ölçüm, ayar ve teslim kontrol listesi; sonunda montaj raporu.
+Takip ve veli sayfası: Hekimin verdiği değerleri tarih tarih tutun, kontrol gününü hatırlatın.
+Veliye camları ve kullanım koşullarını gösterin.
+Çerçeveyi seçin ve montaj asistanıyla ölçüm ve teslimi tamamlayın.
+Takip dosyası açın; kontrol günlerinde hekimin değerlerini ekleyin.
+@mksimulator
+Miyopi kontrol camının net merkez bölgesini ve tedavi bölgesini, ölçülerini girdiğiniz çerçevede 2B ve 3B gösterir; dikkat edilecek noktaları sıralar.
+Çerçeveye göre: Çerçeve ölçüsü ve göz bebeği yeri girilir, bölgelerin çerçevede nasıl duracağı görülür.
+Uygunluk notu: "Uygun görünüyor", "dikkat edin" ya da "uygun görünmüyor" diye kısa bir değerlendirme.
+2B ve 3B: Cam bölgeleri çizim üzerinde ve döndürülebilir 3B görünümde.
+Cam tasarımını seçin.
+Çerçeve ölçülerini ve göz bebeği yerini girin.
+Değerlendirmeyi ve çizimi inceleyin; son kararı gözlük yüzdeyken yapılan kontrolle verin.
+@mavi
+Mavi ışık filtreli camın ekran başında görüntüde yarattığı farkı gösterin. Müşteri filtreli ve filtresiz görünümü yan yana karşılaştırır.
+Yan yana: Sarı tutamacı kaydırarak filtreli ve filtresiz görünümü karşılaştırın.
+Ekran başı sahnesi: Bilgisayar ve telefon kullanımına uygun sahneler.
+Sade açıklama: Filtrenin ne yaptığı müşterinin anlayacağı dille.
+Sahneyi seçin.
+Tutamacı kaydırarak farkı gösterin.
+Müşterinin sorularını açıklama metniyle yanıtlayın.
+@surucu
+Gece sürüşünde karşıdan gelen farların yarattığı parlamayı ve sürücü camlarının kontrasta etkisini temsilî sahnelerle gösterin.
+Gece yolu: Far parlaması ve yansımaların görüntüye etkisi.
+Karşılaştırma: Kaplamalı ve kaplamasız camı aynı sahnede yan yana gösterin.
+Kontrast: Alacakaranlık ve yağmurlu sahnelerde fark.
+Sahneyi seçin.
+Tutamacı kaydırarak camları karşılaştırın.
+Müşteriyle sürüş alışkanlıklarını konuşarak seçimi yapın.
+@polarize
+Bir güneş gözlüğünün gerçekten polarize olup olmadığını ekranla birkaç saniyede gösterin. Gözlüğü ekranın önünde 90 derece çevirince ekranın kararması polarize filtrenin tipik davranışıdır.
+Hızlı test: Beyaz test ekranını açın, gözlüğü önünde çevirin.
+Sonucu anlatın: Kararma, renk değişimi ya da değişmeme ne anlama gelir, kısa notlarla.
+Karşılaştırma: Normal ve polarize camın görünüşünü yan yana gösterin.
+Beyaz test ekranını açın.
+Gözlüğü ekranın önünde tutup yavaşça 90 derece çevirin.
+Ekranın kararıp kararmadığına bakın; emin olmak için başka bir ekranda tekrarlayın.
+@yuzsekli
+Yüz şekline göre hangi çerçeve formlarının dengeli durabileceğini anlatın. Kısa sorularla yüz şekli seçilir, uygun formlar gösterilir.
+Yüz şekilleri: Oval, yuvarlak, kare, kalp ve diğer şekiller için çerçeve önerileri.
+Görsel anlatım: Uygun ve dikkat edilecek formlar çizimlerle.
+Müşteriyle birlikte: Ekranı çevirip seçimi birlikte yapın.
+Müşterinin yüz şeklini birlikte belirleyin.
+Önerilen çerçeve formlarını inceleyin.
+Mağazadaki uygun modellere birlikte geçin.
+@guneskat
+Kullanıma göre doğru güneş gözlüğünü seçin: sürüş, deniz, kar, şehir, spor ya da çocuk. Kategori 0-4, renk ve kaplama, polarize testi ve numaralı cam seçenekleri bir arada.
+Kullanıma göre seçim: Her kullanım için uygun kategori, renk ve kaplama.
+Renk ve kaplama: Aynı manzarayı gri, kahve, yeşil, polarize ve aynalı camın ardından görün.
+Kontrol listesi: Etiket, UV, CE, cam kalitesi ve çerçeveyi müşteriyle birlikte işaretleyin.
+Müşterinin kullanım alanını seçin.
+Önerilen kategori ve renkleri karşılaştırın.
+Gerekirse polarize testini yapın ve kontrol listesini tamamlayın.
+@formuller
+Reçeteyi bir kez girin; transpozisyon, verteks, sferik eşdeğer, desantrasyon, kalınlık ve prizma sonuçları aşağıda anında görünür.
+Tek ekran: Sık kullanılan optik hesaplar aynı reçeteden.
+Formülü görün: Bir sonuca dokunun; formülü ve ara adımları görün.
+Çerçeveyle hesap: PD ve çerçeve ölçüsü girilince desantrasyon ve kalınlık hesaplanır.
+Reçeteyi girin.
+Gerekirse PD ve çerçeve ölçüsünü ekleyin.
+Sonuca dokunarak formülü ve açıklamayı görün.
+@lensmetre
+Gözlük camının numarasını kamera ve noktalı bir ızgarayla eğitim amaçlı tahmin edin. Izgara ikinci bir ekranda ya da %100 ölçekle yazdırılmış kâğıtta olur.
+Kendiliğinden okuma: Cam ızgaranın ortasında sabit kalınca sonuç gelir.
+Ekran ya da kâğıt: Izgarayı diğer cihazda açın ya da yazdırıp cetvelle ölçeği kontrol edin.
+Eğitim amaçlı: Tek odaklı camlar içindir; sonucu her zaman bir lensmetreyle doğrulayın.
+Izgarayı ikinci ekranda açın ya da yazdırın.
+Önce gözlüksüz ölçün, sonra camı telefonla ızgaranın tam ortasına getirin.
+Okuma sabitlenince sonucu görün; diğer cam için yeniden ölçün.
+@cerceve
+Çerçevenin sapında ya da köprüsünde yazan 52□18-140 gibi sayıların ne anlama geldiğini çizimle açıklayın.
+Kutu sistemi: Cam genişliği, köprü ve sap uzunluğu çizim üzerinde.
+B ölçüsü ve çap: Çerçevede yazmayan değerlerin ne işe yaradığı.
+Müşteriye anlatın: Sade açıklamalarla ekranı çevirip gösterin.
+Çerçevedeki üç sayıyı girin.
+Çizimi ve açıklamaları inceleyin.
+İsterseniz B ölçüsünü ekleyin.
+@receteoku
+Reçetedeki SPH, CYL, AKS, ADD ve prizma değerlerinin ne anlama geldiğini öğrenin ve reçete yazma alıştırması yapın.
+Değer değer açıklama: Her kutunun anlamı sade bir dille.
+Alıştırma: Reçeteyi okuyup doğru biçimde yazma soruları.
+Transpozisyon: Artı ve eksi silindirli yazımlar arasında geçiş.
+Reçeteyi girin ya da örnek reçete seçin.
+Açıklamaları okuyun.
+Alıştırma sorularını çözün.
+@lenskutu
+Kontakt lens kutusundaki BC, DIA, PWR, CYL ve AX yazılarının ne anlama geldiğini açıklayın. Markasız, döndürülebilir 3B bir kutu üzerinde gösterin.
+3B kutu: Kutuyu parmağınızla döndürün, parlayan yazıya dokunun.
+Sade açıklama: Her değerin anlamı kısa ve anlaşılır.
+Markasız: Kutu temsilîdir, hiçbir markaya ait değildir.
+Kutuyu döndürün.
+Merak ettiğiniz yazıya dokunun.
+Açıklamayı müşteriyle birlikte okuyun.
+@sgk
+SGK'nın gözlük çerçevesi ve camı için ödediği katkı tutarını reçeteye göre hesaplayın.
+Çerçeve ve cam: Katkı tutarları reçete değerlerine göre.
+Son alım tarihi: Yeniden katkı alınabilecek tarihi görün.
+Hızlı hesap: Müşteriye anında bilgi verin.
+Reçeteyi girin.
+Son gözlük alım tarihini ekleyin.
+Katkı tutarını müşteriyle paylaşın.
+@mesafe
+Ön kamerayla telefona, kitaba ya da bilgisayara çalışma mesafenizi ölçün; sonucu o işin alışılmış aralığıyla karşılaştırın.
+Kamerayla ölçüm: Cihazı her zamanki gibi tutun; ön kamera uzaklığı ölçer.
+İşe göre karşılaştırma: Telefon, kitap, tablet ya da bilgisayar seçilir.
+Gizlilik: Görüntü cihazdan çıkmaz ve kaydedilmez.
+Ne için ölçtüğünüzü seçin.
+Cihazı her zamanki duruşunuzla tutun.
+Sonucu okuyun; yaklaşık bir ölçüm olduğunu unutmayın.
+@anizo
+İki gözün numarası farklıysa gözlük camlarının yarattığı görüntü boyutu farkını ve aşağı bakarken oluşan dikey prizmayı hesaplayın.
+Görüntü boyutu farkı: Verteks ve cam özellikleriyle yaklaşık yüzde fark.
+Dikey prizma: Optik merkezin altından okurken oluşan fark.
+Çizimle anlatım: Fark görünsün diye büyütülmüş çizim.
+İki gözün reçetesini girin.
+Gerekirse verteks ve okuma noktasını değiştirin.
+Sonucu ve açıklamayı inceleyin.

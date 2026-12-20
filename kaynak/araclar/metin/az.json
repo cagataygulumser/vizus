@@ -1,0 +1,2180 @@
+{
+ "studyo": {
+  "ne": "Linzanı təsvir etmək əvəzinə göstərin. Örtükləri, qalınlığı, proqressiv linzanın zonalarını, rəngli və fotoxrom linzaları ekranda canlı müqayisə edin.",
+  "ozellik": [
+   [
+    "Örtüklər yan-yana",
+    "Sarı tutacağı sürüşdürərək antirefleks, mavi işıq filtri və digər örtüklər arasındakı görünən fərqi bir səhnədə göstərin."
+   ],
+   [
+    "Proqressiv və ofis linzaları",
+    "Uzaq, ara və yaxın zonaları, dar və geniş dəhlizləri ekran və mətn olan iş masası səhnəsində göstərin."
+   ],
+   [
+    "Rənglər və fotoxromlar",
+    "Boz, qəhvəyi, yaşıl və rəngli tonlar, həmçinin fotoxrom linzanın tündləşmə animasiyası."
+   ]
+  ],
+  "nasil": [
+   "Aləti açın və mövzu seçin: örtüklər, qalınlıq, proqressiv və ya rənglər.",
+   "Planşeti müştəriyə çevirin, səhnəni və seçimləri birlikdə dəyişin.",
+   "Seçimin xülasəsini müştəri ilə paylaşın."
+  ]
+ },
+ "simulator": {
+  "ne": "Resepti və çərçivəni daxil edin; linzanın çərçivədəki yerini, PD və montaj hündürlüyünü, desentrasiyanın yaratdığı prizmanı və kənar qalınlığını bir ekranda görün.",
+  "ozellik": [
+   [
+    "Prizmatik təsir",
+    "Optik mərkəz sürüşdükdə prizma silindr və ox nəzərə alınmaqla Prentice qaydası ilə hesablanır."
+   ],
+   [
+    "Kənar qalınlığı",
+    "Ən nazik və ən qalın kənarı, indeksə görə təxmini qiymətlərlə görün."
+   ],
+   [
+    "Proqressiv yerləşmə",
+    "Proqressiv linzanın zonalarını montaj hündürlüyünə görə çərçivənin içində göstərin."
+   ]
+  ],
+  "nasil": [
+   "Resepti, PD-ni və çərçivə ölçüsünü daxil edin.",
+   "Linzanı çərçivənin içində sürüşdürün; prizma və qalınlıq dərhal yenilənir.",
+   "Nəticəni yadda saxlayın və ya müştəri faylına əlavə edin."
+  ]
+ },
+ "musteridosya": {
+  "ne": "Reseptləri, ölçüləri və sifarişləri müştəri-müştəri qeyd edin. Sifarişin vəziyyətini izləyin, təhvil günü xatırlatma alın və müştəri üçün PDF hazırlayın.",
+  "ozellik": [
+   [
+    "Müştəri və resept qeydləri",
+    "Ad, əlaqə, resept, ölçülər və istəyə bağlı məlumatlar bir faylda."
+   ],
+   [
+    "Sifariş izləmə",
+    "Hər sifarişi mərhələlərlə izləyin, təhvil tarixini xatırlatma ilə saxlayın."
+   ],
+   [
+    "Cihazda saxlanılır",
+    "Qeydlər yalnız cihazınızda, fayl qorunması ilə qalır."
+   ]
+  ],
+  "nasil": [
+   "Yeni müştəri əlavə edin, resepti və ölçüləri daxil edin.",
+   "Sifariş açın və vəziyyəti addım-addım yeniləyin.",
+   "Təhvildə müştəri üçün PDF hazırlayın və ya qeydlərinizi ixrac edin."
+  ]
+ },
+ "kalinlikkarsi": {
+  "ne": "Eyni reseptin 1.50, 1.60, 1.67 və 1.74 indeksdə nə qədər qalın və ağır olacağını yan-yana göstərin. Müştəri fərqi öz gözü ilə görür.",
+  "ozellik": [
+   [
+    "İndekslər yan-yana",
+    "Kənar və mərkəz qalınlığı və təxmini çəki fərqi bir baxışda."
+   ],
+   [
+    "Sferik və asferik",
+    "Asferik dizaynın qalınlığa təsirini müqayisə edin."
+   ],
+   [
+    "Çərçivəyə görə",
+    "Çərçivə ölçüsünü və PD-ni daxil edərək desentrasiyanı və minimum linza diametrini də hesablayın."
+   ]
+  ],
+  "nasil": [
+   "Resepti daxil edin; istəsəniz çərçivə ölçüsünü və PD-ni əlavə edin.",
+   "İndeksləri yan-yana müqayisə edin.",
+   "Ekranı müştəriyə çevirin və birlikdə seçin."
+  ]
+ },
+ "pdolcer": {
+  "ne": "Müştəri eynəyi taxarkən PD-ni, montaj hündürlüyünü və çərçivənin taxılma bucaqlarını kamera ilə ölçün. Səsli istiqamətləndirmə kameranı göz səviyyəsinə gətirməyə kömək edir.",
+  "ozellik": [
+   [
+    "PD və montaj hündürlüyü",
+    "Bəbək, körpü və linza alt xətti işarələri çəkilişdən sonra düzəldilə bilər."
+   ],
+   [
+    "Taxılma bucaqları",
+    "Pantoskopik bucaq, çərçivə əyriliyi və verteks məsafəsi üçün köməkçi."
+   ],
+   [
+    "Miqyas",
+    "Face ID olan cihazlarda miqyas ön kameranın dərinlik sensorundan gəlir; arxa kamerada çərçivə enini daxil edirsiniz."
+   ]
+  ],
+  "nasil": [
+   "Çərçivəni müştərinin üzünə düzəldin, telefonu göz səviyyəsində dik tutun.",
+   "Müştəri kameraya baxır; düzləndikdə foto avtomatik çəkilir.",
+   "İşarələri yoxlayın, lazım olsa düzəldin və nəticəni yadda saxlayın."
+  ]
+ },
+ "tarayici": {
+  "ne": "Çərçivənin öndən çəkilmiş fotosundan linza formasını alın. Ölçünü və resepti daxil edərək linzanın nə qədər qalın olacağını baş modelində 3D görün.",
+  "ozellik": [
+   [
+    "Fotodan forma",
+    "Linza boşluğuna toxunun; kontur çəkilir və əllə düzəldilə bilər."
+   ],
+   [
+    "Qalınlıq xəritəsi",
+    "Hər nöqtədəki kənar qalınlığı rənglə göstərilir."
+   ],
+   [
+    "3D önizləmə",
+    "Nəticəni çərçivə və baş modeli ilə fırladaraq hər bucaqdan görün."
+   ]
+  ],
+  "nasil": [
+   "Çərçivəni düz, tək rəngli və ziddiyyətli fona qoyub düz öndən çəkin.",
+   "Linza boşluğuna toxunun, ölçünü və resepti daxil edin.",
+   "Qalınlığı və 3D görünüşü müştəri ilə birlikdə nəzərdən keçirin."
+  ]
+ },
+ "deneme": {
+  "ne": "Model, rəng və ölçü seçin; çərçivə ön kamerada üzünüzə real ölçüyə yaxın oturur. Qolların necə oturduğunu görmək üçün başınızı çevirin.",
+  "ozellik": [
+   [
+    "Real ölçüyə yaxın",
+    "Çərçivə üzə seçdiyiniz ölçüdə oturur."
+   ],
+   [
+    "Bucaqlar",
+    "Çərçivənin meylini tənzimləyərək üzdə oturuşunu dəyişin."
+   ],
+   [
+    "Məxfilik",
+    "Görüntü cihazdan çıxmır; yalnız foto çəkib paylaşsanız saxlanılır."
+   ]
+  ],
+  "nasil": [
+   "Aləti açın, çərçivə modelini, rəngini və ölçüsünü seçin.",
+   "Telefonu üz səviyyəsində, təxminən bir qol məsafəsində tutun.",
+   "Başınızı sağa-sola çevirin və bəyəndiyiniz görünüşün fotosunu çəkin."
+  ]
+ },
+ "gorus": {
+  "ne": "Miopiya, hipermetropiya, astiqmatizm, katarakta, qlaukoma və digər vəziyyətlərdə görmənin necə dəyişə biləcəyini nümunəvi təsvirlərlə göstərin.",
+  "ozellik": [
+   [
+    "Vəziyyət-vəziyyət",
+    "Bulanıqlığın və ya görmə itkisinin necə yarandığı, hər vəziyyət üçün sadə izahla."
+   ],
+   [
+    "Yan-yana",
+    "Normal və təsirlənmiş görməni eyni səhnədə göstərin."
+   ],
+   [
+    "Paylaşma",
+    "Müqayisə təsvirini müştəri və ya pasiyentlə paylaşın."
+   ]
+  ],
+  "nasil": [
+   "Göstərmək istədiyiniz vəziyyəti seçin.",
+   "Fərqi göstərmək üçün şiddəti dəyişin.",
+   "Lazım olsa təsviri paylaşın."
+  ]
+ },
+ "miyopikontrol": {
+  "ne": "Miopiya nəzarəti linzaları haqqında hər şey bir yerdə: texnologiyaları valideynlərə izah edin, uşağın vərdişlərini qısa yoxlayın, montajı addım-addım aparın və izləmə faylı saxlayın.",
+  "ozellik": [
+   [
+    "Linzaları təqdim edin",
+    "DIMS, HALT, CARE və DOT kimi texnologiyalar sxemlərlə yan-yana."
+   ],
+   [
+    "Montaj köməkçisi",
+    "Çərçivə, ölçmə, tənzimləmə və təhvil üçün siyahı və sonda montaj hesabatı."
+   ],
+   [
+    "İzləmə və valideyn səhifəsi",
+    "Həkimin verdiyi qiymətləri tarixə görə saxlayın, yoxlama xatırlatmaları alın."
+   ]
+  ],
+  "nasil": [
+   "Valideynlərə linzaları və necə taxıldığını göstərin.",
+   "Çərçivəni seçin, ölçmə və təhvili köməkçi ilə tamamlayın.",
+   "İzləmə faylı açın və hər yoxlamada həkimin qiymətlərini əlavə edin."
+  ]
+ },
+ "mksimulator": {
+  "ne": "Miopiya nəzarəti linzasının aydın mərkəzi zonasını və müalicə zonasını daxil etdiyiniz çərçivədə 2D və 3D göstərir, diqqət ediləcək məqamları sadalayır.",
+  "ozellik": [
+   [
+    "Çərçivəyə görə",
+    "Çərçivə ölçüsünü və bəbəyin yerini daxil edin, zonaların çərçivədə necə yerləşdiyini görün."
+   ],
+   [
+    "Uyğunluq qeydi",
+    "\"Uyğun görünür\", \"bu məqamları yoxlayın\" və ya \"uyğun görünmür\" kimi qısa qiymətləndirmə."
+   ],
+   [
+    "2D və 3D",
+    "Linza zonaları çertyojda və fırladıla bilən 3D görünüşdə."
+   ]
+  ],
+  "nasil": [
+   "Linza dizaynını seçin.",
+   "Çərçivə ölçüsünü və bəbəyin yerini daxil edin.",
+   "Qiymətləndirməni və çertyoju nəzərdən keçirin; son qərarı eynək taxılı halda yoxlama ilə verin."
+  ]
+ },
+ "mavi": {
+  "ne": "Mavi işıq filtrli linzanın yaratdığı fərqi ekranda göstərin. Müştəri filtrli və filtrsiz görünüşü yan-yana müqayisə edir.",
+  "ozellik": [
+   [
+    "Yan-yana",
+    "Sarı tutacağı sürüşdürüb filtrli və filtrsizi müqayisə edin."
+   ],
+   [
+    "Ekran səhnələri",
+    "Kompüter və telefon istifadəsi səhnələri."
+   ],
+   [
+    "Sadə izah",
+    "Filtrin nə etdiyi müştərinin anlayacağı sözlərlə."
+   ]
+  ],
+  "nasil": [
+   "Səhnə seçin.",
+   "Fərqi göstərmək üçün tutacağı sürüşdürün.",
+   "Müştərinin suallarını izah mətni ilə cavablandırın."
+  ]
+ },
+ "surucu": {
+  "ne": "Gecə qarşıdan gələn faraların parıltısını və sürücü linzalarının kontrasta təsirini nümunəvi səhnələrlə göstərin.",
+  "ozellik": [
+   [
+    "Gecə yolu",
+    "Fara parıltısı və əkslərin görməyə necə təsir etdiyi."
+   ],
+   [
+    "Müqayisə",
+    "Örtüklü və örtüksüz linzalar eyni səhnədə yan-yana."
+   ],
+   [
+    "Kontrast",
+    "Alaqaranlıqda və yağışda fərq."
+   ]
+  ],
+  "nasil": [
+   "Səhnə seçin.",
+   "Linzaları müqayisə etmək üçün tutacağı sürüşdürün.",
+   "Müştərinin sürücülük vərdişlərindən danışın və birlikdə seçin."
+  ]
+ },
+ "polarize": {
+  "ne": "Günəş eynəyinin həqiqətən polyarizə olub-olmadığını ekran vasitəsilə saniyələr içində göstərin. Eynək ekranın qarşısında 90 dərəcə çevrildikdə ekranın tündləşməsi polyarizə filtri üçün xarakterikdir.",
+  "ozellik": [
+   [
+    "Sürətli test",
+    "Ağ test ekranını açın və eynəyi onun qarşısında çevirin."
+   ],
+   [
+    "Nəticəni izah edin",
+    "Tündləşmə, rəng dəyişməsi və ya dəyişiklik olmamasının nə demək olduğuna dair qısa qeydlər."
+   ],
+   [
+    "Müqayisə",
+    "Adi və polyarizə linzanı yan-yana göstərin."
+   ]
+  ],
+  "nasil": [
+   "Ağ test ekranını açın.",
+   "Eynəyi ekranın qarşısında tutun və yavaşca 90 dərəcə çevirin.",
+   "Ekranın tündləşib-tündləşmədiyinə baxın; əmin olmaq üçün başqa ekranda təkrarlayın."
+  ]
+ },
+ "yuzsekli": {
+  "ne": "Hansı çərçivə formalarının üz formasını tarazlaya biləcəyini izah edin. Bir neçə qısa sual üz formasını müəyyən edir və uyğun formaları göstərir.",
+  "ozellik": [
+   [
+    "Üz formaları",
+    "Oval, dəyirmi, kvadrat, ürək və digər formalar üçün çərçivə təklifləri."
+   ],
+   [
+    "Vizual izah",
+    "Uyğun və diqqətlə seçilməli formalar çertyojlarla."
+   ],
+   [
+    "Müştəri ilə",
+    "Ekranı çevirin və birlikdə seçin."
+   ]
+  ],
+  "nasil": [
+   "Müştərinin üz formasını birlikdə müəyyən edin.",
+   "Təklif olunan çərçivə formalarına baxın.",
+   "Salondakı uyğun modellərə birlikdə keçin."
+  ]
+ },
+ "guneskat": {
+  "ne": "Hər istifadə üçün düzgün günəş eynəyini seçin: sürücülük, dəniz, qar, şəhər, idman və ya uşaqlar. Kateqoriya 0–4, rənglər və örtüklər, polyarizə testi və dərəcəli seçimlər bir yerdə.",
+  "ozellik": [
+   [
+    "İstifadəyə görə seçim",
+    "Hər istifadə üçün düzgün kateqoriya, rəng və örtük."
+   ],
+   [
+    "Rənglər və örtüklər",
+    "Eyni mənzərəni boz, qəhvəyi, yaşıl, polyarizə və güzgülü linzalarla görün."
+   ],
+   [
+    "Yoxlama siyahısı",
+    "Etiket, UV, CE, linza keyfiyyəti və çərçivəni müştəri ilə nəzərdən keçirin."
+   ]
+  ],
+  "nasil": [
+   "Müştərinin istifadəsini seçin.",
+   "Təklif olunan kateqoriya və rəngləri müqayisə edin.",
+   "Lazım olsa polyarizə testini edin və siyahını tamamlayın."
+  ]
+ },
+ "formuller": {
+  "ne": "Resepti bir dəfə daxil edin; transpozisiya, verteks, sferik ekvivalent, desentrasiya, qalınlıq və prizma nəticələri dərhal aşağıda görünür.",
+  "ozellik": [
+   [
+    "Bir ekran",
+    "Eyni reseptdən ən çox istifadə olunan optik hesablamalar."
+   ],
+   [
+    "Düsturu görün",
+    "Düsturu və addımları görmək üçün nəticəyə toxunun."
+   ],
+   [
+    "Çərçivə ilə",
+    "PD və çərçivə ölçüsünü daxil edərək desentrasiyanı və qalınlığı hesablayın."
+   ]
+  ],
+  "nasil": [
+   "Resepti daxil edin.",
+   "Lazım olsa PD və çərçivə ölçüsünü əlavə edin.",
+   "Düsturu və izahı görmək üçün nəticəyə toxunun."
+  ]
+ },
+ "lensmetre": {
+  "ne": "Eynək linzasının dərəcəsini təlim məqsədilə kamera və nöqtəli torla təxmin edin. Tor ikinci ekranda və ya 100% miqyasda çap olunmuş kağızdadır.",
+  "ozellik": [
+   [
+    "Avtomatik oxuma",
+    "Linza torun ortasında sabit qaldıqda nəticə görünür."
+   ],
+   [
+    "Ekran və ya kağız",
+    "Toru başqa cihazda açın və ya çap edib miqyası xətkeşlə yoxlayın."
+   ],
+   [
+    "Təlim üçün",
+    "Tək fokuslu linzalar üçündür; nəticəni həmişə linzametrlə təsdiqləyin."
+   ]
+  ],
+  "nasil": [
+   "Toru ikinci ekranda açın və ya çap edin.",
+   "Əvvəlcə eynəksiz ölçün, sonra linzanı telefonla tor arasında mərkəzə gətirin.",
+   "Oxuma sabitləşəndə nəticəni görün; digər linza üçün yenidən ölçün."
+  ]
+ },
+ "cerceve": {
+  "ne": "Çərçivənin qolunda və ya körpüsündə olan 52□18-140 kimi rəqəmlərin nə demək olduğunu çertyojla izah edin.",
+  "ozellik": [
+   [
+    "Boxing sistemi",
+    "Linza eni, körpü və qol uzunluğu çertyojda."
+   ],
+   [
+    "B ölçüsü və diametr",
+    "Çərçivədə yazılmayan qiymətlər nə üçündür."
+   ],
+   [
+    "Müştəriyə izah",
+    "Ekranı çevirin və sadə izahlarla göstərin."
+   ]
+  ],
+  "nasil": [
+   "Çərçivədəki üç rəqəmi daxil edin.",
+   "Çertyoja və izahlara baxın.",
+   "İstəsəniz B ölçüsünü əlavə edin."
+  ]
+ },
+ "receteoku": {
+  "ne": "Reseptdəki SPH, CYL, AXIS, ADD və prizmanın nə demək olduğunu öyrənin və resept yazmağı məşq edin.",
+  "ozellik": [
+   [
+    "Qiymət-qiymət",
+    "Hər xananın mənası sadə sözlərlə."
+   ],
+   [
+    "Məşq",
+    "Resepti oxumaq və düzgün yazmaq üzrə suallar."
+   ],
+   [
+    "Transpozisiya",
+    "Müsbət və mənfi silindr yazılışı arasında keçin."
+   ]
+  ],
+  "nasil": [
+   "Resept daxil edin və ya nümunə seçin.",
+   "İzahları oxuyun.",
+   "Məşq suallarını həll edin."
+  ]
+ },
+ "lenskutu": {
+  "ne": "Kontakt linza qutusundakı BC, DIA, PWR, CYL və AX-ın nə demək olduğunu fırladıla bilən markasız 3D qutu üzərində izah edin.",
+  "ozellik": [
+   [
+    "3D qutu",
+    "Qutunu barmağınızla çevirin və işıqlanan etiketə toxunun."
+   ],
+   [
+    "Sadə izah",
+    "Hər qiymətin mənası qısa və aydın."
+   ],
+   [
+    "Markasız",
+    "Qutu nümunəvidir və heç bir markaya aid deyil."
+   ]
+  ],
+  "nasil": [
+   "Qutunu çevirin.",
+   "Maraqlandığınız etiketə toxunun.",
+   "İzahı müştəri ilə birlikdə oxuyun."
+  ]
+ },
+ "mesafe": {
+  "ne": "Telefona, kitaba və ya kompüterə iş məsafənizi ön kamera ilə ölçün və həmin iş üçün adi aralıqla müqayisə edin.",
+  "ozellik": [
+   [
+    "Kamera ilə ölçmə",
+    "Cihazı adətən tutduğunuz kimi tutun; ön kamera məsafəni ölçür."
+   ],
+   [
+    "İşə görə",
+    "Telefon, kitab, planşet və ya kompüter seçin."
+   ],
+   [
+    "Məxfilik",
+    "Görüntü cihazdan çıxmır və saxlanılmır."
+   ]
+  ],
+  "nasil": [
+   "Nə üçün ölçdüyünüzü seçin.",
+   "Cihazı adi duruşunuzda tutun.",
+   "Nəticəni oxuyun; bunun təxmini ölçmə olduğunu unutmayın."
+  ]
+ },
+ "anizo": {
+  "ne": "İki gözün resepti fərqli olduqda eynək linzalarının yaratdığı təsvir ölçüsü fərqini və aşağı baxarkən şaquli prizmanı hesablayın.",
+  "ozellik": [
+   [
+    "Təsvir ölçüsü fərqi",
+    "Verteks məsafəsi və linza məlumatları ilə təxmini faiz."
+   ],
+   [
+    "Şaquli prizma",
+    "Optik mərkəzlərin altından oxuyarkən fərq."
+   ],
+   [
+    "Çertyoj",
+    "Fərqi asan görmək üçün böyüdülmüş çertyoj."
+   ]
+  ],
+  "nasil": [
+   "Hər iki gözün reseptini daxil edin.",
+   "Lazım olsa verteks məsafəsini və oxu nöqtəsini dəyişin.",
+   "Nəticəni və izahı nəzərdən keçirin."
+  ]
+ },
+ "t-renk": {
+  "ne": "Rəng görməsi skrininq testləri bir yerdə: orijinal İşihara lövhələri ilə qırmızı-yaşıl skrininqi, Stilling lövhələri ilə rəqəm oxuma, uşaqlar üçün fiqurlar və D-15 rəng düzmə.",
+  "ozellik": [
+   [
+    "Orijinal lövhələr",
+    "Tarixi İşihara və Stilling lövhələri."
+   ],
+   [
+    "Uşaqlar üçün",
+    "Oxuya bilməyənlər üçün dairə, kvadrat, üçbucaq və ulduz."
+   ],
+   [
+    "D-15 düzmə",
+    "Standart və solğun panellər; qarışıqlıq oxu və dərəcəsi."
+   ]
+  ],
+  "nasil": [
+   "Parıltısız, gün işığına yaxın işıqlı otaqdan istifadə edin.",
+   "Test seçin və lövhələri ardıcıl göstərin.",
+   "Nəticəni oxuyun və bunun skrininq testi olduğunu unutmayın."
+  ]
+ },
+ "t-astigmat": {
+  "ne": "Saat siferblatı xətləri ilə astiqmatizm skrininqi. Bəzi xətlər daha tünd və ya kəskin görünürsə, bu mümkün astiqmatizmə işarədir.",
+  "ozellik": [
+   [
+    "Hər dəfə bir göz",
+    "Hər göz digəri örtülü halda yoxlanılır."
+   ],
+   [
+    "Saat istiqaməti",
+    "Ən tünd xətlərin hansı saatlar arasında olduğunu işarələyin."
+   ],
+   [
+    "Sadə nəticə",
+    "Nəticə sadə sözlərlə yazılır."
+   ]
+  ],
+  "nasil": [
+   "Ekrana yaxşı işıqda təxminən 1–1,5 metrdən baxın.",
+   "Bir gözü örtüb siferblatın mərkəzinə baxın, sonra digər gözlə təkrarlayın.",
+   "Fərqli görünən xətləri işarələyin və nəticəni oxuyun."
+  ]
+ },
+ "t-amsler": {
+  "ne": "Sarı ləkə üçün Amsler toru. Mərkəzi nöqtəyə baxarkən dalğalı, solğun və ya itkin görünən kvadratları işarələyin.",
+  "ozellik": [
+   [
+    "Hər dəfə bir göz",
+    "Oxu eynəyi ilə, bir göz örtülü."
+   ],
+   [
+    "İşarələmə",
+    "Torda pozulan sahələri barmağınızla işarələyin."
+   ],
+   [
+    "İzləmə",
+    "Nəticəni yadda saxlayın və zamanla müqayisə edin."
+   ]
+  ],
+  "nasil": [
+   "Yaxşı işıqda oxu məsafəsində tutun.",
+   "Bir gözü örtün və mərkəzi nöqtəyə baxın.",
+   "Fərqli kvadratları işarələyin və digər gözlə təkrarlayın."
+  ]
+ },
+ "t-keskinlik": {
+  "ne": "E hərfi ilə uzaq görmə skrininqi. Ön kamera məsafəni ölçür, şəxs yaxınlaşdıqca və ya uzaqlaşdıqca hərf öz ölçüsünü dəyişir.",
+  "ozellik": [
+   [
+    "Avtomatik məsafə",
+    "Məsafəni qurmağa ehtiyac yoxdur."
+   ],
+   [
+    "İstiqamət",
+    "E-nin qollarının hansı tərəfə baxdığını oxlarla işarələyin."
+   ],
+   [
+    "Hər dəfə bir göz",
+    "Növbə ilə sağ və sol göz."
+   ]
+  ],
+  "nasil": [
+   "Cihazı göz səviyyəsində bərkidin və təxminən 1–2 metr geri çəkilin.",
+   "Bir gözü örtün və E-nin istiqamətini işarələyin.",
+   "Digər gözlə təkrarlayın və nəticəni oxuyun."
+  ]
+ },
+ "t-sesli": {
+  "ne": "Ekrandakı rəqəmi ucadan deyin; ön kamera məsafəni ölçür və rəqəmin ölçüsü ona uyğunlaşır. Ekrana toxunmadan görmə skrininqi.",
+  "ozellik": [
+   [
+    "Səslə cavab",
+    "Mikrofon rəqəmi dinləyir; əlçatan deyilsə, toxunaraq cavab verin."
+   ],
+   [
+    "Məsafə ölçmə",
+    "Ön kamera üzün nə qədər uzaqda olduğunu ölçür."
+   ],
+   [
+    "Uzaqdan idarə",
+    "İkinci telefon pult kimi istifadə oluna bilər."
+   ]
+  ],
+  "nasil": [
+   "Cihazı göz səviyyəsində qoyun və geri çəkilin.",
+   "Bir gözü örtün və görünən rəqəmi deyin.",
+   "Digər gözlə təkrarlayın və nəticəni oxuyun."
+  ]
+ },
+ "t-yakin": {
+  "ne": "Mətni oxu məsafəsinə görə ölçüləndirən yaxın oxu kartı. Məsafəni seçin və ya ön kameraya ölçməyə imkan verin.",
+  "ozellik": [
+   [
+    "Məsafəyə görə ölçü",
+    "Cihaz yaxınlaşdıqca və ya uzaqlaşdıqca mətnin ölçüsü dəyişir."
+   ],
+   [
+    "Sətir qiymətləri",
+    "Hər sətrin təxmini qiyməti (məsələn, 6/12) göstərilir."
+   ],
+   [
+    "Eynəkli və ya eynəksiz",
+    "Oxu eynəyiniz varsa, onunla sınayın."
+   ]
+  ],
+  "nasil": [
+   "Oxu məsafəsini seçin və ya avtomatik rejimi açın.",
+   "Cihazı rahat oxu məsafəsində tutun.",
+   "Oxuya bildiyiniz ən kiçik sətri işarələyin."
+  ]
+ },
+ "t-kontrast": {
+  "ne": "Hərflər addım-addım solğunlaşır; seçə bildiyiniz ən solğun hərf kontrast həssaslığı haqqında fikir verir.",
+  "ozellik": [
+   [
+    "Solğunlaşan hərflər",
+    "Hər səviyyədə kontrast azalır."
+   ],
+   [
+    "Sadə cavab",
+    "Gördüyünüz hərfi seçin; seçə bilmədikdə \"Görə bilmirəm\" düyməsinə toxunun."
+   ],
+   [
+    "Düzgün şərait",
+    "Parlaq ekran və yaxşı işıqlı otaq tövsiyə olunur."
+   ]
+  ],
+  "nasil": [
+   "Ekranın parlaqlığını artırın və cihazı qol uzunluğunda (təxminən 50 sm) göz səviyyəsində tutun.",
+   "Gördüyünüz hərfi seçin.",
+   "Hərf seçə bilmədikdə bitirin və nəticəni oxuyun."
+  ]
+ },
+ "t-duokrom": {
+  "ne": "Hərflərin qırmızı və ya yaşıl fonda daha kəskin görünməsi reseptin tarazlığı haqqında fikir verir.",
+  "ozellik": [
+   [
+    "Qırmızı-yaşıl fon",
+    "İki rəngdə yan-yana hərflər."
+   ],
+   [
+    "Hər dəfə bir göz",
+    "Bir göz örtülü halda yoxlanılır."
+   ],
+   [
+    "İzah",
+    "Daha kəskin tərəfin nə demək ola biləcəyinə dair qısa qeyd."
+   ]
+  ],
+  "nasil": [
+   "Eynəklə ekrana bir neçə metrdən baxın.",
+   "Bir gözü örtün və hansı tərəfin daha kəskin göründüyünü seçin.",
+   "Digər gözlə təkrarlayın."
+  ]
+ },
+ "t-kornokta": {
+  "ne": "Hər gözdə görmə sinirinin çıxdığı yerdə kiçik kor nöqtə var. Bu təcrübə bir gözü örtüb ekrana yaxınlaşaraq öz kor nöqtənizi hiss etməyə imkan verir.",
+  "ozellik": [
+   [
+    "Sadə təcrübə",
+    "Xaça baxarkən yanındakı dairə düzgün məsafədə yox olur."
+   ],
+   [
+    "Maarifləndirici",
+    "Kor nöqtənin niyə olduğu və bunun tamamilə normal olduğu."
+   ],
+   [
+    "Hər dəfə bir göz",
+    "Hər iki gözlə sınayın."
+   ]
+  ],
+  "nasil": [
+   "Sol gözü örtün və sağ gözlə xaça baxın.",
+   "Baxışınızı ayırmadan ekrana yavaşca yaxınlaşın və uzaqlaşın.",
+   "Dairənin yox olduğu anı hiss edin; digər gözlə təkrarlayın."
+  ]
+ },
+ "t-baskin": {
+  "ne": "İki sadə üsulla hansı gözünüzün dominant olduğunu tapın: əl üçbucağı və göstərici barmaq.",
+  "ozellik": [
+   [
+    "İki üsul",
+    "3–5 metr uzaqlıqdakı kiçik hədəflə, çertyojlarla addım-addım izah olunur."
+   ],
+   [
+    "Nəticə",
+    "Sağ və ya sol göz dominantlığı; təsdiq üçün digər üsulu sınayın."
+   ],
+   [
+    "Niyə vacibdir",
+    "Göz dominantlığı fotoqrafiyada, atıcılıqda və monovizyon planlamasında istifadə olunur."
+   ]
+  ],
+  "nasil": [
+   "Uzaqda kiçik bir hədəf seçin (rozetka, qapı dəstəyi və ya saat).",
+   "Hər iki göz açıq halda hədəfi əlinizlə və ya barmağınızla düzləyin, sonra gözləri növbə ilə yumun.",
+   "Hansı göz açıq olanda hədəfin yerində qaldığını işarələyin."
+  ]
+ },
+ "t-ardil": {
+  "ne": "Əks rənglərdə ardıcıl təsvir təcrübəsi: rəngli şəklin ortasındakı nöqtəyə 25 saniyə baxın, sonra ağ sahədə əks rənglərdə təsvir görünür.",
+  "ozellik": [
+   [
+    "Rəng təcrübəsi",
+    "Gözün rəngi necə qavradığını göstərməyin əyləncəli yolu."
+   ],
+   [
+    "Bir neçə şəkil",
+    "Ürək, göy qurşağı və digər şəkillərlə təkrarlayın."
+   ],
+   [
+    "Maarifləndirici",
+    "Ardıcıl təsvirin niyə yarandığına dair qısa izah."
+   ]
+  ],
+  "nasil": [
+   "Göz qırpmamağa çalışaraq mərkəzi nöqtəyə baxın.",
+   "Vaxt bitəndə ağ sahədə görünən təsvirə diqqət edin.",
+   "İzahı oxuyun və başqa şəkil sınayın."
+  ]
+ },
+ "t-siralama": {
+  "ne": "Rəngli qapaqları tonuna görə düzün. Klinikalarda istifadə olunan D-15 sxemi ilə qiymətləndirilir.",
+  "ozellik": [
+   [
+    "Düzmə oyunu",
+    "Qapaqları sürüşdürüb sıraya düzün."
+   ],
+   [
+    "D-15 balı",
+    "Qarışıqlıq oxu və dərəcəsi hesablanır."
+   ],
+   [
+    "Yalnız skrininq",
+    "Nəticəni göz həkimi şərh edir."
+   ]
+  ],
+  "nasil": [
+   "İstinad qapağından başlayın.",
+   "Ən yaxın tonu seçərək düzün.",
+   "Nəticəni və diaqramı nəzərdən keçirin."
+  ]
+ },
+ "t-yarisma": {
+  "ne": "Göz sağlamlığı bilik yarışması: miflər, anatomiya, eynək və linzalar, 40 suallıq hovuzdan.",
+  "ozellik": [
+   [
+    "Əyləncəli",
+    "Gözləmə zalındakı müştərilər və ya tələbələr üçün."
+   ],
+   [
+    "İzahlı",
+    "Hər sualın düzgün cavabı qısa izahla."
+   ],
+   [
+    "Bal",
+    "Sonda ümumi balınız."
+   ]
+  ],
+  "nasil": [
+   "Yarışmaya başlayın.",
+   "Suallara cavab verin.",
+   "İzahları oxuyun və balınıza baxın."
+  ]
+ },
+ "t-kuru": {
+  "ne": "Quru göz əlamətləri haqqında qısa sorğu. Əlamətlərin tezliyi bala çevrilir.",
+  "ozellik": [
+   [
+    "Qısa suallar",
+    "Son həftəni düşünərək cavablandırılır."
+   ],
+   [
+    "Bal",
+    "Əlamətlərin səviyyəsi haqqında fikir."
+   ],
+   [
+    "Məlumat",
+    "Nə vaxt göz həkiminə müraciət etməyə dair sadə qeyd."
+   ]
+  ],
+  "nasil": [
+   "Suallara ardıcıl cavab verin.",
+   "Balınıza baxın.",
+   "Nəticə qeydini oxuyun."
+  ]
+ },
+ "t-yorgunluk": {
+  "ne": "Ekran istifadəsi və əlamətlərə görə bal verən rəqəmsal göz yorğunluğu sorğusu.",
+  "ozellik": [
+   [
+    "Əlamətlər və vərdişlər",
+    "Suallar həm şikayətləri, həm ekran vərdişlərini əhatə edir."
+   ],
+   [
+    "Bal",
+    "Yorğunluq səviyyəsi haqqında fikir."
+   ],
+   [
+    "Tövsiyələr",
+    "Ekran qarşısında gözlər üçün qısa tövsiyələr."
+   ]
+  ],
+  "nasil": [
+   "Suallara cavab verin.",
+   "Balınıza baxın.",
+   "Tövsiyələri oxuyun."
+  ]
+ },
+ "t-miyopi": {
+  "ne": "Yaşa, ailə tarixçəsinə və gündəlik vərdişlərə görə uşağın miopiya risk səviyyəsi haqqında fikir verir.",
+  "ozellik": [
+   [
+    "Valideynlər üçün",
+    "Sadə suallar və aydın nəticə."
+   ],
+   [
+    "Vərdişlər",
+    "Açıq havada keçən vaxt, yaxın iş və ekranlar."
+   ],
+   [
+    "Məlumat",
+    "Müayinəni əvəz etmir; müntəzəm yoxlamaları xatırladır."
+   ]
+  ],
+  "nasil": [
+   "Suallara valideynlə birlikdə cavab verin.",
+   "Risk səviyyəsinə baxın.",
+   "Nəticə qeydini valideynlə paylaşın."
+  ]
+ },
+ "t-glokom": {
+  "ne": "Qlaukoma çox vaxt əlamət vermir. Bu sorğu məlum risk amillərini qısa suallarla yoxlayır.",
+  "ozellik": [
+   [
+    "Risk amilləri",
+    "Yaş, ailə tarixçəsi və digər amillər."
+   ],
+   [
+    "Sadə nəticə",
+    "Risk səviyyəsi haqqında fikir."
+   ],
+   [
+    "Xatırlatma",
+    "Müntəzəm göz müayinəsinin niyə vacib olduğu."
+   ]
+  ],
+  "nasil": [
+   "Suallara cavab verin.",
+   "Nəticəyə baxın.",
+   "Göz müayinəsinin nə vaxt olacağını qeyd edin."
+  ]
+ },
+ "t-gece": {
+  "ne": "Gecə sürücülüyündə fara parıltısı və qamaşma haqqında qısa sorğu.",
+  "ozellik": [
+   [
+    "Gecə görməsi",
+    "Qaranlıqda və faralarla bağlı çətinliklər."
+   ],
+   [
+    "Bal",
+    "Şikayətlərin səviyyəsi."
+   ],
+   [
+    "Məlumat",
+    "Sürücü linzaları və müayinə haqqında qısa qeyd."
+   ]
+  ],
+  "nasil": [
+   "Suallara cavab verin.",
+   "Balınıza baxın.",
+   "Nəticə qeydini oxuyun."
+  ]
+ },
+ "t-alerji": {
+  "ne": "Qaşınma, yaşarma və mövsümi şikayətləri əhatə edən göz allergiyası sorğusu.",
+  "ozellik": [
+   [
+    "Əlamətlər",
+    "Qaşınma, qızartı və yaşarma."
+   ],
+   [
+    "Mövsüm",
+    "Şikayətlərin nə vaxt artdığı."
+   ],
+   [
+    "Məlumat",
+    "Nəticə diaqnoz deyil."
+   ]
+  ],
+  "nasil": [
+   "Suallara cavab verin.",
+   "Balınıza baxın.",
+   "Nəticə qeydini oxuyun."
+  ]
+ },
+ "t-lens": {
+  "ne": "Kontakt linza gigiyenasını və infeksiya riskini artıran vərdişləri yoxlayır.",
+  "ozellik": [
+   [
+    "Vərdişlər",
+    "Taxma müddəti, təmizlik və su ilə təmas."
+   ],
+   [
+    "Riskli davranışlar",
+    "Hansı vərdişlərin dəyişməli olduğu."
+   ],
+   [
+    "Məlumat",
+    "Linza istifadəçiləri üçün qısa tövsiyələr."
+   ]
+  ],
+  "nasil": [
+   "Suallara cavab verin.",
+   "Nəticəyə baxın.",
+   "Tövsiyələri linza istifadəçisi ilə paylaşın."
+  ]
+ },
+ "t-okuma": {
+  "ne": "40 yaşdan sonra yaxın görmə şikayətləri haqqında sorğu.",
+  "ozellik": [
+   [
+    "Yaxın görmə",
+    "Oxuma, telefon və ekranlarla bağlı şikayətlər."
+   ],
+   [
+    "Bal",
+    "Şikayətlərin səviyyəsi haqqında fikir."
+   ],
+   [
+    "Məlumat",
+    "Yaxın üçün düzəliş seçimləri haqqında sadə qeyd."
+   ]
+  ],
+  "nasil": [
+   "Suallara cavab verin.",
+   "Balınıza baxın.",
+   "Nəticə qeydini oxuyun."
+  ]
+ },
+ "t-diyabet": {
+  "ne": "Diabeti olan şəxslərə tor qişa müayinəsinin vaxtını xatırladan qısa yoxlama.",
+  "ozellik": [
+   [
+    "İzləmə",
+    "Son göz müayinəsinin tarixi və diabetin müddəti."
+   ],
+   [
+    "Xatırlatma",
+    "Növbəti müayinənin nə vaxt olacağı haqqında fikir."
+   ],
+   [
+    "Sadə dil",
+    "Pasiyentlər və ailələr üçün asan anlaşılır."
+   ]
+  ],
+  "nasil": [
+   "Suallara cavab verin.",
+   "Nəticəyə baxın.",
+   "Müayinə tarixini qeyd edin."
+  ]
+ },
+ "t-uv": {
+  "ne": "Gözlərinizin nə qədər UV işığı aldığını və qorunma vərdişlərinizi yoxlayır.",
+  "ozellik": [
+   [
+    "Təsir",
+    "Açıq havada keçən vaxt və mühit."
+   ],
+   [
+    "Qorunma",
+    "Günəş eynəyi və papaq vərdişləri."
+   ],
+   [
+    "Tövsiyələr",
+    "Günəş eynəyi seçimi haqqında qısa qeydlər."
+   ]
+  ],
+  "nasil": [
+   "Suallara cavab verin.",
+   "Nəticəyə baxın.",
+   "Tövsiyələri oxuyun."
+  ]
+ },
+ "t-ergonomi": {
+  "ne": "Masanızı, ekranınızı və işıqlandırmanızı göz baxımından qiymətləndirən yoxlama siyahısı.",
+  "ozellik": [
+   [
+    "Ekranın yeri",
+    "Məsafə, hündürlük və bucaq."
+   ],
+   [
+    "İşıq",
+    "Əks olunmalar və otaq işığı."
+   ],
+   [
+    "Bal və tövsiyələr",
+    "Nəyi dəyişə biləcəyinizə dair qısa qeydlər."
+   ]
+  ],
+  "nasil": [
+   "Siyahını iş yerinizdə nəzərdən keçirin.",
+   "Balınıza baxın.",
+   "Tövsiyələrə görə iş yerinizi dəyişin."
+  ]
+ },
+ "t-muayene": {
+  "ne": "Yaşa və riskə görə göz müayinəsi üçün tövsiyə olunan aralığı göstərir.",
+  "ozellik": [
+   [
+    "Yaşa görə",
+    "Uşaqlardan böyüklərə tövsiyə olunan aralıqlar."
+   ],
+   [
+    "Risk",
+    "Diabet, ailə tarixçəsi və digər amillər."
+   ],
+   [
+    "Sadə nəticə",
+    "Növbəti müayinə üçün təklif olunan vaxt."
+   ]
+  ],
+  "nasil": [
+   "Yaşı və vəziyyəti daxil edin.",
+   "Tövsiyə olunan aralığa baxın.",
+   "Müayinənin nə vaxt olacağını qeyd edin."
+  ]
+ },
+ "esel": {
+  "ne": "Planşeti və ya monitoru görmə cədvəlinə çevirin. Optotiplər daxil etdiyiniz müayinə məsafəsinə və ekranınıza görə hesablanır; hər sətir onluq, Snellen və logMAR qiymətlərini göstərir.",
+  "ozellik": [
+   [
+    "Məsafəyə görə kalibrlənmiş",
+    "Müayinə məsafəsini daxil edin; optotip hündürlüyü ona görə hesablanır."
+   ],
+   [
+    "Müxtəlif optotiplər",
+    "Hələ oxuya bilməyən uşaqlar üçün hərflər və fiqurlar; qırmızı-yaşıl fon."
+   ],
+   [
+    "Uzaqdan idarə",
+    "İkinci telefon pult kimi pasiyentin yanından sətri dəyişir (PRO)."
+   ]
+  ],
+  "nasil": [
+   "Cədvəli açın və müayinə məsafəsini daxil edin.",
+   "Cihazı həmin məsafədə, pasiyentin göz səviyyəsində yerləşdirin.",
+   "Oxuma zamanı sətirləri dəyişin; lazım olsa ikinci telefonu pult kimi istifadə edin."
+  ]
+ },
+ "fiks": {
+  "ne": "Müayinə zamanı, xüsusən uşaqlarda diqqəti saxlamaq üçün cəlbedici, hərəkətli fiksasiya hədəfləri. Fiksasiyanı, izləməni və sakkadları müşahidə etməyə kömək edir.",
+  "ozellik": [
+   [
+    "Müxtəlif hərəkətlər",
+    "Sabit, üfüqi, şaquli, dairəvi, səkkiz şəklində və sıçrayan."
+   ],
+   [
+    "Yaxın refleks",
+    "Böyüyüb kiçilən hədəf."
+   ],
+   [
+    "Səs siqnalı",
+    "Hədəf hər sıçrayanda qısa səs."
+   ]
+  ],
+  "nasil": [
+   "Hədəfi və hərəkəti seçin.",
+   "Cihazı pasiyentin qarşısında tutun.",
+   "İzləməni və göz hərəkətlərini müşahidə edin."
+  ]
+ },
+ "pupil": {
+  "ne": "Müayinə işığı və bəbək xətkeşi. Hər iki bəbəyin diametrini parlaq və zəif işıqda daxil edin, anizokoriyanın hansı işıqda artdığını görün.",
+  "ozellik": [
+   [
+    "Bəbək xətkeşi",
+    "Ekranda real ölçülü dairələr."
+   ],
+   [
+    "Müayinə işığı",
+    "Ekran işıq mənbəyi kimi."
+   ],
+   [
+    "Anizokoriya qeydi",
+    "Fərqin işıqda, yoxsa qaranlıqda artdığına dair qısa işarə."
+   ]
+  ],
+  "nasil": [
+   "Xətkeşi açın və bəbəyin yanında tutun.",
+   "Hər iki diametri parlaq və zəif işıqda daxil edin.",
+   "Qeydi oxuyun və klinik müayinə ilə birlikdə qiymətləndirin."
+  ]
+ },
+ "alan": {
+  "ne": "Planşetdə hədd üstü görmə sahəsi skrininqi. Pasiyent mərkəzi işarəyə baxır və periferiyada işıq görəndə toxunur.",
+  "ozellik": [
+   [
+    "Müəyyən stimul",
+    "Stimulun ölçüsü və müddəti sabitdir; buraxılan nöqtələr yenidən yoxlanılır."
+   ],
+   [
+    "Göz-göz",
+    "Digər göz örtülür; məsafə ekranda göstərilir."
+   ],
+   [
+    "Nəticə xəritəsi",
+    "Görülən və buraxılan nöqtələr xəritədə."
+   ]
+  ],
+  "nasil": [
+   "Pasiyenti göstərilən məsafədə oturdun və bir gözü örtün.",
+   "Mərkəzi işarəyə baxmasını və işıq görəndə toxunmasını xahiş edin.",
+   "Nəticəni nəzərdən keçirin; bu, skrininqdir."
+  ]
+ },
+ "gonyo": {
+  "ne": "Parametrik göz üzərində ön kamera bucağını dərəcələndirməyi öyrənin: irisin birləşmə yerini, bucağın genişliyini və iris profilini dəyişib kəsiyi qonioskopik görünüşlə müqayisə edin.",
+  "ozellik": [
+   [
+    "Dərəcələndirmə",
+    "Spaeth, Shaffer və Scheie sistemləri."
+   ],
+   [
+    "İndentasiya",
+    "İndentasiya ilə qonioskopik təsvirin necə dəyişdiyini görün."
+   ],
+   [
+    "Məşq",
+    "Görünüşü qiymətləndirin, dərəcəni seçin və cavabı yoxlayın."
+   ]
+  ],
+  "nasil": [
+   "Qonioskopik görünüşə baxın.",
+   "Lazım olsa indentasiya edin.",
+   "Dərəcəni seçin və cavabı yoxlayın; kəsik açılır."
+  ]
+ },
+ "damar": {
+  "ne": "Kamera görüntüsündə səthi damarları qabardan təsvir emalı. Təlim məqsədlidir; diaqnoz və ya müdaxilə üçün istifadə olunmur.",
+  "ozellik": [
+   [
+    "Kanal və kontrast",
+    "Rəng kanalını, kontrastı və xətt qalınlığını tənzimləyin."
+   ],
+   [
+    "İşıq və dondurma",
+    "İşığı yandırın, təsviri dondurun və yadda saxlayın."
+   ],
+   [
+    "Müqayisə",
+    "Gücləndirilmiş və orijinal təsvir yan-yana."
+   ]
+  ],
+  "nasil": [
+   "Arxa kameranı açın.",
+   "Kameranı dəriyə perpendikulyar, 10–20 sm məsafədə tutun.",
+   "Ən aydın təsvirə qədər kanalı və kontrastı tənzimləyin."
+  ]
+ },
+ "nistagmus": {
+  "ne": "Göz hərəkətlərini kamera ilə qeydə alın və ya video açın; irisin mövqeyindən göz mövqeyi qrafiki, sürətli fazalar və yavaş faza sürəti qiymətləri alınır.",
+  "ozellik": [
+   [
+    "Göz mövqeyi qrafiki",
+    "Zamanla hərəkət."
+   ],
+   [
+    "Ölçülər",
+    "Vuruş tezliyi, sürətli fazalar və yavaş faza sürəti."
+   ],
+   [
+    "Qeyd və ya video",
+    "Canlı qeyd və ya kitabxanadan video."
+   ]
+  ],
+  "nasil": [
+   "Telefonu üzdən 25–35 sm məsafədə, göz səviyyəsində və yaxşı işıqda tutun.",
+   "Baş sabit halda ən azı 5 saniyə qeyd edin.",
+   "Qrafiki və qiymətləri klinik müayinə ilə birlikdə qiymətləndirin."
+  ]
+ },
+ "kirpma": {
+  "ne": "Kamera ilə spontan göz qırpmalarını sayır: dəqiqədə qırpma sayı və qırpmalar arası müddət. Quru gözün qiymətləndirilməsində faydalıdır.",
+  "ozellik": [
+   [
+    "Qırpma sayı",
+    "Dəqiqədə qırpma və aralarındakı fasilə."
+   ],
+   [
+    "İstinad qiymətləri",
+    "Mənbələri göstərilməklə."
+   ],
+   [
+    "Məxfilik",
+    "Təsvir cihazda emal olunur."
+   ]
+  ],
+  "nasil": [
+   "Şəxsi kameraya üzü dönük oturdun.",
+   "Ən azı 2 dəqiqə ölçün.",
+   "Eyni şəraitdə təkrarlayın və müqayisə edin."
+  ]
+ },
+ "okn": {
+  "ne": "Ekrandan optokinetik baraban kimi istifadə edin: zolaqların istiqamətini, sürətini və enini tənzimləyin, tam ekrana keçin və cavabı müşahidə edin.",
+  "ozellik": [
+   [
+    "Tənzimlənən zolaqlar",
+    "İstiqamət, sürət və zolaq eni."
+   ],
+   [
+    "Gözlənilən cavab",
+    "Yavaş və sürətli fazanın istiqaməti ekranda."
+   ],
+   [
+    "Tam ekran",
+    "Planşeti baraban kimi pasiyentin qarşısında tutun."
+   ]
+  ],
+  "nasil": [
+   "İstiqaməti və sürəti seçin.",
+   "Tam ekrana keçin və planşeti pasiyentin qarşısında tutun.",
+   "Hər iki istiqamətdə cavabı müqayisə edin."
+  ]
+ },
+ "worth": {
+  "ne": "Ekranda Worth 4 nöqtə testi. Pasiyent qırmızı-yaşıl eynək taxır və neçə nöqtə gördüyünü deyir; hər mümkün cavabın mənası izah olunur.",
+  "ozellik": [
+   [
+    "Ekranda hədəf",
+    "Qırmızı və yaşıl dörd nöqtə."
+   ],
+   [
+    "Cavablar",
+    "Füziya, supressiya və diplopiya haqqında izahlar."
+   ],
+   [
+    "Məsafə",
+    "Uzaq və yaxın üçün."
+   ]
+  ],
+  "nasil": [
+   "Pasiyentə qırmızı-yaşıl eynək taxın (qırmızı linza sağda).",
+   "Neçə nöqtə və hansı rənglərdə gördüyünü soruşun.",
+   "Cavabı seçin və izahı oxuyun."
+  ]
+ },
+ "parks": {
+  "ne": "Tək əzələ iflici ilə şaquli çəplikdə paretik əzələni tapmaq üçün Parks-Bielschowsky üç addım testinə köməkçi.",
+  "ozellik": [
+   [
+    "Üç addım",
+    "Hər cavab bəzi əzələləri istisna edir."
+   ],
+   [
+    "Vizual istisna",
+    "Səkkiz siklovertikal əzələ sxemdə solğunlaşır."
+   ],
+   [
+    "Qeydlər",
+    "Testin nə vaxt keçərli olub-olmadığı."
+   ]
+  ],
+  "nasil": [
+   "İlkin mövqedə hansı gözün daha yuxarıda olduğunu seçin.",
+   "Sürüşmənin artdığı baxış istiqamətini seçin.",
+   "Başın əyilməsinə cavabı seçin və nəticəni oxuyun."
+  ]
+ },
+ "sasilik": {
+  "ne": "Örtmə və örtmə-açma testlərini sxem üzərində öyrənin və pasiyentlərə izah edin.",
+  "ozellik": [
+   [
+    "Tropiya və foriya",
+    "Örtmə zamanı gözlərin hərəkəti animasiya ilə göstərilir."
+   ],
+   [
+    "Addım-addım",
+    "Hər örtmədə hansı gözün necə hərəkət etdiyi izah olunur."
+   ],
+   [
+    "Təlim",
+    "Tələbələr və pasiyentlərin məlumatlandırılması üçün."
+   ]
+  ],
+  "nasil": [
+   "Sürüşmənin növünü seçin.",
+   "Örtməni gözlər arasında növbələşdirin.",
+   "Hərəkətləri müşahidə edin və izahı oxuyun."
+  ]
+ },
+ "desat": {
+  "ne": "Qırmızı desaturasiya testi: qırmızının doyumunu iki göz arasında və ya görmə sahəsinin iki yarısı arasında müqayisə edin.",
+  "ozellik": [
+   [
+    "Üç üsul",
+    "Tək hədəf, iki kvadrat və istinadla müqayisə."
+   ],
+   [
+    "İstifadə",
+    "Hər üsul üçün qeydlər."
+   ],
+   [
+    "Subyektiv müqayisə",
+    "Ekran rəngləri standart deyil; nəticə köməkçidir."
+   ]
+  ],
+  "nasil": [
+   "Üsul seçin.",
+   "Pasiyentdən gözlərini növbə ilə örtüb qırmızını müqayisə etməsini xahiş edin.",
+   "Cavabı qeyd edin."
+  ]
+ },
+ "iol": {
+  "ne": "Müxtəlif göz daxili linzaların görməyə necə təsir etdiyini pasiyentlərə göstərin: monofokal, EDOF, trifokal və digərləri.",
+  "ozellik": [
+   [
+    "Məsafə-məsafə",
+    "Uzaq, ara və yaxın üçün aydınlıq."
+   ],
+   [
+    "Gecə görünüşü",
+    "Halo və qamaşmanın nümunəvi təsviri."
+   ],
+   [
+    "Müqayisə",
+    "Kataraktalı görmə və digər linzalarla yan-yana."
+   ]
+  ],
+  "nasil": [
+   "Linza növünü seçin.",
+   "Görünüşü göstərmək üçün məsafəni dəyişin.",
+   "Seçimləri pasiyentin gözləntilərinə görə müzakirə edin."
+  ]
+ },
+ "defokus": {
+  "ne": "Müxtəlif göz daxili linza dizaynlarının dərc olunmuş defokus əyrilərindən istifadə edərək seçilmiş iş məsafəsində görmənin necə olduğunu oxu cədvəlində göstərin.",
+  "ozellik": [
+   [
+    "Dərc olunmuş məlumatlar",
+    "Rəsmi sənədlərdən əyrilər."
+   ],
+   [
+    "Məsafə seçimi",
+    "Ön kamera telefonla üz arasındakı məsafəni ölçə bilər."
+   ],
+   [
+    "Müqayisə",
+    "Digər linzalar eyni qrafikdə solğun."
+   ]
+  ],
+  "nasil": [
+   "Linza dizaynını seçin.",
+   "Məsafəni seçin və ya ön kameraya ölçdürün.",
+   "Cədvəl görünüşünü və əyrini nəzərdən keçirin."
+  ]
+ },
+ "reksis": {
+  "ne": "Kapsuloreksis üçün əl bacarığı məşqi. Hədəf diametrdə mərkəzləşmiş, qapalı dairə çəkin; diametr, dairəvilik və desentrasiya qiymətləndirilir.",
+  "ozellik": [
+   [
+    "Bal",
+    "Diametr, dairəvilik və desentrasiyaya görə 100 üzərindən."
+   ],
+   [
+    "Rəy",
+    "Kiçik və ya periferiyaya qaçan reksisin riskləri."
+   ],
+   [
+    "Təkrar",
+    "Müxtəlif hədəf diametrləri ilə məşq edin."
+   ]
+  ],
+  "nasil": [
+   "Hədəf diametri seçin.",
+   "Dairəni barmaqla və ya qələmlə çəkin.",
+   "Balı və rəyi oxuyun."
+  ]
+ },
+ "indirekt": {
+  "ne": "İndirekt oftalmoskopiyanın tərs və güzgü təsvirini oxumağı öyrənin. Periferiyanı gəzmək üçün telefonu əyin.",
+  "ozellik": [
+   [
+    "Tərs təsvir",
+    "Lupada 180° çevrilmiş təsvir."
+   ],
+   [
+    "Saat mövqeləri",
+    "Müayinə edənin baxış istiqamətinə görə."
+   ],
+   [
+    "Məşq",
+    "Düz və tərs təsvir arasında keçin."
+   ]
+  ],
+  "nasil": [
+   "Aləti açın və sahə seçin.",
+   "Periferiyanı gəzmək üçün telefonu əyin.",
+   "Görülən strukturun həqiqi yerini tapın."
+  ]
+ },
+ "kamera": {
+  "ne": "Ön seqmentin fotosunu çəkmək üçün telefonu yarıq lampanın okulyarına tutun. Düzləmə halqası, yaxınlaşdırma, işıq və göz-tarix qeydli fotolar.",
+  "ozellik": [
+   [
+    "Düzləmə",
+    "Okulyarda dəqiq mərkəzləmə üçün halqa."
+   ],
+   [
+    "Çəkiliş",
+    "Göz və tarixlə işarələnmiş fotolar."
+   ],
+   [
+    "Məxfilik",
+    "Fotolar alətdən çıxanda silinir; saxlamaq üçün paylaşın."
+   ]
+  ],
+  "nasil": [
+   "Əvvəlcə yarıq lampanı öz gözünüzlə fokuslayın.",
+   "Telefon kamerasını okulyarın mərkəzinə, təxminən 1–2 sm məsafəyə gətirin.",
+   "Fotonu çəkin və saxlamaq üçün paylaşın."
+  ]
+ },
+ "cizim": {
+  "ne": "Tapıntıları barmağınızla buynuz qişa və ya göz dibi sxeminə çəkin. Saat mövqeləri və nazal–temporal işarələr yeri göstərməyi asanlaşdırır.",
+  "ozellik": [
+   [
+    "Rəng kodları",
+    "Adi çertyoj rəngləri hazırdır."
+   ],
+   [
+    "Sxemlər",
+    "Buynuz qişa və göz dibi."
+   ],
+   [
+    "Paylaşma",
+    "Saxlamaq üçün çertyoju paylaşın."
+   ]
+  ],
+  "nasil": [
+   "Sxemi seçin.",
+   "Rəngi və qalınlığı seçib tapıntını çəkin.",
+   "Çertyoju paylaşın; pasiyentin adını əlavə etməyin."
+  ]
+ },
+ "muayenenotu": {
+  "ne": "Görmə itiliyi, refraksiya, göz daxili təzyiq, ön və arxa seqment tapıntıları üçün şablonlu sürətli müayinə qeydi. PDF kimi paylaşın və ya çap edin.",
+  "ozellik": [
+   [
+    "Şablon",
+    "Adi sahələr hazırdır."
+   ],
+   [
+    "PDF",
+    "Qeydi PDF kimi paylaşın və ya çap edin."
+   ],
+   [
+    "Cihazda",
+    "Qeydlər yalnız bu cihazda, fayl qorunması ilə qalır."
+   ]
+  ],
+  "nasil": [
+   "Yeni qeyd yaradın.",
+   "Tapıntıları şablona yazın.",
+   "PDF kimi paylaşın və ya çap edin."
+  ]
+ },
+ "icd": {
+  "ne": "Göz xəstəlikləri üçün ICD-10 diaqnoz kodlarını axtarın. Kopyalamaq üçün koda toxunun.",
+  "ozellik": [
+   [
+    "Axtarış",
+    "Diaqnoza və ya koda görə."
+   ],
+   [
+    "Fəsillər",
+    "Kodlar fəsillərə görə düzülüb."
+   ],
+   [
+    "Sürətli kopyalama",
+    "Bir toxunuşla mübadilə buferinə kopyalanır."
+   ]
+  ],
+  "nasil": [
+   "Diaqnozu və ya kodun ilk simvollarını yazın.",
+   "Kodu siyahıda tapın.",
+   "Kopyalamaq üçün toxunun."
+  ]
+ },
+ "kitap": {
+  "ne": "Optiklər və tələbələr üçün tətbiqin içində sahə bələdçisi: 18 fəsil və əlavələr, fəsil sonu sualları, yoxlama siyahıları və oxu alətləri.",
+  "ozellik": [
+   [
+    "Oxuyucu",
+    "Gündüz, sepiya və gecə temaları, tənzimlənən şrift və sətir aralığı."
+   ],
+   [
+    "Qeydlər və vurğular",
+    "Əlfəcinlər, qeydlər və vurğular bir yerdə."
+   ],
+   [
+    "Fəsil testləri",
+    "Hər fəslin sonunda 10 suallıq test."
+   ]
+  ],
+  "nasil": [
+   "Kitabı açın; mündəricat və 1-ci fəsil pulsuzdur.",
+   "Oxuyarkən qeyd edin və vurğulayın.",
+   "Fəslin sonundakı testi həll edin."
+  ]
+ },
+ "anatomi": {
+  "ne": "Gözün hissələrini yerinə qoyaraq göz anatomiyasını öyrənin.",
+  "ozellik": [
+   [
+    "Sürüşdür və burax",
+    "Hissələri sxemdə düzgün yerə aparın."
+   ],
+   [
+    "İzahlı",
+    "Hər hissənin adı və funksiyası."
+   ],
+   [
+    "Yenidən cəhd",
+    "Səhv yerləşdirdiyiniz hissələri təkrarlayın."
+   ]
+  ],
+  "nasil": [
+   "Tapmacaya başlayın.",
+   "Hissələri yerinə sürüşdürün.",
+   "Nəticəni və izahları nəzərdən keçirin."
+  ]
+ },
+ "torik": {
+  "ne": "Torik kontakt linzanın necə fırlandığını və oxun necə kompensasiya edildiyini addım-addım görün. LARS qaydasını məşq edin.",
+  "ozellik": [
+   [
+    "Fırladıla bilən linza",
+    "Linzanı barmağınızla çevirin."
+   ],
+   [
+    "Qaydalar",
+    "LARS və CAAS qaydaları izah olunur."
+   ],
+   [
+    "Təlim üçün",
+    "Kontakt linza seçimi və təyini göz həkiminin işidir."
+   ]
+  ],
+  "nasil": [
+   "Reseptin oxunu daxil edin.",
+   "Linzanın fırlanma miqdarını və istiqamətini qurun.",
+   "Kompensasiya olunmuş oxu hesablayın və yoxlayın."
+  ]
+ },
+ "prentice": {
+  "ne": "Optik mərkəz sürüşdükdə yaranan prizmanı və onun əsas istiqamətini hesablamağı məşq edin. Prentice qaydası: prizma = desentrasiya (sm) × linza gücü (D).",
+  "ozellik": [
+   [
+    "Sual generatoru",
+    "Hər raundda yeni resept və desentrasiya."
+   ],
+   [
+    "Silindrli",
+    "Silindr və ox nəzərə alınır."
+   ],
+   [
+    "Çertyoj",
+    "Linza və desentrasiyanın sxemi."
+   ]
+  ],
+  "nasil": [
+   "Resepti və desentrasiyanı oxuyun.",
+   "Prizmanı və əsas istiqamətini hesablayın.",
+   "Cavabınızı yoxlayın və izahı oxuyun."
+  ]
+ },
+ "atolye": {
+  "ne": "Montajdan əvvəlki hesablamanı məşq edin: çərçivə və ölçülərdən optik mərkəzin nə qədər və hansı istiqamətə sürüşdürüləcəyini və lazım olan xam linza diametrini tapın.",
+  "ozellik": [
+   [
+    "Desentrasiya",
+    "Boxing sistemi ilə üfüqi və şaquli."
+   ],
+   [
+    "Xam linza diametri",
+    "Effektiv diametrdən və desentrasiyadan."
+   ],
+   [
+    "Addım-addım həll",
+    "Hər sualın hesablaması izah olunur."
+   ]
+  ],
+  "nasil": [
+   "Sualı oxuyun.",
+   "Desentrasiyanı və diametri hesablayın.",
+   "Həlli addım-addım yoxlayın."
+  ]
+ },
+ "foko": {
+  "ne": "Linzametr oxuma məşqi. Nazik və qalın xətləri fokuslayın, iki oxumadan və ox çarxından linzanın reseptini tapın.",
+  "ozellik": [
+   [
+    "Real hədəf",
+    "Linzametr hədəfi və güc çarxı."
+   ],
+   [
+    "Silindr və ox",
+    "İki oxumadan silindri hesablayın."
+   ],
+   [
+    "İzah",
+    "Hər sualın həlli."
+   ]
+  ],
+  "nasil": [
+   "Nazik xətləri fokuslamaq üçün güc çarxını çevirin.",
+   "Sonra qalın xətləri fokuslayın və oxu oxuyun.",
+   "Resepti yazın və yoxlayın."
+  ]
+ },
+ "isin": {
+  "ne": "İşığın yolunu linzalar, prizmalar və göz modeli ilə interaktiv görün.",
+  "ozellik": [
+   [
+    "Mövzular",
+    "Sınma, linzalar, göz modeli, astiqmatizm, verteks və teleskoplar."
+   ],
+   [
+    "Tənzimlənən",
+    "Obyekti və linza gücünü dəyişin."
+   ],
+   [
+    "Tədris",
+    "Tələbələr üçün vizual izah."
+   ]
+  ],
+  "nasil": [
+   "Mövzu seçin.",
+   "Qiymətləri dəyişin və şüa diaqramına baxın.",
+   "Düsturu və izahı oxuyun."
+  ]
+ },
+ "formulkart": {
+  "ne": "Optikada ən çox istifadə olunan 26 düstur kartlarda. Mövzu-mövzu çevirin və təkrar edin.",
+  "ozellik": [
+   [
+    "Mövzu kartları",
+    "Düsturlar mövzulara görə qruplaşdırılıb."
+   ],
+   [
+    "Kartlarla öyrənin",
+    "Kartı çevirib özünüzü yoxlayın."
+   ],
+   [
+    "İzahlı",
+    "Hər düsturun mənası və vahidləri."
+   ]
+  ],
+  "nasil": [
+   "Mövzu seçin.",
+   "Kartları çevirərək öyrənin.",
+   "Çətin gələnləri təkrar edin."
+  ]
+ },
+ "sinav": {
+  "ne": "Optika təhsilinin fənlərindən çoxseçimli imtahanlar və qısa dərslər. Hər səviyyədə 20 sual; qiymət cədvəliniz getdikcə dolur.",
+  "ozellik": [
+   [
+    "Fənlər",
+    "1.600-dən çox sual."
+   ],
+   [
+    "İzahlı",
+    "Hər sualdan sonra düzgün cavab və izah."
+   ],
+   [
+    "Qiymət cədvəli",
+    "İrəliləyişiniz cihazda saxlanılır."
+   ]
+  ],
+  "nasil": [
+   "Fənni və səviyyəni seçin.",
+   "Suallara cavab verin.",
+   "Qiymət cədvəlinizi və izahları yoxlayın."
+  ]
+ },
+ "defter": {
+  "ne": "Qeydləriniz, yadda saxlanılan suallar, düsturlar, məqalələr və terminlər bir yerdə. Yazın, çəkin, təkrar edin və PDF kimi ixrac edin.",
+  "ozellik": [
+   [
+    "Dəftərlər",
+    "Hər mövzu üçün ayrı dəftər."
+   ],
+   [
+    "Yazmaq və çəkmək",
+    "Barmaqla və ya Apple Pencil ilə."
+   ],
+   [
+    "Təkrar",
+    "Saxlanılan suallar və terminlər kart-kart."
+   ]
+  ],
+  "nasil": [
+   "Yeni dəftər yaradın.",
+   "Qeyd edin və ya alətlərdən sual və terminləri saxlayın.",
+   "Təkrar edin, lazım olsa PDF kimi ixrac edin."
+  ]
+ },
+ "sozluk": {
+  "ne": "Optika və göz sağlamlığı terminləri sadə izahlarla.",
+  "ozellik": [
+   [
+    "Axtarış",
+    "Terminə görə sürətli axtarış."
+   ],
+   [
+    "Sadə dil",
+    "Tələbələr və müştərilərə izah üçün."
+   ],
+   [
+    "Dəftərə saxla",
+    "Termini dəftərinizə əlavə edin."
+   ]
+  ],
+  "nasil": [
+   "Termin axtarın.",
+   "İzahı oxuyun.",
+   "İstəsəniz dəftərinizə saxlayın."
+  ]
+ },
+ "atlas3b": {
+  "ne": "Gözü 3D-də fırladın, kəsiyi açın və qatları ayırın; adını və funksiyasını görmək üçün hissəyə toxunun.",
+  "ozellik": [
+   [
+    "Qatlar",
+    "Göz alması, göz xarici əzələləri və görmə siniri."
+   ],
+   [
+    "Kəsik",
+    "Gözün içini görün."
+   ],
+   [
+    "Mənbələr",
+    "Açıq lisenziyalı anatomik məlumatlara əsaslanır; təlim üçün və sxematikdir."
+   ]
+  ],
+  "nasil": [
+   "Modeli barmaqla fırladın, iki barmaqla yaxınlaşdırın.",
+   "Qatları ayırın və ya kəsiyi açın.",
+   "Hissəyə toxunun, adını və funksiyasını oxuyun."
+  ]
+ },
+ "tarih": {
+  "ne": "Optika, eynək, kontakt linza və oftalmologiyanın tarixi zaman xəttində, Qədim Misir papiruslarından bu günə qədər.",
+  "ozellik": [
+   [
+    "Zaman xətti",
+    "Dövrləri gəzin."
+   ],
+   [
+    "Axtarış",
+    "İxtiraya və ya ada görə."
+   ],
+   [
+    "Qısa hekayələr",
+    "Hər hadisə üçün qısa izah."
+   ]
+  ],
+  "nasil": [
+   "Zaman xəttini sürüşdürün.",
+   "Nöqtəyə toxunun.",
+   "İzahı oxuyun."
+  ]
+ },
+ "gunler": {
+  "ne": "Göz sağlamlığı ilə bağlı maarifləndirmə günləri və həftələri təqvimi, istəyə bağlı xatırlatma bildirişləri ilə.",
+  "ozellik": [
+   [
+    "Təqvim",
+    "Maarifləndirmə günləri ay-ay."
+   ],
+   [
+    "Qısa məlumat",
+    "Hər günün mövzusu və mənası."
+   ],
+   [
+    "Xatırlatmalar",
+    "Yaxınlaşan günlər üçün bildirişlər."
+   ]
+  ],
+  "nasil": [
+   "Ay seçin.",
+   "Gün haqqında oxuyun.",
+   "İstəsəniz xatırlatmanı açın."
+  ]
+ },
+ "bilgikarti": {
+  "ne": "Katarakta, qlaukoma, quru göz və daha çoxu üzrə müştəri və ya pasiyentə göstərmək üçün çap edilə bilən məlumat kartları.",
+  "ozellik": [
+   [
+    "Hazır kartlar",
+    "Tez-tez izah etdiyiniz mövzular."
+   ],
+   [
+    "Kartlarım",
+    "Öz kartlarınızı yaradın (PRO)."
+   ],
+   [
+    "Çap və paylaşma",
+    "Kartı tam ekranda göstərin və ya PDF kimi paylaşın."
+   ]
+  ],
+  "nasil": [
+   "Mövzu seçin.",
+   "Kartı tam ekranda göstərin.",
+   "Lazım olsa çap edin və ya paylaşın."
+  ]
+ },
+ "gozlukyap": {
+  "ne": "Müştəridən təhvilə yeddi mərhələdə eynək hazırlayın: resepti şərh edin, çərçivə seçin, ölçün, linza sifariş edin və təhvil verin.",
+  "ozellik": [
+   [
+    "Real ssenarilər",
+    "Hər müştərinin ehtiyacı fərqlidir."
+   ],
+   [
+    "Yeddi mərhələ",
+    "Resept, çərçivə, ölçmə, emalatxana və təhvil."
+   ],
+   [
+    "Bal",
+    "Hər mərhələdə düzgün qərarlara görə bal."
+   ]
+  ],
+  "nasil": [
+   "Müştərini dinləyin.",
+   "Mərhələləri ardıcıl tamamlayın.",
+   "Nəticəni və izahları oxuyun."
+  ]
+ },
+ "gorselsoru": {
+  "ne": "Resept, linzametr hədəfi, çərçivə ölçüləri və prizma çertyojları üzərindən suallar.",
+  "ozellik": [
+   [
+    "Şəkilli suallar",
+    "Salonda hər gün gördüyünüz şeylərin çertyojları."
+   ],
+   [
+    "Kalkulyator lazım deyil",
+    "Çertyojdakı rəqəmlərdən istifadə edin."
+   ],
+   [
+    "Bal",
+    "Sürətli cavablar və seriyalar əlavə bal qazandırır."
+   ]
+  ],
+  "nasil": [
+   "Raunda başlayın.",
+   "Çertyoja baxın və cavabınızı seçin.",
+   "İzahı oxuyun."
+  ]
+ },
+ "gunvaka": {
+  "ne": "Hər gün yeni vəziyyət. Həll edin və seriyanızı qoruyun.",
+  "ozellik": [
+   [
+    "Günün vəziyyəti",
+    "Gündə bir sual."
+   ],
+   [
+    "Seriya",
+    "Ardıcıl neçə gün həll etdiyiniz."
+   ],
+   [
+    "Təlim üçün",
+    "Real qiymətləndirməni əvəz etmir."
+   ]
+  ],
+  "nasil": [
+   "Bugünkü vəziyyəti açın.",
+   "Cavabınızı seçin.",
+   "İzahı oxuyun; sabah yenisi gəlir."
+  ]
+ },
+ "hatabul": {
+  "ne": "Təhvildən əvvəl son yoxlama: resepti linzametr oxuması ilə müqayisə edin və səhvi tapın.",
+  "ozellik": [
+   [
+    "Real ssenari",
+    "Resept və ölçmə yan-yana."
+   ],
+   [
+    "Səhv növləri",
+    "Sfera, silindr, ox və PD."
+   ],
+   [
+    "İzah",
+    "Səhvin niyə vacib olduğu."
+   ]
+  ],
+  "nasil": [
+   "Resepti və oxumanı nəzərdən keçirin.",
+   "Səhv qiyməti seçin.",
+   "İzahı oxuyun."
+  ]
+ },
+ "fokoyaris": {
+  "ne": "Linzametr hədəfini oxuyun və vaxt bitmədən resepti yazın.",
+  "ozellik": [
+   [
+    "Vaxta qarşı",
+    "Saatla yarışaraq oxuma."
+   ],
+   [
+    "Real hədəf",
+    "Linzametr görünüşü."
+   ],
+   [
+    "Bal",
+    "Düzgün və sürətli oxumalara görə."
+   ]
+  ],
+  "nasil": [
+   "Yarışa başlayın.",
+   "Hədəfi oxuyun və resepti yazın.",
+   "Balınıza baxın."
+  ]
+ },
+ "transpoze": {
+  "ne": "Resepti rəqibinizdən əvvəl digər silindr yazılışına çevirin.",
+  "ozellik": [
+   [
+    "İki nəfər və ya tək",
+    "Dostunuzla yarışın."
+   ],
+   [
+    "Sürətli raundlar",
+    "Hər raundda yeni resept."
+   ],
+   [
+    "İzah",
+    "Transpozisiya addımları."
+   ]
+  ],
+  "nasil": [
+   "Raunda başlayın.",
+   "Resepti çevirin.",
+   "Düzgün cavabı və addımları görün."
+  ]
+ },
+ "musteri": {
+  "ne": "Salonda çətin anlar: müştərinin cümləsinə üç cavabdan ən yaxşısını seçin və etimadını qoruyun.",
+  "ozellik": [
+   [
+    "Ünsiyyət",
+    "Real müştəri cümlələri."
+   ],
+   [
+    "Etimad göstəricisi",
+    "Səhv cavablar etimadı azaldır."
+   ],
+   [
+    "İzah",
+    "Düzgün cavabın niyə düzgün olduğu."
+   ]
+  ],
+  "nasil": [
+   "Müştərini dinləyin.",
+   "Cavabınızı seçin.",
+   "İzahı oxuyun."
+  ]
+ },
+ "cerceveusta": {
+  "ne": "Müştərini dinləyin, reseptə baxın və üç çərçivədən ən yaxşısını seçin.",
+  "ozellik": [
+   [
+    "Qalınlıq və oturuş",
+    "Çərçivə ölçüsünün bu reseptdə nəticəyə necə təsir etdiyi."
+   ],
+   [
+    "Əsaslandırma",
+    "Hər seçim izah olunur."
+   ],
+   [
+    "Real vəziyyətlər",
+    "Müxtəlif reseptlər və istəklər."
+   ]
+  ],
+  "nasil": [
+   "Müştərinin istəyini və reseptini oxuyun.",
+   "Çərçivələrdən birini seçin.",
+   "İzahı oxuyun."
+  ]
+ },
+ "fundusavci": {
+  "ne": "Sxematik göz dibi çertyojundakı tapıntıları oxuyun və ən ehtimal olunan diaqnozu seçin.",
+  "ozellik": [
+   [
+    "Klassik görünüşlər",
+    "On üç fərqli göz dibi şəkli."
+   ],
+   [
+    "Hər raund fərqli",
+    "Suallar təsadüfi ardıcıllıqla gəlir."
+   ],
+   [
+    "Təlim üçün",
+    "Sxematik çertyojlar."
+   ]
+  ],
+  "nasil": [
+   "Çertyoja baxın.",
+   "Diaqnozu seçin.",
+   "İzahı oxuyun."
+  ]
+ },
+ "retino": {
+  "ne": "Retinoskopiya refleksini izləyin və neytrallaşdırın.",
+  "ozellik": [
+   [
+    "Refleks hərəkəti",
+    "Zolaqla eyni və ya əks istiqamətdə."
+   ],
+   [
+    "Neytrallaşdırma",
+    "Neytral nöqtəyə qədər linza əlavə edin."
+   ],
+   [
+    "Resept",
+    "İş məsafəsinə görə nəticəni hesablayın."
+   ]
+  ],
+  "nasil": [
+   "Zolağı bəbəyin üzərindən keçirin.",
+   "Reflekse görə linza əlavə edin.",
+   "Neytralda resepti hesablayın."
+  ]
+ },
+ "sasidedektif": {
+  "ne": "Buynuz qişa işıq refleksindən və örtmə testindən sürüşməni və tərəfini tapın.",
+  "ozellik": [
+   [
+    "İşıq refleksi",
+    "Refleksin bəbəkdə harada olduğu."
+   ],
+   [
+    "Örtmə testi",
+    "Hansı gözün hərəkət etdiyi."
+   ],
+   [
+    "İzah",
+    "Psevdoçəplik daxil hər vəziyyət izah olunur."
+   ]
+  ],
+  "nasil": [
+   "Reflekslərə baxın.",
+   "Örtmə testini edin.",
+   "Sürüşməni və tərəfi seçin."
+  ]
+ },
+ "pupilvaka": {
+  "ne": "Bəbək tapıntılarını işıqda, qaranlıqda və işıqla oxuyun və diaqnozu tapın.",
+  "ozellik": [
+   [
+    "Üç şərait",
+    "İşıq, qaranlıq və işığa cavab."
+   ],
+   [
+    "Vəziyyətlər",
+    "Klassik bəbək mənzərələri."
+   ],
+   [
+    "İzah",
+    "Hər diaqnozun əsaslandırması."
+   ]
+  ],
+  "nasil": [
+   "Vəziyyəti nəzərdən keçirin.",
+   "Diaqnozu seçin.",
+   "İzahı oxuyun."
+  ]
+ },
+ "alanesle": {
+  "ne": "Hər iki gözün görmə sahəsi çertyojlarına baxın və defekti ən yaxşı izah edən zədə yerini seçin.",
+  "ozellik": [
+   [
+    "Görmə yolu",
+    "Görmə sinirindən ənsə payına qədər."
+   ],
+   [
+    "Klassik defektlər",
+    "Hemianopsiya, kvadrantanopsiya və digərləri."
+   ],
+   [
+    "Təlim üçün",
+    "Sxematik çertyojlar."
+   ]
+  ],
+  "nasil": [
+   "Görmə sahəsi çertyojuna baxın.",
+   "Zədə yerini seçin.",
+   "İzahı oxuyun."
+  ]
+ },
+ "icdkod": {
+  "ne": "Diaqnozu görün, kodu tapın; kodu görün, diaqnozu tapın. Ən çox istifadə olunan göz kodlarını oyunla öyrənin.",
+  "ozellik": [
+   [
+    "İki istiqamətdə",
+    "Diaqnozdan koda və koddan diaqnoza."
+   ],
+   [
+    "Sürətli raundlar",
+    "Qısa suallar."
+   ],
+   [
+    "Bal",
+    "Düzgün cavablara görə."
+   ]
+  ],
+  "nasil": [
+   "Raunda başlayın.",
+   "Kodu və ya diaqnozu seçin.",
+   "Balınıza baxın."
+  ]
+ },
+ "duello": {
+  "ne": "İki oyunçu, bir ekran: telefonu aranıza qoyun; eyni sual hər iki tərəfdə görünür, düzgün cavaba ilk toxunan qalib gəlir.",
+  "ozellik": [
+   [
+    "İki oyunçu",
+    "Eyni cihazda dostunuzla."
+   ],
+   [
+    "Optika sualları",
+    "Reseptlər, hesablamalar və terminlər."
+   ],
+   [
+    "Əyləncə",
+    "Dərs fasilələri və salon üçün."
+   ]
+  ],
+  "nasil": [
+   "Telefonu masanın üstünə, aranıza qoyun.",
+   "Sualı oxuyun və düzgün cavaba ilk siz toxunun.",
+   "Hesaba baxın."
+  ]
+ },
+ "kelime": {
+  "ne": "Lüğət terminləri ilə söz ovu və komanda ilə oynanan tabu oyunu.",
+  "ozellik": [
+   [
+    "Söz ovu",
+    "Hərflərdən terminləri tapın."
+   ],
+   [
+    "Termin tabusu",
+    "Qadağan sözləri işlətmədən termini təsvir edin."
+   ],
+   [
+    "Komanda ilə",
+    "Sinifdə və ya dostlarla."
+   ]
+  ],
+  "nasil": [
+   "Oyun seçin.",
+   "Tək və ya komanda ilə oynayın.",
+   "Ballara baxın."
+  ]
+ }
+}

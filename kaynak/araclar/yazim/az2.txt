@@ -1,0 +1,200 @@
+@t-renk
+Rəng görməsi skrininq testləri bir yerdə: orijinal İşihara lövhələri ilə qırmızı-yaşıl skrininqi, Stilling lövhələri ilə rəqəm oxuma, uşaqlar üçün fiqurlar və D-15 rəng düzmə.
+Orijinal lövhələr: Tarixi İşihara və Stilling lövhələri.
+Uşaqlar üçün: Oxuya bilməyənlər üçün dairə, kvadrat, üçbucaq və ulduz.
+D-15 düzmə: Standart və solğun panellər; qarışıqlıq oxu və dərəcəsi.
+Parıltısız, gün işığına yaxın işıqlı otaqdan istifadə edin.
+Test seçin və lövhələri ardıcıl göstərin.
+Nəticəni oxuyun və bunun skrininq testi olduğunu unutmayın.
+@t-astigmat
+Saat siferblatı xətləri ilə astiqmatizm skrininqi. Bəzi xətlər daha tünd və ya kəskin görünürsə, bu mümkün astiqmatizmə işarədir.
+Hər dəfə bir göz: Hər göz digəri örtülü halda yoxlanılır.
+Saat istiqaməti: Ən tünd xətlərin hansı saatlar arasında olduğunu işarələyin.
+Sadə nəticə: Nəticə sadə sözlərlə yazılır.
+Ekrana yaxşı işıqda təxminən 1–1,5 metrdən baxın.
+Bir gözü örtüb siferblatın mərkəzinə baxın, sonra digər gözlə təkrarlayın.
+Fərqli görünən xətləri işarələyin və nəticəni oxuyun.
+@t-amsler
+Sarı ləkə üçün Amsler toru. Mərkəzi nöqtəyə baxarkən dalğalı, solğun və ya itkin görünən kvadratları işarələyin.
+Hər dəfə bir göz: Oxu eynəyi ilə, bir göz örtülü.
+İşarələmə: Torda pozulan sahələri barmağınızla işarələyin.
+İzləmə: Nəticəni yadda saxlayın və zamanla müqayisə edin.
+Yaxşı işıqda oxu məsafəsində tutun.
+Bir gözü örtün və mərkəzi nöqtəyə baxın.
+Fərqli kvadratları işarələyin və digər gözlə təkrarlayın.
+@t-keskinlik
+E hərfi ilə uzaq görmə skrininqi. Ön kamera məsafəni ölçür, şəxs yaxınlaşdıqca və ya uzaqlaşdıqca hərf öz ölçüsünü dəyişir.
+Avtomatik məsafə: Məsafəni qurmağa ehtiyac yoxdur.
+İstiqamət: E-nin qollarının hansı tərəfə baxdığını oxlarla işarələyin.
+Hər dəfə bir göz: Növbə ilə sağ və sol göz.
+Cihazı göz səviyyəsində bərkidin və təxminən 1–2 metr geri çəkilin.
+Bir gözü örtün və E-nin istiqamətini işarələyin.
+Digər gözlə təkrarlayın və nəticəni oxuyun.
+@t-sesli
+Ekrandakı rəqəmi ucadan deyin; ön kamera məsafəni ölçür və rəqəmin ölçüsü ona uyğunlaşır. Ekrana toxunmadan görmə skrininqi.
+Səslə cavab: Mikrofon rəqəmi dinləyir; əlçatan deyilsə, toxunaraq cavab verin.
+Məsafə ölçmə: Ön kamera üzün nə qədər uzaqda olduğunu ölçür.
+Uzaqdan idarə: İkinci telefon pult kimi istifadə oluna bilər.
+Cihazı göz səviyyəsində qoyun və geri çəkilin.
+Bir gözü örtün və görünən rəqəmi deyin.
+Digər gözlə təkrarlayın və nəticəni oxuyun.
+@t-yakin
+Mətni oxu məsafəsinə görə ölçüləndirən yaxın oxu kartı. Məsafəni seçin və ya ön kameraya ölçməyə imkan verin.
+Məsafəyə görə ölçü: Cihaz yaxınlaşdıqca və ya uzaqlaşdıqca mətnin ölçüsü dəyişir.
+Sətir qiymətləri: Hər sətrin təxmini qiyməti (məsələn, 6/12) göstərilir.
+Eynəkli və ya eynəksiz: Oxu eynəyiniz varsa, onunla sınayın.
+Oxu məsafəsini seçin və ya avtomatik rejimi açın.
+Cihazı rahat oxu məsafəsində tutun.
+Oxuya bildiyiniz ən kiçik sətri işarələyin.
+@t-kontrast
+Hərflər addım-addım solğunlaşır; seçə bildiyiniz ən solğun hərf kontrast həssaslığı haqqında fikir verir.
+Solğunlaşan hərflər: Hər səviyyədə kontrast azalır.
+Sadə cavab: Gördüyünüz hərfi seçin; seçə bilmədikdə "Görə bilmirəm" düyməsinə toxunun.
+Düzgün şərait: Parlaq ekran və yaxşı işıqlı otaq tövsiyə olunur.
+Ekranın parlaqlığını artırın və cihazı qol uzunluğunda (təxminən 50 sm) göz səviyyəsində tutun.
+Gördüyünüz hərfi seçin.
+Hərf seçə bilmədikdə bitirin və nəticəni oxuyun.
+@t-duokrom
+Hərflərin qırmızı və ya yaşıl fonda daha kəskin görünməsi reseptin tarazlığı haqqında fikir verir.
+Qırmızı-yaşıl fon: İki rəngdə yan-yana hərflər.
+Hər dəfə bir göz: Bir göz örtülü halda yoxlanılır.
+İzah: Daha kəskin tərəfin nə demək ola biləcəyinə dair qısa qeyd.
+Eynəklə ekrana bir neçə metrdən baxın.
+Bir gözü örtün və hansı tərəfin daha kəskin göründüyünü seçin.
+Digər gözlə təkrarlayın.
+@t-kornokta
+Hər gözdə görmə sinirinin çıxdığı yerdə kiçik kor nöqtə var. Bu təcrübə bir gözü örtüb ekrana yaxınlaşaraq öz kor nöqtənizi hiss etməyə imkan verir.
+Sadə təcrübə: Xaça baxarkən yanındakı dairə düzgün məsafədə yox olur.
+Maarifləndirici: Kor nöqtənin niyə olduğu və bunun tamamilə normal olduğu.
+Hər dəfə bir göz: Hər iki gözlə sınayın.
+Sol gözü örtün və sağ gözlə xaça baxın.
+Baxışınızı ayırmadan ekrana yavaşca yaxınlaşın və uzaqlaşın.
+Dairənin yox olduğu anı hiss edin; digər gözlə təkrarlayın.
+@t-baskin
+İki sadə üsulla hansı gözünüzün dominant olduğunu tapın: əl üçbucağı və göstərici barmaq.
+İki üsul: 3–5 metr uzaqlıqdakı kiçik hədəflə, çertyojlarla addım-addım izah olunur.
+Nəticə: Sağ və ya sol göz dominantlığı; təsdiq üçün digər üsulu sınayın.
+Niyə vacibdir: Göz dominantlığı fotoqrafiyada, atıcılıqda və monovizyon planlamasında istifadə olunur.
+Uzaqda kiçik bir hədəf seçin (rozetka, qapı dəstəyi və ya saat).
+Hər iki göz açıq halda hədəfi əlinizlə və ya barmağınızla düzləyin, sonra gözləri növbə ilə yumun.
+Hansı göz açıq olanda hədəfin yerində qaldığını işarələyin.
+@t-ardil
+Əks rənglərdə ardıcıl təsvir təcrübəsi: rəngli şəklin ortasındakı nöqtəyə 25 saniyə baxın, sonra ağ sahədə əks rənglərdə təsvir görünür.
+Rəng təcrübəsi: Gözün rəngi necə qavradığını göstərməyin əyləncəli yolu.
+Bir neçə şəkil: Ürək, göy qurşağı və digər şəkillərlə təkrarlayın.
+Maarifləndirici: Ardıcıl təsvirin niyə yarandığına dair qısa izah.
+Göz qırpmamağa çalışaraq mərkəzi nöqtəyə baxın.
+Vaxt bitəndə ağ sahədə görünən təsvirə diqqət edin.
+İzahı oxuyun və başqa şəkil sınayın.
+@t-siralama
+Rəngli qapaqları tonuna görə düzün. Klinikalarda istifadə olunan D-15 sxemi ilə qiymətləndirilir.
+Düzmə oyunu: Qapaqları sürüşdürüb sıraya düzün.
+D-15 balı: Qarışıqlıq oxu və dərəcəsi hesablanır.
+Yalnız skrininq: Nəticəni göz həkimi şərh edir.
+İstinad qapağından başlayın.
+Ən yaxın tonu seçərək düzün.
+Nəticəni və diaqramı nəzərdən keçirin.
+@t-yarisma
+Göz sağlamlığı bilik yarışması: miflər, anatomiya, eynək və linzalar, 40 suallıq hovuzdan.
+Əyləncəli: Gözləmə zalındakı müştərilər və ya tələbələr üçün.
+İzahlı: Hər sualın düzgün cavabı qısa izahla.
+Bal: Sonda ümumi balınız.
+Yarışmaya başlayın.
+Suallara cavab verin.
+İzahları oxuyun və balınıza baxın.
+@t-kuru
+Quru göz əlamətləri haqqında qısa sorğu. Əlamətlərin tezliyi bala çevrilir.
+Qısa suallar: Son həftəni düşünərək cavablandırılır.
+Bal: Əlamətlərin səviyyəsi haqqında fikir.
+Məlumat: Nə vaxt göz həkiminə müraciət etməyə dair sadə qeyd.
+Suallara ardıcıl cavab verin.
+Balınıza baxın.
+Nəticə qeydini oxuyun.
+@t-yorgunluk
+Ekran istifadəsi və əlamətlərə görə bal verən rəqəmsal göz yorğunluğu sorğusu.
+Əlamətlər və vərdişlər: Suallar həm şikayətləri, həm ekran vərdişlərini əhatə edir.
+Bal: Yorğunluq səviyyəsi haqqında fikir.
+Tövsiyələr: Ekran qarşısında gözlər üçün qısa tövsiyələr.
+Suallara cavab verin.
+Balınıza baxın.
+Tövsiyələri oxuyun.
+@t-miyopi
+Yaşa, ailə tarixçəsinə və gündəlik vərdişlərə görə uşağın miopiya risk səviyyəsi haqqında fikir verir.
+Valideynlər üçün: Sadə suallar və aydın nəticə.
+Vərdişlər: Açıq havada keçən vaxt, yaxın iş və ekranlar.
+Məlumat: Müayinəni əvəz etmir; müntəzəm yoxlamaları xatırladır.
+Suallara valideynlə birlikdə cavab verin.
+Risk səviyyəsinə baxın.
+Nəticə qeydini valideynlə paylaşın.
+@t-glokom
+Qlaukoma çox vaxt əlamət vermir. Bu sorğu məlum risk amillərini qısa suallarla yoxlayır.
+Risk amilləri: Yaş, ailə tarixçəsi və digər amillər.
+Sadə nəticə: Risk səviyyəsi haqqında fikir.
+Xatırlatma: Müntəzəm göz müayinəsinin niyə vacib olduğu.
+Suallara cavab verin.
+Nəticəyə baxın.
+Göz müayinəsinin nə vaxt olacağını qeyd edin.
+@t-gece
+Gecə sürücülüyündə fara parıltısı və qamaşma haqqında qısa sorğu.
+Gecə görməsi: Qaranlıqda və faralarla bağlı çətinliklər.
+Bal: Şikayətlərin səviyyəsi.
+Məlumat: Sürücü linzaları və müayinə haqqında qısa qeyd.
+Suallara cavab verin.
+Balınıza baxın.
+Nəticə qeydini oxuyun.
+@t-alerji
+Qaşınma, yaşarma və mövsümi şikayətləri əhatə edən göz allergiyası sorğusu.
+Əlamətlər: Qaşınma, qızartı və yaşarma.
+Mövsüm: Şikayətlərin nə vaxt artdığı.
+Məlumat: Nəticə diaqnoz deyil.
+Suallara cavab verin.
+Balınıza baxın.
+Nəticə qeydini oxuyun.
+@t-lens
+Kontakt linza gigiyenasını və infeksiya riskini artıran vərdişləri yoxlayır.
+Vərdişlər: Taxma müddəti, təmizlik və su ilə təmas.
+Riskli davranışlar: Hansı vərdişlərin dəyişməli olduğu.
+Məlumat: Linza istifadəçiləri üçün qısa tövsiyələr.
+Suallara cavab verin.
+Nəticəyə baxın.
+Tövsiyələri linza istifadəçisi ilə paylaşın.
+@t-okuma
+40 yaşdan sonra yaxın görmə şikayətləri haqqında sorğu.
+Yaxın görmə: Oxuma, telefon və ekranlarla bağlı şikayətlər.
+Bal: Şikayətlərin səviyyəsi haqqında fikir.
+Məlumat: Yaxın üçün düzəliş seçimləri haqqında sadə qeyd.
+Suallara cavab verin.
+Balınıza baxın.
+Nəticə qeydini oxuyun.
+@t-diyabet
+Diabeti olan şəxslərə tor qişa müayinəsinin vaxtını xatırladan qısa yoxlama.
+İzləmə: Son göz müayinəsinin tarixi və diabetin müddəti.
+Xatırlatma: Növbəti müayinənin nə vaxt olacağı haqqında fikir.
+Sadə dil: Pasiyentlər və ailələr üçün asan anlaşılır.
+Suallara cavab verin.
+Nəticəyə baxın.
+Müayinə tarixini qeyd edin.
+@t-uv
+Gözlərinizin nə qədər UV işığı aldığını və qorunma vərdişlərinizi yoxlayır.
+Təsir: Açıq havada keçən vaxt və mühit.
+Qorunma: Günəş eynəyi və papaq vərdişləri.
+Tövsiyələr: Günəş eynəyi seçimi haqqında qısa qeydlər.
+Suallara cavab verin.
+Nəticəyə baxın.
+Tövsiyələri oxuyun.
+@t-ergonomi
+Masanızı, ekranınızı və işıqlandırmanızı göz baxımından qiymətləndirən yoxlama siyahısı.
+Ekranın yeri: Məsafə, hündürlük və bucaq.
+İşıq: Əks olunmalar və otaq işığı.
+Bal və tövsiyələr: Nəyi dəyişə biləcəyinizə dair qısa qeydlər.
+Siyahını iş yerinizdə nəzərdən keçirin.
+Balınıza baxın.
+Tövsiyələrə görə iş yerinizi dəyişin.
+@t-muayene
+Yaşa və riskə görə göz müayinəsi üçün tövsiyə olunan aralığı göstərir.
+Yaşa görə: Uşaqlardan böyüklərə tövsiyə olunan aralıqlar.
+Risk: Diabet, ailə tarixçəsi və digər amillər.
+Sadə nəticə: Növbəti müayinə üçün təklif olunan vaxt.
+Yaşı və vəziyyəti daxil edin.
+Tövsiyə olunan aralığa baxın.
+Müayinənin nə vaxt olacağını qeyd edin.

@@ -1,0 +1,168 @@
+@esel
+Trasforma un tablet o un monitor in un ottotipo. Gli ottotipi sono calcolati per la distanza di esame inserita e per il tuo schermo; ogni riga mostra valori decimali, Snellen e logMAR.
+Calibrato sulla distanza: Inserisci la distanza di esame; l'altezza degli ottotipi è calcolata di conseguenza.
+Diversi ottotipi: Lettere e forme per i bambini che non leggono ancora; sfondo rosso-verde.
+Telecomando: Un secondo telefono come telecomando cambia la riga dal lato del paziente (PRO).
+Apri l'ottotipo e inserisci la distanza di esame.
+Posiziona il dispositivo a quella distanza, all'altezza degli occhi del paziente.
+Cambia le righe durante la lettura; se serve usa un secondo telefono come telecomando.
+@fiks
+Mire di fissazione vivaci e in movimento per tenere l'attenzione durante la visita, soprattutto con i bambini. Aiutano a osservare fissazione, inseguimento e saccadi.
+Vari movimenti: Fermo, orizzontale, verticale, circolare, a otto e a salti.
+Riflesso per vicino: Una mira che si ingrandisce e si rimpicciolisce.
+Segnale acustico: Un breve suono a ogni salto della mira.
+Scegli mira e movimento.
+Tieni il dispositivo davanti al paziente.
+Osserva l'inseguimento e i movimenti oculari.
+@pupil
+Luce d'esame e pupillometro. Inserisci il diametro delle due pupille con luce intensa e con luce attenuata e vedi in quale luce l'anisocoria aumenta.
+Pupillometro: Cerchi in dimensione reale sullo schermo.
+Luce d'esame: Lo schermo come fonte di luce.
+Nota sull'anisocoria: Una breve indicazione se la differenza aumenta alla luce o al buio.
+Apri il pupillometro e tienilo accanto alla pupilla.
+Inserisci i due diametri con luce intensa e attenuata.
+Leggi la nota e valutala insieme all'esame clinico.
+@alan
+Screening sovrasoglia del campo visivo sul tablet. Il paziente guarda il segno centrale e tocca quando vede una luce in periferia.
+Stimolo definito: Dimensione e durata dello stimolo sono fisse; i punti mancati vengono ripetuti.
+Occhio per occhio: L'altro occhio è coperto; la distanza è indicata sullo schermo.
+Mappa del risultato: Punti visti e mancati su una mappa.
+Fai sedere il paziente alla distanza indicata e copri un occhio.
+Chiedigli di guardare il segno centrale e di toccare quando vede la luce.
+Esamina il risultato; è uno screening.
+@gonyo
+Impara a classificare l'angolo della camera anteriore su un occhio parametrico: cambia inserzione dell'iride, ampiezza dell'angolo e profilo dell'iride e confronta la sezione con la vista gonioscopica.
+Classificazione: Sistemi di Spaeth, Shaffer e Scheie.
+Indentazione: Guarda come cambia l'immagine gonioscopica con l'indentazione.
+Esercizio: Valuta la vista, scegli il grado e verifica la risposta.
+Osserva la vista gonioscopica.
+Esegui l'indentazione se serve.
+Scegli il grado e verifica la risposta; si apre la sezione.
+@damar
+Elaborazione dell'immagine che rende più evidenti i vasi superficiali nell'immagine della fotocamera. A scopo didattico; non si usa per diagnosi o procedure.
+Canale e contrasto: Regola canale di colore, contrasto e spessore delle linee.
+Luce e blocco: Accendi la luce, blocca l'immagine e salvala.
+Confronto: Immagine elaborata e originale affiancate.
+Apri la fotocamera posteriore.
+Tieni la fotocamera perpendicolare alla pelle, a 10–20 cm.
+Regola canale e contrasto fino all'immagine più chiara.
+@nistagmus
+Registra i movimenti oculari con la fotocamera o apri un video; dalla posizione dell'iride si ottengono un grafico della posizione oculare e valori sulle fasi rapide e sulla velocità della fase lenta.
+Grafico della posizione oculare: Il movimento nel tempo.
+Misure: Frequenza delle scosse, fasi rapide e velocità della fase lenta.
+Registrazione o video: Registrazione dal vivo o video dalla libreria.
+Tieni il telefono a 25–35 cm dal viso, all'altezza degli occhi e con buona luce.
+A testa ferma, registra per almeno 5 secondi.
+Esamina grafico e valori insieme all'esame clinico.
+@kirpma
+Conta gli ammiccamenti spontanei con la fotocamera: ammiccamenti al minuto e tempo tra un ammiccamento e l'altro. Utile nella valutazione dell'occhio secco.
+Conteggio: Ammiccamenti al minuto e intervallo tra essi.
+Valori di riferimento: Con le fonti indicate.
+Privacy: L'immagine è elaborata sul dispositivo.
+Fai sedere la persona di fronte alla fotocamera.
+Misura per almeno 2 minuti.
+Ripeti nelle stesse condizioni e confronta.
+@okn
+Usa lo schermo come tamburo optocinetico: regola direzione, velocità e larghezza delle strisce, passa a schermo intero e osserva la risposta.
+Strisce regolabili: Direzione, velocità e larghezza delle strisce.
+Risposta attesa: La direzione della fase lenta e rapida sullo schermo.
+Schermo intero: Tieni il tablet davanti al paziente come un tamburo.
+Scegli direzione e velocità.
+Passa a schermo intero e tieni il tablet davanti al paziente.
+Confronta la risposta nelle due direzioni.
+@worth
+Il test delle 4 luci di Worth sullo schermo. Il paziente indossa occhiali rosso-verdi e dice quanti punti vede; il significato di ogni possibile risposta è spiegato.
+Mira sullo schermo: Quattro punti, rossi e verdi.
+Risposte: Spiegazioni su fusione, soppressione e diplopia.
+Distanza: Per lontano e vicino.
+Fai indossare al paziente gli occhiali rosso-verdi (lente rossa a destra).
+Chiedi quanti punti vede e di che colore.
+Scegli la risposta e leggi la spiegazione.
+@parks
+Aiuto per il test dei tre passi di Parks-Bielschowsky, per trovare il muscolo paretico nella deviazione verticale da paralisi di un singolo muscolo.
+Tre passi: Ogni risposta esclude dei muscoli.
+Esclusione visiva: Gli otto muscoli ciclo-verticali sbiadiscono nello schema.
+Note: Quando il test vale e quando no.
+Scegli quale occhio è più alto in posizione primaria.
+Scegli la direzione di sguardo in cui la deviazione aumenta.
+Scegli la risposta all'inclinazione della testa e leggi il risultato.
+@sasilik
+Impara il cover test e il cover-uncover test su uno schema e spiegali ai pazienti.
+Tropia e foria: I movimenti degli occhi durante la copertura sono animati.
+Passo per passo: Quale occhio si muove e come, spiegato a ogni copertura.
+Didattica: Per studenti e per informare i pazienti.
+Scegli il tipo di deviazione.
+Alterna la copertura tra gli occhi.
+Osserva i movimenti e leggi la spiegazione.
+@desat
+Test di desaturazione del rosso: confronta la saturazione del rosso tra i due occhi o tra le due metà del campo visivo.
+Tre metodi: Mira singola, due quadrati e confronto con un riferimento.
+Uso: Note su ciascun metodo.
+Confronto soggettivo: I colori dello schermo non sono standardizzati; il risultato è complementare.
+Scegli un metodo.
+Chiedi al paziente di coprire un occhio alla volta e confrontare il rosso.
+Annota la risposta.
+@iol
+Mostra ai pazienti come diverse lenti intraoculari influenzano la visione: monofocale, EDOF, trifocale e altre.
+Distanza per distanza: Nitidezza per lontano, intermedio e vicino.
+Vista notturna: Una rappresentazione indicativa di aloni e abbagliamento.
+Confronto: Accanto alla visione con cataratta e ad altre lenti.
+Scegli il tipo di lente.
+Cambia la distanza per mostrare la vista.
+Discuti le opzioni in base alle aspettative del paziente.
+@defokus
+Mostra su un ottotipo come appare la visione alla distanza di lavoro scelta, usando curve di defocus pubblicate di diversi disegni di lenti intraoculari.
+Dati pubblicati: Curve da documenti ufficiali.
+Scegli la distanza: La fotocamera frontale può misurare la distanza tra telefono e viso.
+Confronto: Altre lenti, attenuate, nello stesso grafico.
+Scegli il disegno della lente.
+Scegli la distanza o lascia che la misuri la fotocamera frontale.
+Esamina la vista dell'ottotipo e la curva.
+@reksis
+Allenamento della manualità per la capsuloressi. Disegna un cerchio centrato e chiuso con il diametro obiettivo; diametro, rotondità e decentramento vengono valutati.
+Punteggio: Su 100, per diametro, rotondità e decentramento.
+Riscontro: Rischi di una ressi piccola o che sfugge verso la periferia.
+Ripeti: Allenati con diversi diametri obiettivo.
+Scegli il diametro obiettivo.
+Disegna il cerchio con il dito o una penna.
+Leggi punteggio e riscontro.
+@indirekt
+Impara a leggere l'immagine capovolta e invertita dell'oftalmoscopia indiretta. Inclina il telefono per esplorare la periferia.
+Immagine capovolta: L'immagine ruotata di 180° nella lente.
+Posizioni orarie: Rispetto alla direzione dello sguardo dell'esaminatore.
+Esercizio: Passa dall'immagine diritta a quella capovolta.
+Apri lo strumento e scegli una zona.
+Inclina il telefono per esplorare la periferia.
+Trova la posizione reale della struttura osservata.
+@kamera
+Appoggia il telefono all'oculare della lampada a fessura per fotografare il segmento anteriore. Anello di allineamento, zoom, luce e foto con occhio e data.
+Allineamento: Un anello per centrare con precisione sull'oculare.
+Scatto: Foto contrassegnate con occhio e data.
+Privacy: Le foto vengono eliminate quando esci dallo strumento; condividile per conservarle.
+Metti prima a fuoco la lampada a fessura con il tuo occhio.
+Porta la fotocamera del telefono al centro dell'oculare, a circa 1–2 cm.
+Scatta la foto e condividila per conservarla.
+@cizim
+Disegna con il dito i reperti su uno schema di cornea o di fondo oculare. Posizioni orarie e indicazioni nasale–temporale aiutano a localizzarli.
+Codici colore: I colori di disegno abituali sono pronti.
+Schemi: Cornea e fondo oculare.
+Condividi: Condividi il disegno per conservarlo.
+Scegli lo schema.
+Scegli colore e spessore e disegna il reperto.
+Condividi il disegno; non aggiungere il nome del paziente.
+@muayenenotu
+Una nota di visita rapida con modello per acuità visiva, refrazione, pressione intraoculare e reperti del segmento anteriore e posteriore. Condividi come PDF o stampa.
+Modello: I campi abituali sono pronti.
+PDF: Condividi la nota come PDF o stampala.
+Sul dispositivo: Le note restano solo su questo dispositivo, con protezione dei file.
+Crea una nuova nota.
+Compila i reperti nel modello.
+Condividila come PDF o stampala.
+@icd
+Cerca i codici di diagnosi ICD-10 per le malattie oculari. Tocca un codice per copiarlo.
+Ricerca: Per diagnosi o per codice.
+Capitoli: Codici organizzati per capitolo.
+Copia rapida: Un tocco copia negli appunti.
+Digita la diagnosi o i primi caratteri del codice.
+Trova il codice nell'elenco.
+Tocca per copiare.
