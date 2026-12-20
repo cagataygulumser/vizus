@@ -86,12 +86,19 @@ def yukleyici():
  if(l==='ar') kok.setAttribute('dir','rtl');
  var ref='{REF}', yol='/blogger/araclar/'+l+'/'+id+'.html';
  function al(u){{return fetch(u).then(function(r){{if(!r.ok)throw Error(r.status);return r.text();}});}}
- al('https://cdn.jsdelivr.net/gh/cagataygulumser/vizus@'+ref+yol)
+ al('https://cagataygulumser.github.io/vizus'+yol+'?v='+ref.slice(0,8))
   .catch(function(){{return al('https://raw.githubusercontent.com/cagataygulumser/vizus/'+ref+yol);}})
   .then(function(t){{kok.innerHTML=t; var h=kok.querySelector('h1'); if(h) document.title=h.textContent.trim()+' · Vizus'; window.scrollTo(0,0);}})
   .catch(function(){{kok.innerHTML='<p class="arac-yuk">'+ET[l].yok+' <a href="/p/arac.html'+(l==='tr'?'':'?lang='+l)+'">'+ET[l].tum+'</a></p>';}});
 }})();
 </script>'''
+
+TEMA_EK_BAS = """<!-- vizus-arac-dil (kaynak/araclar/uret_araclar.py) -->
+<script>//<![CDATA[
+(function(){if(location.pathname!=='/p/arac.html')return;var l=new URLSearchParams(location.search).get('lang')||'tr';if(/^(tr|en|es|de|pt|it|ar|az|fr|zh|ja|ko|id|ms|hi)$/.test(l))try{localStorage.setItem('vizus-dil',l)}catch(e){}})();
+//]]></script>
+"""
+
 
 def tema_ek():
     """Temaya </body> öncesine eklenir: araç listelerini sayfalara bağlar, menüye "Araçlar" ekler."""
@@ -137,4 +144,6 @@ if __name__ == '__main__':
         open(os.path.join(cik, 'index.html'), 'w', encoding='utf-8').write(dizin(d, et))
     open(os.path.join(K, 'blogger', 'sayfalar', 'arac.html'), 'w', encoding='utf-8').write(yukleyici())
     open(os.path.join(K, 'blogger', 'araclar', 'tema-ek.html'), 'w', encoding='utf-8').write(tema_ek())
+    # Canlı temada <head> hemen sonrasına (dil betiğinden ÖNCE): araç sayfasında ?lang'ı temanın dil tercihine yazar
+    open(os.path.join(K, 'blogger', 'araclar', 'tema-ek-bas.html'), 'w', encoding='utf-8').write(TEMA_EK_BAS)
     print('araç sayfası:', n)
