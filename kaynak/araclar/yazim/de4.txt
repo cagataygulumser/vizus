@@ -1,0 +1,248 @@
+@kitap
+Ein Praxisleitfaden für Augenoptiker und Auszubildende in der App: 18 Kapitel und Anhänge, Fragen am Kapitelende, Checklisten und Lesewerkzeuge.
+Leseansicht: Tag-, Sepia- und Nachtmodus, einstellbare Schrift und Zeilenabstand.
+Notizen und Markierungen: Lesezeichen, Notizen und Markierungen an einem Ort.
+Kapiteltests: Ein Test mit 10 Fragen am Ende jedes Kapitels.
+Öffnen Sie das Buch; Inhaltsverzeichnis und Kapitel 1 sind kostenlos.
+Machen Sie beim Lesen Notizen und Markierungen.
+Lösen Sie den Test am Kapitelende.
+@anatomi
+Lernen Sie die Anatomie des Auges, indem Sie die Teile an die richtige Stelle setzen.
+Ziehen und ablegen: Teile an die richtige Stelle im Schema ziehen.
+Mit Erklärungen: Name und Aufgabe jedes Teils.
+Erneut versuchen: Falsch platzierte Teile wiederholen.
+Starten Sie das Puzzle.
+Ziehen Sie die Teile an ihren Platz.
+Prüfen Sie Ergebnis und Erklärungen.
+@torik
+Sehen Sie Schritt für Schritt, wie sich eine torische Kontaktlinse dreht und wie die Achse ausgeglichen wird. Üben Sie die LARS-Regel.
+Drehbare Linse: Drehen Sie die Linse mit dem Finger.
+Regeln: LARS- und CAAS-Regel erklärt.
+Zur Ausbildung: Anpassung und Verordnung von Kontaktlinsen sind Aufgabe des Augenarztes.
+Geben Sie die Achse der Verordnung ein.
+Stellen Sie Betrag und Richtung der Linsendrehung ein.
+Berechnen Sie die ausgeglichene Achse und prüfen Sie sie.
+@prentice
+Üben Sie die Berechnung von Prisma und Basislage bei Dezentrierung des optischen Mittelpunkts. Prentice-Regel: Prisma = Dezentrierung (cm) × Scheitelbrechwert (dpt).
+Aufgabengenerator: In jeder Runde neue Werte und Dezentrierung.
+Mit Zylinder: Zylinder und Achse werden berücksichtigt.
+Zeichnung: Schema von Glas und Dezentrierung.
+Lesen Sie Werte und Dezentrierung.
+Berechnen Sie Prisma und Basislage.
+Prüfen Sie Ihre Antwort und lesen Sie die Erklärung.
+@atolye
+Üben Sie die Berechnung vor dem Einschleifen: Finden Sie aus Fassung und Maßen, wie weit und in welche Richtung der optische Mittelpunkt dezentriert wird und welcher Rohglasdurchmesser nötig ist.
+Dezentrierung: Horizontal und vertikal, nach dem Kastensystem.
+Rohglasdurchmesser: Aus wirksamem Durchmesser und Dezentrierung.
+Lösung Schritt für Schritt: Jede Berechnung wird erklärt.
+Lesen Sie die Aufgabe.
+Berechnen Sie Dezentrierung und Durchmesser.
+Prüfen Sie die Lösung Schritt für Schritt.
+@foko
+Übung am Scheitelbrechwertmesser. Stellen Sie die dünnen und dicken Linien scharf und bestimmen Sie die Glaswerte aus beiden Ablesungen und dem Achsrad.
+Realistisches Testbild: Strichbild und Messrad.
+Zylinder und Achse: Zylinder aus beiden Ablesungen berechnen.
+Erklärung: Lösung zu jeder Aufgabe.
+Drehen Sie das Messrad, bis die dünnen Linien scharf sind.
+Stellen Sie dann die dicken Linien scharf und lesen Sie die Achse ab.
+Notieren Sie die Werte und prüfen Sie sie.
+@isin
+Sehen Sie den Weg des Lichts interaktiv durch Linsen, Prismen und ein Augenmodell.
+Themen: Brechung, Linsen, Augenmodell, Astigmatismus, Hornhautscheitelabstand und Fernrohre.
+Einstellbar: Objekt und Brechwert ändern.
+Unterricht: Eine anschauliche Erklärung für Lernende.
+Wählen Sie ein Thema.
+Ändern Sie die Werte und beobachten Sie den Strahlengang.
+Lesen Sie Formel und Erklärung.
+@formulkart
+Die 26 wichtigsten Formeln der Augenoptik auf Karten. Nach Themen umdrehen und wiederholen.
+Themenkarten: Formeln nach Themen geordnet.
+Lernen mit Karten: Karte umdrehen und sich selbst prüfen.
+Erklärt: Bedeutung und Einheiten jeder Formel.
+Wählen Sie ein Thema.
+Lernen Sie durch Umdrehen der Karten.
+Wiederholen Sie die schwierigen.
+@sinav
+Multiple-Choice-Prüfungen und Kurzlektionen aus der Augenoptik-Ausbildung. 20 Fragen pro Stufe; Ihr Zeugnis füllt sich nach und nach.
+Fächer: Mehr als 1.600 Fragen.
+Mit Erklärungen: Richtige Antwort und Erklärung nach jeder Frage.
+Zeugnis: Ihr Fortschritt wird auf dem Gerät gespeichert.
+Wählen Sie Fach und Stufe.
+Beantworten Sie die Fragen.
+Prüfen Sie Zeugnis und Erklärungen.
+@defter
+Notizen, gespeicherte Fragen, Formeln, Artikel und Begriffe an einem Ort. Schreiben, zeichnen, wiederholen und als PDF exportieren.
+Notizbücher: Ein eigenes Notizbuch für jedes Thema.
+Schreiben und zeichnen: Mit dem Finger oder Apple Pencil.
+Wiederholung: Gespeicherte Fragen und Begriffe Karte für Karte.
+Legen Sie ein neues Notizbuch an.
+Machen Sie Notizen oder speichern Sie Fragen und Begriffe aus den Werkzeugen.
+Wiederholen Sie und exportieren Sie bei Bedarf als PDF.
+@sozluk
+Begriffe aus Optik und Augengesundheit, einfach erklärt.
+Suche: Schnelle Suche nach Begriffen.
+Einfache Sprache: Für Lernende und zum Erklären für Kunden.
+Ins Notizbuch: Begriff ins Notizbuch übernehmen.
+Suchen Sie einen Begriff.
+Lesen Sie die Erklärung.
+Speichern Sie ihn bei Bedarf im Notizbuch.
+@atlas3b
+Drehen Sie das Auge in 3D, öffnen Sie einen Schnitt und trennen Sie die Schichten; tippen Sie auf ein Teil, um Name und Aufgabe zu sehen.
+Schichten: Augapfel, äußere Augenmuskeln und Sehnerv.
+Schnitt: Blick ins Innere des Auges.
+Quellen: Auf Grundlage offen lizenzierter anatomischer Daten; zur Ausbildung und schematisch.
+Drehen Sie das Modell mit dem Finger und zoomen Sie mit zwei Fingern.
+Trennen Sie die Schichten oder öffnen Sie den Schnitt.
+Tippen Sie auf ein Teil und lesen Sie Name und Aufgabe.
+@tarih
+Die Geschichte von Optik, Brillen, Kontaktlinsen und Augenheilkunde auf einer Zeitleiste, von altägyptischen Papyri bis heute.
+Zeitleiste: Durch die Epochen blättern.
+Suche: Nach Erfindung oder Name.
+Kurze Geschichten: Eine kurze Erklärung zu jedem Ereignis.
+Scrollen Sie durch die Zeitleiste.
+Tippen Sie auf einen Punkt.
+Lesen Sie die Erklärung.
+@gunler
+Ein Kalender der Aktionstage und -wochen zur Augengesundheit, mit optionalen Erinnerungen.
+Kalender: Aktionstage Monat für Monat.
+Kurzinfo: Thema und Bedeutung jedes Tages.
+Erinnerungen: Benachrichtigungen für kommende Tage.
+Wählen Sie einen Monat.
+Lesen Sie zum Tag.
+Schalten Sie bei Bedarf eine Erinnerung ein.
+@bilgikarti
+Druckbare Informationskarten zu Katarakt, Glaukom, trockenem Auge und mehr, für Kunden oder Patienten.
+Fertige Karten: Themen, die Sie oft erklären.
+Meine Karten: Eigene Karten erstellen (PRO).
+Drucken und teilen: Karte im Vollbild zeigen oder als PDF teilen.
+Wählen Sie ein Thema.
+Zeigen Sie die Karte im Vollbild.
+Drucken oder teilen Sie sie bei Bedarf.
+@gozlukyap
+Fertigen Sie eine Brille in sieben Stufen, vom Kunden bis zur Abgabe: Verordnung deuten, Fassung wählen, messen, Gläser bestellen und abgeben.
+Echte Szenarien: Jeder Kunde hat andere Bedürfnisse.
+Sieben Stufen: Verordnung, Fassung, Messung, Werkstatt und Abgabe.
+Punkte: Für richtige Entscheidungen in jeder Stufe.
+Hören Sie dem Kunden zu.
+Schließen Sie die Stufen der Reihe nach ab.
+Lesen Sie Ergebnis und Erklärungen.
+@gorselsoru
+Fragen zu Zeichnungen von Verordnungen, Scheitelbrechwertmesser-Bildern, Fassungsmaßen und Prismen.
+Bildfragen: Zeichnungen von Dingen aus dem Geschäftsalltag.
+Kein Rechner nötig: Nutzen Sie die Zahlen in der Zeichnung.
+Punkte: Schnelle Antworten und Serien bringen Bonuspunkte.
+Starten Sie eine Runde.
+Betrachten Sie die Zeichnung und wählen Sie die Antwort.
+Lesen Sie die Erklärung.
+@gunvaka
+Jeden Tag ein neuer Fall. Lösen Sie ihn und halten Sie Ihre Serie.
+Fall des Tages: Eine Frage pro Tag.
+Serie: Wie viele Tage in Folge Sie gelöst haben.
+Zur Ausbildung: Ersetzt keine echte Beurteilung.
+Öffnen Sie den heutigen Fall.
+Wählen Sie Ihre Antwort.
+Lesen Sie die Erklärung; morgen kommt ein neuer.
+@hatabul
+Die Endkontrolle vor der Abgabe: Vergleichen Sie Verordnung und Messung am Scheitelbrechwertmesser und finden Sie den Fehler.
+Realistisches Szenario: Verordnung und Messung nebeneinander.
+Fehlerarten: Sphäre, Zylinder, Achse und PD.
+Erklärung: Warum der Fehler wichtig ist.
+Prüfen Sie Verordnung und Messung.
+Wählen Sie den falschen Wert.
+Lesen Sie die Erklärung.
+@fokoyaris
+Lesen Sie das Bild des Scheitelbrechwertmessers ab und notieren Sie die Werte, bevor die Zeit abläuft.
+Auf Zeit: Ablesen gegen die Uhr.
+Realistisches Testbild: Ansicht eines Scheitelbrechwertmessers.
+Punkte: Für richtiges und schnelles Ablesen.
+Starten Sie das Rennen.
+Lesen Sie das Bild ab und notieren Sie die Werte.
+Sehen Sie Ihre Punkte.
+@transpoze
+Transponieren Sie die Werte vor Ihrem Gegner in die andere Zylinderschreibweise.
+Zu zweit oder allein: Gegen einen Freund antreten.
+Schnelle Runden: In jeder Runde neue Werte.
+Erklärung: Die Schritte der Umrechnung.
+Starten Sie eine Runde.
+Transponieren Sie die Werte.
+Sehen Sie die richtige Antwort und die Schritte.
+@musteri
+Schwierige Momente im Geschäft: Wählen Sie die beste von drei Antworten auf den Satz des Kunden und behalten Sie sein Vertrauen.
+Kommunikation: Realistische Kundensätze.
+Vertrauensanzeige: Falsche Antworten senken das Vertrauen.
+Erklärung: Warum die richtige Antwort richtig ist.
+Hören Sie dem Kunden zu.
+Wählen Sie Ihre Antwort.
+Lesen Sie die Erklärung.
+@cerceveusta
+Hören Sie dem Kunden zu, schauen Sie auf die Werte und wählen Sie die beste von drei Fassungen.
+Dicke und Sitz: Wie die Fassungsgröße das Ergebnis bei diesen Werten beeinflusst.
+Begründung: Jede Wahl wird erklärt.
+Realistische Fälle: Unterschiedliche Werte und Wünsche.
+Lesen Sie Wunsch und Werte des Kunden.
+Wählen Sie eine der Fassungen.
+Lesen Sie die Erklärung.
+@fundusavci
+Lesen Sie die Befunde auf einer schematischen Fundus-Zeichnung und wählen Sie die wahrscheinlichste Diagnose.
+Klassische Bilder: Dreizehn verschiedene Fundusbilder.
+Jede Runde anders: Fragen in zufälliger Reihenfolge.
+Zur Ausbildung: Schematische Zeichnungen.
+Betrachten Sie die Zeichnung.
+Wählen Sie die Diagnose.
+Lesen Sie die Erklärung.
+@retino
+Beobachten Sie den Reflex bei der Skiaskopie und neutralisieren Sie ihn.
+Reflexbewegung: Mitläufig oder gegenläufig.
+Neutralisation: Gläser vorschalten bis zum Neutralpunkt.
+Werte: Ergebnis für den Arbeitsabstand berechnen.
+Führen Sie den Strich über die Pupille.
+Schalten Sie je nach Reflex Gläser vor.
+Berechnen Sie die Werte am Neutralpunkt.
+@sasidedektif
+Finden Sie Schielabweichung und Seite aus Hornhautreflex und Abdecktest.
+Lichtreflex: Wo der Reflex auf der Pupille liegt.
+Abdecktest: Welches Auge sich bewegt.
+Erklärung: Jeder Fall erklärt, auch Pseudostrabismus.
+Betrachten Sie die Reflexe.
+Machen Sie den Abdecktest.
+Wählen Sie Abweichung und Seite.
+@pupilvaka
+Lesen Sie Pupillenbefunde bei Helligkeit, im Dunkeln und mit Licht und finden Sie die Diagnose.
+Drei Bedingungen: Hell, dunkel und Lichtreaktion.
+Fälle: Klassische Pupillenbilder.
+Erklärung: Die Begründung jeder Diagnose.
+Betrachten Sie den Fall.
+Wählen Sie die Diagnose.
+Lesen Sie die Erklärung.
+@alanesle
+Betrachten Sie die Gesichtsfeldzeichnungen beider Augen und wählen Sie den Läsionsort, der den Ausfall am besten erklärt.
+Sehbahn: Vom Sehnerv bis zum Okzipitallappen.
+Klassische Ausfälle: Hemianopsie, Quadrantenanopsie und mehr.
+Zur Ausbildung: Schematische Zeichnungen.
+Betrachten Sie die Gesichtsfeldzeichnung.
+Wählen Sie den Läsionsort.
+Lesen Sie die Erklärung.
+@icdkod
+Diagnose sehen, Schlüssel finden; Schlüssel sehen, Diagnose finden. Häufige Augenschlüssel spielerisch lernen.
+In beide Richtungen: Von der Diagnose zum Schlüssel und zurück.
+Schnelle Runden: Kurze Fragen.
+Punkte: Für richtige Antworten.
+Starten Sie eine Runde.
+Wählen Sie Schlüssel oder Diagnose.
+Sehen Sie Ihre Punkte.
+@duello
+Zwei Spieler, ein Bildschirm: Legen Sie das Telefon zwischen sich; dieselbe Frage erscheint auf beiden Seiten, und wer zuerst richtig tippt, gewinnt.
+Zwei Spieler: Mit einem Freund am selben Gerät.
+Optikfragen: Werte, Berechnungen und Begriffe.
+Spaß: Für Pausen im Unterricht und im Geschäft.
+Legen Sie das Telefon zwischen sich auf den Tisch.
+Lesen Sie die Frage und tippen Sie als Erste oder Erster die richtige Antwort.
+Sehen Sie den Spielstand.
+@kelime
+Wortsuche mit Begriffen aus dem Wörterbuch und ein Tabu-Spiel für Teams.
+Wortsuche: Begriffe aus Buchstaben finden.
+Begriffe-Tabu: Den Begriff erklären, ohne die verbotenen Wörter zu nutzen.
+Im Team: Im Unterricht oder mit Freunden.
+Wählen Sie ein Spiel.
+Spielen Sie allein oder im Team.
+Sehen Sie die Punkte.

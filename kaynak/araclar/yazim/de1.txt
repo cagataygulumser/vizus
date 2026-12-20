@@ -1,0 +1,176 @@
+@studyo
+Zeigen Sie das Glas, statt es zu beschreiben. Vergleichen Sie Beschichtungen, Glasdicke, die Zonen eines Gleitsichtglases sowie getönte und phototrope Gläser live auf dem Bildschirm.
+Beschichtungen nebeneinander: Zeigen Sie den sichtbaren Unterschied zwischen Entspiegelung, Blaulichtfilter und anderen Beschichtungen in einer Szene, indem Sie den gelben Regler ziehen.
+Gleitsicht- und Arbeitsplatzgläser: Fern-, Zwischen- und Nahbereich sowie schmale und breite Progressionszonen in einer Schreibtischszene mit Bildschirm und Lesetext.
+Tönungen und phototrope Gläser: Grau, Braun, Grün und Farbtönungen sowie eine Animation, wie ein phototropes Glas dunkler wird.
+Öffnen Sie das Werkzeug und wählen Sie ein Thema: Beschichtungen, Dicke, Gleitsicht oder Tönungen.
+Drehen Sie das Tablet zum Kunden und ändern Sie Szene und Optionen gemeinsam.
+Teilen Sie eine Zusammenfassung der Auswahl mit dem Kunden.
+@simulator
+Geben Sie Refraktionswerte und Fassung ein und sehen Sie auf einem Bildschirm die Lage des Glases in der Fassung, PD und Einschleifhöhe, das Prisma durch Dezentrierung und die Randdicke.
+Prismatische Wirkung: Beim Verschieben des optischen Mittelpunkts wird das Prisma mit der Prentice-Regel berechnet, Zylinder und Achse eingeschlossen.
+Randdicke: Sehen Sie den dünnsten und dicksten Rand mit Näherungswerten je Brechungsindex.
+Gleitsicht in der Fassung: Zeigen Sie die Zonen eines Gleitsichtglases in der Fassung entsprechend der Einschleifhöhe.
+Geben Sie Refraktionswerte, PD und Fassungsmaße ein.
+Verschieben Sie das Glas in der Fassung; Prisma und Dicke ändern sich sofort.
+Speichern Sie das Ergebnis oder fügen Sie es der Kundenakte hinzu.
+@musteridosya
+Erfassen Sie Refraktionswerte, Messungen und Aufträge je Kunde. Verfolgen Sie den Auftragsstatus, lassen Sie sich an die Abholung erinnern und erstellen Sie ein PDF für den Kunden.
+Kunden- und Refraktionsdaten: Name, Kontakt, Werte, Messungen und optionale Angaben in einer Akte.
+Auftragsverfolgung: Verfolgen Sie jeden Auftrag durch seine Schritte und behalten Sie den Abholtermin mit einer Erinnerung im Blick.
+Auf dem Gerät: Die Daten bleiben nur auf Ihrem Gerät, mit Dateischutz.
+Legen Sie einen Kunden an und geben Sie Werte und Messungen ein.
+Eröffnen Sie einen Auftrag und aktualisieren Sie den Status Schritt für Schritt.
+Erstellen Sie bei der Abholung ein PDF für den Kunden oder exportieren Sie Ihre Daten.
+@kalinlikkarsi
+Zeigen Sie nebeneinander, wie dick und schwer dieselbe Stärke in Index 1,50, 1,60, 1,67 und 1,74 wird. Der Kunde sieht den Unterschied mit eigenen Augen.
+Indizes nebeneinander: Rand- und Mittendicke sowie der ungefähre Gewichtsunterschied auf einen Blick.
+Sphärisch und asphärisch: Vergleichen Sie den Einfluss eines asphärischen Designs auf die Dicke.
+Nach Fassung: Mit Fassungsmaß und PD werden auch Dezentrierung und minimaler Rohglasdurchmesser berechnet.
+Geben Sie die Werte ein; ergänzen Sie bei Bedarf Fassungsmaß und PD.
+Vergleichen Sie die Indizes nebeneinander.
+Drehen Sie den Bildschirm zum Kunden und wählen Sie gemeinsam.
+@pdolcer
+Messen Sie PD, Einschleifhöhe und die Trageparameter der Fassung mit der Kamera, während der Kunde die Brille trägt. Eine Sprachführung hilft, die Kamera auf Augenhöhe zu bringen.
+PD und Einschleifhöhe: Markierungen für Pupille, Brücke und unteren Glasrand lassen sich nach der Aufnahme korrigieren.
+Trageparameter: Hilfe bei Vorneigung, Fassungsscheibenwinkel und Hornhautscheitelabstand.
+Maßstab: Bei Geräten mit Face ID stammt der Maßstab vom Tiefensensor der Frontkamera; mit der Rückkamera wird die Fassungsbreite eingegeben.
+Passen Sie die Fassung am Kunden an und halten Sie das Telefon aufrecht auf Augenhöhe.
+Der Kunde schaut in die Kamera; ausgerichtet wird das Foto automatisch aufgenommen.
+Prüfen Sie die Markierungen, korrigieren Sie sie bei Bedarf und speichern Sie das Ergebnis.
+@tarayici
+Übernehmen Sie die Glasform aus einem frontalen Foto der Fassung. Mit Maß und Werten sehen Sie in 3D an einem Kopfmodell, wie dick das Glas wird.
+Form aus dem Foto: Tippen Sie auf die Glasöffnung; die Form wird erfasst und lässt sich von Hand korrigieren.
+Dickenkarte: Die Randdicke an jeder Stelle farbig dargestellt.
+3D-Vorschau: Drehen Sie das Ergebnis mit Fassung und Kopfmodell, um es von allen Seiten zu sehen.
+Legen Sie die Fassung auf einen glatten, einfarbigen, kontrastierenden Untergrund und fotografieren Sie sie gerade von vorn.
+Tippen Sie auf die Glasöffnung und geben Sie Maß und Werte ein.
+Betrachten Sie Dicke und 3D-Ansicht gemeinsam mit dem Kunden.
+@deneme
+Wählen Sie Modell, Farbe und Größe; die Fassung sitzt in der Frontkamera in nahezu echter Größe auf Ihrem Gesicht. Drehen Sie den Kopf, um den Sitz der Bügel zu prüfen.
+Nahezu echte Größe: Die Fassung sitzt in der gewählten Größe auf dem Gesicht.
+Winkel: Passen Sie die Neigung der Fassung an.
+Datenschutz: Das Bild verlässt das Gerät nicht; gespeichert wird es nur, wenn Sie ein Foto aufnehmen und teilen.
+Öffnen Sie das Werkzeug und wählen Sie Modell, Farbe und Größe.
+Halten Sie das Telefon auf Gesichtshöhe, etwa eine Armlänge entfernt.
+Drehen Sie den Kopf nach links und rechts und fotografieren Sie den Look, der Ihnen gefällt.
+@gorus
+Zeigen Sie mit repräsentativen Bildern, wie sich das Sehen bei Kurzsichtigkeit, Weitsichtigkeit, Astigmatismus, Katarakt, Glaukom und anderen Zuständen verändern kann.
+Zustand für Zustand: Wie Unschärfe oder Sehverlust entsteht, einfach erklärt.
+Nebeneinander: Normales und beeinträchtigtes Sehen in derselben Szene.
+Teilen: Teilen Sie das Vergleichsbild mit Kunden oder Patienten.
+Wählen Sie den Zustand, den Sie zeigen möchten.
+Ändern Sie die Ausprägung, um den Unterschied zu zeigen.
+Teilen Sie das Bild bei Bedarf.
+@miyopikontrol
+Alles zu Myopie-Management-Gläsern an einem Ort: Technologien den Eltern erklären, die Gewohnheiten des Kindes kurz einschätzen, die Anpassung Schritt für Schritt prüfen und eine Verlaufsakte führen.
+Gläser vorstellen: Technologien wie DIMS, HALT, CARE und DOT nebeneinander mit Schemazeichnungen.
+Anpassungsassistent: Checkliste für Fassung, Messung, Anpassung und Abgabe mit abschließendem Bericht.
+Verlauf und Elternseite: Halten Sie die Werte des Arztes nach Datum fest und lassen Sie sich an Kontrollen erinnern.
+Zeigen Sie den Eltern die Gläser und wie sie getragen werden.
+Wählen Sie die Fassung und schließen Sie Messung und Abgabe mit dem Assistenten ab.
+Legen Sie eine Verlaufsakte an und tragen Sie bei jeder Kontrolle die Werte des Arztes ein.
+@mksimulator
+Zeigt die klare zentrale Zone und die Behandlungszone eines Myopie-Management-Glases in der eingegebenen Fassung in 2D und 3D und nennt die Punkte, auf die zu achten ist.
+Nach Fassung: Geben Sie Fassungsmaß und Pupillenlage ein und sehen Sie, wie die Zonen in der Fassung liegen.
+Eignungshinweis: Eine kurze Einschätzung wie "scheint geeignet", "diese Punkte prüfen" oder "scheint nicht geeignet".
+2D und 3D: Glaszonen in einer Zeichnung und in einer drehbaren 3D-Ansicht.
+Wählen Sie das Glasdesign.
+Geben Sie Fassungsmaß und Pupillenlage ein.
+Prüfen Sie Einschätzung und Zeichnung; entscheiden Sie abschließend mit einer Kontrolle bei getragener Brille.
+@mavi
+Zeigen Sie, welchen Unterschied ein Glas mit Blaulichtfilter am Bildschirm macht. Der Kunde vergleicht die Ansicht mit und ohne Filter nebeneinander.
+Nebeneinander: Ziehen Sie den gelben Regler, um mit und ohne Filter zu vergleichen.
+Bildschirmszenen: Szenen für Computer- und Telefonnutzung.
+Einfache Erklärung: Was der Filter tut, in Worten, die der Kunde versteht.
+Wählen Sie eine Szene.
+Ziehen Sie den Regler, um den Unterschied zu zeigen.
+Beantworten Sie Kundenfragen mit dem Erklärtext.
+@surucu
+Zeigen Sie mit repräsentativen Szenen die Blendung durch Scheinwerfer bei Nacht und den Einfluss von Autofahrergläsern auf den Kontrast.
+Nachtfahrt: Wie Blendung und Reflexe das Bild beeinflussen.
+Vergleich: Beschichtetes und unbeschichtetes Glas in derselben Szene nebeneinander.
+Kontrast: Der Unterschied in der Dämmerung und bei Regen.
+Wählen Sie eine Szene.
+Ziehen Sie den Regler, um die Gläser zu vergleichen.
+Sprechen Sie über die Fahrgewohnheiten des Kunden und wählen Sie gemeinsam.
+@polarize
+Zeigen Sie in Sekunden mit dem Bildschirm, ob eine Sonnenbrille wirklich polarisiert. Wird der Bildschirm dunkel, wenn die Brille davor um 90 Grad gedreht wird, ist das typisch für einen Polarisationsfilter.
+Schnelltest: Öffnen Sie den weißen Testbildschirm und drehen Sie die Brille davor.
+Ergebnis erklären: Kurze Hinweise, was Abdunkeln, Farbänderung oder keine Änderung bedeuten.
+Vergleich: Normales und polarisierendes Glas nebeneinander.
+Öffnen Sie den weißen Testbildschirm.
+Halten Sie die Brille davor und drehen Sie sie langsam um 90 Grad.
+Prüfen Sie, ob der Bildschirm dunkel wird; wiederholen Sie es zur Sicherheit an einem anderen Bildschirm.
+@yuzsekli
+Erklären Sie, welche Fassungsformen zu welcher Gesichtsform passen können. Wenige kurze Fragen bestimmen die Gesichtsform, passende Formen werden angezeigt.
+Gesichtsformen: Fassungsvorschläge für ovale, runde, eckige, herzförmige und weitere Formen.
+Visuelle Erklärung: Passende Formen und solche mit Vorsicht, als Zeichnungen.
+Mit dem Kunden: Drehen Sie den Bildschirm und wählen Sie gemeinsam.
+Bestimmen Sie gemeinsam die Gesichtsform des Kunden.
+Sehen Sie sich die vorgeschlagenen Fassungsformen an.
+Gehen Sie gemeinsam zu passenden Modellen im Geschäft.
+@guneskat
+Wählen Sie die passende Sonnenbrille für jeden Zweck: Autofahren, Meer, Schnee, Stadt, Sport oder Kinder. Kategorie 0–4, Tönungen und Beschichtungen, Polarisationstest und Gläser mit Sehstärke an einem Ort.
+Auswahl nach Zweck: Passende Kategorie, Tönung und Beschichtung für jeden Zweck.
+Tönungen und Beschichtungen: Dieselbe Landschaft durch graue, braune, grüne, polarisierende und verspiegelte Gläser.
+Checkliste: Etikett, UV, CE, Glasqualität und Fassung gemeinsam mit dem Kunden prüfen.
+Wählen Sie den Einsatzzweck des Kunden.
+Vergleichen Sie die vorgeschlagenen Kategorien und Tönungen.
+Führen Sie bei Bedarf den Polarisationstest durch und vervollständigen Sie die Checkliste.
+@formuller
+Geben Sie die Werte einmal ein; Transposition, Scheitelabstand, sphärisches Äquivalent, Dezentrierung, Dicke und Prisma erscheinen sofort darunter.
+Ein Bildschirm: Häufige optische Berechnungen aus denselben Werten.
+Formel ansehen: Tippen Sie auf ein Ergebnis für Formel und Rechenschritte.
+Mit Fassung: Mit PD und Fassungsmaß werden Dezentrierung und Dicke berechnet.
+Geben Sie die Werte ein.
+Ergänzen Sie bei Bedarf PD und Fassungsmaß.
+Tippen Sie auf ein Ergebnis, um Formel und Erklärung zu sehen.
+@lensmetre
+Schätzen Sie zu Übungszwecken die Stärke eines Brillenglases mit der Kamera und einem Punktraster. Das Raster liegt auf einem zweiten Bildschirm oder auf Papier, gedruckt in 100 %.
+Automatische Messung: Das Ergebnis erscheint, sobald das Glas ruhig in der Rastermitte liegt.
+Bildschirm oder Papier: Öffnen Sie das Raster auf einem anderen Gerät oder drucken Sie es und prüfen Sie den Maßstab mit einem Lineal.
+Zu Übungszwecken: Für Einstärkengläser; bestätigen Sie das Ergebnis immer mit einem Scheitelbrechwertmesser.
+Öffnen Sie das Raster auf einem zweiten Bildschirm oder drucken Sie es.
+Messen Sie zuerst ohne Brille, dann halten Sie das Glas mittig zwischen Telefon und Raster.
+Lesen Sie das Ergebnis, wenn der Wert stabil ist; messen Sie dann das andere Glas.
+@cerceve
+Erklären Sie mit einer Zeichnung, was Zahlen wie 52□18-140 am Bügel oder an der Brücke einer Fassung bedeuten.
+Kastensystem: Glasbreite, Brücke und Bügellänge in einer Zeichnung.
+B-Maß und Durchmesser: Wozu die nicht auf der Fassung stehenden Werte dienen.
+Dem Kunden erklären: Drehen Sie den Bildschirm und zeigen Sie es mit einfachen Erklärungen.
+Geben Sie die drei Zahlen der Fassung ein.
+Sehen Sie sich Zeichnung und Erklärungen an.
+Ergänzen Sie bei Bedarf das B-Maß.
+@receteoku
+Lernen Sie, was SPH, ZYL, ACHSE, ADD und Prisma in einer Verordnung bedeuten, und üben Sie das Schreiben von Verordnungen.
+Wert für Wert: Die Bedeutung jedes Feldes in einfachen Worten.
+Übung: Fragen zum Lesen und korrekten Schreiben einer Verordnung.
+Transposition: Wechsel zwischen Plus- und Minuszylinder.
+Geben Sie eine Verordnung ein oder wählen Sie ein Beispiel.
+Lesen Sie die Erklärungen.
+Lösen Sie die Übungsfragen.
+@lenskutu
+Erklären Sie, was BC, DIA, PWR, CYL und AX auf einer Kontaktlinsenpackung bedeuten, an einer markenlosen 3D-Packung, die sich drehen lässt.
+3D-Packung: Drehen Sie die Packung mit dem Finger und tippen Sie auf die leuchtende Angabe.
+Einfache Erklärung: Was jeder Wert bedeutet, kurz und klar.
+Markenlos: Die Packung ist beispielhaft und gehört zu keiner Marke.
+Drehen Sie die Packung.
+Tippen Sie auf die Angabe, die Sie interessiert.
+Lesen Sie die Erklärung gemeinsam mit dem Kunden.
+@mesafe
+Messen Sie mit der Frontkamera Ihren Arbeitsabstand zu Telefon, Buch oder Computer und vergleichen Sie ihn mit dem üblichen Bereich für diese Tätigkeit.
+Messung mit der Kamera: Halten Sie das Gerät wie gewohnt; die Frontkamera misst den Abstand.
+Nach Tätigkeit: Wählen Sie Telefon, Buch, Tablet oder Computer.
+Datenschutz: Das Bild verlässt das Gerät nicht und wird nicht gespeichert.
+Wählen Sie, wofür Sie messen.
+Halten Sie das Gerät in Ihrer üblichen Haltung.
+Lesen Sie das Ergebnis; es ist ein ungefährer Wert.
+@anizo
+Wenn beide Augen unterschiedliche Werte haben, berechnen Sie den Unterschied der Bildgröße durch die Brillengläser und das vertikale Prisma beim Blick nach unten.
+Bildgrößenunterschied: Ein ungefährer Prozentwert aus Scheitelabstand und Glasdaten.
+Vertikales Prisma: Der Unterschied beim Lesen unterhalb der optischen Mittelpunkte.
+Zeichnung: Vergrößert, damit der Unterschied gut sichtbar ist.
+Geben Sie die Werte beider Augen ein.
+Ändern Sie bei Bedarf Scheitelabstand und Lesepunkt.
+Prüfen Sie Ergebnis und Erklärung.

@@ -1,0 +1,168 @@
+@esel
+Machen Sie ein Tablet oder einen Bildschirm zur Sehtafel. Die Sehzeichen werden für die eingegebene Prüfentfernung und Ihren Bildschirm berechnet; jede Zeile zeigt Dezimal-, Snellen- und logMAR-Wert.
+Für die Entfernung kalibriert: Geben Sie die Prüfentfernung ein; die Sehzeichenhöhe wird dafür berechnet.
+Verschiedene Sehzeichen: Buchstaben und Formen für Kinder, die noch nicht lesen; Rot-Grün-Hintergrund.
+Fernbedienung: Ein zweites Telefon als Fernbedienung wechselt die Zeile von der Seite des Patienten (PRO).
+Öffnen Sie die Sehtafel und geben Sie die Prüfentfernung ein.
+Stellen Sie das Gerät in dieser Entfernung auf Augenhöhe des Patienten.
+Wechseln Sie die Zeilen beim Lesen; nutzen Sie bei Bedarf ein zweites Telefon als Fernbedienung.
+@fiks
+Auffällige, bewegte Fixierziele, um bei der Untersuchung die Aufmerksamkeit zu halten, besonders bei Kindern. Hilft, Fixation, Folgebewegungen und Sakkaden zu beobachten.
+Verschiedene Bewegungen: Ruhend, horizontal, vertikal, kreisförmig, Achterform und springend.
+Nahreflex: Ein Ziel, das wächst und schrumpft.
+Tonsignal: Ein kurzer Ton bei jedem Sprung des Ziels.
+Wählen Sie Ziel und Bewegung.
+Halten Sie das Gerät vor den Patienten.
+Beobachten Sie Folgebewegung und Augenbewegungen.
+@pupil
+Untersuchungslicht und Pupillenmaß. Geben Sie beide Pupillendurchmesser bei hellem und gedämpftem Licht ein und sehen Sie, in welchem Licht die Anisokorie zunimmt.
+Pupillenmaß: Kreise in echter Größe auf dem Bildschirm.
+Untersuchungslicht: Der Bildschirm als Lichtquelle.
+Hinweis zur Anisokorie: Ein kurzer Hinweis, ob der Unterschied im Hellen oder im Dunkeln wächst.
+Öffnen Sie das Maß und halten Sie es neben die Pupille.
+Geben Sie beide Durchmesser bei hellem und gedämpftem Licht ein.
+Lesen Sie den Hinweis und beurteilen Sie ihn zusammen mit der klinischen Untersuchung.
+@alan
+Überschwelliges Gesichtsfeld-Screening auf dem Tablet. Der Patient schaut auf die Mittelmarke und tippt, sobald er in der Peripherie ein Licht sieht.
+Definierter Reiz: Reizgröße und -dauer sind festgelegt; verpasste Punkte werden erneut geprüft.
+Auge für Auge: Das andere Auge wird abgedeckt; der Abstand steht auf dem Bildschirm.
+Ergebniskarte: Gesehene und verpasste Punkte auf einer Karte.
+Setzen Sie den Patienten im angegebenen Abstand hin und decken Sie ein Auge ab.
+Bitten Sie ihn, auf die Mittelmarke zu schauen und bei Licht zu tippen.
+Prüfen Sie das Ergebnis; es ist ein Screening.
+@gonyo
+Lernen Sie, den Kammerwinkel an einem parametrischen Auge zu beurteilen: Ändern Sie Irisansatz, Winkelweite und Iriskontur und vergleichen Sie Schnittbild und gonioskopische Ansicht.
+Einteilung: Spaeth-, Shaffer- und Scheie-Systeme.
+Indentation: Sehen Sie, wie sich das gonioskopische Bild bei Indentation verändert.
+Übung: Ansicht beurteilen, Grad wählen und Antwort prüfen.
+Betrachten Sie die gonioskopische Ansicht.
+Indentieren Sie bei Bedarf.
+Wählen Sie den Grad und prüfen Sie die Antwort; das Schnittbild öffnet sich.
+@damar
+Bildverarbeitung, die oberflächliche Gefäße im Kamerabild deutlicher macht. Zu Schulungszwecken; nicht für Diagnose oder Eingriffe.
+Kanal und Kontrast: Farbkanal, Kontrast und Liniendicke einstellen.
+Licht und Standbild: Licht einschalten, Bild einfrieren und speichern.
+Vergleich: Verstärktes und Originalbild nebeneinander.
+Öffnen Sie die Rückkamera.
+Halten Sie die Kamera senkrecht 10–20 cm über die Haut.
+Stellen Sie Kanal und Kontrast auf das klarste Bild ein.
+@nistagmus
+Zeichnen Sie Augenbewegungen mit der Kamera auf oder öffnen Sie ein Video; über die Irisposition entstehen ein Augenpositionsdiagramm sowie Werte zu schnellen Phasen und der Geschwindigkeit der langsamen Phase.
+Augenpositionsdiagramm: Die Bewegung über die Zeit.
+Messwerte: Schlagfrequenz, schnelle Phasen und Geschwindigkeit der langsamen Phase.
+Aufnahme oder Video: Live-Aufnahme oder Video aus der Mediathek.
+Halten Sie das Telefon 25–35 cm vor das Gesicht, auf Augenhöhe und bei gutem Licht.
+Nehmen Sie bei ruhigem Kopf mindestens 5 Sekunden auf.
+Prüfen Sie Diagramm und Werte und beurteilen Sie sie zusammen mit der klinischen Untersuchung.
+@kirpma
+Zählt spontanes Blinzeln mit der Kamera: Lidschläge pro Minute und Zeit zwischen den Lidschlägen. Hilfreich bei der Beurteilung trockener Augen.
+Lidschlagzählung: Lidschläge pro Minute und Intervall dazwischen.
+Referenzwerte: Mit Quellenangaben.
+Datenschutz: Das Bild wird auf dem Gerät verarbeitet.
+Setzen Sie die Person mit Blick zur Kamera.
+Messen Sie mindestens 2 Minuten.
+Wiederholen Sie unter gleichen Bedingungen und vergleichen Sie.
+@okn
+Nutzen Sie den Bildschirm als optokinetische Trommel: Richtung, Geschwindigkeit und Breite der Streifen einstellen, auf Vollbild schalten und die Antwort beobachten.
+Einstellbare Streifen: Richtung, Geschwindigkeit und Streifenbreite.
+Erwartete Antwort: Richtung der langsamen und schnellen Phase auf dem Bildschirm.
+Vollbild: Das Tablet wie eine Trommel vor den Patienten halten.
+Wählen Sie Richtung und Geschwindigkeit.
+Schalten Sie auf Vollbild und halten Sie das Tablet vor den Patienten.
+Vergleichen Sie die Antwort in beiden Richtungen.
+@worth
+Der Worth-4-Punkte-Test auf dem Bildschirm. Der Patient trägt eine Rot-Grün-Brille und sagt, wie viele Punkte er sieht; die Bedeutung jeder möglichen Antwort wird erklärt.
+Ziel auf dem Bildschirm: Vier Punkte, rot und grün.
+Antworten: Erklärungen zu Fusion, Suppression und Diplopie.
+Entfernung: Für Ferne und Nähe.
+Setzen Sie dem Patienten die Rot-Grün-Brille auf (rotes Glas rechts).
+Fragen Sie, wie viele Punkte er in welchen Farben sieht.
+Wählen Sie die Antwort und lesen Sie die Erklärung.
+@parks
+Hilfe für den Drei-Stufen-Test nach Parks-Bielschowsky, um bei vertikalem Schielen durch Lähmung eines einzelnen Muskels den paretischen Muskel zu finden.
+Drei Schritte: Mit jeder Antwort werden Muskeln ausgeschlossen.
+Visueller Ausschluss: Die acht zyklovertikalen Muskeln verblassen im Schema.
+Hinweise: Wann der Test gilt und wann nicht.
+Wählen Sie, welches Auge in Primärposition höher steht.
+Wählen Sie die Blickrichtung, in der die Abweichung zunimmt.
+Wählen Sie die Reaktion auf Kopfneigung und lesen Sie das Ergebnis.
+@sasilik
+Lernen Sie Abdeck- und Auf-Abdeck-Test am Schema und erklären Sie sie Patienten.
+Tropie und Phorie: Die Augenbewegungen beim Abdecken werden animiert.
+Schritt für Schritt: Welches Auge sich wie bewegt, bei jedem Abdecken erklärt.
+Ausbildung: Für Lernende und Patientenaufklärung.
+Wählen Sie die Art der Abweichung.
+Wechseln Sie das Abdecken zwischen den Augen.
+Beobachten Sie die Bewegungen und lesen Sie die Erklärung.
+@desat
+Rotentsättigungstest: Vergleichen Sie die Sättigung von Rot zwischen beiden Augen oder zwischen den beiden Hälften des Gesichtsfelds.
+Drei Methoden: Einzelziel, zwei Quadrate und Vergleich mit einer Referenz.
+Anwendung: Hinweise zu jeder Methode.
+Subjektiver Vergleich: Bildschirmfarben sind nicht standardisiert; das Ergebnis ist ergänzend.
+Wählen Sie eine Methode.
+Bitten Sie den Patienten, abwechselnd ein Auge abzudecken und das Rot zu vergleichen.
+Notieren Sie die Antwort.
+@iol
+Zeigen Sie Patienten, wie sich verschiedene Intraokularlinsen auf das Sehen auswirken: monofokal, EDOF, trifokal und weitere.
+Entfernung für Entfernung: Schärfe in Ferne, Zwischenbereich und Nähe.
+Nachtansicht: Eine repräsentative Darstellung von Halos und Blendung.
+Vergleich: Neben dem Sehen mit Katarakt und anderen Linsen.
+Wählen Sie den Linsentyp.
+Ändern Sie die Entfernung, um die Ansicht zu zeigen.
+Besprechen Sie die Möglichkeiten nach den Erwartungen des Patienten.
+@defokus
+Zeigen Sie auf einer Sehtafel, wie das Sehen in der gewählten Arbeitsentfernung aussieht, anhand veröffentlichter Defokuskurven verschiedener Intraokularlinsen-Designs.
+Veröffentlichte Daten: Kurven aus offiziellen Unterlagen.
+Entfernung wählen: Die Frontkamera kann den Abstand des Telefons zum Gesicht messen.
+Vergleich: Andere Linsen blass im selben Diagramm.
+Wählen Sie das Linsendesign.
+Wählen Sie die Entfernung oder lassen Sie die Frontkamera messen.
+Prüfen Sie Tafelansicht und Kurve.
+@reksis
+Geschicklichkeitstraining für die Kapsulorhexis. Zeichnen Sie einen zentrierten, geschlossenen Kreis mit Zieldurchmesser; Durchmesser, Rundheit und Dezentrierung werden bewertet.
+Punkte: Von 100 für Durchmesser, Rundheit und Dezentrierung.
+Rückmeldung: Risiken einer kleinen oder nach peripher auslaufenden Rhexis.
+Wiederholen: Mit verschiedenen Zieldurchmessern üben.
+Wählen Sie den Zieldurchmesser.
+Zeichnen Sie den Kreis mit dem Finger oder einem Stift.
+Lesen Sie Punkte und Rückmeldung.
+@indirekt
+Lernen Sie, das umgekehrte, seitenverkehrte Bild der indirekten Ophthalmoskopie zu lesen. Neigen Sie das Telefon, um die Peripherie abzusuchen.
+Umgekehrtes Bild: Das um 180° gedrehte Bild in der Lupe.
+Uhrzeitpositionen: Bezogen auf die Blickrichtung des Untersuchers.
+Übung: Zwischen aufrechtem und umgekehrtem Bild wechseln.
+Öffnen Sie das Werkzeug und wählen Sie einen Bereich.
+Neigen Sie das Telefon, um die Peripherie abzusuchen.
+Finden Sie die tatsächliche Lage der gesehenen Struktur.
+@kamera
+Halten Sie das Telefon ans Okular der Spaltlampe, um Fotos des vorderen Augenabschnitts aufzunehmen. Ausrichtungsring, Zoom, Licht und Fotos mit Auge und Datum.
+Ausrichtung: Ein Ring zur genauen Zentrierung am Okular.
+Aufnahme: Fotos mit Auge und Datum beschriftet.
+Datenschutz: Fotos werden beim Verlassen des Werkzeugs gelöscht; teilen Sie sie, um sie zu behalten.
+Stellen Sie die Spaltlampe zuerst mit dem eigenen Auge scharf.
+Bringen Sie die Telefonkamera mittig ans Okular, etwa 1–2 cm entfernt.
+Nehmen Sie das Foto auf und teilen Sie es, um es zu behalten.
+@cizim
+Zeichnen Sie Befunde mit dem Finger auf ein Hornhaut- oder Fundusschema. Uhrzeitpositionen und nasal–temporal-Markierungen erleichtern die Ortsangabe.
+Farbcodes: Übliche Zeichenfarben stehen bereit.
+Schemata: Hornhaut und Fundus.
+Teilen: Teilen Sie die Zeichnung, um sie zu behalten.
+Wählen Sie das Schema.
+Wählen Sie Farbe und Stärke und zeichnen Sie den Befund.
+Teilen Sie die Zeichnung; fügen Sie keinen Patientennamen hinzu.
+@muayenenotu
+Eine schnelle Untersuchungsnotiz mit Vorlage für Visus, Refraktion, Augeninnendruck sowie Befunde des vorderen und hinteren Augenabschnitts. Als PDF teilen oder drucken.
+Vorlage: Übliche Felder sind vorbereitet.
+PDF: Notiz als PDF teilen oder drucken.
+Auf dem Gerät: Notizen bleiben nur auf diesem Gerät, mit Dateischutz.
+Legen Sie eine neue Notiz an.
+Tragen Sie die Befunde in die Vorlage ein.
+Teilen Sie sie als PDF oder drucken Sie sie.
+@icd
+Suchen Sie ICD-10-Diagnoseschlüssel für Augenerkrankungen. Tippen Sie auf einen Schlüssel, um ihn zu kopieren.
+Suche: Nach Diagnose oder Schlüssel.
+Kapitel: Schlüssel nach Kapiteln geordnet.
+Schnell kopieren: Antippen kopiert in die Zwischenablage.
+Geben Sie die Diagnose oder die ersten Zeichen des Schlüssels ein.
+Suchen Sie den Schlüssel in der Liste.
+Tippen Sie zum Kopieren.
