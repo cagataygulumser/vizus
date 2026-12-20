@@ -16,3 +16,4 @@ Bir kayıt eklenmeden önce: spam değil mi, aynı firma zaten var mı, adres ve
 | 2026-12-16 | optik | Düzeltildi: Platin Lens Optik (Konak). Firma bildirimi ya da firmanın kendi sitesi; kullanıcı onayıyla |
 | 2026-12-16 | optik | Düzeltildi: Poyraz Optik (Fethiye). Firma bildirimi ya da firmanın kendi sitesi; kullanıcı onayıyla |
 | 2026-12-17 | optik | Eklendi: Motto Optik (Bursa/Nilüfer). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
+| 2026-12-20 | optik | Eklendi: Azra Optik (Isparta/Eğirdir). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
