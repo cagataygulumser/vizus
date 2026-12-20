@@ -1,0 +1,200 @@
+@t-renk
+Testes de triagem da visão de cores juntos: triagem vermelho-verde com placas Ishihara originais, leitura de números com placas Stilling, formas para crianças e arranjo de cores D-15.
+Placas originais: Placas históricas de Ishihara e Stilling.
+Para crianças: Círculo, quadrado, triângulo e estrela para quem não sabe ler.
+Arranjo D-15: Painéis padrão e dessaturado; eixo de confusão e intensidade.
+Use uma sala sem reflexos, com luz próxima à do dia.
+Escolha um teste e mostre as placas em ordem.
+Leia o resultado e lembre que é um teste de triagem.
+@t-astigmat
+Triagem de astigmatismo com linhas em forma de relógio. Se algumas linhas parecem mais escuras ou nítidas, é um indício de possível astigmatismo.
+Um olho de cada vez: Cada olho é testado com o outro coberto.
+Direção do relógio: Marque entre quais horas estão as linhas mais escuras.
+Resultado simples: O resultado é escrito em palavras simples.
+Olhe para a tela a cerca de 1–1,5 metro, com boa luz.
+Cubra um olho e olhe para o centro do relógio; depois repita com o outro olho.
+Marque as linhas que parecem diferentes e leia o resultado.
+@t-amsler
+Grade de Amsler para a mácula. Olhando para o ponto central, marque os quadrados que parecem ondulados, apagados ou ausentes.
+Um olho de cada vez: Com óculos de leitura, um olho coberto.
+Marcação: Marque com o dedo as áreas distorcidas na grade.
+Acompanhamento: Salve o resultado e compare ao longo do tempo.
+Segure na distância de leitura, com boa luz.
+Cubra um olho e olhe para o ponto central.
+Marque os quadrados diferentes e repita com o outro olho.
+@t-keskinlik
+Triagem da visão de longe com o E direcional. A câmera frontal mede a distância e a letra muda de tamanho conforme a pessoa se aproxima ou se afasta.
+Distância automática: Não é preciso ajustar a distância.
+Direção: Marque com as setas para onde apontam as hastes do E.
+Um olho de cada vez: Olho direito e esquerdo, em sequência.
+Fixe o aparelho na altura dos olhos e afaste-se cerca de 1–2 metros.
+Cubra um olho e marque a direção do E.
+Repita com o outro olho e leia o resultado.
+@t-sesli
+Diga em voz alta o número na tela; a câmera frontal mede a distância e o tamanho do número se ajusta. Uma triagem visual sem tocar na tela.
+Resposta por voz: O microfone ouve o número; se não estiver disponível, responda tocando.
+Medição de distância: A câmera frontal mede a distância do rosto.
+Controle remoto: Um segundo celular pode servir de controle.
+Apoie o aparelho na altura dos olhos e afaste-se.
+Cubra um olho e diga o número que aparece.
+Repita com o outro olho e leia o resultado.
+@t-yakin
+Um cartão de leitura de perto que ajusta o texto à distância de leitura. Escolha a distância ou deixe a câmera frontal medir.
+Tamanho pela distância: O texto muda de tamanho conforme o aparelho se aproxima ou se afasta.
+Valores das linhas: É mostrado o valor aproximado de cada linha (como 6/12).
+Com ou sem óculos: Se tiver óculos de leitura, teste com eles.
+Escolha a distância de leitura ou ative o modo automático.
+Segure o aparelho a uma distância confortável de leitura.
+Marque a menor linha que consegue ler.
+@t-kontrast
+As letras ficam mais claras passo a passo; a letra mais clara que você consegue identificar dá uma ideia da sensibilidade ao contraste.
+Letras que esmaecem: O contraste diminui a cada nível.
+Resposta simples: Escolha a letra que vê; toque em "Não consigo ver" quando não conseguir.
+Condições certas: Recomenda-se tela clara e ambiente bem iluminado.
+Aumente o brilho da tela e segure o aparelho à distância do braço (cerca de 50 cm), na altura dos olhos.
+Escolha a letra que vê.
+Quando não conseguir identificar, termine e leia o resultado.
+@t-duokrom
+Ver se as letras ficam mais nítidas no fundo vermelho ou no verde dá uma ideia do equilíbrio da receita.
+Fundo vermelho-verde: Letras em duas cores, lado a lado.
+Um olho de cada vez: Testado com um olho coberto.
+Explicação: Uma nota curta sobre o que um lado mais nítido pode significar.
+De óculos, olhe para a tela a alguns metros.
+Cubra um olho e escolha qual lado parece mais nítido.
+Repita com o outro olho.
+@t-kornokta
+Todo olho tem um pequeno ponto cego onde sai o nervo óptico. Esta experiência permite perceber seu próprio ponto cego cobrindo um olho e aproximando-se da tela.
+Experiência simples: Olhando para a cruz, o círculo ao lado desaparece na distância certa.
+Educativo: Por que o ponto cego existe e por que é totalmente normal.
+Um olho de cada vez: Experimente com os dois olhos.
+Cubra o olho esquerdo e olhe para a cruz com o olho direito.
+Sem desviar o olhar, aproxime-se e afaste-se devagar da tela.
+Note o momento em que o círculo desaparece; repita com o outro olho.
+@t-baskin
+Descubra qual é o seu olho dominante com dois métodos simples: o triângulo com as mãos e o dedo apontado.
+Dois métodos: Com um alvo pequeno a 3–5 metros, explicados passo a passo com desenhos.
+Resultado: Dominância do olho direito ou esquerdo; teste o outro método para confirmar.
+Por que importa: A dominância ocular é usada em fotografia, tiro e no planejamento de monovisão.
+Escolha um alvo pequeno à distância (uma tomada, maçaneta ou relógio).
+Com os dois olhos abertos, alinhe o alvo com as mãos ou o dedo e feche um olho de cada vez.
+Marque com qual olho aberto o alvo permanece no lugar.
+@t-ardil
+Uma experiência de pós-imagem em cores opostas: olhe 25 segundos para o ponto no centro de uma imagem colorida; depois, na área branca, surge uma imagem em cores opostas.
+Experiência de cores: Uma forma divertida de mostrar como o olho percebe as cores.
+Várias imagens: Repita com um coração, um arco-íris e outras imagens.
+Educativo: Uma explicação curta de por que a pós-imagem aparece.
+Olhe para o ponto central tentando não piscar.
+Quando o tempo acabar, observe a imagem que surge na área branca.
+Leia a explicação e experimente outra imagem.
+@t-siralama
+Ordene as pastilhas coloridas pela tonalidade. Pontuado no formato D-15 usado em clínicas.
+Jogo de ordenação: Arraste as pastilhas para colocá-las em ordem.
+Pontuação D-15: Eixo de confusão e intensidade são calculados.
+Apenas triagem: O resultado é interpretado por um oftalmologista.
+Comece pela pastilha de referência.
+Ordene escolhendo a tonalidade mais próxima.
+Analise o resultado e o diagrama.
+@t-yarisma
+Um quiz de saúde ocular: mitos, anatomia, óculos e lentes, com um banco de 40 perguntas.
+Divertido: Para clientes na sala de espera ou para estudantes.
+Com explicações: A resposta certa de cada pergunta, explicada de forma breve.
+Pontuação: Seu total no final.
+Comece o quiz.
+Responda às perguntas.
+Leia as explicações e veja sua pontuação.
+@t-kuru
+Um questionário curto sobre sintomas de olho seco. A frequência dos sintomas é convertida em uma pontuação.
+Perguntas curtas: Respondidas pensando na última semana.
+Pontuação: Uma ideia do nível dos sintomas.
+Informação: Uma nota simples sobre quando procurar um oftalmologista.
+Responda às perguntas em ordem.
+Veja sua pontuação.
+Leia a nota do resultado.
+@t-yorgunluk
+Um questionário de fadiga ocular digital que dá uma pontuação com base no uso de telas e nos sintomas.
+Sintomas e hábitos: As perguntas cobrem queixas e hábitos de tela.
+Pontuação: Uma ideia do nível de fadiga.
+Dicas: Dicas curtas para os olhos diante da tela.
+Responda às perguntas.
+Veja sua pontuação.
+Leia as dicas.
+@t-miyopi
+Dá uma ideia do nível de risco de miopia de uma criança com base na idade, histórico familiar e hábitos diários.
+Para os pais: Perguntas simples e resultado claro.
+Hábitos: Tempo ao ar livre, atividades de perto e telas.
+Informação: Não substitui um exame; lembra da importância das consultas regulares.
+Respondam às perguntas junto com os pais.
+Veja o nível de risco.
+Compartilhe a nota do resultado com os pais.
+@t-glokom
+O glaucoma muitas vezes não dá sintomas. Este questionário verifica fatores de risco conhecidos com perguntas curtas.
+Fatores de risco: Idade, histórico familiar e outros fatores.
+Resultado simples: Uma ideia do nível de risco.
+Lembrete: Por que os exames oftalmológicos regulares são importantes.
+Responda às perguntas.
+Veja o resultado.
+Anote quando fazer um exame oftalmológico.
+@t-gece
+Um questionário curto sobre ofuscamento por faróis ao dirigir à noite.
+Visão noturna: Dificuldades no escuro e com faróis.
+Pontuação: O nível das queixas.
+Informação: Uma nota curta sobre lentes para direção e exames.
+Responda às perguntas.
+Veja sua pontuação.
+Leia a nota do resultado.
+@t-alerji
+Um questionário de alergia ocular sobre coceira, lacrimejamento e queixas sazonais.
+Sintomas: Coceira, vermelhidão e lacrimejamento.
+Estação: Quando as queixas pioram.
+Informação: O resultado não é um diagnóstico.
+Responda às perguntas.
+Veja sua pontuação.
+Leia a nota do resultado.
+@t-lens
+Verifica a higiene das lentes de contato e hábitos que aumentam o risco de infecção.
+Hábitos: Tempo de uso, limpeza e contato com água.
+Comportamentos de risco: Quais hábitos devem mudar.
+Informação: Dicas curtas para usuários de lentes.
+Responda às perguntas.
+Veja o resultado.
+Compartilhe as dicas com o usuário de lentes.
+@t-okuma
+Um questionário sobre queixas de visão de perto depois dos 40 anos.
+Visão de perto: Queixas ao ler, usar o celular e telas.
+Pontuação: Uma ideia do nível das queixas.
+Informação: Uma nota simples sobre opções de correção para perto.
+Responda às perguntas.
+Veja sua pontuação.
+Leia a nota do resultado.
+@t-diyabet
+Uma verificação curta que lembra pessoas com diabetes de quando o exame de retina está na hora.
+Acompanhamento: Data do último exame oftalmológico e tempo de diabetes.
+Lembrete: Uma ideia de quando é o próximo exame.
+Linguagem simples: Fácil de acompanhar para pacientes e familiares.
+Responda às perguntas.
+Veja o resultado.
+Anote a data do exame.
+@t-uv
+Verifica quanta luz UV seus olhos recebem e seus hábitos de proteção.
+Exposição: Tempo ao ar livre e ambiente.
+Proteção: Hábitos de óculos de sol e chapéu.
+Dicas: Notas curtas sobre a escolha de óculos de sol.
+Responda às perguntas.
+Veja o resultado.
+Leia as dicas.
+@t-ergonomi
+Uma lista que pontua sua mesa, tela e iluminação do ponto de vista dos olhos.
+Posição da tela: Distância, altura e ângulo.
+Luz: Reflexos e iluminação do ambiente.
+Pontuação e dicas: Notas curtas sobre o que você pode mudar.
+Percorra a lista no seu local de trabalho.
+Veja sua pontuação.
+Ajuste seu espaço com base nas dicas.
+@t-muayene
+Mostra o intervalo recomendado para exames oftalmológicos por idade e risco.
+Por idade: Intervalos recomendados de crianças a adultos.
+Risco: Diabetes, histórico familiar e outros fatores.
+Resultado simples: Um prazo sugerido para o próximo exame.
+Informe idade e situação.
+Veja o intervalo recomendado.
+Anote quando o exame está previsto.

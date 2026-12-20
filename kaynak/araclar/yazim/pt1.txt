@@ -1,0 +1,176 @@
+@studyo
+Mostre a lente em vez de descrevê-la. Compare tratamentos, espessura, as zonas de uma lente progressiva, lentes coloridas e fotossensíveis ao vivo na tela.
+Tratamentos lado a lado: Mostre a diferença visível entre antirreflexo, filtro de luz azul e outros tratamentos em uma só cena, arrastando a alça amarela.
+Progressivas e ocupacionais: Mostre as zonas de longe, intermediária e perto, corredores estreitos e largos, em uma cena de escritório com tela e texto.
+Cores e fotossensíveis: Cinza, marrom, verde e cores, além de uma animação da lente fotossensível escurecendo.
+Abra a ferramenta e escolha um tema: tratamentos, espessura, progressivas ou cores.
+Vire o tablet para o cliente e mudem juntos a cena e as opções.
+Compartilhe um resumo da escolha com o cliente.
+@simulator
+Informe a receita e a armação para ver a posição da lente na armação, DP e altura de montagem, o prisma criado pelo descentramento e a espessura da borda em uma só tela.
+Efeito prismático: Ao mover o centro óptico, o prisma é calculado pela regra de Prentice, considerando cilindro e eixo.
+Espessura da borda: Veja a borda mais fina e a mais grossa, com valores aproximados por índice.
+Layout progressivo: Mostre as zonas da lente progressiva dentro da armação conforme a altura de montagem.
+Informe a receita, a DP e o tamanho da armação.
+Mova a lente dentro da armação; prisma e espessura se atualizam na hora.
+Salve o resultado ou adicione à ficha do cliente.
+@musteridosya
+Registre receitas, medidas e pedidos por cliente. Acompanhe o status do pedido, receba um lembrete na data de entrega e prepare um PDF para o cliente.
+Cadastro de clientes e receitas: Nome, contato, receita, medidas e detalhes opcionais em uma só ficha.
+Acompanhamento de pedidos: Siga cada pedido pelas etapas e guarde a data de entrega com lembrete.
+Salvo no aparelho: Os registros ficam só no seu aparelho, com proteção de arquivos.
+Adicione um cliente e informe a receita e as medidas.
+Abra um pedido e atualize o status passo a passo.
+Na entrega, prepare um PDF para o cliente ou exporte seus registros.
+@kalinlikkarsi
+Mostre lado a lado quão grossa e pesada a mesma receita ficará nos índices 1.50, 1.60, 1.67 e 1.74. O cliente vê a diferença com os próprios olhos.
+Índices lado a lado: Espessura de borda e centro e diferença aproximada de peso em um olhar.
+Esférica e asférica: Compare o efeito do desenho asférico na espessura.
+Pela armação: Informe o tamanho da armação e a DP para calcular também o descentramento e o diâmetro mínimo da lente.
+Informe a receita; se quiser, adicione o tamanho da armação e a DP.
+Compare os índices lado a lado.
+Vire a tela para o cliente e escolham juntos.
+@pdolcer
+Meça DP, altura de montagem e os ângulos de uso da armação com a câmera enquanto o cliente usa os óculos. A orientação por voz ajuda a levar a câmera à altura dos olhos.
+DP e altura de montagem: As marcas de pupila, ponte e base da lente podem ser corrigidas após a foto.
+Ângulos de uso: Ajuda com ângulo pantoscópico, curvatura da armação e distância ao vértice.
+Escala: Em aparelhos com Face ID a escala vem do sensor de profundidade da câmera frontal; com a câmera traseira você informa a largura da armação.
+Ajuste a armação no rosto do cliente e segure o celular em pé, na altura dos olhos.
+O cliente olha para a câmera; a foto é tirada automaticamente quando alinhada.
+Confira as marcas, corrija se necessário e salve o resultado.
+@tarayici
+Obtenha o formato da lente a partir de uma foto frontal da armação. Informe o tamanho e a receita para ver a espessura da lente em 3D, em um modelo de cabeça.
+Formato pela foto: Toque na abertura da lente; o contorno é traçado e pode ser corrigido à mão.
+Mapa de espessura: A espessura da borda em cada ponto, mostrada em cores.
+Prévia 3D: Gire o resultado com a armação e o modelo de cabeça para ver de todos os ângulos.
+Coloque a armação sobre um fundo liso, de uma só cor e contrastante, e fotografe de frente.
+Toque na abertura da lente e informe o tamanho e a receita.
+Analise a espessura e a vista 3D com o cliente.
+@deneme
+Escolha modelo, cor e tamanho; a armação aparece no seu rosto na câmera frontal em tamanho próximo do real. Vire a cabeça para ver como ficam as hastes.
+Tamanho próximo do real: A armação fica no rosto no tamanho escolhido.
+Ângulos: Ajuste a inclinação da armação para mudar como ela assenta no rosto.
+Privacidade: A imagem não sai do aparelho; só é salva se você tirar e compartilhar uma foto.
+Abra a ferramenta e escolha modelo, cor e tamanho da armação.
+Segure o celular na altura do rosto, a cerca de um braço de distância.
+Vire a cabeça para os lados e tire uma foto do visual que gostar.
+@gorus
+Mostre com imagens representativas como a visão pode mudar com miopia, hipermetropia, astigmatismo, catarata, glaucoma e outras condições.
+Condição por condição: Como surge o borrão ou a perda de visão, com explicação simples para cada condição.
+Lado a lado: Mostre a visão normal e a afetada na mesma cena.
+Compartilhar: Compartilhe a imagem comparativa com o cliente ou paciente.
+Escolha a condição que deseja mostrar.
+Mude a intensidade para mostrar a diferença.
+Compartilhe a imagem se necessário.
+@miyopikontrol
+Tudo sobre lentes de controle de miopia em um só lugar: explique as tecnologias aos pais, faça uma breve verificação dos hábitos da criança, siga a adaptação passo a passo e mantenha uma ficha de acompanhamento.
+Apresente as lentes: Tecnologias como DIMS, HALT, CARE e DOT lado a lado, com diagramas.
+Assistente de adaptação: Uma lista de armação, medidas, ajuste e entrega, que termina com um relatório.
+Acompanhamento e página para os pais: Guarde por data os valores informados pelo médico e receba lembretes de consulta.
+Mostre aos pais as lentes e como são usadas.
+Escolha a armação e conclua medidas e entrega com o assistente.
+Abra uma ficha de acompanhamento e adicione os valores do médico a cada consulta.
+@mksimulator
+Mostra a zona central nítida e a zona de tratamento de uma lente de controle de miopia na armação informada, em 2D e 3D, e lista os pontos de atenção.
+Pela armação: Informe o tamanho da armação e a posição da pupila para ver como as zonas ficam na armação.
+Nota de adequação: Uma avaliação curta como "parece adequada", "verifique estes pontos" ou "não parece adequada".
+2D e 3D: As zonas da lente em um desenho e em uma vista 3D que pode ser girada.
+Escolha o desenho da lente.
+Informe o tamanho da armação e a posição da pupila.
+Analise a avaliação e o desenho; decida no final com uma verificação com os óculos no rosto.
+@mavi
+Mostre na tela a diferença que uma lente com filtro de luz azul faz. O cliente compara as vistas com e sem filtro lado a lado.
+Lado a lado: Arraste a alça amarela para comparar com e sem filtro.
+Cenas de tela: Cenas de uso de computador e celular.
+Explicação simples: O que o filtro faz, em palavras que o cliente entende.
+Escolha uma cena.
+Arraste a alça para mostrar a diferença.
+Responda às dúvidas do cliente com o texto explicativo.
+@surucu
+Mostre com cenas representativas o ofuscamento dos faróis à noite e o efeito das lentes para direção no contraste.
+Estrada à noite: Como o ofuscamento e os reflexos dos faróis afetam a visão.
+Comparação: Lentes com e sem tratamento lado a lado na mesma cena.
+Contraste: A diferença ao entardecer e na chuva.
+Escolha uma cena.
+Arraste a alça para comparar as lentes.
+Converse sobre os hábitos de direção do cliente e escolham juntos.
+@polarize
+Mostre em segundos, usando a tela, se um óculos de sol é realmente polarizado. Uma tela que escurece quando os óculos giram 90 graus à frente dela é típica de um filtro polarizador.
+Teste rápido: Abra a tela branca de teste e gire os óculos à frente dela.
+Explique o resultado: Notas curtas sobre o que significa escurecer, mudar de cor ou não mudar.
+Comparação: Mostre uma lente comum e uma polarizada lado a lado.
+Abra a tela branca de teste.
+Segure os óculos à frente da tela e gire-os devagar 90 graus.
+Veja se a tela escurece; repita em outra tela para confirmar.
+@yuzsekli
+Explique quais formatos de armação podem equilibrar um formato de rosto. Algumas perguntas curtas definem o formato do rosto e mostram formatos adequados.
+Formatos de rosto: Sugestões de armação para rosto oval, redondo, quadrado, coração e outros.
+Explicação visual: Formatos adequados e os que exigem cuidado, em desenhos.
+Com o cliente: Vire a tela e escolham juntos.
+Definam juntos o formato do rosto do cliente.
+Vejam os formatos de armação sugeridos.
+Passem juntos para os modelos adequados da loja.
+@guneskat
+Escolha o óculos de sol certo para cada uso: direção, praia, neve, cidade, esporte ou crianças. Categoria 0–4, cores e tratamentos, teste de polarização e opções com grau, tudo junto.
+Escolha por uso: A categoria, cor e tratamento certos para cada uso.
+Cores e tratamentos: Veja a mesma paisagem com lentes cinza, marrom, verde, polarizadas e espelhadas.
+Lista de verificação: Revise com o cliente etiqueta, UV, CE, qualidade da lente e armação.
+Escolha o uso do cliente.
+Compare as categorias e cores sugeridas.
+Faça o teste de polarização se necessário e complete a lista.
+@formuller
+Informe a receita uma vez; transposição, vértice, equivalente esférico, descentramento, espessura e prisma aparecem na hora logo abaixo.
+Uma tela: Cálculos ópticos comuns a partir da mesma receita.
+Veja a fórmula: Toque em um resultado para ver a fórmula e os passos.
+Com a armação: Informe a DP e o tamanho da armação para calcular descentramento e espessura.
+Informe a receita.
+Adicione a DP e o tamanho da armação se necessário.
+Toque em um resultado para ver a fórmula e a explicação.
+@lensmetre
+Estime o grau de uma lente de óculos, para treinamento, com a câmera e uma grade de pontos. A grade fica em uma segunda tela ou em papel impresso em escala 100%.
+Leitura automática: O resultado aparece quando a lente fica estável no meio da grade.
+Tela ou papel: Abra a grade em outro aparelho ou imprima e confira a escala com uma régua.
+Para treinamento: Para lentes monofocais; confirme sempre o resultado com um lensômetro.
+Abra a grade em uma segunda tela ou imprima.
+Meça primeiro sem óculos e depois leve a lente ao centro, entre o celular e a grade.
+Veja o resultado quando a leitura estabilizar; meça de novo para a outra lente.
+@cerceve
+Explique com um desenho o que significam números como 52□18-140 na haste ou na ponte de uma armação.
+Sistema boxing: Largura da lente, ponte e comprimento da haste em um desenho.
+Medida B e diâmetro: Para que servem os valores que não vêm impressos na armação.
+Explique ao cliente: Vire a tela e mostre com explicações simples.
+Informe os três números da armação.
+Veja o desenho e as explicações.
+Se quiser, adicione a medida B.
+@receteoku
+Aprenda o que significam ESF, CIL, EIXO, ADIÇÃO e prisma em uma receita e pratique a escrita de receitas.
+Valor por valor: O significado de cada campo em palavras simples.
+Prática: Perguntas sobre ler e escrever corretamente uma receita.
+Transposição: Alterne entre a notação de cilindro positivo e negativo.
+Informe uma receita ou escolha um exemplo.
+Leia as explicações.
+Resolva as perguntas de prática.
+@lenskutu
+Explique o que significam BC, DIA, PWR, CYL e AX na caixa de uma lente de contato, em uma caixa 3D sem marca que pode ser girada.
+Caixa 3D: Gire a caixa com o dedo e toque no rótulo iluminado.
+Explicação simples: O que cada valor significa, curto e claro.
+Sem marca: A caixa é ilustrativa e não pertence a nenhuma marca.
+Gire a caixa.
+Toque no rótulo que quer entender.
+Leia a explicação com o cliente.
+@mesafe
+Meça com a câmera frontal sua distância de trabalho até o celular, livro ou computador e compare com a faixa usual para essa tarefa.
+Medição pela câmera: Segure o aparelho como de costume; a câmera frontal mede a distância.
+Por tarefa: Escolha celular, livro, tablet ou computador.
+Privacidade: A imagem não sai do aparelho e não é salva.
+Escolha para o que está medindo.
+Segure o aparelho na sua postura habitual.
+Leia o resultado; lembre que é uma medida aproximada.
+@anizo
+Quando os dois olhos têm receitas diferentes, calcule a diferença de tamanho de imagem criada pelas lentes e o prisma vertical ao olhar para baixo.
+Diferença de tamanho de imagem: Uma porcentagem aproximada, usando distância ao vértice e dados da lente.
+Prisma vertical: A diferença ao ler abaixo dos centros ópticos.
+Desenho: Um desenho ampliado para ver a diferença com facilidade.
+Informe a receita dos dois olhos.
+Mude a distância ao vértice e o ponto de leitura se necessário.
+Analise o resultado e a explicação.

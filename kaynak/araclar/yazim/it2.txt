@@ -1,0 +1,200 @@
+@t-renk
+Test di screening della visione dei colori insieme: screening rosso-verde con tavole Ishihara originali, lettura di numeri con tavole Stilling, forme per bambini e ordinamento dei colori D-15.
+Tavole originali: Tavole storiche di Ishihara e Stilling.
+Per bambini: Cerchio, quadrato, triangolo e stella per chi non sa leggere.
+Ordinamento D-15: Pannelli standard e desaturati; asse di confusione e gravità.
+Usa una stanza senza riflessi, con luce simile a quella diurna.
+Scegli un test e mostra le tavole in ordine.
+Leggi il risultato e ricorda che è un test di screening.
+@t-astigmat
+Screening dell'astigmatismo con linee a quadrante d'orologio. Se alcune linee sembrano più scure o nitide, è un indizio di possibile astigmatismo.
+Un occhio alla volta: Ogni occhio è testato con l'altro coperto.
+Direzione oraria: Segna tra quali ore si trovano le linee più scure.
+Risultato semplice: Il risultato è scritto con parole semplici.
+Guarda lo schermo da circa 1–1,5 metri, con buona luce.
+Copri un occhio e guarda il centro del quadrante, poi ripeti con l'altro occhio.
+Segna le linee che sembrano diverse e leggi il risultato.
+@t-amsler
+Griglia di Amsler per la macula. Guardando il punto centrale, segna i quadrati che appaiono ondulati, sbiaditi o mancanti.
+Un occhio alla volta: Con gli occhiali da lettura, un occhio coperto.
+Segnalazione: Segna con il dito le aree distorte sulla griglia.
+Controlli: Salva il risultato e confrontalo nel tempo.
+Tienila alla distanza di lettura, con buona luce.
+Copri un occhio e guarda il punto centrale.
+Segna i quadrati diversi e ripeti con l'altro occhio.
+@t-keskinlik
+Screening della visione da lontano con la E direzionale. La fotocamera frontale misura la distanza e la lettera cambia dimensione quando la persona si avvicina o si allontana.
+Distanza automatica: Non serve impostare la distanza.
+Direzione: Segna con le frecce dove puntano le stanghette della E.
+Un occhio alla volta: Occhio destro e sinistro a turno.
+Fissa il dispositivo all'altezza degli occhi e allontanati di circa 1–2 metri.
+Copri un occhio e segna la direzione della E.
+Ripeti con l'altro occhio e leggi il risultato.
+@t-sesli
+Di' ad alta voce la cifra sullo schermo; la fotocamera frontale misura la distanza e la dimensione della cifra si adatta. Uno screening visivo senza toccare lo schermo.
+Risposta vocale: Il microfono ascolta la cifra; se non è disponibile, rispondi toccando.
+Misura della distanza: La fotocamera frontale misura quanto è lontano il viso.
+Telecomando: Un secondo telefono può fare da telecomando.
+Appoggia il dispositivo all'altezza degli occhi e allontanati.
+Copri un occhio e di' la cifra che appare.
+Ripeti con l'altro occhio e leggi il risultato.
+@t-yakin
+Una tavola di lettura da vicino che adatta il testo alla distanza di lettura. Scegli la distanza o lascia che la misuri la fotocamera frontale.
+Dimensione in base alla distanza: Il testo cambia dimensione quando il dispositivo si avvicina o si allontana.
+Valori delle righe: È mostrato il valore approssimativo di ogni riga (come 6/12).
+Con o senza occhiali: Se hai occhiali da lettura, prova con quelli.
+Scegli la distanza di lettura o attiva la modalità automatica.
+Tieni il dispositivo a una distanza di lettura comoda.
+Segna la riga più piccola che riesci a leggere.
+@t-kontrast
+Le lettere diventano sempre più chiare; la lettera più tenue che riesci a riconoscere dà un'idea della sensibilità al contrasto.
+Lettere che sbiadiscono: Il contrasto cala a ogni livello.
+Risposta semplice: Scegli la lettera che vedi; tocca "Non la vedo" quando non ci riesci.
+Condizioni giuste: Si consigliano schermo luminoso e stanza ben illuminata.
+Alza la luminosità e tieni il dispositivo a distanza di braccio (circa 50 cm), all'altezza degli occhi.
+Scegli la lettera che vedi.
+Quando non riesci a riconoscerla, termina e leggi il risultato.
+@t-duokrom
+Vedere se le lettere sono più nitide sullo sfondo rosso o su quello verde dà un'idea dell'equilibrio della prescrizione.
+Sfondo rosso-verde: Lettere su due colori affiancati.
+Un occhio alla volta: Test con un occhio coperto.
+Spiegazione: Una breve nota su cosa può significare un lato più nitido.
+Con gli occhiali, guarda lo schermo da qualche metro.
+Copri un occhio e scegli il lato più nitido.
+Ripeti con l'altro occhio.
+@t-kornokta
+Ogni occhio ha una piccola macchia cieca dove esce il nervo ottico. Questo esperimento ti fa notare la tua coprendo un occhio e avvicinandoti allo schermo.
+Esperimento semplice: Guardando la croce, il cerchio accanto scompare alla distanza giusta.
+Didattico: Perché esiste la macchia cieca e perché è del tutto normale.
+Un occhio alla volta: Prova con entrambi gli occhi.
+Copri l'occhio sinistro e guarda la croce con il destro.
+Senza distogliere lo sguardo, avvicinati e allontanati lentamente dallo schermo.
+Nota il momento in cui il cerchio scompare; ripeti con l'altro occhio.
+@t-baskin
+Scopri qual è il tuo occhio dominante con due metodi semplici: il triangolo con le mani e il dito puntato.
+Due metodi: Con un piccolo bersaglio a 3–5 metri, spiegati passo per passo con disegni.
+Risultato: Dominanza dell'occhio destro o sinistro; prova l'altro metodo per conferma.
+Perché conta: La dominanza oculare si usa in fotografia, nel tiro e nella pianificazione della monovisione.
+Scegli un piccolo bersaglio lontano (una presa, una maniglia o un orologio).
+Con entrambi gli occhi aperti, allinea il bersaglio con le mani o il dito, poi chiudi un occhio alla volta.
+Segna con quale occhio aperto il bersaglio resta al suo posto.
+@t-ardil
+Un esperimento di immagine consecutiva a colori opposti: guarda per 25 secondi il punto al centro di un'immagine colorata; poi sull'area bianca appare un'immagine a colori opposti.
+Esperimento sui colori: Un modo divertente per mostrare come l'occhio percepisce i colori.
+Più immagini: Ripeti con un cuore, un arcobaleno e altre immagini.
+Didattico: Una breve spiegazione del perché compare l'immagine consecutiva.
+Guarda il punto centrale cercando di non battere le palpebre.
+Allo scadere del tempo, osserva l'immagine che compare sull'area bianca.
+Leggi la spiegazione e prova un'altra immagine.
+@t-siralama
+Ordina le pastiglie colorate per tonalità. Punteggio nello schema D-15 usato negli studi clinici.
+Gioco di ordinamento: Trascina le pastiglie per metterle in ordine.
+Punteggio D-15: Si calcolano asse di confusione e gravità.
+Solo screening: Il risultato è interpretato da un oculista.
+Parti dalla pastiglia di riferimento.
+Ordina scegliendo la tonalità più vicina.
+Esamina il risultato e il diagramma.
+@t-yarisma
+Un quiz sulla salute degli occhi: falsi miti, anatomia, occhiali e lenti, da un archivio di 40 domande.
+Divertente: Per i clienti in sala d'attesa o per gli studenti.
+Con spiegazioni: La risposta giusta a ogni domanda, spiegata in breve.
+Punteggio: Il tuo totale alla fine.
+Inizia il quiz.
+Rispondi alle domande.
+Leggi le spiegazioni e guarda il punteggio.
+@t-kuru
+Un breve questionario sui sintomi di occhio secco. La frequenza dei sintomi è trasformata in un punteggio.
+Domande brevi: Si risponde pensando all'ultima settimana.
+Punteggio: Un'idea del livello dei sintomi.
+Informazione: Una nota semplice su quando rivolgersi a un oculista.
+Rispondi alle domande in ordine.
+Guarda il punteggio.
+Leggi la nota sul risultato.
+@t-yorgunluk
+Un questionario sull'affaticamento visivo digitale che dà un punteggio in base all'uso degli schermi e ai sintomi.
+Sintomi e abitudini: Le domande riguardano disturbi e abitudini davanti allo schermo.
+Punteggio: Un'idea del livello di affaticamento.
+Consigli: Brevi consigli per gli occhi davanti allo schermo.
+Rispondi alle domande.
+Guarda il punteggio.
+Leggi i consigli.
+@t-miyopi
+Dà un'idea del livello di rischio di miopia di un bambino in base a età, familiarità e abitudini quotidiane.
+Per i genitori: Domande semplici e risultato chiaro.
+Abitudini: Tempo all'aperto, attività da vicino e schermi.
+Informazione: Non sostituisce una visita; ricorda l'importanza dei controlli regolari.
+Rispondete alle domande insieme al genitore.
+Guarda il livello di rischio.
+Condividi la nota sul risultato con il genitore.
+@t-glokom
+Il glaucoma spesso non dà sintomi. Questo questionario verifica con domande brevi i fattori di rischio noti.
+Fattori di rischio: Età, familiarità e altri fattori.
+Risultato semplice: Un'idea del livello di rischio.
+Promemoria: Perché le visite oculistiche regolari sono importanti.
+Rispondi alle domande.
+Guarda il risultato.
+Annota quando fare una visita oculistica.
+@t-gece
+Un breve questionario sull'abbagliamento dei fari quando si guida di notte.
+Visione notturna: Difficoltà al buio e con i fari.
+Punteggio: Il livello dei disturbi.
+Informazione: Una breve nota su lenti da guida e visite.
+Rispondi alle domande.
+Guarda il punteggio.
+Leggi la nota sul risultato.
+@t-alerji
+Un questionario sull'allergia oculare che riguarda prurito, lacrimazione e disturbi stagionali.
+Sintomi: Prurito, arrossamento e lacrimazione.
+Stagione: Quando i disturbi peggiorano.
+Informazione: Il risultato non è una diagnosi.
+Rispondi alle domande.
+Guarda il punteggio.
+Leggi la nota sul risultato.
+@t-lens
+Verifica l'igiene delle lenti a contatto e le abitudini che aumentano il rischio di infezione.
+Abitudini: Tempo di utilizzo, pulizia e contatto con l'acqua.
+Comportamenti a rischio: Quali abitudini cambiare.
+Informazione: Brevi consigli per chi porta lenti.
+Rispondi alle domande.
+Guarda il risultato.
+Condividi i consigli con chi porta le lenti.
+@t-okuma
+Un questionario sui disturbi della visione da vicino dopo i 40 anni.
+Visione da vicino: Disturbi con lettura, telefono e schermi.
+Punteggio: Un'idea del livello dei disturbi.
+Informazione: Una nota semplice sulle soluzioni per il vicino.
+Rispondi alle domande.
+Guarda il punteggio.
+Leggi la nota sul risultato.
+@t-diyabet
+Un breve controllo che ricorda alle persone con diabete quando è il momento della visita della retina.
+Controlli: Data dell'ultima visita oculistica e da quanto tempo c'è il diabete.
+Promemoria: Un'idea di quando è prevista la prossima visita.
+Linguaggio semplice: Facile da seguire per pazienti e familiari.
+Rispondi alle domande.
+Guarda il risultato.
+Annota la data della visita.
+@t-uv
+Verifica quanta luce UV ricevono i tuoi occhi e le tue abitudini di protezione.
+Esposizione: Tempo all'aperto e ambiente.
+Protezione: Abitudini con occhiali da sole e cappello.
+Consigli: Brevi note sulla scelta degli occhiali da sole.
+Rispondi alle domande.
+Guarda il risultato.
+Leggi i consigli.
+@t-ergonomi
+Una lista che valuta scrivania, schermo e illuminazione dal punto di vista degli occhi.
+Posizione dello schermo: Distanza, altezza e angolo.
+Luce: Riflessi e illuminazione della stanza.
+Punteggio e consigli: Brevi note su cosa puoi cambiare.
+Scorri la lista nel tuo posto di lavoro.
+Guarda il punteggio.
+Modifica la postazione in base ai consigli.
+@t-muayene
+Mostra l'intervallo consigliato per la visita oculistica in base a età e rischio.
+Per età: Intervalli consigliati dai bambini agli adulti.
+Rischio: Diabete, familiarità e altri fattori.
+Risultato semplice: Un tempo suggerito per la prossima visita.
+Inserisci età e situazione.
+Guarda l'intervallo consigliato.
+Annota quando è prevista la visita.

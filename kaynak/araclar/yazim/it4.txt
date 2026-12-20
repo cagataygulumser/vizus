@@ -1,0 +1,248 @@
+@kitap
+Una guida pratica per ottici e studenti, dentro l'app: 18 capitoli e appendici, domande a fine capitolo, liste di controllo e strumenti di lettura.
+Lettore: Temi giorno, seppia e notte, carattere e interlinea regolabili.
+Note ed evidenziazioni: Segnalibri, note ed evidenziazioni in un unico posto.
+Quiz di capitolo: Un quiz di 10 domande alla fine di ogni capitolo.
+Apri il libro; indice e Capitolo 1 sono gratuiti.
+Prendi note ed evidenzia mentre leggi.
+Fai il quiz a fine capitolo.
+@anatomi
+Impara l'anatomia dell'occhio mettendo le parti al posto giusto.
+Trascina e rilascia: Porta le parti al posto giusto nello schema.
+Con spiegazioni: Nome e funzione di ogni parte.
+Riprova: Ripeti le parti messe al posto sbagliato.
+Inizia il puzzle.
+Trascina le parti al loro posto.
+Guarda risultato e spiegazioni.
+@torik
+Guarda passo per passo come ruota una lente a contatto torica e come si compensa l'asse. Esercitati con la regola LARS.
+Lente ruotabile: Ruota la lente con il dito.
+Regole: Regole LARS e CAAS spiegate.
+Didattico: Applicazione e prescrizione delle lenti a contatto spettano all'oculista.
+Inserisci l'asse della prescrizione.
+Imposta quanto e in che verso ruota la lente.
+Calcola l'asse compensato e verificalo.
+@prentice
+Esercitati a calcolare il prisma e la direzione della base creati quando il centro ottico è decentrato. Regola di Prentice: prisma = decentramento (cm) × potere della lente (D).
+Generatore di esercizi: Nuova prescrizione e nuovo decentramento a ogni turno.
+Con cilindro: Cilindro e asse sono considerati.
+Disegno: Uno schema della lente e del decentramento.
+Leggi prescrizione e decentramento.
+Calcola prisma e direzione della base.
+Verifica la risposta e leggi la spiegazione.
+@atolye
+Esercitati con il calcolo prima del montaggio: da montatura e misure trova di quanto e in che direzione decentrare il centro ottico e il diametro di lente necessario.
+Decentramento: Orizzontale e verticale, con il sistema boxing.
+Diametro della lente: Dal diametro effettivo e dal decentramento.
+Soluzione passo per passo: Il calcolo di ogni esercizio spiegato.
+Leggi l'esercizio.
+Calcola decentramento e diametro.
+Verifica la soluzione passo per passo.
+@foko
+Esercizio di lettura al frontifocometro. Metti a fuoco le linee sottili e spesse e trova la prescrizione della lente dalle due letture e dalla ghiera dell'asse.
+Mira realistica: Mira e ghiera del potere del frontifocometro.
+Cilindro e asse: Calcola il cilindro dalle due letture.
+Spiegazione: La soluzione di ogni esercizio.
+Gira la ghiera del potere fino a mettere a fuoco le linee sottili.
+Poi metti a fuoco le linee spesse e leggi l'asse.
+Scrivi la prescrizione e verificala.
+@isin
+Osserva in modo interattivo il percorso della luce con lenti, prismi e un modello di occhio.
+Argomenti: Rifrazione, lenti, modello di occhio, astigmatismo, distanza apice-cornea e telescopi.
+Regolabile: Cambia oggetto e potere della lente.
+Didattica: Una spiegazione visiva per gli studenti.
+Scegli un argomento.
+Cambia i valori e osserva il diagramma dei raggi.
+Leggi formula e spiegazione.
+@formulkart
+Le 26 formule più usate in ottica, su schede. Girale e ripassale per argomento.
+Schede per argomento: Formule raggruppate per argomento.
+Studia con le schede: Gira la scheda e mettiti alla prova.
+Spiegate: Significato e unità di ogni formula.
+Scegli un argomento.
+Studia girando le schede.
+Ripassa quelle che trovi difficili.
+@sinav
+Esami a scelta multipla e brevi lezioni dalle materie del corso di ottica. 20 domande per livello; la tua pagella si completa man mano.
+Materie: Oltre 1.600 domande.
+Con spiegazioni: Risposta giusta e spiegazione dopo ogni domanda.
+Pagella: I tuoi progressi sono salvati sul dispositivo.
+Scegli materia e livello.
+Rispondi alle domande.
+Controlla pagella e spiegazioni.
+@defter
+Note, domande salvate, formule, articoli e termini in un unico posto. Scrivi, disegna, ripassa ed esporta in PDF.
+Quaderni: Un quaderno per ogni argomento.
+Scrivere e disegnare: Con il dito o con Apple Pencil.
+Ripasso: Domande e termini salvati, scheda per scheda.
+Crea un nuovo quaderno.
+Prendi note o salva domande e termini dagli strumenti.
+Ripassa ed esporta in PDF se serve.
+@sozluk
+Termini di ottica e salute degli occhi con spiegazioni semplici.
+Ricerca: Ricerca rapida per termine.
+Linguaggio semplice: Per studenti e per spiegare ai clienti.
+Salva nel quaderno: Aggiungi un termine al tuo quaderno.
+Cerca un termine.
+Leggi la spiegazione.
+Se vuoi, salvalo nel quaderno.
+@atlas3b
+Ruota l'occhio in 3D, apri una sezione e separa gli strati; tocca una parte per vederne nome e funzione.
+Strati: Bulbo oculare, muscoli extraoculari e nervo ottico.
+Sezione: Guarda dentro l'occhio.
+Fonti: Basato su dati anatomici con licenza aperta; didattico e schematico.
+Ruota il modello con il dito e avvicina con due dita.
+Separa gli strati o apri la sezione.
+Tocca una parte e leggi nome e funzione.
+@tarih
+La storia dell'ottica, degli occhiali, delle lenti a contatto e dell'oftalmologia su una linea del tempo, dai papiri dell'antico Egitto a oggi.
+Linea del tempo: Scorri le epoche.
+Ricerca: Per invenzione o nome.
+Brevi storie: Una breve spiegazione per ogni evento.
+Scorri la linea del tempo.
+Tocca un punto.
+Leggi la spiegazione.
+@gunler
+Un calendario delle giornate e settimane di sensibilizzazione sulla salute degli occhi, con promemoria facoltativi.
+Calendario: Giornate di sensibilizzazione mese per mese.
+Breve informazione: Tema e significato di ogni giornata.
+Promemoria: Notifiche per le giornate in arrivo.
+Scegli un mese.
+Leggi della giornata.
+Attiva un promemoria se vuoi.
+@bilgikarti
+Schede informative stampabili su cataratta, glaucoma, occhio secco e altro, da mostrare a clienti o pazienti.
+Schede pronte: Argomenti che spieghi spesso.
+Le mie schede: Crea le tue schede (PRO).
+Stampa e condividi: Mostra la scheda a schermo intero o condividila in PDF.
+Scegli un argomento.
+Mostra la scheda a schermo intero.
+Stampala o condividila se serve.
+@gozlukyap
+Realizza un paio di occhiali in sette fasi, dal cliente alla consegna: interpreta la prescrizione, scegli la montatura, misura, ordina le lenti e consegna.
+Scenari reali: Ogni cliente ha esigenze diverse.
+Sette fasi: Prescrizione, montatura, misure, laboratorio e consegna.
+Punteggio: Punti per le decisioni giuste in ogni fase.
+Ascolta il cliente.
+Completa le fasi in ordine.
+Leggi risultato e spiegazioni.
+@gorselsoru
+Domande basate su disegni di prescrizioni, mire del frontifocometro, misure della montatura e prismi.
+Domande visive: Disegni di cose che vedi ogni giorno in negozio.
+Niente calcolatrice: Usa i numeri del disegno.
+Punteggio: Risposte rapide e serie danno punti bonus.
+Inizia un turno.
+Guarda il disegno e scegli la risposta.
+Leggi la spiegazione.
+@gunvaka
+Un caso nuovo ogni giorno. Risolvilo e mantieni la tua serie.
+Caso del giorno: Una domanda al giorno.
+Serie: Quanti giorni di fila hai risolto.
+Didattico: Non sostituisce una valutazione reale.
+Apri il caso di oggi.
+Scegli la risposta.
+Leggi la spiegazione; domani ne arriva uno nuovo.
+@hatabul
+Il controllo finale prima della consegna: confronta la prescrizione con la lettura del frontifocometro e trova l'errore.
+Scenario realistico: Prescrizione e misura affiancate.
+Tipi di errore: Sfera, cilindro, asse e DP.
+Spiegazione: Perché l'errore conta.
+Esamina prescrizione e lettura.
+Scegli il valore sbagliato.
+Leggi la spiegazione.
+@fokoyaris
+Leggi la mira del frontifocometro e scrivi la prescrizione prima che scada il tempo.
+A tempo: Lettura contro il cronometro.
+Mira realistica: Una vista del frontifocometro.
+Punteggio: Per letture corrette e rapide.
+Inizia la gara.
+Leggi la mira e scrivi la prescrizione.
+Guarda il punteggio.
+@transpoze
+Trasponi la prescrizione nell'altra forma del cilindro prima del tuo avversario.
+In due o da solo: Sfida un amico.
+Turni rapidi: Una nuova prescrizione a ogni turno.
+Spiegazione: I passaggi della trasposizione.
+Inizia un turno.
+Trasponi la prescrizione.
+Guarda la risposta giusta e i passaggi.
+@musteri
+Momenti difficili in negozio: scegli la migliore di tre risposte alla frase del cliente e mantieni la sua fiducia.
+Comunicazione: Frasi realistiche dei clienti.
+Indicatore di fiducia: Le risposte sbagliate riducono la fiducia.
+Spiegazione: Perché la risposta giusta è giusta.
+Ascolta il cliente.
+Scegli la risposta.
+Leggi la spiegazione.
+@cerceveusta
+Ascolta il cliente, guarda la prescrizione e scegli la migliore di tre montature.
+Spessore e calzata: Come la misura della montatura influisce sul risultato per la prescrizione.
+Motivazione: Ogni scelta è spiegata.
+Casi realistici: Prescrizioni e desideri diversi.
+Leggi desiderio e prescrizione del cliente.
+Scegli una delle montature.
+Leggi la spiegazione.
+@fundusavci
+Leggi i reperti su un disegno schematico del fondo oculare e scegli la diagnosi più probabile.
+Aspetti classici: Tredici diversi quadri del fondo.
+Ogni turno diverso: Le domande arrivano in ordine casuale.
+Didattico: Disegni schematici.
+Osserva il disegno.
+Scegli la diagnosi.
+Leggi la spiegazione.
+@retino
+Osserva il riflesso della schiascopia e neutralizzalo.
+Movimento del riflesso: Concorde o discorde con la striscia.
+Neutralizzazione: Aggiungi lenti fino al punto neutro.
+Prescrizione: Calcola il risultato per la distanza di lavoro.
+Passa la striscia sulla pupilla.
+Aggiungi lenti in base al riflesso.
+Calcola la prescrizione al punto neutro.
+@sasidedektif
+Trova la deviazione e il lato dal riflesso corneale e dal cover test.
+Riflesso luminoso: Dove cade il riflesso sulla pupilla.
+Cover test: Quale occhio si muove.
+Spiegazione: Ogni caso spiegato, compreso lo pseudostrabismo.
+Osserva i riflessi.
+Esegui il cover test.
+Scegli deviazione e lato.
+@pupilvaka
+Leggi i reperti pupillari alla luce, al buio e con una luce e trova la diagnosi.
+Tre condizioni: Luce, buio e risposta alla luce.
+Casi: Quadri pupillari classici.
+Spiegazione: Il ragionamento di ogni diagnosi.
+Esamina il caso.
+Scegli la diagnosi.
+Leggi la spiegazione.
+@alanesle
+Guarda i disegni del campo visivo dei due occhi e scegli la sede della lesione che spiega meglio il difetto.
+Via ottica: Dal nervo ottico al lobo occipitale.
+Difetti classici: Emianopsia, quadrantanopsia e altri.
+Didattico: Disegni schematici.
+Osserva il disegno del campo visivo.
+Scegli la sede della lesione.
+Leggi la spiegazione.
+@icdkod
+Vedi la diagnosi, trova il codice; vedi il codice, trova la diagnosi. Impara giocando i codici oculari più comuni.
+Nei due sensi: Dalla diagnosi al codice e dal codice alla diagnosi.
+Turni rapidi: Domande brevi.
+Punteggio: Per le risposte giuste.
+Inizia un turno.
+Scegli il codice o la diagnosi.
+Guarda il punteggio.
+@duello
+Due giocatori, uno schermo: metti il telefono tra voi; la stessa domanda appare su entrambi i lati e vince chi tocca per primo la risposta giusta.
+Due giocatori: Con un amico sullo stesso dispositivo.
+Domande di ottica: Prescrizioni, calcoli e termini.
+Divertimento: Per le pause tra le lezioni e in negozio.
+Metti il telefono sul tavolo tra voi.
+Leggi la domanda e tocca per primo la risposta giusta.
+Guarda il punteggio.
+@kelime
+Caccia alle parole con i termini del glossario e un gioco tabù da fare a squadre.
+Caccia alle parole: Trova i termini dalle lettere.
+Tabù dei termini: Descrivi il termine senza usare le parole vietate.
+A squadre: In classe o con gli amici.
+Scegli un gioco.
+Gioca da solo o a squadre.
+Guarda i punteggi.
