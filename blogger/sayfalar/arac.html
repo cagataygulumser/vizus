@@ -44,9 +44,9 @@
  var id=(q.get('id')||'').replace(/[^a-z0-9-]/g,'')||'index', kok=document.getElementById('vizus-arac');
  kok.firstChild.textContent=ET[l].yukleniyor;
  if(l==='ar') kok.setAttribute('dir','rtl');
- var ref='vizus-site', yol='/blogger/araclar/'+l+'/'+id+'.html';
+ var ref='88436be5bd8af7c9f6d37dbdbed1c6bacc308589', yol='/blogger/araclar/'+l+'/'+id+'.html';
  function al(u){return fetch(u).then(function(r){if(!r.ok)throw Error(r.status);return r.text();});}
- al('https://cdn.jsdelivr.net/gh/cagataygulumser/vizus@'+ref+yol)
+ al('https://cagataygulumser.github.io/vizus'+yol+'?v='+ref.slice(0,8))
   .catch(function(){return al('https://raw.githubusercontent.com/cagataygulumser/vizus/'+ref+yol);})
   .then(function(t){kok.innerHTML=t; var h=kok.querySelector('h1'); if(h) document.title=h.textContent.trim()+' · Vizus'; window.scrollTo(0,0);})
   .catch(function(){kok.innerHTML='<p class="arac-yuk">'+ET[l].yok+' <a href="/p/arac.html'+(l==='tr'?'':'?lang='+l)+'">'+ET[l].tum+'</a></p>';});
