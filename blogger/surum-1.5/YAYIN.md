@@ -3,6 +3,11 @@
 Hazırlandı 20 Aralık 2026. **1.5 App Store'da yayına girmeden ve kullanıcı onay vermeden hiçbiri yapılmaz.**
 Her şey bu PR'da; PR birleşene kadar canlı siteye hiçbir şey yansımaz (tema hâlâ jsDelivr@18205ab'den okur).
 
+## Erken adım (isteğe bağlı): yalnız gizlilik sayfaları, "İncelemeye Gönder" ile aynı anda
+Apple incelemesi gizlilik sayfasına baktığı için 15 gizlilik sayfası PR'dan bağımsız yayınlanabilir (Blogger'a doğrudan yapıştırılır, birleştirme gerekmez):
+gizlilik, privacy, privacy-{es,de,pt,it,ar,az,fr,zh,ja,ko,id,ms,hi}. Önce `yasal15.py <gönderim günü>` ile tarihi doldur.
+Bu sayfalarda günlük deneme sayısı geçmez; şartlar (kosullar/terms, "günde 2") yayın gününe kalır.
+
 ## 0. Tarih
 `VIZUS_KAYNAK=<SSD Vizus/Vizus/Arayuz + Localizable.xcstrings> python3 kaynak/surum15/yasal15.py <gün>` ile yasal sayfaları yayın günüyle yeniden üret
 (şimdilik `{GÜN}` yazıyor). Yayın Ocak'a kayarsa: yasal15.py TARIH/guncel ve yenilikler kartlarındaki "Aralık 2026" ayını değiştir.
