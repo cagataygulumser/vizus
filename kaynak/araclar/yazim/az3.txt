@@ -1,0 +1,168 @@
+@esel
+Planşeti və ya monitoru görmə cədvəlinə çevirin. Optotiplər daxil etdiyiniz müayinə məsafəsinə və ekranınıza görə hesablanır; hər sətir onluq, Snellen və logMAR qiymətlərini göstərir.
+Məsafəyə görə kalibrlənmiş: Müayinə məsafəsini daxil edin; optotip hündürlüyü ona görə hesablanır.
+Müxtəlif optotiplər: Hələ oxuya bilməyən uşaqlar üçün hərflər və fiqurlar; qırmızı-yaşıl fon.
+Uzaqdan idarə: İkinci telefon pult kimi pasiyentin yanından sətri dəyişir (PRO).
+Cədvəli açın və müayinə məsafəsini daxil edin.
+Cihazı həmin məsafədə, pasiyentin göz səviyyəsində yerləşdirin.
+Oxuma zamanı sətirləri dəyişin; lazım olsa ikinci telefonu pult kimi istifadə edin.
+@fiks
+Müayinə zamanı, xüsusən uşaqlarda diqqəti saxlamaq üçün cəlbedici, hərəkətli fiksasiya hədəfləri. Fiksasiyanı, izləməni və sakkadları müşahidə etməyə kömək edir.
+Müxtəlif hərəkətlər: Sabit, üfüqi, şaquli, dairəvi, səkkiz şəklində və sıçrayan.
+Yaxın refleks: Böyüyüb kiçilən hədəf.
+Səs siqnalı: Hədəf hər sıçrayanda qısa səs.
+Hədəfi və hərəkəti seçin.
+Cihazı pasiyentin qarşısında tutun.
+İzləməni və göz hərəkətlərini müşahidə edin.
+@pupil
+Müayinə işığı və bəbək xətkeşi. Hər iki bəbəyin diametrini parlaq və zəif işıqda daxil edin, anizokoriyanın hansı işıqda artdığını görün.
+Bəbək xətkeşi: Ekranda real ölçülü dairələr.
+Müayinə işığı: Ekran işıq mənbəyi kimi.
+Anizokoriya qeydi: Fərqin işıqda, yoxsa qaranlıqda artdığına dair qısa işarə.
+Xətkeşi açın və bəbəyin yanında tutun.
+Hər iki diametri parlaq və zəif işıqda daxil edin.
+Qeydi oxuyun və klinik müayinə ilə birlikdə qiymətləndirin.
+@alan
+Planşetdə hədd üstü görmə sahəsi skrininqi. Pasiyent mərkəzi işarəyə baxır və periferiyada işıq görəndə toxunur.
+Müəyyən stimul: Stimulun ölçüsü və müddəti sabitdir; buraxılan nöqtələr yenidən yoxlanılır.
+Göz-göz: Digər göz örtülür; məsafə ekranda göstərilir.
+Nəticə xəritəsi: Görülən və buraxılan nöqtələr xəritədə.
+Pasiyenti göstərilən məsafədə oturdun və bir gözü örtün.
+Mərkəzi işarəyə baxmasını və işıq görəndə toxunmasını xahiş edin.
+Nəticəni nəzərdən keçirin; bu, skrininqdir.
+@gonyo
+Parametrik göz üzərində ön kamera bucağını dərəcələndirməyi öyrənin: irisin birləşmə yerini, bucağın genişliyini və iris profilini dəyişib kəsiyi qonioskopik görünüşlə müqayisə edin.
+Dərəcələndirmə: Spaeth, Shaffer və Scheie sistemləri.
+İndentasiya: İndentasiya ilə qonioskopik təsvirin necə dəyişdiyini görün.
+Məşq: Görünüşü qiymətləndirin, dərəcəni seçin və cavabı yoxlayın.
+Qonioskopik görünüşə baxın.
+Lazım olsa indentasiya edin.
+Dərəcəni seçin və cavabı yoxlayın; kəsik açılır.
+@damar
+Kamera görüntüsündə səthi damarları qabardan təsvir emalı. Təlim məqsədlidir; diaqnoz və ya müdaxilə üçün istifadə olunmur.
+Kanal və kontrast: Rəng kanalını, kontrastı və xətt qalınlığını tənzimləyin.
+İşıq və dondurma: İşığı yandırın, təsviri dondurun və yadda saxlayın.
+Müqayisə: Gücləndirilmiş və orijinal təsvir yan-yana.
+Arxa kameranı açın.
+Kameranı dəriyə perpendikulyar, 10–20 sm məsafədə tutun.
+Ən aydın təsvirə qədər kanalı və kontrastı tənzimləyin.
+@nistagmus
+Göz hərəkətlərini kamera ilə qeydə alın və ya video açın; irisin mövqeyindən göz mövqeyi qrafiki, sürətli fazalar və yavaş faza sürəti qiymətləri alınır.
+Göz mövqeyi qrafiki: Zamanla hərəkət.
+Ölçülər: Vuruş tezliyi, sürətli fazalar və yavaş faza sürəti.
+Qeyd və ya video: Canlı qeyd və ya kitabxanadan video.
+Telefonu üzdən 25–35 sm məsafədə, göz səviyyəsində və yaxşı işıqda tutun.
+Baş sabit halda ən azı 5 saniyə qeyd edin.
+Qrafiki və qiymətləri klinik müayinə ilə birlikdə qiymətləndirin.
+@kirpma
+Kamera ilə spontan göz qırpmalarını sayır: dəqiqədə qırpma sayı və qırpmalar arası müddət. Quru gözün qiymətləndirilməsində faydalıdır.
+Qırpma sayı: Dəqiqədə qırpma və aralarındakı fasilə.
+İstinad qiymətləri: Mənbələri göstərilməklə.
+Məxfilik: Təsvir cihazda emal olunur.
+Şəxsi kameraya üzü dönük oturdun.
+Ən azı 2 dəqiqə ölçün.
+Eyni şəraitdə təkrarlayın və müqayisə edin.
+@okn
+Ekrandan optokinetik baraban kimi istifadə edin: zolaqların istiqamətini, sürətini və enini tənzimləyin, tam ekrana keçin və cavabı müşahidə edin.
+Tənzimlənən zolaqlar: İstiqamət, sürət və zolaq eni.
+Gözlənilən cavab: Yavaş və sürətli fazanın istiqaməti ekranda.
+Tam ekran: Planşeti baraban kimi pasiyentin qarşısında tutun.
+İstiqaməti və sürəti seçin.
+Tam ekrana keçin və planşeti pasiyentin qarşısında tutun.
+Hər iki istiqamətdə cavabı müqayisə edin.
+@worth
+Ekranda Worth 4 nöqtə testi. Pasiyent qırmızı-yaşıl eynək taxır və neçə nöqtə gördüyünü deyir; hər mümkün cavabın mənası izah olunur.
+Ekranda hədəf: Qırmızı və yaşıl dörd nöqtə.
+Cavablar: Füziya, supressiya və diplopiya haqqında izahlar.
+Məsafə: Uzaq və yaxın üçün.
+Pasiyentə qırmızı-yaşıl eynək taxın (qırmızı linza sağda).
+Neçə nöqtə və hansı rənglərdə gördüyünü soruşun.
+Cavabı seçin və izahı oxuyun.
+@parks
+Tək əzələ iflici ilə şaquli çəplikdə paretik əzələni tapmaq üçün Parks-Bielschowsky üç addım testinə köməkçi.
+Üç addım: Hər cavab bəzi əzələləri istisna edir.
+Vizual istisna: Səkkiz siklovertikal əzələ sxemdə solğunlaşır.
+Qeydlər: Testin nə vaxt keçərli olub-olmadığı.
+İlkin mövqedə hansı gözün daha yuxarıda olduğunu seçin.
+Sürüşmənin artdığı baxış istiqamətini seçin.
+Başın əyilməsinə cavabı seçin və nəticəni oxuyun.
+@sasilik
+Örtmə və örtmə-açma testlərini sxem üzərində öyrənin və pasiyentlərə izah edin.
+Tropiya və foriya: Örtmə zamanı gözlərin hərəkəti animasiya ilə göstərilir.
+Addım-addım: Hər örtmədə hansı gözün necə hərəkət etdiyi izah olunur.
+Təlim: Tələbələr və pasiyentlərin məlumatlandırılması üçün.
+Sürüşmənin növünü seçin.
+Örtməni gözlər arasında növbələşdirin.
+Hərəkətləri müşahidə edin və izahı oxuyun.
+@desat
+Qırmızı desaturasiya testi: qırmızının doyumunu iki göz arasında və ya görmə sahəsinin iki yarısı arasında müqayisə edin.
+Üç üsul: Tək hədəf, iki kvadrat və istinadla müqayisə.
+İstifadə: Hər üsul üçün qeydlər.
+Subyektiv müqayisə: Ekran rəngləri standart deyil; nəticə köməkçidir.
+Üsul seçin.
+Pasiyentdən gözlərini növbə ilə örtüb qırmızını müqayisə etməsini xahiş edin.
+Cavabı qeyd edin.
+@iol
+Müxtəlif göz daxili linzaların görməyə necə təsir etdiyini pasiyentlərə göstərin: monofokal, EDOF, trifokal və digərləri.
+Məsafə-məsafə: Uzaq, ara və yaxın üçün aydınlıq.
+Gecə görünüşü: Halo və qamaşmanın nümunəvi təsviri.
+Müqayisə: Kataraktalı görmə və digər linzalarla yan-yana.
+Linza növünü seçin.
+Görünüşü göstərmək üçün məsafəni dəyişin.
+Seçimləri pasiyentin gözləntilərinə görə müzakirə edin.
+@defokus
+Müxtəlif göz daxili linza dizaynlarının dərc olunmuş defokus əyrilərindən istifadə edərək seçilmiş iş məsafəsində görmənin necə olduğunu oxu cədvəlində göstərin.
+Dərc olunmuş məlumatlar: Rəsmi sənədlərdən əyrilər.
+Məsafə seçimi: Ön kamera telefonla üz arasındakı məsafəni ölçə bilər.
+Müqayisə: Digər linzalar eyni qrafikdə solğun.
+Linza dizaynını seçin.
+Məsafəni seçin və ya ön kameraya ölçdürün.
+Cədvəl görünüşünü və əyrini nəzərdən keçirin.
+@reksis
+Kapsuloreksis üçün əl bacarığı məşqi. Hədəf diametrdə mərkəzləşmiş, qapalı dairə çəkin; diametr, dairəvilik və desentrasiya qiymətləndirilir.
+Bal: Diametr, dairəvilik və desentrasiyaya görə 100 üzərindən.
+Rəy: Kiçik və ya periferiyaya qaçan reksisin riskləri.
+Təkrar: Müxtəlif hədəf diametrləri ilə məşq edin.
+Hədəf diametri seçin.
+Dairəni barmaqla və ya qələmlə çəkin.
+Balı və rəyi oxuyun.
+@indirekt
+İndirekt oftalmoskopiyanın tərs və güzgü təsvirini oxumağı öyrənin. Periferiyanı gəzmək üçün telefonu əyin.
+Tərs təsvir: Lupada 180° çevrilmiş təsvir.
+Saat mövqeləri: Müayinə edənin baxış istiqamətinə görə.
+Məşq: Düz və tərs təsvir arasında keçin.
+Aləti açın və sahə seçin.
+Periferiyanı gəzmək üçün telefonu əyin.
+Görülən strukturun həqiqi yerini tapın.
+@kamera
+Ön seqmentin fotosunu çəkmək üçün telefonu yarıq lampanın okulyarına tutun. Düzləmə halqası, yaxınlaşdırma, işıq və göz-tarix qeydli fotolar.
+Düzləmə: Okulyarda dəqiq mərkəzləmə üçün halqa.
+Çəkiliş: Göz və tarixlə işarələnmiş fotolar.
+Məxfilik: Fotolar alətdən çıxanda silinir; saxlamaq üçün paylaşın.
+Əvvəlcə yarıq lampanı öz gözünüzlə fokuslayın.
+Telefon kamerasını okulyarın mərkəzinə, təxminən 1–2 sm məsafəyə gətirin.
+Fotonu çəkin və saxlamaq üçün paylaşın.
+@cizim
+Tapıntıları barmağınızla buynuz qişa və ya göz dibi sxeminə çəkin. Saat mövqeləri və nazal–temporal işarələr yeri göstərməyi asanlaşdırır.
+Rəng kodları: Adi çertyoj rəngləri hazırdır.
+Sxemlər: Buynuz qişa və göz dibi.
+Paylaşma: Saxlamaq üçün çertyoju paylaşın.
+Sxemi seçin.
+Rəngi və qalınlığı seçib tapıntını çəkin.
+Çertyoju paylaşın; pasiyentin adını əlavə etməyin.
+@muayenenotu
+Görmə itiliyi, refraksiya, göz daxili təzyiq, ön və arxa seqment tapıntıları üçün şablonlu sürətli müayinə qeydi. PDF kimi paylaşın və ya çap edin.
+Şablon: Adi sahələr hazırdır.
+PDF: Qeydi PDF kimi paylaşın və ya çap edin.
+Cihazda: Qeydlər yalnız bu cihazda, fayl qorunması ilə qalır.
+Yeni qeyd yaradın.
+Tapıntıları şablona yazın.
+PDF kimi paylaşın və ya çap edin.
+@icd
+Göz xəstəlikləri üçün ICD-10 diaqnoz kodlarını axtarın. Kopyalamaq üçün koda toxunun.
+Axtarış: Diaqnoza və ya koda görə.
+Fəsillər: Kodlar fəsillərə görə düzülüb.
+Sürətli kopyalama: Bir toxunuşla mübadilə buferinə kopyalanır.
+Diaqnozu və ya kodun ilk simvollarını yazın.
+Kodu siyahıda tapın.
+Kopyalamaq üçün toxunun.

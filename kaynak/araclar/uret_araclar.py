@@ -24,8 +24,8 @@ def gorsel(d, i, ad):
     """Öncelik: iPad yatay (img/araclar/<dil>/<id>-N.jpg) > eski iPad dikey > telefon > simge."""
     yat = [f'img/araclar/{d}/{i}-{n}.jpg' for n in (1, 2, 3) if var(f'img/araclar/{d}/{i}-{n}.jpg')]
     if yat:
-        ilk = f'<div class="cihaz tablet yatay"><div class="ekran"><img src="{VARLIK}{yat[0]}" alt="{e(ad)}" width="1210" height="834" /></div></div>'
-        diger = ''.join(f'<div class="cihaz tablet yatay"><div class="ekran"><img src="{VARLIK}{y}" alt="" width="1210" height="834" loading="lazy" /></div></div>' for y in yat[1:])
+        ilk = f'<div class="cihaz tablet yatay"><div class="ekran"><img src="{VARLIK}{yat[0]}" alt="{e(ad)}" width="1210" height="841" /></div></div>'
+        diger = ''.join(f'<div class="cihaz tablet yatay"><div class="ekran"><img src="{VARLIK}{y}" alt="" width="1210" height="841" loading="lazy" /></div></div>' for y in yat[1:])
         return ilk, diger
     for y, sinif, w, h in ((f'img/{d}-ipad-{i}.jpg', 'tablet', 834, 1210), (f'img/{d}-{i}-0.jpg', 'telefon', 660, 1434)):
         if var(y):
