@@ -44,7 +44,7 @@
  var id=(q.get('id')||'').replace(/[^a-z0-9-]/g,'')||'index', kok=document.getElementById('vizus-arac');
  kok.firstChild.textContent=ET[l].yukleniyor;
  if(l==='ar') kok.setAttribute('dir','rtl');
- var ref='88436be5bd8af7c9f6d37dbdbed1c6bacc308589', yol='/blogger/araclar/'+l+'/'+id+'.html';
+ var ref='164339aea6eb4589c9023441783c2f6a257c3e17', yol='/blogger/araclar/'+l+'/'+id+'.html';
  function al(u){return fetch(u).then(function(r){if(!r.ok)throw Error(r.status);return r.text();});}
  al('https://cagataygulumser.github.io/vizus'+yol+'?v='+ref.slice(0,8))
   .catch(function(){return al('https://raw.githubusercontent.com/cagataygulumser/vizus/'+ref+yol);})
