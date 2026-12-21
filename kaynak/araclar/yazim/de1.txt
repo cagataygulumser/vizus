@@ -1,5 +1,5 @@
 @studyo
-Zeigen Sie das Glas, statt es zu beschreiben. Vergleichen Sie Beschichtungen, Glasdicke, die Zonen eines Gleitsichtglases sowie getönte und phototrope Gläser live auf dem Bildschirm.
+Erklären Sie Ihrem Kunden das Glas und zeigen Sie es. Vergleichen Sie Beschichtungen, Glasdicke, die Zonen eines Gleitsichtglases sowie getönte und phototrope Gläser live auf dem Bildschirm.
 Beschichtungen nebeneinander: Zeigen Sie den sichtbaren Unterschied zwischen Entspiegelung, Blaulichtfilter und anderen Beschichtungen in einer Szene, indem Sie den gelben Regler ziehen.
 Gleitsicht- und Arbeitsplatzgläser: Fern-, Zwischen- und Nahbereich sowie schmale und breite Progressionszonen in einer Schreibtischszene mit Bildschirm und Lesetext.
 Tönungen und phototrope Gläser: Grau, Braun, Grün und Farbtönungen sowie eine Animation, wie ein phototropes Glas dunkler wird.

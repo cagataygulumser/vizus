@@ -1,5 +1,5 @@
 @studyo
-Müşteriye camı anlatmak yerine gösterin. Kaplamaların farkını, camın kalınlığını, progresif camın bölgelerini, renkli ve fotokromik camları ekranda canlı olarak karşılaştırın.
+Müşteriye camı anlatın ve gösterin. Kaplamaların farkını, camın kalınlığını, progresif camın bölgelerini, renkli ve fotokromik camları ekranda canlı olarak karşılaştırın.
 Kaplamalar yan yana: Antirefle, mavi ışık filtresi ve diğer kaplamaların görünüşteki farkını aynı sahnede, sarı tutamacı kaydırarak gösterin.
 Progresif ve ofis camı: Uzak, ara ve yakın bölgeleri; dar ve geniş kanalı masa sahnesinde, ekran ve okuma metniyle gösterin.
 Renkli ve fotokromik: Füme, kahverengi, yeşil ve renkli tonları; fotokromik camın kararmasını canlandırarak gösterin.
