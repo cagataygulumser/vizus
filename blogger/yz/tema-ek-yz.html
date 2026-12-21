@@ -1,0 +1,19 @@
+<!-- vizus-yz (kaynak/yz/uret_yz.py) -->
+<style>.yz-sayfa section{margin-top:28px}.yz-sayfa h2{font-size:clamp(20px,2.6vw,26px);margin-bottom:8px}.yz-sayfa p{max-width:42em;line-height:1.6}.yz-tarih{color:#5a6682;font-size:14px;margin-top:30px}.sim-not a{color:#0A5FD1}</style>
+<script>//<![CDATA[
+(function(){
+ var V={"tr":["Yapay zekâ","Vizus'ta yapay zekâ","Yapay zekâ kullanımı hakkında"],"en":["AI","AI in Vizus","About our use of AI"],"es":["IA","La IA en Vizus","Sobre nuestro uso de la IA"],"de":["KI","KI in Vizus","Zu unserer Nutzung von KI"],"pt":["IA","IA no Vizus","Sobre nosso uso de IA"],"it":["IA","L'IA in Vizus","Sul nostro uso dell'IA"],"ar":["الذكاء الاصطناعي","الذكاء الاصطناعي في Vizus","عن استخدامنا للذكاء الاصطناعي"],"az":["Süni intellekt","Vizus-da süni intellekt","Süni intellektdən istifadəmiz haqqında"],"fr":["IA","L'IA dans Vizus","À propos de notre utilisation de l'IA"],"zh":["人工智能","Vizus 中的人工智能","关于我们对 AI 的使用"],"ja":["AI","Vizus と AI","AI の使用について"],"ko":["AI","Vizus의 AI","AI 사용에 대하여"],"id":["AI","AI di Vizus","Tentang penggunaan AI kami"],"ms":["AI","AI dalam Vizus","Tentang penggunaan AI kami"],"hi":["AI","Vizus में AI","हमारे AI उपयोग के बारे में"]},B='https://cagataygulumser.github.io/vizus/blogger/yz/',Y='/p/yapay-zeka.html';
+ var q=new URLSearchParams(location.search).get('lang');
+ function dil(){if(location.pathname===Y&&V[q])return q;var l=(document.documentElement.lang||'tr').slice(0,2);return V[l]?l:'en';}
+ function yol(l){return Y+(l==='tr'?'':'?lang='+l);}
+ function alt(){var l=dil();document.querySelectorAll('footer.alt .alt-bag').forEach(function(p){if(p.querySelector('.yz-bag'))return;
+  var a=document.createElement('a');a.className='yz-bag';a.href=yol(l);a.textContent=V[l][0];p.appendChild(document.createTextNode(' \u00b7 '));p.appendChild(a);});
+  var n=document.querySelector('section.simulasyon .sim-not');if(n&&!n.querySelector('a')){var a=document.createElement('a');a.href=yol(l);a.textContent=V[l][2];n.appendChild(document.createTextNode(' '));n.appendChild(a);}}
+ function sayfa(){if(location.pathname!==Y)return;var l=dil();document.documentElement.lang=l==='zh'?'zh-Hans':l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  document.title=V[l][1]+' \u00b7 Vizus';
+  fetch(B+l+'.html').then(function(r){if(!r.ok)throw 0;return r.text();}).catch(function(){return fetch('https://raw.githubusercontent.com/cagataygulumser/vizus/vizus-site/blogger/yz/'+l+'.html').then(function(r){return r.text();});}).then(function(t){
+   var h=document.getElementById('vizus-yz')||document.querySelector('main');if(!h)return;var k=document.createElement('div');k.className='sayfa-govde';k.innerHTML=t;h.replaceChildren(k);});}
+ function bas(){alt();sayfa();var n=0,t=setInterval(function(){alt();if(++n>20)clearInterval(t);},300);}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bas);else bas();
+})();
+//]]></script>
