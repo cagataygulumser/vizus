@@ -1,5 +1,5 @@
 @studyo
-Muestre la lente en lugar de describirla. Compare en vivo en la pantalla los tratamientos, el espesor, las zonas de una lente progresiva y las lentes tintadas y fotocromáticas.
+Explique la lente a su cliente y muéstrela. Compare en vivo en la pantalla los tratamientos, el espesor, las zonas de una lente progresiva y las lentes tintadas y fotocromáticas.
 Tratamientos lado a lado: Muestre en una misma escena la diferencia visible entre antirreflejante, filtro de luz azul y otros tratamientos arrastrando el control amarillo.
 Progresivas y ocupacionales: Muestre las zonas de lejos, intermedia y cerca, y pasillos estrechos y anchos, en una escena de escritorio con pantalla y texto.
 Tintes y fotocromáticas: Gris, marrón, verde y tintes de color, y una animación del oscurecimiento de una lente fotocromática.

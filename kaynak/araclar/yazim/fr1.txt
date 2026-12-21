@@ -1,5 +1,5 @@
 @studyo
-Montrez le verre au lieu de le décrire. Comparez traitements, épaisseur, zones d'un verre progressif, verres teintés et photochromiques en direct à l'écran.
+Expliquez le verre à votre client et montrez-le. Comparez traitements, épaisseur, zones d'un verre progressif, verres teintés et photochromiques en direct à l'écran.
 Traitements côte à côte: Montrez la différence visible entre antireflet, filtre lumière bleue et autres traitements dans une seule scène en faisant glisser la poignée jaune.
 Progressifs et verres de bureau: Montrez les zones de loin, intermédiaire et près, couloirs étroits et larges, dans une scène de bureau avec écran et texte.
 Teintes et photochromiques: Gris, brun, vert et teintes de couleur, plus une animation d'un verre photochromique qui fonce.

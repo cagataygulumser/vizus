@@ -1,5 +1,5 @@
 @studyo
-Linzanı təsvir etmək əvəzinə göstərin. Örtükləri, qalınlığı, proqressiv linzanın zonalarını, rəngli və fotoxrom linzaları ekranda canlı müqayisə edin.
+Linzanı müştəriyə izah edin və göstərin. Örtükləri, qalınlığı, proqressiv linzanın zonalarını, rəngli və fotoxrom linzaları ekranda canlı müqayisə edin.
 Örtüklər yan-yana: Sarı tutacağı sürüşdürərək antirefleks, mavi işıq filtri və digər örtüklər arasındakı görünən fərqi bir səhnədə göstərin.
 Proqressiv və ofis linzaları: Uzaq, ara və yaxın zonaları, dar və geniş dəhlizləri ekran və mətn olan iş masası səhnəsində göstərin.
 Rənglər və fotoxromlar: Boz, qəhvəyi, yaşıl və rəngli tonlar, həmçinin fotoxrom linzanın tündləşmə animasiyası.

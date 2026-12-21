@@ -1,5 +1,5 @@
 @studyo
-Show the lens instead of describing it. Compare coatings, lens thickness, the zones of a progressive lens, tinted and photochromic lenses live on screen.
+Explain the lens to your customer and show it. Compare coatings, lens thickness, the zones of a progressive lens, tinted and photochromic lenses live on screen.
 Coatings side by side: Show the visible difference between anti-reflective, blue-light filter and other coatings in one scene by dragging the yellow handle.
 Progressive and office lenses: Show the distance, intermediate and near zones, narrow and wide corridors, in a desk scene with a screen and reading text.
 Tints and photochromics: Grey, brown, green and colour tints, plus an animation of a photochromic lens darkening.

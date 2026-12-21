@@ -1,5 +1,5 @@
 @studyo
-Mostra la lente invece di descriverla. Confronta trattamenti, spessore, le zone di una lente progressiva, lenti colorate e fotocromatiche dal vivo sullo schermo.
+Spiega la lente al cliente e mostrala. Confronta trattamenti, spessore, le zone di una lente progressiva, lenti colorate e fotocromatiche dal vivo sullo schermo.
 Trattamenti a confronto: Mostra la differenza visibile tra antiriflesso, filtro luce blu e altri trattamenti in un'unica scena, trascinando la maniglia gialla.
 Progressive e da ufficio: Mostra le zone per lontano, intermedio e vicino, corridoi stretti e larghi, in una scena da scrivania con schermo e testo.
 Colorazioni e fotocromatiche: Grigio, marrone, verde e colori, più un'animazione della lente fotocromatica che si scurisce.

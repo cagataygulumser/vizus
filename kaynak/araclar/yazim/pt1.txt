@@ -1,5 +1,5 @@
 @studyo
-Mostre a lente em vez de descrevê-la. Compare tratamentos, espessura, as zonas de uma lente progressiva, lentes coloridas e fotossensíveis ao vivo na tela.
+Explique a lente ao seu cliente e mostre-a. Compare tratamentos, espessura, as zonas de uma lente progressiva, lentes coloridas e fotossensíveis ao vivo na tela.
 Tratamentos lado a lado: Mostre a diferença visível entre antirreflexo, filtro de luz azul e outros tratamentos em uma só cena, arrastando a alça amarela.
 Progressivas e ocupacionais: Mostre as zonas de longe, intermediária e perto, corredores estreitos e largos, em uma cena de escritório com tela e texto.
 Cores e fotossensíveis: Cinza, marrom, verde e cores, além de uma animação da lente fotossensível escurecendo.
