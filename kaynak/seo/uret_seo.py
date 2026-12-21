@@ -71,11 +71,12 @@ for l in D:
 os.makedirs(os.path.join(R, 'blogger/seo'), exist_ok=True)
 open(os.path.join(R, 'blogger/seo/tema-bas-seo.xml'), 'w', encoding='utf-8').write('\n'.join(b) + '\n')
 
-# paylaşım görseli: Türkçe olmayan sayfalarda İngilizce kapak (canlı temadaki tek og:image satırının yerine)
-yabanci = sorted({u.split('?')[0] for g, x in GRUP.items() if g not in ('yz', 'hesap', 'okullar', 'kitap-oku') for l, u in x.items() if l != 'tr'})
+# paylaşım görseli: Türkçe sayfalarda tr, kalanında İngilizce kapak (canlı temadaki tek og:image satırının yerine).
+# DİKKAT: liste kısa tutulur; 50 adreslik "in [...]" listesi Blogger'da tüm siteye HTTP 500 verdirdi (22 Ara 2026).
+turkce = [S + '/'] + [p(x) for x in ('destek', 'kitap', 'yenilikler', 'gizlilik', 'kosullar', 'arac', 'yapay-zeka', 'hesap', 'okullar', 'kitap-oku')]
 og = lambda d: f"<meta content='https://cagataygulumser.github.io/vizus/img/paylasim-{d}.jpg' property='og:image'/>"
 open(os.path.join(R, 'blogger/seo/tema-og-gorsel.xml'), 'w', encoding='utf-8').write(
-    f"<b:if cond='{kosul(yabanci)}'>{og('en')}<b:else/>{og('tr')}</b:if>\n")
+    f"<b:if cond='{kosul(turkce)}'>{og('tr')}<b:else/>{og('en')}</b:if>\n")
 
 # ---------- 2) </body> öncesi JS ----------
 yalniz_tr = [i for i in L['tr']['arac'] if i not in L['en']['arac']]
