@@ -1,0 +1,125 @@
+{
+ "surum": 1,
+ "diller": {
+  "tr": {
+   "dosya": "progresif-alisma-sablon-tr.mp4",
+   "boyut": 5996097,
+   "sha256": "2269bcd069fe7634d4635eb945f2e7484e776a1968f30a7dea8bfa5fc1e91b78",
+   "sure": 60.2,
+   "acilisKayma": 5.95,
+   "kapanis": 55.2
+  },
+  "en": {
+   "dosya": "progresif-alisma-sablon-en.mp4",
+   "boyut": 6121912,
+   "sha256": "108eed1290f0ca160627a338b03a3b16b83f1e99ca74da57e4bfde05c93baa93",
+   "sure": 60.034,
+   "acilisKayma": 5.354,
+   "kapanis": 54.7
+  },
+  "es": {
+   "dosya": "progresif-alisma-sablon-es.mp4",
+   "boyut": 6217191,
+   "sha256": "c80292ee2258b55e53473b0975c85fa74333b87d657159d1150e5760aaa9953d",
+   "sure": 62.126,
+   "acilisKayma": 5.745,
+   "kapanis": 56.773
+  },
+  "de": {
+   "dosya": "progresif-alisma-sablon-de.mp4",
+   "boyut": 6398934,
+   "sha256": "41c551c966127d64d9102b6b095718644a958d5e52ac8a4a7de50916360e0c6c",
+   "sure": 61.394,
+   "acilisKayma": 5.591,
+   "kapanis": 56.394
+  },
+  "pt": {
+   "dosya": "progresif-alisma-sablon-pt-BR.mp4",
+   "boyut": 6250318,
+   "sha256": "65ab851797a013b508466bbe1d3dad9f5c0a45a079b895e971e2db372ca6f8e7",
+   "sure": 61.979,
+   "acilisKayma": 5.873,
+   "kapanis": 56.717
+  },
+  "it": {
+   "dosya": "progresif-alisma-sablon-it.mp4",
+   "boyut": 6274263,
+   "sha256": "8d82132a39196531277ebe48dde67860842371fb723182c108bc80d481b713ac",
+   "sure": 64.23,
+   "acilisKayma": 6.377,
+   "kapanis": 58.56
+  },
+  "ar": {
+   "dosya": "progresif-alisma-sablon-ar.mp4",
+   "boyut": 6403785,
+   "sha256": "88fff6cf08f374c03e5e8ce5b8730a5c659f9f9b97a13fc6d73be81c84a780f9",
+   "sure": 69.152,
+   "acilisKayma": 7.956,
+   "kapanis": 63.02
+  },
+  "az": {
+   "dosya": "progresif-alisma-sablon-az.mp4",
+   "boyut": 6135376,
+   "sha256": "ea0769f97629df845422f4f1d6dc3dc4eab648d1c20abb9e94a8b8b54a3a27ff",
+   "sure": 62.763,
+   "acilisKayma": 6.327,
+   "kapanis": 57.015
+  },
+  "fr": {
+   "dosya": "progresif-alisma-sablon-fr.mp4",
+   "boyut": 5942008,
+   "sha256": "aeee6deddabe254c8d8132368d8a89cb1d2dfe0bade587c7d533a1ab3601ce81",
+   "sure": 59.204,
+   "acilisKayma": 5.102,
+   "kapanis": 54.079
+  },
+  "zh": {
+   "dosya": "progresif-alisma-sablon-zh-Hans.mp4",
+   "boyut": 5739646,
+   "sha256": "e1ecb0495d6e5b899942bf463caa039ec36f235fbda0509fa0ba86b84e4471c4",
+   "sure": 60.728,
+   "acilisKayma": 6.439,
+   "kapanis": 55.728
+  },
+  "ja": {
+   "dosya": "progresif-alisma-sablon-ja.mp4",
+   "boyut": 6630643,
+   "sha256": "64bd1bd440cdf4853703ca2e344896b2ab0c43b7480fb990d99bf7b13516fcdf",
+   "sure": 67.623,
+   "acilisKayma": 9.149,
+   "kapanis": 61.858
+  },
+  "ko": {
+   "dosya": "progresif-alisma-sablon-ko.mp4",
+   "boyut": 6127472,
+   "sha256": "77c924bb3169840fcd6807a0d0bc0cab21781b368717357ae1ffdda28c7711bf",
+   "sure": 64.218,
+   "acilisKayma": 7.588,
+   "kapanis": 59.143
+  },
+  "id": {
+   "dosya": "progresif-alisma-sablon-id.mp4",
+   "boyut": 6601874,
+   "sha256": "ffb63241329173533e8760ec6ed352aea493d1f1118ecaac84be42f85da0cae6",
+   "sure": 64.521,
+   "acilisKayma": 5.982,
+   "kapanis": 58.955
+  },
+  "ms": {
+   "dosya": "progresif-alisma-sablon-ms.mp4",
+   "boyut": 6597291,
+   "sha256": "15fa42c452b47bd6698a64782da2a39c8f8cb922310ed40a78b2e34f47e7c349",
+   "sure": 65.348,
+   "acilisKayma": 6.508,
+   "kapanis": 59.78
+  },
+  "hi": {
+   "dosya": "progresif-alisma-sablon-hi.mp4",
+   "boyut": 6136277,
+   "sha256": "2d84a8495631545247d642d06aeaf6e8902002aa4869b94b258e7427c3464669",
+   "sure": 62.999,
+   "acilisKayma": 6,
+   "kapanis": 57.436
+  }
+ }
+}
