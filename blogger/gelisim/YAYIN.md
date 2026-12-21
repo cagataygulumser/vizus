@@ -13,5 +13,5 @@
 
 Sonradan yalnız birleştirme ile açılacaklar (`kaynak/gelisim/gelisim.js.in`):
 - `PLAY_URL`: Google Play adresi (Android herkese açılınca).
-- `APPLE_PT`: App Store Connect kampanya kimliği; bağlantılara `pt`, `ct`, `mt` ekler.
+- `APPLE_PT` dolu (22 Aralık 2026): bağlantılara `pt`, `ct` (site-ana, site-arac, site-kitap, site-hesap, site-okul, site-yenilik, site-destek, site-diger), `mt` eklenir; sonuç App Store Connect > Analytics > Campaigns.
 Geri alma: temadaki `vizus-gelisim` satırını sil.

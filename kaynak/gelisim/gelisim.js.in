@@ -1,7 +1,7 @@
 /* vizus-gelisim: kaynak/gelisim/uret_gelisim.py üretir, elle değiştirme */
 (function(){
  var PLAY_URL='';      /* Google Play'de yayına girince mağaza adresi buraya */
- var APPLE_PT='';      /* App Store Connect > Analytics > Campaigns: sağlayıcı kimliği (pt) */
+ var APPLE_PT='129857310';      /* App Store Connect > Analytics > Campaigns: sağlayıcı kimliği (pt) */
  var V=@@V@@,CSS=@@CSS@@;
  var K='https://cagataygulumser.github.io/vizus/',yol=location.pathname,q=new URLSearchParams(location.search).get('lang');
  var SAYFA={'/p/hesap.html':'hesap','/p/okullar.html':'okullar','/p/kitap-oku.html':'kitap-oku'},s=SAYFA[yol];
