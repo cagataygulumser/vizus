@@ -65,7 +65,10 @@ def sayfa(d, i, a, m, et):
     h += f'<section class="son">{rozet(d)}</section>'
     return h
 
-def dizin(d, et):
+from dizin import dizin as _dizin
+def dizin(d, et): return _dizin(d, et, L, bag, VARLIK, rozet)
+
+def eski_dizin(d, et):
     h = f'<section class="metin arac-dizin"><h1>{e(et["liste_b"])}</h1><p class="giris">{e(et["liste_alt"])}</p>'
     for gid, gad in L[d]['grup'].items():
         ar = [(j, b) for j, b in L[d]['arac'].items() if b['grup'] == gid]
@@ -88,7 +91,7 @@ def yukleyici():
  function al(u){{return fetch(u).then(function(r){{if(!r.ok)throw Error(r.status);return r.text();}});}}
  al('https://cagataygulumser.github.io/vizus'+yol+'?v='+ref.slice(0,8))
   .catch(function(){{return al('https://raw.githubusercontent.com/cagataygulumser/vizus/'+ref+yol);}})
-  .then(function(t){{kok.innerHTML=t; var h=kok.querySelector('h1'); if(h) document.title=h.textContent.trim()+' · Vizus'; window.scrollTo(0,0);}})
+  .then(function(t){{kok.innerHTML=t; kok.querySelectorAll('script').forEach(function(s){{var n=document.createElement('script');n.text=s.textContent;s.parentNode.replaceChild(n,s);}}); var h=kok.querySelector('h1'); if(h) document.title=h.textContent.trim()+' · Vizus'; window.scrollTo(0,0);}})
   .catch(function(){{kok.innerHTML='<p class="arac-yuk">'+ET[l].yok+' <a href="/p/arac.html'+(l==='tr'?'':'?lang='+l)+'">'+ET[l].tum+'</a></p>';}});
 }})();
 </script>'''

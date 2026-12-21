@@ -48,7 +48,7 @@
  function al(u){return fetch(u).then(function(r){if(!r.ok)throw Error(r.status);return r.text();});}
  al('https://cagataygulumser.github.io/vizus'+yol+'?v='+ref.slice(0,8))
   .catch(function(){return al('https://raw.githubusercontent.com/cagataygulumser/vizus/'+ref+yol);})
-  .then(function(t){kok.innerHTML=t; var h=kok.querySelector('h1'); if(h) document.title=h.textContent.trim()+' · Vizus'; window.scrollTo(0,0);})
+  .then(function(t){kok.innerHTML=t; kok.querySelectorAll('script').forEach(function(s){var n=document.createElement('script');n.text=s.textContent;s.parentNode.replaceChild(n,s);}); var h=kok.querySelector('h1'); if(h) document.title=h.textContent.trim()+' · Vizus'; window.scrollTo(0,0);})
   .catch(function(){kok.innerHTML='<p class="arac-yuk">'+ET[l].yok+' <a href="/p/arac.html'+(l==='tr'?'':'?lang='+l)+'">'+ET[l].tum+'</a></p>';});
 })();
 </script>
