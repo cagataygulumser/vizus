@@ -14,6 +14,7 @@ D = list(M)  # tr en es de pt it ar az fr zh ja ko id ms hi
 HL = {'zh': 'zh-Hans'}
 hl = lambda l: HL.get(l, l)
 DESTEK = {'tr': 'destek', 'en': 'support', 'es': 'soporte', 'de': 'hilfe', 'pt': 'suporte', 'it': 'assistenza', 'ar': 'daam', 'az': 'destek-az'}
+TRX = ('ana', 'yz', 'hesap', 'okullar', 'kitap-oku')
 def p(s): return f'{S}/p/{s}.html'
 GRUP = {
  'ana':     {l: (S + '/' if l == 'tr' else p(l)) for l in D},
@@ -22,13 +23,14 @@ GRUP = {
  'destek':  {l: (p(DESTEK[l]) if l in DESTEK else p('support') + '?lang=' + l) for l in D},
  'gizlilik':{l: (p('gizlilik') if l == 'tr' else p('privacy') if l == 'en' else p('privacy-' + l)) for l in D},
  'yz':      {l: (p('yapay-zeka') + ('' if l == 'tr' else '?lang=' + l)) for l in D},
+ **{g: {l: (p(g) + ('' if l == 'tr' else '?lang=' + l)) for l in D} for g in ('hesap', 'okullar', 'kitap-oku')},
  'kosullar':{l: (p('kosullar') if l == 'tr' else p('terms') if l == 'en' else p('terms-' + l)) for l in D},
 }
 def arac_url(l, i): return p('arac') + ('?id=' + i if l == 'tr' else f'?lang={l}&id={i}')
 def a(s): return html.escape(s, quote=True)
 
 # ---------- 1) <head> parçası (Blogger XML) ----------
-sorgulu = [p('arac'), p('book'), p('whats-new'), p('support'), p('yapay-zeka')]
+sorgulu = [p('arac'), p('book'), p('whats-new'), p('support'), p('yapay-zeka'), p('hesap'), p('okullar'), p('kitap-oku')]
 b = ['<!-- vizus-seo-bas (kaynak/seo/uret_seo.py) -->']
 b.append("<b:if cond='!(data:view.url.canonical in [" + ', '.join('&quot;%s&quot;' % u for u in sorgulu) + "])'>"
          "<link expr:href='data:view.url.canonical' rel='canonical'/></b:if>")
@@ -69,6 +71,12 @@ for l in D:
 os.makedirs(os.path.join(R, 'blogger/seo'), exist_ok=True)
 open(os.path.join(R, 'blogger/seo/tema-bas-seo.xml'), 'w', encoding='utf-8').write('\n'.join(b) + '\n')
 
+# paylaşım görseli: Türkçe olmayan sayfalarda İngilizce kapak (canlı temadaki tek og:image satırının yerine)
+yabanci = sorted({u.split('?')[0] for g, x in GRUP.items() if g not in ('yz', 'hesap', 'okullar', 'kitap-oku') for l, u in x.items() if l != 'tr'})
+og = lambda d: f"<meta content='https://cagataygulumser.github.io/vizus/img/paylasim-{d}.jpg' property='og:image'/>"
+open(os.path.join(R, 'blogger/seo/tema-og-gorsel.xml'), 'w', encoding='utf-8').write(
+    f"<b:if cond='{kosul(yabanci)}'>{og('en')}<b:else/>{og('tr')}</b:if>\n")
+
 # ---------- 2) </body> öncesi JS ----------
 yalniz_tr = [i for i in L['tr']['arac'] if i not in L['en']['arac']]
 veri = {'d': D, 'm': {l: M[l]['arac'] for l in D}, 't': yalniz_tr}
@@ -89,7 +97,7 @@ JS = r"""(function(){
     else if(++n>60)clearInterval(t);},150);
   }else{kanon(S+yol+(dil==='tr'?'':'?lang='+dil));meta('description',V.m[dil]);meta('og:description',V.m[dil],1);
    V.d.forEach(function(x){link('alternate',S+yol+(x==='tr'?'':'?lang='+x),x==='zh'?'zh-Hans':x);});}
- }else if(yol==='/p/yapay-zeka.html'){kanon(S+yol+(l&&l!=='tr'?'?lang='+l:''));
+ }else if(/^\/p\/(yapay-zeka|hesap|okullar|kitap-oku)\.html$/.test(yol)){kanon(S+yol+(l&&l!=='tr'?'?lang='+l:''));
  }else if(yol==='/p/book.html'||yol==='/p/whats-new.html'||yol==='/p/support.html'){
   kanon(S+yol+(l&&l!=='en'?'?lang='+l:''));
  }
@@ -105,7 +113,7 @@ def ekle(harita, xdef):
     alt = ''.join(f'<xhtml:link rel="alternate" hreflang="{hl(k)}" href="{escape(u)}"/>' for k, u in harita.items())
     alt += f'<xhtml:link rel="alternate" hreflang="x-default" href="{escape(xdef)}"/>'
     for u in harita.values(): x.append(f'<url><loc>{escape(u)}</loc>{alt}</url>')
-for g, h in GRUP.items(): ekle(h, h['tr'] if g in ('ana', 'yz') else h['en'])
+for g, h in GRUP.items(): ekle(h, h['tr'] if g in TRX else h['en'])
 ekle({l: p('arac') + ('' if l == 'tr' else '?lang=' + l) for l in D}, p('arac') + '?lang=en')
 for i in L['tr']['arac']:
     h = {l: arac_url(l, i) for l in D if i in L[l]['arac']}
