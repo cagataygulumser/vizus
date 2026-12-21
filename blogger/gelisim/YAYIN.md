@@ -14,4 +14,6 @@
 Sonradan yalnız birleştirme ile açılacaklar (`kaynak/gelisim/gelisim.js.in`):
 - `PLAY_URL`: Google Play adresi (Android herkese açılınca).
 - `APPLE_PT` dolu (22 Aralık 2026): bağlantılara `pt`, `ct` (site-ana, site-arac, site-kitap, site-hesap, site-okul, site-yenilik, site-destek, site-diger), `mt` eklenir; sonuç App Store Connect > Analytics > Campaigns.
+Durum: 22 Ara 2026'da yayınlandı. Tema değişikliklerini tek tek kaydet, her kayıttan sonra `/`, `/p/en.html`, `/p/hesap.html` 200 mü bak; 50 adreslik `in [...]` listesi tüm siteyi 500 yapmıştı.
+
 Geri alma: temadaki `vizus-gelisim` satırını sil.
