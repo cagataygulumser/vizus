@@ -21,13 +21,14 @@ GRUP = {
  'yeni':    {l: (p('yenilikler') if l == 'tr' else p('whats-new') if l == 'en' else p('whats-new') + '?lang=' + l) for l in D},
  'destek':  {l: (p(DESTEK[l]) if l in DESTEK else p('support') + '?lang=' + l) for l in D},
  'gizlilik':{l: (p('gizlilik') if l == 'tr' else p('privacy') if l == 'en' else p('privacy-' + l)) for l in D},
+ 'yz':      {l: (p('yapay-zeka') + ('' if l == 'tr' else '?lang=' + l)) for l in D},
  'kosullar':{l: (p('kosullar') if l == 'tr' else p('terms') if l == 'en' else p('terms-' + l)) for l in D},
 }
 def arac_url(l, i): return p('arac') + ('?id=' + i if l == 'tr' else f'?lang={l}&id={i}')
 def a(s): return html.escape(s, quote=True)
 
 # ---------- 1) <head> parçası (Blogger XML) ----------
-sorgulu = [p('arac'), p('book'), p('whats-new'), p('support')]
+sorgulu = [p('arac'), p('book'), p('whats-new'), p('support'), p('yapay-zeka')]
 b = ['<!-- vizus-seo-bas (kaynak/seo/uret_seo.py) -->']
 b.append("<b:if cond='!(data:view.url.canonical in [" + ', '.join('&quot;%s&quot;' % u for u in sorgulu) + "])'>"
          "<link expr:href='data:view.url.canonical' rel='canonical'/></b:if>")
@@ -37,7 +38,7 @@ def kosul(urls):
 # hreflang: tüm gruplar
 for g, harita in GRUP.items():
     satir = ''.join(f'<link href="{a(u)}" hreflang="{hl(l)}" rel="alternate"/>' for l, u in harita.items())
-    satir += f'<link href="{a(harita["en"] if g != "ana" else harita["tr"])}" hreflang="x-default" rel="alternate"/>'
+    satir += f'<link href="{a(harita["tr"] if g in ("ana", "yz") else harita["en"])}" hreflang="x-default" rel="alternate"/>'
     if g in ('kitap', 'yeni', 'destek'):
         # sorgulu sayfalarda (book?lang=xx) liste aynı; sorgusuz canonical'lar üzerinden eşleşir
         b.append(f"<b:if cond='{kosul(harita.values())}'>{satir}</b:if>")
@@ -88,6 +89,7 @@ JS = r"""(function(){
     else if(++n>60)clearInterval(t);},150);
   }else{kanon(S+yol+(dil==='tr'?'':'?lang='+dil));meta('description',V.m[dil]);meta('og:description',V.m[dil],1);
    V.d.forEach(function(x){link('alternate',S+yol+(x==='tr'?'':'?lang='+x),x==='zh'?'zh-Hans':x);});}
+ }else if(yol==='/p/yapay-zeka.html'){kanon(S+yol+(l&&l!=='tr'?'?lang='+l:''));
  }else if(yol==='/p/book.html'||yol==='/p/whats-new.html'||yol==='/p/support.html'){
   kanon(S+yol+(l&&l!=='en'?'?lang='+l:''));
  }
@@ -103,7 +105,7 @@ def ekle(harita, xdef):
     alt = ''.join(f'<xhtml:link rel="alternate" hreflang="{hl(k)}" href="{escape(u)}"/>' for k, u in harita.items())
     alt += f'<xhtml:link rel="alternate" hreflang="x-default" href="{escape(xdef)}"/>'
     for u in harita.values(): x.append(f'<url><loc>{escape(u)}</loc>{alt}</url>')
-for g, h in GRUP.items(): ekle(h, h['tr'] if g == 'ana' else h['en'])
+for g, h in GRUP.items(): ekle(h, h['tr'] if g in ('ana', 'yz') else h['en'])
 ekle({l: p('arac') + ('' if l == 'tr' else '?lang=' + l) for l in D}, p('arac') + '?lang=en')
 for i in L['tr']['arac']:
     h = {l: arac_url(l, i) for l in D if i in L[l]['arac']}
