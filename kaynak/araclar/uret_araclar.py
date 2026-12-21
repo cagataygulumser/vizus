@@ -98,7 +98,7 @@ def yukleyici():
 
 TEMA_EK_BAS = """<!-- vizus-arac-dil (kaynak/araclar/uret_araclar.py) -->
 <script>//<![CDATA[
-(function(){if(location.pathname!=='/p/arac.html')return;var l=new URLSearchParams(location.search).get('lang')||'tr';if(/^(tr|en|es|de|pt|it|ar|az|fr|zh|ja|ko|id|ms|hi)$/.test(l))try{localStorage.setItem('vizus-dil',l)}catch(e){}})();
+(function(){if(!/^\\/p\\/(arac|yapay-zeka|hesap|okullar|kitap-oku)\\.html$/.test(location.pathname))return;var l=new URLSearchParams(location.search).get('lang')||'tr';if(/^(tr|en|es|de|pt|it|ar|az|fr|zh|ja|ko|id|ms|hi)$/.test(l))try{localStorage.setItem('vizus-dil',l)}catch(e){}})();
 //]]></script>
 """
 
