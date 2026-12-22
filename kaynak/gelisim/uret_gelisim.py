@@ -89,6 +89,13 @@ def kitap(l):
 
 V = {}
 DUZ = oku(os.path.join(K, 'duzeltme.json'))  # ana başlık + destek sayfasındaki reklam yanıtları (cümleler gizlilik metninden)
+PUAN = oku(os.path.join(K, 'puan.json'))  # App Store puanı + izinli yorumlar; puanı olmayan dilde bölüm çıkmaz
+def puan(l):
+    p = PUAN.get(l)
+    if not p: return None
+    for y in p['yorumlar']: assert y.get('izin'), ('izinsiz yorum', y['ad'])
+    return {'p': p['puan'], 'b': p['baslik'], 's': p['say'].format(n=p['adet']), 'y': p['yildiz'].format(p=p['puan']), 'n': p['not'].format(t=p['tarih']), 'g': p['bag'],
+            'i': p['izinli'], 'k': [[y['m'], y['ad'], y.get('is', '')] for y in p['yorumlar']]}
 for l, m in M.items():
     a, n = A[l], N[l]; b1 = oku(os.path.join(K, f'bolum1/{l}.json'))
     PRO = ['defter', 'kumanda', 'marka', 'kaydet', 'reklamsiz']
@@ -96,6 +103,7 @@ for l, m in M.items():
         'y': [[ik, ar, n[i][0], n[i][1]] for i, ik, ar in KART],
         't': {'u': a['ucretsiz'], 'd': a['tumu'], 's': [[m['ucr'], a['sinirsiz'], a['sinirsiz']], [a['proarac'], a['gunde'], a['sinirsiz']]] + [[a[k], 0, 1] for k in PRO]},
         'dz': DUZ[l],
+        **({'pu': puan(l)} if PUAN.get(l) else {}),
         'h': [a['hesap'], m['hes']], 'o': [m['ok'][0], m['ok'][2]],
         'sayfa': {'hesap': [a['hesap'], m['hes']], 'okullar': [m['ok'][0], m['ok'][2]], 'kitap-oku': [b1['ad'] + ' · ' + b1['kitap'], m['okg'] + ' ' + m['dev'][1]]}}
     for ad, f in (('hesap', hesap), ('okullar', okullar), ('kitap-oku', kitap)):

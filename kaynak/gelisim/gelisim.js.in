@@ -33,6 +33,15 @@
   p.addEventListener('click',function(){var w=el('video');w.src=f+'.mp4';w.poster=f+'.jpg';w.controls=true;w.playsInline=true;w.setAttribute('playsinline','');w.preload='auto';k.replaceChildren(w);w.focus();var o=w.play();if(o&&o.catch)o.catch(function(){});});
   k.appendChild(im);k.appendChild(p);b.appendChild(d);b.appendChild(k);h.parentNode.insertBefore(b,h.nextSibling);
  }
+ function puan(v){
+  if(!v.pu||$('.gl-puan'))return;var h=$('section.sayilar');if(!h)return;
+  var u=v.pu,b=el('section','gl-puan'),o=el('div','gl-po'),d=el('div'),y=el('span','gl-yil');y.setAttribute('role','img');y.setAttribute('aria-label',u.y);
+  y.style.setProperty('--d',parseFloat(u.p.replace(',','.'))/5*100+'%');
+  var r=el('b','gl-pn',u.p);r.setAttribute('aria-hidden','true');o.appendChild(r);d.appendChild(el('h2','',u.b));var s=el('p','gl-ps');s.appendChild(y);s.appendChild(el('span','',u.s));d.appendChild(s);d.appendChild(el('p','not',u.n));o.appendChild(d);
+  o.appendChild(bag('ok','https://apps.apple.com/tr/app/id6839302205?see-all=reviews',u.g));b.appendChild(o);
+  if(u.k.length){var g=el('div','gl-yor');u.k.forEach(function(k){var f=el('figure','gl-kart'),q=el('blockquote','',k[0]),c=el('figcaption');c.appendChild(el('b','',k[1]));if(k[2])c.appendChild(el('span','',k[2]));f.appendChild(q);f.appendChild(c);g.appendChild(f);});b.appendChild(g);b.appendChild(el('p','not',u.i));}
+  h.parentNode.insertBefore(b,h.nextSibling);
+ }
  function tablo(v){
   var u=$('.pro-b ul.tik');if(!u||$('.gl-tablo'))return;
   var t=el('table','gl-tablo'),h=t.createTHead().insertRow(),g=t.createTBody();
@@ -49,7 +58,7 @@
   b.appendChild(z);h.parentNode.insertBefore(b,h);
  }
  function baslik(v){var h=$('main h1'),t=h&&h.firstChild;if(!v.dz.bas||!t||t.nodeType!==3||t.nodeValue.trim()===v.dz.bas)return;t.nodeValue=v.dz.bas+' ';}
- function ana(l,v){baslik(v);yeni(l,v);video(l,v);tablo(v);kartlar(l,v);
+ function ana(l,v){baslik(v);yeni(l,v);video(l,v);puan(v);tablo(v);kartlar(l,v);
   var k=$('section.kitap-t a.ok');if(k&&!$('.gl-kitapbag')){var a=bag('ok gl-kitapbag',adres('kitap-oku',l),v.oku);k.parentNode.insertBefore(a,k);}
  }
  /* ---- her sayfa ---- */
