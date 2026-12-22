@@ -448,7 +448,7 @@ html[dir=rtl] .sayfa-govde{direction:rtl}
 <section class="vitrin">
   <div class="v-ic">
     <div class="v-yazi">
-      <h1>Mağazada ve klinikte gereken her araç <span class="vurgu">tek uygulamada.</span></h1>
+      <h1>Mağazada ve klinikte gereken araçlar <span class="vurgu">tek uygulamada.</span></h1>
       <p class="v-alt">Vizus; cam gösterimi, ölçüm, hesap, test ve hasta anlatımı araçlarını optisyenler ve göz hekimleri için bir araya getirir. Hesap açmadan, internetsiz çalışır.</p>
       <div class="v-indir"><a class="as-rozet buyuk" href="https://apps.apple.com/tr/app/id6839302205"><img src="https://cagataygulumser.github.io/vizus/img/rozet/black-tr-tr.svg" alt="App Store&#x27;dan indirin" width="151" height="40" /></a><p class="not">Ücretsiz indirilir · iPhone ve iPad</p></div>
       <p class="haber"><span class="rozet">Yeni: 1.4</span> Çerçeve Tarayıcı, Nistagmus İzleyici, Göz Kırpma Sayacı, Damar Görüntüleme, Kendim için düzeni ve yedi yeni dil. <a href="/p/yenilikler.html">Yenilikler</a></p>

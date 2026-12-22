@@ -88,12 +88,14 @@ def kitap(l):
     return '\n'.join(g)
 
 V = {}
+DUZ = oku(os.path.join(K, 'duzeltme.json'))  # ana başlık + destek sayfasındaki reklam yanıtları (cümleler gizlilik metninden)
 for l, m in M.items():
     a, n = A[l], N[l]; b1 = oku(os.path.join(K, f'bolum1/{l}.json'))
     PRO = ['defter', 'kumanda', 'marka', 'kaydet', 'reklamsiz']
     V[l] = {'y15': m['y15'], 'haber': AYRAC.get(l, ', ').join(n[i][0] for i in range(4)) + NOKTA.get(l, '.'), 'and': m['and_'], 'slogan': a['slogan'], 'vid': m['vid'], 'ses': m['ses'], 'oku': m['oku'],
         'y': [[ik, ar, n[i][0], n[i][1]] for i, ik, ar in KART],
         't': {'u': a['ucretsiz'], 'd': a['tumu'], 's': [[m['ucr'], a['sinirsiz'], a['sinirsiz']], [a['proarac'], a['gunde'], a['sinirsiz']]] + [[a[k], 0, 1] for k in PRO]},
+        'dz': DUZ[l],
         'h': [a['hesap'], m['hes']], 'o': [m['ok'][0], m['ok'][2]],
         'sayfa': {'hesap': [a['hesap'], m['hes']], 'okullar': [m['ok'][0], m['ok'][2]], 'kitap-oku': [b1['ad'] + ' · ' + b1['kitap'], m['okg'] + ' ' + m['dev'][1]]}}
     for ad, f in (('hesap', hesap), ('okullar', okullar), ('kitap-oku', kitap)):

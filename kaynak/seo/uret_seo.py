@@ -68,6 +68,10 @@ for l in D:
     if l == 'tr': ld['offers']['priceCurrency'] = 'TRY'
     js = json.dumps(ld, ensure_ascii=False, separators=(',', ':'))
     b.append(f"<b:if cond='data:view.url.canonical == &quot;{GRUP['ana'][l]}&quot;'><script type='application/ld+json'>{escape(js)}</script></b:if>")
+# site adı (Google arama sonucunda "Vizus" görünsün): yalnız kök adreste WebSite verisi, her sayfada og:site_name
+site = {"@context": "https://schema.org", "@type": "WebSite", "name": "Vizus", "alternateName": ["Vizus App"], "url": S + "/"}
+b.append("<!-- vizus-site-adi --><meta content='Vizus' property='og:site_name'/>"
+         f"<b:if cond='data:view.url.canonical == &quot;{S}/&quot;'><script type='application/ld+json'>{json.dumps(site, separators=(',', ':'))}</script></b:if>")
 os.makedirs(os.path.join(R, 'blogger/seo'), exist_ok=True)
 open(os.path.join(R, 'blogger/seo/tema-bas-seo.xml'), 'w', encoding='utf-8').write('\n'.join(b) + '\n')
 

@@ -13,3 +13,8 @@
 3. Blogger > Ayarlar > Tarayıcılar ve dizine ekleme > Özel robots.txt: aç, `blogger/seo/robots.txt` içeriği.
 4. Search Console (cagataycablog hesabı, blog sahibi): URL ön eki mülkü https://vizus.cagataygulumser.com/ ekle (Blogger sahibi olduğu için kendiliğinden doğrulanır), site haritaları: sitemap.xml, sitemap-pages.xml, https://cagataygulumser.github.io/vizus/blogger/seo/sitemap-vizus.xml.
 5. Doğrulama: ana sayfa ve /p/en.html kaynağında hreflang + ld+json; /p/arac.html?lang=de&id=studyo başlığı ve canonical'ı.
+
+## Site adı ve kesin sözler (22 Aralık 2026)
+
+Canlı temada üç değişiklik: `</head>` içine `<!-- vizus-site-adi -->` satırı (tema-bas-seo.xml'in son satırı), ana başlıkta "gereken her araç" → "gereken araçlar", simülasyon ekinde polarize cümlesi (10 dil, tema-ek-simulasyon.html).
+Yabancı ana başlıklar ile destek sayfalarındaki reklam yanıtı `kaynak/gelisim/duzeltme.json`'dan, gelisim.js ile eklenir; Blogger sayfalarına elle dokunulmaz.

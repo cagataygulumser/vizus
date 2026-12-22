@@ -48,7 +48,8 @@
   [[v.h[0],v.h[1],adres('hesap',l),v.h[0]],[v.o[0],v.o[1],adres('okullar',l),v.o[0]]].forEach(function(k){var d=el('div','gl-kart');d.appendChild(el('h2','',k[0]));d.appendChild(el('p','',k[1]));d.appendChild(bag('ok',k[2],k[3]));z.appendChild(d);});
   b.appendChild(z);h.parentNode.insertBefore(b,h);
  }
- function ana(l,v){yeni(l,v);video(l,v);tablo(v);kartlar(l,v);
+ function baslik(v){var h=$('main h1'),t=h&&h.firstChild;if(!v.dz.bas||!t||t.nodeType!==3||t.nodeValue.trim()===v.dz.bas)return;t.nodeValue=v.dz.bas+' ';}
+ function ana(l,v){baslik(v);yeni(l,v);video(l,v);tablo(v);kartlar(l,v);
   var k=$('section.kitap-t a.ok');if(k&&!$('.gl-kitapbag')){var a=bag('ok gl-kitapbag',adres('kitap-oku',l),v.oku);k.parentNode.insertBefore(a,k);}
  }
  /* ---- her sayfa ---- */
@@ -63,6 +64,13 @@
  function oklar(){$$('main a.ok').forEach(function(a){if(/\s*[→←]\s*$/.test(a.textContent)&&!a.children.length)a.textContent=a.textContent.replace(/\s*[→←]\s*$/,'');});}
  function alt(l,v){$$('footer.alt .alt-bag').forEach(function(p){if($('.gl-bag',p))return;[['hesap',v.h[0]],['okullar',v.o[0]]].forEach(function(k){p.appendChild(document.createTextNode(' \u00b7 '));p.appendChild(bag('gl-bag',adres(k[0],l),k[1]));});});}
  function kitap(l,v){if(!/^\/p\/(kitap|book)\.html$/.test(yol)||$('.gl-kitapbag'))return;var r=$('main a.as-rozet');if(!r)return;var a=bag('ok gl-kitapbag',adres('kitap-oku',l),v.oku),p=el('p',r.closest('.kitap-v')?'gl-koyu':'');p.style.margin='0';p.appendChild(a);var k=r.closest('.v-indir')||r;k.parentNode.insertBefore(p,k.nextSibling);}
+
+ /* destek: reklam ve veri yanıtı (gizlilik metniyle aynı) */
+ function destek(v){var k=$('.destek-merkezi'),b=k&&$$('.yd-bolum',k).pop(),s=b&&$$('details',b).pop();if(!s||$('#reklam',k))return;
+  s.appendChild(el('p','',v.dz.veri));
+  var d=el('details'),o=el('summary');d.id='reklam';o.appendChild(el('span','',v.dz.soru));d.appendChild(o);d.appendChild(el('p','',v.dz.kapat));s.parentNode.insertBefore(d,s.nextSibling);
+  if(location.hash==='#reklam'){d.open=true;d.scrollIntoView({block:'center'});}
+  $$('script[type="application/ld+json"]').forEach(function(j){try{var x=JSON.parse(j.textContent),m=x.mainEntity;if(x['@type']!=='FAQPage')return;m[m.length-1].acceptedAnswer.text+=' '+v.dz.veri;m.push({'@type':'Question',name:v.dz.soru,acceptedAnswer:{'@type':'Answer',text:v.dz.kapat}});j.textContent=JSON.stringify(x);}catch(e){}});}
 
  /* ---- hesaplayıcı ---- */
  function hesap(l){
@@ -107,7 +115,7 @@
   al(K).catch(function(){return al('https://raw.githubusercontent.com/cagataygulumser/vizus/vizus-site/');}).then(function(t){
    var h=$('main'),k=el('div','sayfa-govde');k.innerHTML=t;h.replaceChildren(k);if(s==='hesap')hesap(l);magaza();});
  }
- function hepsi(l,v){if(s)document.title=v.sayfa[s][0]+' \u00b7 Vizus';if(yol==='/'||/^\/p\/[a-z]{2}\.html$/.test(yol))ana(l,v);kitap(l,v);android(v);oklar();alt(l,v);magaza();}
+ function hepsi(l,v){if(s)document.title=v.sayfa[s][0]+' \u00b7 Vizus';if(yol==='/'||/^\/p\/[a-z]{2}\.html$/.test(yol))ana(l,v);kitap(l,v);destek(v);android(v);oklar();alt(l,v);magaza();}
  function bas(){var l=dil(),v=V[l];if(s)sayfa(l,v);hepsi(l,v);var n=0,t=setInterval(function(){hepsi(l,v);if(++n>25)clearInterval(t);},300);}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bas);else bas();
 })();
