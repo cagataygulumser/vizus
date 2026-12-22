@@ -31,7 +31,7 @@
 "ad": "Müşteri ve Sipariş Defteri",
 "kisa": "Reçete, ölçü, sipariş durumu, teslim hatırlatması ve teklif PDF'i",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Cam Kalınlığı Karşılaştırma",
@@ -671,7 +671,7 @@
 "ad": "Customer and Order Book",
 "kisa": "Prescriptions, measurements, order status, delivery reminders and quote PDFs",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Lens Thickness Comparison",
@@ -1275,7 +1275,7 @@
 "ad": "Libro de clientes y pedidos",
 "kisa": "Recetas, medidas, estado de los pedidos, recordatorios de entrega y presupuestos en PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Comparación de espesor de lentes",
@@ -1879,7 +1879,7 @@
 "ad": "Kunden- und Auftragsbuch",
 "kisa": "Verordnungen, Maße, Auftragsstatus, Abgabeerinnerungen und Angebote als PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Glasdicken-Vergleich",
@@ -2483,7 +2483,7 @@
 "ad": "Livro de clientes e pedidos",
 "kisa": "Receitas, medidas, status do pedido, lembretes de entrega e orçamentos em PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Comparação de espessura de lentes",
@@ -3087,7 +3087,7 @@
 "ad": "Registro clienti e ordini",
 "kisa": "Prescrizioni, misure, stato degli ordini, promemoria di consegna e preventivi in PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Confronto spessore lenti",
@@ -3691,7 +3691,7 @@
 "ad": "دفتر العملاء والطلبات",
 "kisa": "الوصفات والقياسات وحالة الطلب وتذكيرات التسليم وعروض الأسعار بصيغة PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "مقارنة سماكة العدسات",
@@ -4295,7 +4295,7 @@
 "ad": "Müştəri və Sifariş Dəftəri",
 "kisa": "Resept, ölçü, sifariş vəziyyəti, təhvil xatırlatması və təklif PDF-i",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Linza Qalınlığı Müqayisəsi",
@@ -4899,7 +4899,7 @@
 "ad": "Carnet clients et commandes",
 "kisa": "Ordonnances, mesures, état des commandes, rappels de livraison et devis PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Comparaison d'épaisseur des verres",
@@ -5503,7 +5503,7 @@
 "ad": "顾客与订单",
 "kisa": "处方、测量、订单状态、交货提醒和报价单 PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "镜片厚度对比",
@@ -6107,7 +6107,7 @@
 "ad": "顧客・注文ノート",
 "kisa": "処方、測定値、注文状況、お渡しのリマインダー、見積もりPDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "レンズの厚さ比較",
@@ -6711,7 +6711,7 @@
 "ad": "고객과 주문",
 "kisa": "처방, 측정값, 주문 상태, 납품 알림, 견적서 PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "렌즈 두께 비교",
@@ -7315,7 +7315,7 @@
 "ad": "Pelanggan dan Pesanan",
 "kisa": "Resep, ukuran, status pesanan, pengingat penyerahan, dan PDF penawaran harga",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Perbandingan Ketebalan Lensa",
@@ -7919,7 +7919,7 @@
 "ad": "Pelanggan dan Pesanan",
 "kisa": "Preskripsi, ukuran, status pesanan, peringatan penyerahan, dan PDF penawaran harga",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "Perbandingan Ketebalan Kanta",
@@ -8523,7 +8523,7 @@
 "ad": "ग्राहक और ऑर्डर",
 "kisa": "प्रिस्क्रिप्शन, माप, ऑर्डर स्थिति, डिलीवरी अनुस्मारक और कोटेशन PDF",
 "grup": "magaza",
-"pro": false
+"pro": true
 },
 "kalinlikkarsi": {
 "ad": "लेंस मोटाई तुलना",

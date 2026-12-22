@@ -12,7 +12,8 @@
   "yukleniyor": "Yükleniyor…",
   "liste_b": "Vizus araçları",
   "liste_alt": "Bir araca dokunun; ne işe yaradığını ve nasıl kullanıldığını görün.",
-  "menu": "Araçlar"
+  "menu": "Araçlar",
+  "pro_yalniz": "Vizus PRO ile kullanılır."
  },
  "en": {
   "ne_b": "What can you do with it?",
@@ -27,7 +28,8 @@
   "yukleniyor": "Loading…",
   "liste_b": "Vizus tools",
   "liste_alt": "Tap a tool to see what it does and how to use it.",
-  "menu": "Tools"
+  "menu": "Tools",
+  "pro_yalniz": "Included in Vizus PRO."
  },
  "es": {
   "ne_b": "¿Qué puede hacer?",
@@ -42,7 +44,8 @@
   "yukleniyor": "Cargando…",
   "liste_b": "Herramientas de Vizus",
   "liste_alt": "Toque una herramienta para ver para qué sirve y cómo se usa.",
-  "menu": "Herramientas"
+  "menu": "Herramientas",
+  "pro_yalniz": "Incluida en Vizus PRO."
  },
  "de": {
   "ne_b": "Was können Sie damit tun?",
@@ -57,7 +60,8 @@
   "yukleniyor": "Wird geladen…",
   "liste_b": "Vizus-Werkzeuge",
   "liste_alt": "Tippen Sie auf ein Werkzeug, um zu sehen, wofür es dient und wie es verwendet wird.",
-  "menu": "Werkzeuge"
+  "menu": "Werkzeuge",
+  "pro_yalniz": "In Vizus PRO enthalten."
  },
  "pt": {
   "ne_b": "O que você pode fazer?",
@@ -72,7 +76,8 @@
   "yukleniyor": "Carregando…",
   "liste_b": "Ferramentas do Vizus",
   "liste_alt": "Toque em uma ferramenta para ver para que serve e como usar.",
-  "menu": "Ferramentas"
+  "menu": "Ferramentas",
+  "pro_yalniz": "Incluída no Vizus PRO."
  },
  "it": {
   "ne_b": "Cosa puoi fare?",
@@ -87,7 +92,8 @@
   "yukleniyor": "Caricamento…",
   "liste_b": "Strumenti di Vizus",
   "liste_alt": "Tocca uno strumento per vedere a cosa serve e come si usa.",
-  "menu": "Strumenti"
+  "menu": "Strumenti",
+  "pro_yalniz": "Incluso in Vizus PRO."
  },
  "ar": {
   "ne_b": "ماذا يمكنك أن تفعل؟",
@@ -102,7 +108,8 @@
   "yukleniyor": "جارٍ التحميل…",
   "liste_b": "أدوات Vizus",
   "liste_alt": "اضغط على أداة لترى ما تفعله وكيف تُستخدم.",
-  "menu": "الأدوات"
+  "menu": "الأدوات",
+  "pro_yalniz": "متاحة ضمن Vizus PRO."
  },
  "az": {
   "ne_b": "Nə edə bilərsiniz?",
@@ -117,7 +124,8 @@
   "yukleniyor": "Yüklənir…",
   "liste_b": "Vizus alətləri",
   "liste_alt": "Alətə toxunun; nə işə yaradığını və necə istifadə olunduğunu görün.",
-  "menu": "Alətlər"
+  "menu": "Alətlər",
+  "pro_yalniz": "Vizus PRO ilə istifadə olunur."
  },
  "fr": {
   "ne_b": "Que pouvez-vous faire ?",
@@ -132,7 +140,8 @@
   "yukleniyor": "Chargement…",
   "liste_b": "Outils Vizus",
   "liste_alt": "Touchez un outil pour voir à quoi il sert et comment l'utiliser.",
-  "menu": "Outils"
+  "menu": "Outils",
+  "pro_yalniz": "Inclus dans Vizus PRO."
  },
  "zh": {
   "ne_b": "能做什么？",
@@ -147,7 +156,8 @@
   "yukleniyor": "正在加载…",
   "liste_b": "Vizus 工具",
   "liste_alt": "点按一个工具，查看用途和使用方法。",
-  "menu": "工具"
+  "menu": "工具",
+  "pro_yalniz": "包含在 Vizus PRO 中。"
  },
  "ja": {
   "ne_b": "できること",
@@ -162,7 +172,8 @@
   "yukleniyor": "読み込み中…",
   "liste_b": "Vizus のツール",
   "liste_alt": "ツールをタップすると、用途と使い方を確認できます。",
-  "menu": "ツール"
+  "menu": "ツール",
+  "pro_yalniz": "Vizus PRO に含まれます。"
  },
  "ko": {
   "ne_b": "무엇을 할 수 있나요?",
@@ -177,7 +188,8 @@
   "yukleniyor": "불러오는 중…",
   "liste_b": "Vizus 도구",
   "liste_alt": "도구를 누르면 용도와 사용 방법을 볼 수 있습니다.",
-  "menu": "도구"
+  "menu": "도구",
+  "pro_yalniz": "Vizus PRO에 포함됩니다."
  },
  "id": {
   "ne_b": "Apa yang bisa dilakukan?",
@@ -192,7 +204,8 @@
   "yukleniyor": "Memuat…",
   "liste_b": "Alat Vizus",
   "liste_alt": "Ketuk alat untuk melihat fungsi dan cara menggunakannya.",
-  "menu": "Alat"
+  "menu": "Alat",
+  "pro_yalniz": "Termasuk dalam Vizus PRO."
  },
  "ms": {
   "ne_b": "Apa yang boleh dilakukan?",
@@ -207,7 +220,8 @@
   "yukleniyor": "Memuatkan…",
   "liste_b": "Alat Vizus",
   "liste_alt": "Ketik alat untuk melihat fungsinya dan cara menggunakannya.",
-  "menu": "Alat"
+  "menu": "Alat",
+  "pro_yalniz": "Termasuk dalam Vizus PRO."
  },
  "hi": {
   "ne_b": "आप क्या कर सकते हैं?",
@@ -222,6 +236,7 @@
   "yukleniyor": "लोड हो रहा है…",
   "liste_b": "Vizus टूल",
   "liste_alt": "किसी टूल पर टैप करें और देखें कि वह क्या करता है और कैसे इस्तेमाल होता है।",
-  "menu": "टूल"
+  "menu": "टूल",
+  "pro_yalniz": "Vizus PRO में शामिल।"
  }
 }

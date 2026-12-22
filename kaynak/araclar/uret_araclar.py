@@ -12,7 +12,8 @@ L = json.load(open(os.path.join(B, 'liste.json'), encoding='utf-8'))
 ET = json.load(open(os.path.join(B, 'etiket.json'), encoding='utf-8'))
 MAGAZA = 'https://apps.apple.com/%sapp/id6839302205'
 REF = sys.argv[1] if len(sys.argv) > 1 else 'vizus-site'
-GORME_TESTI = {'test', 'anket'}  # bu gruplarda "muayenenin yerini tutmaz" notu
+PRO_YALNIZ = {'musteridosya'}  # PRO listesinde; günlük deneme sözü verilmez
+GORME_TESTI = {'test', 'anket', 'muayene', 'sasilik'}  # bu gruplarda "muayenenin yerini tutmaz" notu
 
 def metin(d):
     p = os.path.join(B, 'metin', d + '.json')
@@ -41,7 +42,7 @@ def rozet(d):
 def sayfa(d, i, a, m, et):
     ad = a['ad']; ilk, diger = gorsel(d, i, ad)
     pro = '<i class="pro">PRO</i>' if a['pro'] else ''
-    notlar = [et['pro_n'] if a['pro'] else et['ucretsiz_n']]
+    notlar = [et['pro_yalniz'] if i in PRO_YALNIZ else et['pro_n'] if a['pro'] else et['ucretsiz_n']]
     if a['grup'] in GORME_TESTI: notlar.append(et['egitim_n'])
     h = f'''<section class="kahraman arac-k"><div class="kahraman-yazi">
 <p class="ust-yazi"><a href="{'/p/arac.html' + ('' if d == 'tr' else '?lang=' + d)}">{e(et['tum'])}</a> · {e(L[d]['grup'][a['grup']])}</p>
