@@ -84,3 +84,16 @@ html[dir=rtl] .ok::after{content:" \2190"}
 @media(max-width:900px){.gl-iki .gl-izgara{grid-template-columns:1fr}}
 @media(max-width:700px){.gl-v{grid-template-columns:1fr;justify-items:start}.gl-v .gl-kutu{justify-self:center}.gl-tablo{font-size:14.5px}.gl-tablo th,.gl-tablo td{padding:11px 6px}}
 @media(min-width:981px){.gl-hes{align-items:start}.gl-hes>:nth-child(2){grid-row:span 2}}
+.gl-puan{padding-top:0;padding-bottom:0}
+.gl-po{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;max-width:1080px;margin:0 auto}
+.gl-po>div{flex:1 1 230px;min-width:0}
+.gl-pn{font:800 clamp(60px,9vw,88px)/1 var(--baslik);color:var(--mavi);font-variant-numeric:tabular-nums}
+.gl-po h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 6px}
+.gl-ps{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0;font-weight:600}
+.gl-po .not{margin:4px 0 0}
+.gl-yil{display:inline-block;width:120px;height:24px;background:linear-gradient(90deg,#f5a800 var(--d),#d5dcea var(--d));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.8l3.1 6.6 7.1.9-5.2 5 1.3 7.1L12 17.9l-6.3 3.5L7 14.3l-5.2-5 7.1-.9z'/%3E%3C/svg%3E") 0 0/24px 24px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.8l3.1 6.6 7.1.9-5.2 5 1.3 7.1L12 17.9l-6.3 3.5L7 14.3l-5.2-5 7.1-.9z'/%3E%3C/svg%3E") 0 0/24px 24px repeat-x}
+.gl-yor{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;max-width:1080px;margin:28px auto 0}
+.gl-yor figure{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.gl-yor blockquote{margin:0;font-size:18px;line-height:1.5}
+.gl-yor figcaption b{display:block}.gl-yor figcaption span{color:var(--soluk);font-size:15px}
+.gl-puan>.not{max-width:1080px;margin:14px auto 0}
