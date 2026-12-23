@@ -179,3 +179,4 @@ footer.alt p{color:var(--soluk)!important}
 .kf.vurgu{background:#fff!important;border:1.5px solid var(--mavi)!important;box-shadow:none!important}
 .kf.vurgu h3{color:var(--murekkep)!important}.kf.vurgu p{color:var(--soluk)!important}
 .arac-simge img{background:#fff!important;box-shadow:none!important;border:1px solid var(--cizgi)}
+@media (max-width:640px){.sayilar.kitap-sayi>div{border:0!important;padding:10px 0!important;margin:0!important;align-self:start}}
