@@ -25,6 +25,7 @@
   if(anaBasladi)return;var m=$('main');if(!m)return;anaBasladi=1;
   m.style.opacity='0';var ac=function(){m.style.opacity='';};setTimeout(ac,2500);
   getir('blogger/gelisim/ana/'+l+'.html').then(function(t){m.innerHTML=t;magaza();play();ac();
+   if(!PLAY_URL&&$('#android',m)){var at=el('script');at.src=K+'blogger/gelisim/android-test.js';document.head.appendChild(at);}
    var b=$('.v2 .oynat',m);if(b)b.addEventListener('click',function(){var w=el('video'),k=el('div','oynat');w.src=b.dataset.video;w.poster=$('img',b).src;w.controls=true;w.playsInline=true;w.setAttribute('playsinline','');k.appendChild(w);b.replaceWith(k);w.focus();var o=w.play();if(o&&o.catch)o.catch(function(){});});
   }).catch(ac);
  }
