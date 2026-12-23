@@ -1,18 +1,18 @@
 {
  "studyo": {
-  "ne": "Expliquez le verre à votre client et montrez-le. Comparez traitements, épaisseur, zones d'un verre progressif, verres teintés et photochromiques en direct à l'écran.",
+  "ne": "Déplacez le verre du doigt dans des scènes du quotidien, comparez deux verres côte à côte et séparez une à une les couches antireflet.",
   "ozellik": [
    [
-    "Traitements côte à côte",
-    "Montrez la différence visible entre antireflet, filtre lumière bleue et autres traitements dans une seule scène en faisant glisser la poignée jaune."
+    "Multifocaux",
+    "Le même design apparaît côte à côte avec l'ancienne et la nouvelle addition. Quand l'addition augmente, le couloir se rétrécit et la distorsion latérale augmente."
    ],
    [
-    "Progressifs et verres de bureau",
-    "Montrez les zones de loin, intermédiaire et près, couloirs étroits et larges, dans une scène de bureau avec écran et texte."
+    "Antireflet",
+    "Le traitement antireflet réduit la réflexion à la surface du verre. L'image est plus nette, les images fantômes près des lumières la nuit diminuent et les yeux se voient mieux de face. Un léger reflet résiduel verdâtre peut être visible en surface."
    ],
    [
-    "Teintes et photochromiques",
-    "Gris, brun, vert et teintes de couleur, plus une animation d'un verre photochromique qui fonce."
+    "Photochromique",
+    "Le verre photochromique fonce sous les UV du soleil et s'éclaircit lentement à l'intérieur. Il fonce peu en voiture."
    ]
   ],
   "nasil": [
@@ -57,6 +57,10 @@
    [
     "Sur l'appareil",
     "Les données restent uniquement sur votre appareil, avec protection des fichiers."
+   ],
+   [
+    "Rendez-vous et codes-barres",
+    "Fixez des rendez-vous depuis la fiche client et recevez des rappels. Scannez l'étiquette de commande ou le code-barres du produit pour retrouver le client. Disponible avec PRO."
    ]
   ],
   "nasil": [
@@ -145,6 +149,10 @@
    [
     "Confidentialité",
     "L'image ne quitte pas l'appareil ; elle n'est enregistrée que si vous prenez et partagez une photo."
+   ],
+   [
+    "Essayez vos propres montures",
+    "Dans Essayage virtuel, ajoutez la photo d'une monture de votre magasin, essayez-la sur la photo de votre client et comparez côte à côte. Disponible avec PRO."
    ]
   ],
   "nasil": [
@@ -220,47 +228,17 @@
   ]
  },
  "mavi": {
-  "ne": "Montrez à l'écran la différence qu'apporte un verre avec filtre lumière bleue. Le client compare côte à côte les vues avec et sans filtre.",
-  "ozellik": [
-   [
-    "Côte à côte",
-    "Faites glisser la poignée jaune pour comparer avec et sans filtre."
-   ],
-   [
-    "Scènes d'écran",
-    "Scènes d'usage d'ordinateur et de téléphone."
-   ],
-   [
-    "Explication simple",
-    "Ce que fait le filtre, avec des mots que le client comprend."
-   ]
-  ],
+  "ne": "Un verre filtrant la lumière bleue fait passer la lumière blanche froide d'un écran à un ton légèrement plus chaud. Certains utilisateurs trouvent cela plus confortable lors d'un long travail sur écran ; l'effet varie d'une personne à l'autre.",
   "nasil": [
-   "Choisissez une scène.",
-   "Faites glisser la poignée pour montrer la différence.",
-   "Répondez aux questions du client avec le texte explicatif."
+   "Déplacez le verre avec le doigt : à l'intérieur, la vue avec un verre filtrant la lumière bleue ; à l'extérieur, avec un verre classique.",
+   "Les images sont des illustrations ; la teinte et les reflets du verre varient selon le fabricant."
   ]
  },
  "surucu": {
-  "ne": "Montrez avec des scènes représentatives l'éblouissement des phares la nuit et l'effet des verres de conduite sur le contraste.",
-  "ozellik": [
-   [
-    "Route de nuit",
-    "Comment l'éblouissement et les reflets des phares affectent la vision."
-   ],
-   [
-    "Comparaison",
-    "Verres avec et sans traitement côte à côte dans la même scène."
-   ],
-   [
-    "Contraste",
-    "La différence au crépuscule et sous la pluie."
-   ]
-  ],
+  "ne": "Montrez l'éblouissement des phares la nuit, les verres et l'origine de l'éblouissement.",
   "nasil": [
-   "Choisissez une scène.",
-   "Faites glisser la poignée pour comparer les verres.",
-   "Parlez des habitudes de conduite du client et choisissez ensemble."
+   "Déplacez le verre avec le doigt : à l'intérieur, la vue avec des verres de conduite ; à l'extérieur, avec des verres non traités.",
+   "Les images sont des illustrations ; la teinte et les reflets du verre varient selon le fabricant."
   ]
  },
  "polarize": {
@@ -1047,6 +1025,10 @@
    [
     "Télécommande",
     "Un second téléphone en télécommande change la ligne depuis le côté du patient (PRO)."
+   ],
+   [
+    "L'échelle d'acuité sur grand écran",
+    "Affichez l'échelle d'acuité sur un téléviseur ou un ordinateur et pilotez-la depuis le téléphone. Disponible avec PRO ; sans PRO, 2 essais par jour."
    ]
   ],
   "nasil": [
@@ -1826,25 +1808,20 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Réalisez une paire de lunettes en sept étapes, du client à la livraison : interpréter l'ordonnance, choisir la monture, mesurer, commander les verres et livrer.",
+  "ne": "Deux clients arrivent au magasin. Lisez l'ordonnance, essayez la monture sur le visage, mesurez vous-même l'écart pupillaire, centrez le verre et taillez-le à la meule, montez-le et livrez les lunettes.",
   "ozellik": [
    [
-    "Scénarios réels",
-    "Chaque client a des besoins différents."
+    "2 clients, 8 étapes",
+    "Ordonnance, monture, mesure, commande, centrage, taillage, montage et livraison."
    ],
    [
-    "Sept étapes",
-    "Ordonnance, monture, mesures, atelier et livraison."
+    "Travaillez au doigt",
+    "Faites glisser les lignes, centrez le verre, maintenez pour tailler à la meule."
    ],
    [
-    "Score",
-    "Des points pour les bonnes décisions à chaque étape."
+    "Le millimètre décide des étoiles",
+    "Plus la mesure et le centrage sont précis, plus le score est élevé."
    ]
-  ],
-  "nasil": [
-   "Écoutez le client.",
-   "Terminez les étapes dans l'ordre.",
-   "Lisez le résultat et les explications."
   ]
  },
  "gorselsoru": {
@@ -2175,6 +2152,272 @@
    "Choisissez un jeu.",
    "Jouez seul ou en équipes.",
    "Voyez les scores."
+  ]
+ },
+ "sunum": {
+  "ne": "Saisissez la correction et quelques réponses ; Vizus prépare une présentation des verres ordonnée pour cette personne. Disponible avec PRO.",
+  "ozellik": [
+   [
+    "Vision de loin avec votre correction",
+    "À gauche, de loin sans lunettes ; à droite, avec. La bonne correction rend le loin net ; le design et le traitement du verre font le confort."
+   ],
+   [
+    "La différence d'un verre antireflet",
+    "Les lampes laissent une seconde image pâle dans un verre non traité. L'antireflet réduit ces reflets."
+   ],
+   [
+    "Trois options pour vous",
+    "Les suggestions sont générales. Le choix final se fait après la monture, les mesures et l'essai."
+   ]
+  ],
+  "nasil": [
+   "Les scènes avancent seules ; vous pouvez mettre en pause, avancer et reculer. Correction et réponses ne sont pas enregistrées."
+  ]
+ },
+ "sikayet": {
+  "ne": "Consultez les causes possibles et les premières étapes en cas de gêne avec des lunettes neuves. Comparez vos mesures à l'ordonnance avant la livraison.",
+  "ozellik": [
+   [
+    "Questions à poser au client",
+    "Six questions courtes règlent la moitié du problème."
+   ],
+   [
+    "Comparer anciennes et nouvelles lunettes",
+    "Les écarts marqués peuvent expliquer la plainte ; vérifiez-les d'abord."
+   ],
+   [
+    "Quand consulter un ophtalmologue ?",
+    "Si l'un de ces signes est présent, ne perdez pas de temps à mesurer les lunettes ; recommandez un examen chez un ophtalmologue aujourd'hui même."
+   ]
+  ],
+  "nasil": [
+   "Choisissez la phrase du client.",
+   "Ajustez par petites touches ; contrôlez les lunettes sur le visage après chaque étape.",
+   "Une plainte qui dure plus de deux semaines n'est pas de l'adaptation ; revoyez les mesures.",
+   "Énumère les causes possibles, ne pose pas de diagnostic. Seul l'ophtalmologue modifie l'ordonnance."
+  ]
+ },
+ "camkatalog": {
+  "ne": "Ajoutez en PDF les catalogues de verres reçus des fabricants ; ils s’ouvrent sans internet et reprennent à la page où vous étiez.",
+  "nasil": [
+   "Choisissez dans Fichiers le PDF reçu par e-mail ou téléchargé.",
+   "Les catalogues restent sur cet appareil et ne sont pas envoyés à Vizus. En raison de leur taille, ils ne sont pas inclus dans la sauvegarde protégée ; conservez aussi les PDF d’origine."
+  ]
+ },
+ "okuyucular": {
+  "ne": "Que signifient les textes des ordonnances, des tickets d’appareils, des montures, des verres et des boîtes de lentilles ?",
+  "ozellik": [
+   [
+    "Ordonnance",
+    "Abréviations des ordonnances de lunettes et de lentilles."
+   ],
+   [
+    "Ticket de l'autoréfractomètre",
+    "Les valeurs du papier qui sort de l'appareil de mesure des yeux."
+   ],
+   [
+    "Ticket du tonomètre",
+    "Ticket de l’appareil qui mesure la pression de l’œil."
+   ],
+   [
+    "Taille de la monture",
+    "Les chiffres inscrits à l'intérieur de la branche."
+   ],
+   [
+    "Marques laser du verre progressif",
+    "Petites marques difficiles à voir sur le verre."
+   ],
+   [
+    "Étiquette de la pochette du verre",
+    "Textes de la pochette dans laquelle arrive le verre."
+   ]
+  ]
+ },
+ "azgoren": {
+  "ne": "Calculez le grossissement nécessaire à une personne malvoyante pour ce qu'elle souhaite lire ou voir.",
+  "ozellik": [
+   [
+    "Puissance de près nécessaire",
+    "La puissance est la somme du verre et de l'accommodation de l'œil. Sans accommodation, elle vient entièrement du verre ou de la loupe ; la correction de loin s'ajoute à part."
+   ],
+   [
+    "Réserve de confort de lecture",
+    "La puissance est doublée pour une lecture fluide."
+   ],
+   [
+    "Vue",
+    "Plus le grossissement augmente, plus le champ visible se réduit."
+   ]
+  ],
+  "nasil": [
+   "Le résultat est une valeur de départ ; l'aide se choisit en l'essayant avec la personne. Il ne remplace pas l'examen d'un ophtalmologiste."
+  ]
+ },
+ "illuzyon": {
+  "ne": "Ce que nous voyons est formé non seulement par l'œil, mais aussi par le cerveau. Répondez d'abord à la question, puis affichez la réponse.",
+  "ozellik": [
+   [
+    "Lignes fléchées",
+    "Quelle ligne horizontale est la plus longue ?"
+   ],
+   [
+    "Bande grise",
+    "Les deux extrémités de la bande centrale sont-elles de la même couleur ?"
+   ],
+   [
+    "Triangle invisible",
+    "Voyez-vous un triangle blanc au centre ?"
+   ]
+  ]
+ },
+ "transpozekosu": {
+  "ne": "Transposez l'ordonnance de tête. Il y a cinquante questions ; à chacune, le temps est un peu plus court. Un chien vous poursuit : au bout de trois erreurs, il vous rattrape.",
+  "ozellik": [
+   [
+    "Trois étapes",
+    "Ajoutez le cylindre à la sphère, inversez le signe du cylindre, tournez l'axe de 90°."
+   ],
+   [
+    "Le temps raccourcit",
+    "12 secondes pour la première question, 3 secondes pour la dernière."
+   ],
+   [
+    "Un chien vous poursuit",
+    "Il se rapproche à chaque réponse fausse ou tardive ; cinq bonnes réponses de suite le distancent."
+   ]
+  ]
+ },
+ "isikodak": {
+  "ne": "La lumière entre dans l'œil par la gauche. Placez des verres d'essai : quand leur somme est égale à l'amétropie de l'œil, le foyer se pose sur la rétine et la lettre devient nette.",
+  "ozellik": [
+   [
+    "Huit yeux",
+    "Niveaux œil myope, œil hypermétrope et lunettes de près."
+   ],
+   [
+    "Verres négatifs et positifs",
+    "Un verre négatif recule le foyer, un verre positif l'avance."
+   ],
+   [
+    "Moins de verres, plus d'étoiles",
+    "Atteignez la même puissance avec le moins de verres et d'essais possible."
+   ]
+  ]
+ },
+ "damla": {
+  "ne": "Mesure le temps de dilatation et l’attente entre deux gouttes. Il mesure le temps ; il ne propose ni goutte ni dose. Le médecin choisit le collyre et le moment de l’examen.",
+  "ozellik": [
+   [
+    "Dilatation de la pupille",
+    "L’effet du tropicamide est généralement maximal en 20 à 40 minutes. Il peut être plus long sur les yeux foncés."
+   ],
+   [
+    "Examen sous cycloplégie",
+    "L’effet du cyclopentolate est maximal entre 25 et 75 minutes. Le médecin décide du moment de la mesure."
+   ],
+   [
+    "Entre deux gouttes",
+    "Il est conseillé d’attendre au moins 5 minutes entre deux collyres différents. Si la notice ou le médecin indique un autre délai, respectez-le."
+   ]
+  ],
+  "nasil": [
+   "Vous pouvez chronométrer plusieurs personnes à la fois. Chacune apparaît avec son numéro."
+  ]
+ },
+ "korneagib": {
+  "ne": "Modifiez l’épaisseur ; observez combien le tonomètre aplatit la cornée avec la même force et expliquez pourquoi la mesure peut varier.",
+  "ozellik": [
+   [
+    "Fine",
+    "La mesure peut être inférieure à la réalité."
+   ],
+   [
+    "Moyen",
+    "La mesure s’interprète avec les autres données."
+   ],
+   [
+    "Épaisse",
+    "La mesure peut être supérieure à la réalité."
+   ]
+  ],
+  "nasil": [
+   "Vizus ne donne pas de pression corrigée : les formules de correction selon l’épaisseur peuvent manquer de fiabilité pour une personne donnée. Le dessin est illustratif ; épaisseur et aplatissement sont exagérés."
+  ]
+ },
+ "hidroksi": {
+  "ne": "Choisissez la durée du traitement et les facteurs de risque ; la frise indique quand commence le dépistage oculaire.",
+  "nasil": [
+   "Cet écran ne calcule pas de dose. Le médecin prescripteur décide de la dose et de la poursuite ; le traitement ne s’arrête pas sans son avis. La recommandation de votre pays peut être différente."
+  ]
+ },
+ "lensilk": {
+  "ne": "Calculez la première lentille d'essai à partir de l'ordonnance de lunettes et des mesures cornéennes. L'ophtalmologiste choisit la lentille après l'avoir vue sur l'œil.",
+  "nasil": [
+   "C'est une valeur de départ pour la lentille d'essai, pas une ordonnance. Le centrage et le mouvement s'évaluent à la lampe à fente, puis une surréfraction est faite ; la décision revient à l'ophtalmologiste."
+  ]
+ },
+ "schober": {
+  "ne": "Avec les lunettes rouge-vert, chaque œil voit une image différente : l’un la croix, l’autre les anneaux. La position de la croix aide à expliquer la direction d’une déviation latente.",
+  "ozellik": [
+   [
+    "Croix et anneaux",
+    "Croix au centre : aucune déviation nette n’est décrite à cette distance."
+   ],
+   [
+    "Croix seule",
+    "Seule la croix est vue : l’œil gauche est peut-être neutralisé. Vérifiez d’abord les lunettes et la vision de l’œil gauche."
+   ],
+   [
+    "Anneaux seuls",
+    "Seuls les anneaux sont vus : l’œil droit est peut-être neutralisé. Vérifiez d’abord les lunettes et la vision de l’œil droit."
+   ]
+  ],
+  "nasil": [
+   "Verre rouge devant l’œil droit, correction de loin ou de près portée. Demandez où se situe la croix par rapport aux anneaux, puis notez la réponse dans Ce que voit le patient."
+  ]
+ },
+ "derinlik": {
+  "ne": "Avec les lunettes rouge-vert, l’un des quatre carrés semble en relief. Le patient le touche ; l’écart diminue à chaque niveau.",
+  "nasil": [
+   "Verre rouge sur l’œil droit, lunettes de près portées le cas échéant. Tenez le téléphone bien en face et gardez la distance choisie. Trois bonnes réponses font passer au niveau suivant, deux erreurs terminent l’essai.",
+   "L’écart est une valeur approchée calculée d’après la taille du pixel. Les couleurs peuvent traverser les verres. Ne remplace pas un test stéréo validé ; le résultat seul ne sert pas à une évaluation."
+  ]
+ },
+ "yakinsama": {
+  "ne": "Saisissez le point proche de convergence, l'amplitude d'accommodation et la mesure à la baguette de Maddox ; voyez-les à côté des valeurs attendues.",
+  "ozellik": [
+   [
+    "Point de rupture",
+    "Distance où la cible se dédouble ou un œil dévie."
+   ],
+   [
+    "Point de recouvrement",
+    "Distance où elle redevient simple en l'éloignant."
+   ],
+   [
+    "Amplitude d'accommodation",
+    "Distance où le texte devient flou."
+   ]
+  ],
+  "nasil": [
+   "Les mesures seules ne posent pas de diagnostic ; l'ophtalmologiste les évalue avec l'histoire et les autres signes."
+  ]
+ },
+ "evre": {
+  "ne": "Montrez stade par stade l'évolution de la maladie dans l'œil et dans la vision. Il s'agit d'une explication illustrative ; elle ne montre pas les résultats propres à la personne. La classification et le traitement reposent sur l'examen de l'ophtalmologiste.",
+  "ozellik": [
+   [
+    "Glaucome",
+    "La perte s'étend en arc dans le champ visuel. Comme le cerveau comble le manque avec ce qui l'entoure, cette zone n'est pas perçue noire, mais estompée ou floue."
+   ],
+   [
+    "Cataracte",
+    "Le voile augmente, les couleurs pâlissent et il faut plus de lumière pour lire. Même avec de nouvelles lunettes, la vue peut ne pas redevenir aussi nette qu'avant."
+   ],
+   [
+    "Quand parle-t-on d'opération ?",
+    "Le moment ne dépend pas du seul stade ; on évalue ensemble la gêne dans la vie quotidienne et les résultats de l'examen. Pendant l'opération, le cristallin trouble est retiré et remplacé par une lentille intraoculaire."
+   ]
   ]
  }
 }

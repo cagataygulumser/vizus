@@ -42,27 +42,32 @@ def rozet(d):
 def sayfa(d, i, a, m, et):
     ad = a['ad']; ilk, diger = gorsel(d, i, ad)
     pro = '<i class="pro">PRO</i>' if a['pro'] else ''
-    notlar = [et['pro_yalniz'] if i in PRO_YALNIZ else et['pro_n'] if a['pro'] else et['ucretsiz_n']]
+    notlar = [et['pro_yalniz'] if i in PRO_YALNIZ else et['pro_n'] if a['pro'] else et['oyun_n'] if a.get('sinirli') else et['ucretsiz_n']]
+    ana = L[d]['arac'].get(a.get('ic'))  # başka bir aracın içinde açılan araç
+    ic_not = f'<p class="arac-ic"><a href="{bag(d, a["ic"])}"><img src="{VARLIK}img/ikon/{a["ic"]}.webp" alt="" width="32" height="32" /><span>{e(et["ic_n"].format(x=ana["ad"]))}</span></a></p>' if ana else ''
     if a['grup'] in GORME_TESTI: notlar.append(et['egitim_n'])
     h = f'''<section class="kahraman arac-k"><div class="kahraman-yazi">
 <p class="ust-yazi"><a href="{'/p/arac.html' + ('' if d == 'tr' else '?lang=' + d)}">{e(et['tum'])}</a> · {e(L[d]['grup'][a['grup']])}</p>
 <h1><img class="ai" src="{VARLIK}img/ikon/{i}.webp" alt="" width="56" height="56" />{e(ad)} {pro}</h1>
 <p class="giris">{e(m.get('ne') or a['kisa'])}</p>
-<p class="arac-not">{' '.join(e(n) for n in notlar)}</p>
+{ic_not}<p class="arac-not">{' '.join(e(n) for n in notlar)}</p>
 {rozet(d)}
 </div><div class="kahraman-gorsel">{ilk}</div></section>'''
     if m.get('ozellik'):
-        h += f'<section class="izgara"><h2>{e(et["ne_b"])}</h2><div class="uclu">' + ''.join(f'<div><h3>{e(b)}</h3><p>{e(t)}</p></div>' for b, t in m['ozellik']) + '</div></section>'
+        h += f'<section class="izgara"><h2>{e(et["ne_b"])}</h2><div class="uclu{" dortlu" if len(m["ozellik"]) == 4 else ""}">' + ''.join(f'<div><h3>{e(b)}</h3><p>{e(t)}</p></div>' for b, t in m['ozellik']) + '</div></section>'
     if diger: h += f'<section class="arac-galeri">{diger}</section>'
     if var(f'img/araclar/{d}/{i}.mp4') or var(f'img/araclar/en/{i}.mp4'):
         v = f'img/araclar/{d}/{i}.mp4' if var(f'img/araclar/{d}/{i}.mp4') else f'img/araclar/en/{i}.mp4'
         h += f'<section class="arac-video"><h2>{e(et["video_b"])}</h2><video src="{VARLIK}{v}" controls="controls" muted="muted" playsinline="playsinline" preload="metadata"></video></section>'
+    def liste(baslik, es):
+        return f'<section class="arac-benzer"><h2>{e(baslik)}</h2><ul class="arac ikonlu">' + ''.join(
+            f'<li><a href="{bag(d, j)}"><img class="ai" src="{VARLIK}img/ikon/{j}.webp" alt="" width="38" height="38" loading="lazy" /><div><b>{e(b["ad"])}</b>{" <i class=\"pro\">PRO</i>" if b["pro"] else ""}<span>{e(b["kisa"])}</span></div></a></li>' for j, b in es) + '</ul></section>'
+    icinde = [(j, b) for j, b in L[d]['arac'].items() if b.get('ic') == i]
+    if icinde: h += liste(et['ic_b'], icinde)
     if m.get('nasil'):
         h += f'<section class="arac-adim"><h2>{e(et["nasil_b"])}</h2><ol>' + ''.join(f'<li>{e(s)}</li>' for s in m['nasil']) + '</ol></section>'
-    es = [(j, b) for j, b in L[d]['arac'].items() if b['grup'] == a['grup'] and j != i]
-    if es:
-        h += f'<section class="arac-benzer"><h2>{e(et["benzer_b"])}</h2><ul class="arac ikonlu">' + ''.join(
-            f'<li><a href="{bag(d, j)}"><img class="ai" src="{VARLIK}img/ikon/{j}.webp" alt="" width="38" height="38" loading="lazy" /><div><b>{e(b["ad"])}</b>{" <i class=\"pro\">PRO</i>" if b["pro"] else ""}<span>{e(b["kisa"])}</span></div></a></li>' for j, b in es) + '</ul></section>'
+    es = [(j, b) for j, b in L[d]['arac'].items() if b['grup'] == a['grup'] and j != i and not b.get('ic')]
+    if es: h += liste(et['benzer_b'], es)
     h += f'<section class="son">{rozet(d)}</section>'
     return h
 

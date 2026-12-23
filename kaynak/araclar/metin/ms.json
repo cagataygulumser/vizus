@@ -1,18 +1,18 @@
 {
  "studyo": {
-  "ne": "Terangkan kanta kepada pelanggan dan tunjukkan. Bandingkan lapisan, ketebalan, zon kanta progresif, kanta berwarna, dan kanta fotokromik secara langsung di skrin.",
+  "ne": "Gerakkan kanta dengan jari dalam suasana harian, bandingkan dua kanta sebelah-menyebelah dan asingkan lapisan antipantulan satu demi satu.",
   "ozellik": [
    [
-    "Lapisan bersebelahan",
-    "Tunjukkan perbezaan antirefleksi, penapis cahaya biru, dan lapisan lain dalam satu adegan dengan meleret pemegang kuning."
+    "Multifokal",
+    "Reka bentuk yang sama dipaparkan bersebelahan dengan tambahan lama dan baharu. Semakin besar tambahan, koridor semakin sempit dan herotan di sisi bertambah."
    ],
    [
-    "Kanta progresif dan pejabat",
-    "Tunjukkan zon jauh, menengah, dan dekat, koridor sempit dan lebar, dalam adegan meja kerja dengan skrin dan teks."
+    "Antipantulan",
+    "Salutan antipantulan mengurangkan pantulan pada permukaan kanta. Imej lebih jelas, imej hantu di sebelah lampu pada waktu malam berkurang, dan mata lebih mudah dilihat dari hadapan. Pantulan sisa kehijauan yang samar mungkin kelihatan pada permukaan."
    ],
    [
-    "Warna dan fotokromik",
-    "Abu-abu, coklat, hijau, dan warna lain, serta animasi kanta fotokromik yang menggelap."
+    "Fotokromik",
+    "Kanta fotokromik menjadi gelap dengan sinar UV matahari dan beransur cerah di dalam bangunan. Di dalam kereta ia kurang gelap."
    ]
   ],
   "nasil": [
@@ -57,6 +57,10 @@
    [
     "Tersimpan di peranti",
     "Nota hanya ada di peranti anda, dengan perlindungan fail."
+   ],
+   [
+    "Janji temu dan kod bar",
+    "Tetapkan janji temu daripada kad pelanggan dan terima peringatan. Imbas label pesanan atau kod bar produk untuk mencari pelanggan. Tersedia dengan PRO."
    ]
   ],
   "nasil": [
@@ -145,6 +149,10 @@
    [
     "Privasi",
     "Gambar tidak keluar dari peranti; hanya disimpan jika anda mengambil dan berkongsi foto."
+   ],
+   [
+    "Cuba bingkai anda sendiri",
+    "Dalam Cuba cermin mata Maya, tambah foto bingkai dari kedai anda, cuba pada foto pelanggan dan bandingkan sebelah-menyebelah. Tersedia dengan PRO."
    ]
   ],
   "nasil": [
@@ -220,47 +228,17 @@
   ]
  },
  "mavi": {
-  "ne": "Tunjukkan di skrin perbezaan yang dihasilkan kanta penapis cahaya biru. Pelanggan membandingkan paparan dengan dan tanpa penapis bersebelahan.",
-  "ozellik": [
-   [
-    "Bersebelahan",
-    "Leret pemegang kuning untuk membandingkan dengan dan tanpa penapis."
-   ],
-   [
-    "Adegan skrin",
-    "Adegan penggunaan komputer dan telefon."
-   ],
-   [
-    "Penjelasan ringkas",
-    "Apa fungsi penapis, dengan kata-kata yang mudah difahami pelanggan."
-   ]
-  ],
+  "ne": "Kanta penapis cahaya biru mengalihkan cahaya putih sejuk dari skrin ke nuansa sedikit lebih suam. Sebahagian pengguna merasa lebih selesa semasa lama bekerja di hadapan skrin; kesannya berbeza pada setiap orang.",
   "nasil": [
-   "Pilih adegan.",
-   "Leret pemegang untuk menunjukkan perbezaan.",
-   "Jawab pertanyaan pelanggan dengan teks penjelasan."
+   "Gerakkan kanta dengan jari anda: di dalam kanta ialah pandangan dengan kanta penapis cahaya biru, di luarnya dengan kanta biasa.",
+   "Gambar-gambar ini ilustrasi; warna dan pantulan kanta berbeza menurut pengeluar."
   ]
  },
  "surucu": {
-  "ne": "Tunjukkan dengan adegan ilustratif silau lampu kenderaan dari depan di malam hari dan pengaruh kanta memandu terhadap kontras.",
-  "ozellik": [
-   [
-    "Jalan malam",
-    "Bagaimana silau dan pantulan lampu memengaruhi penglihatan."
-   ],
-   [
-    "Perbandingan",
-    "Kanta berlapis dan tanpa lapisan bersebelahan dalam adegan yang sama."
-   ],
-   [
-    "Kontras",
-    "Perbezaan semasa senja dan hujan."
-   ]
-  ],
+  "ne": "Tunjukkan silau lampu ketika memandu malam, kanta dan punca silau.",
   "nasil": [
-   "Pilih adegan.",
-   "Leret pemegang untuk membandingkan kanta.",
-   "Bicarakan tabiat memandu pelanggan dan pilih bersama."
+   "Gerakkan kanta dengan jari: di dalamnya pandangan dengan kanta memandu, di luarnya dengan kanta tanpa salutan.",
+   "Gambar-gambar ini ilustrasi; warna dan pantulan kanta berbeza menurut pengeluar."
   ]
  },
  "polarize": {
@@ -1047,6 +1025,10 @@
    [
     "Kawalan jauh",
     "Telefon kedua sebagai alat kawalan jauh menukar baris dari sisi pesakit (PRO)."
+   ],
+   [
+    "Carta visus pada skrin besar",
+    "Paparkan carta visus pada TV atau komputer dan kawal dari telefon. Tersedia dengan PRO; tanpa PRO boleh dicuba 2 kali sehari."
    ]
   ],
   "nasil": [
@@ -1826,25 +1808,20 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Buat cermin mata dalam tujuh tahap, dari pelanggan hingga penyerahan: tafsirkan preskripsi, pilih bingkai, ukur, tempah kanta, dan serahkan.",
+  "ne": "Dua pelanggan datang ke kedai. Tafsir preskripsi, cuba bingkai pada muka, ukur PD sendiri, pusatkan kanta dan potong pada roda, pasang ke bingkai dan serahkan cermin mata.",
   "ozellik": [
    [
-    "Skenario nyata",
-    "Setiap pelanggan punya kebutuhan berbeza."
+    "2 pelanggan, 8 peringkat",
+    "Preskripsi, bingkai, ukuran, pesanan, pemusatan, pemotongan, pemasangan dan penyerahan."
    ],
    [
-    "Tujuh tahap",
-    "Preskripsi, bingkai, pengukuran, bengkel, dan penyerahan."
+    "Bekerja dengan jari",
+    "Seret garisan, pusatkan kanta, tekan dan tahan untuk memotong pada roda."
    ],
    [
-    "Skor",
-    "Poin untuk keputusan yang tepat di setiap tahap."
+    "Milimeter menentukan bintang",
+    "Semakin tepat ukuran dan pemusatan, semakin tinggi markah."
    ]
-  ],
-  "nasil": [
-   "Dengar pelanggan.",
-   "Selesaikan tahap mengikut urutan.",
-   "Baca hasil dan penjelasannya."
   ]
  },
  "gorselsoru": {
@@ -2175,6 +2152,272 @@
    "Pilih permainan.",
    "Bermain sendiri atau berkelompok.",
    "Lihat skornya."
+  ]
+ },
+ "sunum": {
+  "ne": "Masukkan preskripsi dan beberapa jawapan; Vizus menyediakan persembahan kanta yang disusun untuk orang itu. Tersedia dengan PRO.",
+  "ozellik": [
+   [
+    "Pandangan jauh dengan kuasa anda",
+    "Kiri melihat jauh tanpa cermin mata, kanan dengan cermin mata. Kuasa yang betul menjelaskan jarak jauh; reka bentuk dan salutan kanta menentukan keselesaan."
+   ],
+   [
+    "Perbezaan kanta antipantulan",
+    "Lampu meninggalkan imej kedua yang pudar pada kanta tanpa salutan. Salutan antipantulan mengurangkan pantulan ini."
+   ],
+   [
+    "Tiga pilihan untuk anda",
+    "Cadangan adalah umum. Keputusan akhir dibuat selepas bingkai, ukuran dan percubaan."
+   ]
+  ],
+  "nasil": [
+   "Babak bergerak sendiri; anda boleh jeda, maju dan undur. Preskripsi dan jawapan tidak disimpan."
+  ]
+ },
+ "sikayet": {
+  "ne": "Lihat punca yang mungkin dan langkah awal bagi aduan cermin mata baharu. Bandingkan nilai ukuran dengan preskripsi sebelum serahan.",
+  "ozellik": [
+   [
+    "Soalan untuk pelanggan",
+    "Enam soalan ringkas menyelesaikan separuh masalah."
+   ],
+   [
+    "Bandingkan cermin mata lama dan baharu",
+    "Perbezaan yang ditanda mungkin menjelaskan aduan; semak ini dahulu."
+   ],
+   [
+    "Bila perlu jumpa doktor mata?",
+    "Jika ada salah satu tanda ini, jangan buang masa mengukur cermin mata; sarankan pemeriksaan oleh doktor mata hari ini."
+   ]
+  ],
+  "nasil": [
+   "Pilih ayat pelanggan.",
+   "Laraskan sedikit demi sedikit; periksa cermin mata pada wajah selepas setiap langkah.",
+   "Aduan yang melebihi dua minggu bukan penyesuaian; semak semula ukurannya.",
+   "Menyenaraikan punca yang mungkin, tidak mendiagnosis. Preskripsi hanya diubah oleh doktor mata."
+  ]
+ },
+ "camkatalog": {
+  "ne": "Tambah katalog kanta daripada syarikat sebagai PDF; dibuka tanpa internet dan bersambung dari halaman terakhir.",
+  "nasil": [
+   "Pilih PDF yang anda terima melalui e-mel atau muat turun daripada Fail.",
+   "Katalog kekal pada peranti ini dan tidak dihantar kepada Vizus. Kerana saiznya besar, katalog tidak dimasukkan dalam sandaran berkata laluan; simpan juga PDF asal."
+  ]
+ },
+ "okuyucular": {
+  "ne": "Apakah maksud tulisan pada preskripsi, cetakan alat, bingkai, kanta dan kotak kanta sentuh?",
+  "ozellik": [
+   [
+    "Preskripsi",
+    "Singkatan pada preskripsi cermin mata dan kanta sentuh."
+   ],
+   [
+    "Cetakan autorefraktometer",
+    "Nilai pada kertas daripada alat pengukur mata."
+   ],
+   [
+    "Cetakan tonometer",
+    "Cetakan alat yang mengukur tekanan mata."
+   ],
+   [
+    "Ukuran bingkai",
+    "Nombor yang tertulis di bahagian dalam gagang."
+   ],
+   [
+    "Tanda laser pada kanta progresif",
+    "Tanda kecil yang sukar dilihat pada kanta."
+   ],
+   [
+    "Label sampul kanta",
+    "Tulisan pada sampul kanta."
+   ]
+  ]
+ },
+ "azgoren": {
+  "ne": "Kira pembesaran yang diperlukan oleh orang berpenglihatan terhad untuk perkara yang ingin dibaca atau dilihat.",
+  "ozellik": [
+   [
+    "Kuasa dekat diperlukan",
+    "Kuasa ialah jumlah kanta dan akomodasi mata. Tanpa akomodasi, semuanya datang daripada kanta atau kanta pembesar; pembetulan jauh ditambah berasingan."
+   ],
+   [
+    "Rizab bacaan selesa",
+    "Kuasa digandakan untuk bacaan lancar."
+   ],
+   [
+    "Paparan",
+    "Semakin besar pembesaran, semakin sempit medan yang kelihatan."
+   ]
+  ],
+  "nasil": [
+   "Hasil ini nilai permulaan; alat bantu dipilih dengan mencubanya bersama individu. Ia tidak menggantikan pemeriksaan doktor mata."
+  ]
+ },
+ "illuzyon": {
+  "ne": "Apa yang kita lihat dibentuk bukan sahaja oleh mata, malah juga oleh otak. Jawab soalan dahulu, kemudian buka jawapannya.",
+  "ozellik": [
+   [
+    "Garis beranak panah",
+    "Garis mendatar yang manakah lebih panjang?"
+   ],
+   [
+    "Jalur kelabu",
+    "Adakah kedua-dua hujung jalur tengah sama warna?"
+   ],
+   [
+    "Segi tiga halimunan",
+    "Adakah anda nampak segi tiga putih di tengah?"
+   ]
+  ]
+ },
+ "transpozekosu": {
+  "ne": "Transposisikan preskripsi dalam kepala. Ada lima puluh soalan; setiap soalan memberi masa yang sedikit lebih singkat. Seekor anjing mengejar anda: tiga kesilapan dan ia menangkap anda.",
+  "ozellik": [
+   [
+    "Tiga langkah",
+    "Tambah silinder kepada sfera, terbalikkan tanda silinder, putar paksi 90°."
+   ],
+   [
+    "Masa semakin singkat",
+    "12 saat untuk soalan pertama, 3 saat untuk soalan terakhir."
+   ],
+   [
+    "Seekor anjing mengejar anda",
+    "Ia semakin dekat apabila jawapan salah atau lewat; lima jawapan betul berturut-turut meninggalkannya di belakang."
+   ]
+  ]
+ },
+ "isikodak": {
+  "ne": "Cahaya masuk ke mata dari kiri. Pasang kanta percubaan: apabila jumlahnya sama dengan ralat refraksi mata, fokus jatuh pada retina dan huruf menjadi jelas.",
+  "ozellik": [
+   [
+    "Lapan mata",
+    "Peringkat mata rabun jauh, mata rabun dekat dan cermin mata membaca."
+   ],
+   [
+    "Kanta minus dan plus",
+    "Kanta minus mengundurkan fokus, kanta plus memajukannya."
+   ],
+   [
+    "Kurang kanta, lebih bintang",
+    "Capai kuasa yang sama dengan kanta dan percubaan yang paling sedikit."
+   ]
+  ]
+ },
+ "damla": {
+  "ne": "Mengira masa pelebaran pupil dan selang antara titisan. Hanya mengira masa; tidak mencadangkan titisan atau dos. Doktor menentukan titisan dan masa pemeriksaan.",
+  "ozellik": [
+   [
+    "Pelebaran pupil",
+    "Kesan tropikamida biasanya mencapai puncak dalam 20-40 minit. Pada mata gelap mungkin lebih lama."
+   ],
+   [
+    "Pemeriksaan sikloplegik",
+    "Kesan siklopentolat memuncak antara 25 dan 75 minit. Doktor menentukan masa pengukuran."
+   ],
+   [
+    "Antara dua titisan",
+    "Disyorkan menunggu sekurang-kurangnya 5 minit antara titisan berbeza. Jika risalah ubat atau doktor memberi selang lain, ikutilah."
+   ]
+  ],
+  "nasil": [
+   "Anda boleh mengira masa untuk beberapa orang serentak. Setiap satu dipaparkan dengan nombornya."
+  ]
+ },
+ "korneagib": {
+  "ne": "Ubah ketebalan; lihat sejauh mana tonometer meratakan kornea dengan daya yang sama dan terangkan mengapa bacaan boleh berubah.",
+  "ozellik": [
+   [
+    "Nipis",
+    "Bacaan mungkin lebih rendah daripada sebenar."
+   ],
+   [
+    "Tengah",
+    "Bacaan ditafsir bersama penemuan lain."
+   ],
+   [
+    "Tebal",
+    "Bacaan mungkin lebih tinggi daripada sebenar."
+   ]
+  ],
+  "nasil": [
+   "Vizus tidak memberi tekanan yang dibetulkan: formula pembetulan ketebalan mungkin tidak boleh dipercayai bagi seseorang. Lukisan adalah ilustrasi; ketebalan dan perataan dibesar-besarkan."
+  ]
+ },
+ "hidroksi": {
+  "ne": "Pilih tempoh penggunaan ubat dan faktor risiko; lihat pada garis masa bila saringan mata bermula.",
+  "nasil": [
+   "Skrin ini tidak mengira dos. Doktor yang memberi preskripsi menentukan dos dan penerusannya; ubat tidak dihentikan tanpa bertanya doktor. Garis panduan di negara anda mungkin berbeza."
+  ]
+ },
+ "lensilk": {
+  "ne": "Kira kanta percubaan pertama daripada preskripsi cermin mata dan ukuran kornea. Doktor mata memilih kanta selepas melihatnya pada mata.",
+  "nasil": [
+   "Ini nilai permulaan kanta percubaan, bukan preskripsi. Pemusatan dan pergerakan dinilai dengan lampu celah, diikuti refraksi atas kanta; keputusan pada doktor mata."
+  ]
+ },
+ "schober": {
+  "ne": "Dengan cermin mata merah-hijau setiap mata melihat imej berbeza: satu palang, satu gelang. Kedudukan palang membantu menerangkan arah sisihan terpendam.",
+  "ozellik": [
+   [
+    "Palang dan gelang",
+    "Palang di tengah: tiada sisihan jelas pada jarak ini."
+   ],
+   [
+    "Palang sahaja",
+    "Hanya palang dilihat: mata kiri mungkin tertindas. Semak dahulu cermin mata dan penglihatan mata kiri."
+   ],
+   [
+    "Gelang sahaja",
+    "Hanya gelang dilihat: mata kanan mungkin tertindas. Semak dahulu cermin mata dan penglihatan mata kanan."
+   ]
+  ],
+  "nasil": [
+   "Kanta merah di hadapan mata kanan dengan pembetulan jauh atau dekat dipakai. Tanya kedudukan palang berbanding gelang, kemudian tandakan jawapan dalam bahagian Yang dilihat pesakit."
+  ]
+ },
+ "derinlik": {
+  "ne": "Dengan cermin mata merah-hijau, satu daripada empat petak kelihatan timbul. Pesakit mengetiknya; perbezaan mengecil pada setiap peringkat.",
+  "nasil": [
+   "Kanta merah pada mata kanan, cermin mata dekat dipakai jika ada. Pegang telefon tegak di hadapan muka dan kekalkan jarak dipilih. Tiga jawapan betul ke peringkat seterusnya; dua salah menamatkan percubaan.",
+   "Perbezaan ialah nilai anggaran daripada saiz piksel. Warna skrin mungkin bocor melalui kanta. Tidak menggantikan ujian stereo yang disahkan; hasil tidak digunakan secara bersendirian untuk penilaian."
+  ]
+ },
+ "yakinsama": {
+  "ne": "Masukkan titik dekat konvergens, amplitud akomodasi dan ukuran rod Maddox; lihat bersebelahan nilai jangkaan.",
+  "ozellik": [
+   [
+    "Titik putus",
+    "Jarak apabila sasaran berganda atau satu mata tersasar."
+   ],
+   [
+    "Titik pulih",
+    "Jarak apabila kembali tunggal semasa dijauhkan."
+   ],
+   [
+    "Amplitud akomodasi",
+    "Jarak apabila teks kabur."
+   ]
+  ],
+  "nasil": [
+   "Ukuran sahaja tidak menentukan diagnosis; doktor mata menilainya bersama sejarah dan penemuan lain."
+  ]
+ },
+ "evre": {
+  "ne": "Tunjukkan peringkat demi peringkat bagaimana penyakit berkembang pada mata dan penglihatan. Ini penerangan ilustrasi; tidak menunjukkan penemuan individu. Penentuan peringkat dan rawatan berdasarkan pemeriksaan doktor mata.",
+  "ozellik": [
+   [
+    "Glaukoma",
+    "Kehilangan merebak berbentuk lengkung dalam medan penglihatan. Oleh sebab otak mengisi bahagian yang hilang dengan kawasan sekeliling, bahagian ini tidak kelihatan hitam tetapi pudar atau kabur."
+   ],
+   [
+    "Katarak",
+    "Kekeruhan bertambah, warna pudar dan membaca memerlukan lebih banyak cahaya. Walaupun cermin mata ditukar, penglihatan mungkin tidak sejelas dahulu."
+   ],
+   [
+    "Bilakah pembedahan dibincangkan?",
+    "Masanya tidak ditentukan oleh peringkat sahaja; sejauh mana kehilangan penglihatan menjejaskan kehidupan harian dan hasil pemeriksaan dinilai bersama. Dalam pembedahan, kanta keruh dikeluarkan dan diganti dengan kanta intraokular."
+   ]
   ]
  }
 }

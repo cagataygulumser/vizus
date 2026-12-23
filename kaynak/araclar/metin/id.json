@@ -1,18 +1,18 @@
 {
  "studyo": {
-  "ne": "Jelaskan lensa kepada pelanggan dan tunjukkan. Bandingkan lapisan, ketebalan, zona lensa progresif, lensa berwarna, dan lensa fotokromik secara langsung di layar.",
+  "ne": "Gerakkan lensa dengan jari di suasana sehari-hari, bandingkan dua lensa berdampingan, dan pisahkan lapisan antirefleksi satu per satu.",
   "ozellik": [
    [
-    "Lapisan berdampingan",
-    "Tunjukkan perbedaan antirefleksi, filter cahaya biru, dan lapisan lain dalam satu adegan dengan menggeser pegangan kuning."
+    "Multifokal",
+    "Desain yang sama tampil berdampingan dengan adisi lama dan baru. Makin besar adisi, koridor makin sempit dan distorsi di sisi bertambah."
    ],
    [
-    "Lensa progresif dan kantor",
-    "Tunjukkan zona jauh, menengah, dan dekat, koridor sempit dan lebar, dalam adegan meja kerja dengan layar dan teks."
+    "Antirefleksi",
+    "Lapisan antirefleksi mengurangi pantulan pada permukaan lensa. Gambar lebih jernih, bayangan hantu di samping lampu pada malam hari berkurang, dan mata lebih mudah terlihat dari depan. Pantulan sisa kehijauan yang samar dapat terlihat di permukaan."
    ],
    [
-    "Warna dan fotokromik",
-    "Abu-abu, cokelat, hijau, dan warna lain, serta animasi lensa fotokromik yang menggelap."
+    "Fotokromik",
+    "Lensa fotokromik menggelap oleh sinar UV matahari dan perlahan jernih di dalam ruangan. Di dalam mobil hanya sedikit menggelap."
    ]
   ],
   "nasil": [
@@ -57,6 +57,10 @@
    [
     "Tersimpan di perangkat",
     "Catatan hanya ada di perangkat Anda, dengan perlindungan berkas."
+   ],
+   [
+    "Janji temu dan barcode",
+    "Buat janji temu dari kartu pelanggan dan terima pengingat. Pindai label pesanan atau barcode produk untuk menemukan pelanggan. Tersedia dengan PRO."
    ]
   ],
   "nasil": [
@@ -145,6 +149,10 @@
    [
     "Privasi",
     "Gambar tidak keluar dari perangkat; hanya disimpan jika Anda mengambil dan membagikan foto."
+   ],
+   [
+    "Coba bingkai Anda sendiri",
+    "Di Coba Kacamata Virtual, tambahkan foto bingkai dari toko Anda, coba pada foto pelanggan, lalu bandingkan berdampingan. Tersedia dengan PRO."
    ]
   ],
   "nasil": [
@@ -220,47 +228,17 @@
   ]
  },
  "mavi": {
-  "ne": "Tunjukkan di layar perbedaan yang dihasilkan lensa filter cahaya biru. Pelanggan membandingkan tampilan dengan dan tanpa filter berdampingan.",
-  "ozellik": [
-   [
-    "Berdampingan",
-    "Geser pegangan kuning untuk membandingkan dengan dan tanpa filter."
-   ],
-   [
-    "Adegan layar",
-    "Adegan penggunaan komputer dan ponsel."
-   ],
-   [
-    "Penjelasan sederhana",
-    "Apa fungsi filter, dengan kata-kata yang mudah dipahami pelanggan."
-   ]
-  ],
+  "ne": "Lensa filter cahaya biru menggeser cahaya putih dingin dari layar ke nuansa sedikit lebih hangat. Sebagian pengguna merasa lebih nyaman saat lama bekerja di depan layar; efeknya berbeda pada setiap orang.",
   "nasil": [
-   "Pilih adegan.",
-   "Geser pegangan untuk menunjukkan perbedaan.",
-   "Jawab pertanyaan pelanggan dengan teks penjelasan."
+   "Gerakkan lensa dengan jari Anda: di dalam lensa tampak pandangan dengan lensa filter cahaya biru, di luarnya dengan lensa biasa.",
+   "Gambar-gambar ini ilustrasi; warna dan pantulan lensa berbeda menurut produsen."
   ]
  },
  "surucu": {
-  "ne": "Tunjukkan dengan adegan ilustratif silau lampu kendaraan dari depan di malam hari dan pengaruh lensa mengemudi terhadap kontras.",
-  "ozellik": [
-   [
-    "Jalan malam",
-    "Bagaimana silau dan pantulan lampu memengaruhi penglihatan."
-   ],
-   [
-    "Perbandingan",
-    "Lensa berlapis dan tanpa lapisan berdampingan dalam adegan yang sama."
-   ],
-   [
-    "Kontras",
-    "Perbedaan saat senja dan hujan."
-   ]
-  ],
+  "ne": "Tunjukkan silau lampu saat berkendara malam, lensa, dan sumber silau.",
   "nasil": [
-   "Pilih adegan.",
-   "Geser pegangan untuk membandingkan lensa.",
-   "Bicarakan kebiasaan mengemudi pelanggan dan pilih bersama."
+   "Geser lensa dengan jari: di dalamnya pandangan dengan lensa berkendara, di luarnya dengan lensa tanpa lapisan.",
+   "Gambar-gambar ini ilustrasi; warna dan pantulan lensa berbeda menurut produsen."
   ]
  },
  "polarize": {
@@ -1047,6 +1025,10 @@
    [
     "Kendali jarak jauh",
     "Ponsel kedua sebagai remote mengganti baris dari sisi pasien (PRO)."
+   ],
+   [
+    "Bagan visus di layar besar",
+    "Tampilkan bagan visus di TV atau komputer dan kendalikan dari ponsel. Tersedia dengan PRO; tanpa PRO dapat dicoba 2 kali sehari."
    ]
   ],
   "nasil": [
@@ -1826,25 +1808,20 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Buat kacamata dalam tujuh tahap, dari pelanggan hingga penyerahan: tafsirkan resep, pilih bingkai, ukur, pesan lensa, dan serahkan.",
+  "ne": "Dua pelanggan datang ke toko. Baca resep, coba bingkai di wajah, ukur PD sendiri, pusatkan lensa lalu potong di gerinda, pasang ke bingkai dan serahkan kacamatanya.",
   "ozellik": [
    [
-    "Skenario nyata",
-    "Setiap pelanggan punya kebutuhan berbeda."
+    "2 pelanggan, 8 tahap",
+    "Resep, bingkai, pengukuran, pemesanan, pemusatan, pemotongan, pemasangan, dan penyerahan."
    ],
    [
-    "Tujuh tahap",
-    "Resep, bingkai, pengukuran, bengkel, dan penyerahan."
+    "Bekerja dengan jari",
+    "Seret garis, pusatkan lensa, tekan dan tahan untuk memotong di gerinda."
    ],
    [
-    "Skor",
-    "Poin untuk keputusan yang tepat di setiap tahap."
+    "Milimeter menentukan bintang",
+    "Makin tepat ukuran dan pemusatan, makin tinggi skornya."
    ]
-  ],
-  "nasil": [
-   "Dengarkan pelanggan.",
-   "Selesaikan tahap secara berurutan.",
-   "Baca hasil dan penjelasannya."
   ]
  },
  "gorselsoru": {
@@ -2175,6 +2152,272 @@
    "Pilih permainan.",
    "Bermain sendiri atau berkelompok.",
    "Lihat skornya."
+  ]
+ },
+ "sunum": {
+  "ne": "Masukkan ukuran dan beberapa jawaban; Vizus menyiapkan presentasi lensa yang diurutkan untuk orang tersebut. Tersedia dengan PRO.",
+  "ozellik": [
+   [
+    "Pandangan jauh dengan ukuran Anda",
+    "Kiri melihat jauh tanpa kacamata, kanan dengan kacamata. Ukuran yang tepat menjernihkan jarak jauh; desain dan lapisan lensa menentukan kenyamanan."
+   ],
+   [
+    "Perbedaan lensa antirefleksi",
+    "Lampu meninggalkan bayangan kedua yang samar pada lensa tanpa lapisan. Lapisan antirefleksi mengurangi pantulan ini."
+   ],
+   [
+    "Tiga pilihan untuk Anda",
+    "Saran bersifat umum. Keputusan akhir dibuat setelah bingkai, pengukuran, dan uji coba."
+   ]
+  ],
+  "nasil": [
+   "Adegan maju sendiri; Anda dapat menjeda, maju, dan mundur. Resep dan jawaban tidak disimpan."
+  ]
+ },
+ "sikayet": {
+  "ne": "Lihat kemungkinan penyebab dan langkah awal untuk keluhan kacamata baru. Bandingkan hasil ukur dengan resep sebelum diserahkan.",
+  "ozellik": [
+   [
+    "Pertanyaan untuk pelanggan",
+    "Enam pertanyaan singkat menyelesaikan separuh masalah."
+   ],
+   [
+    "Bandingkan kacamata lama dan baru",
+    "Perbedaan yang ditandai dapat menjelaskan keluhan; periksa ini dulu."
+   ],
+   [
+    "Kapan ke dokter mata?",
+    "Jika ada salah satu tanda ini, jangan buang waktu mengukur kacamata; sarankan pemeriksaan ke dokter mata hari ini."
+   ]
+  ],
+  "nasil": [
+   "Pilih kalimat pelanggan.",
+   "Setel sedikit demi sedikit; periksa kacamata di wajah setelah tiap langkah.",
+   "Keluhan yang lebih dari dua minggu bukan adaptasi; tinjau kembali ukurannya.",
+   "Mendaftar kemungkinan penyebab, tidak mendiagnosis. Resep hanya diubah oleh dokter mata."
+  ]
+ },
+ "camkatalog": {
+  "ne": "Tambahkan katalog lensa dari perusahaan sebagai PDF; terbuka tanpa internet dan berlanjut dari halaman terakhir.",
+  "nasil": [
+   "Pilih PDF yang Anda terima lewat email atau unduh dari File.",
+   "Katalog hanya tersimpan di perangkat ini dan tidak dikirim ke Vizus. Karena ukurannya besar, katalog tidak masuk cadangan berkata sandi; simpan juga PDF aslinya."
+  ]
+ },
+ "okuyucular": {
+  "ne": "Apa arti tulisan pada resep, hasil cetak alat, bingkai, lensa, dan kotak lensa kontak?",
+  "ozellik": [
+   [
+    "Resep",
+    "Singkatan pada resep kacamata dan lensa kontak."
+   ],
+   [
+    "Cetakan autorefraktometer",
+    "Nilai pada kertas dari alat pengukur mata."
+   ],
+   [
+    "Hasil cetak tonometer",
+    "Hasil cetak alat pengukur tekanan mata."
+   ],
+   [
+    "Ukuran bingkai",
+    "Angka yang tertulis di bagian dalam gagang."
+   ],
+   [
+    "Tanda laser pada lensa progresif",
+    "Tanda kecil yang sulit terlihat pada lensa."
+   ],
+   [
+    "Label amplop lensa",
+    "Tulisan pada amplop tempat lensa datang."
+   ]
+  ]
+ },
+ "azgoren": {
+  "ne": "Hitung seberapa besar pembesaran yang dibutuhkan penyandang low vision untuk hal yang ingin dibaca atau dilihat.",
+  "ozellik": [
+   [
+    "Daya dekat yang dibutuhkan",
+    "Daya adalah jumlah lensa dan akomodasi mata. Tanpa akomodasi, semuanya berasal dari lensa atau kaca pembesar; koreksi jauh ditambahkan terpisah."
+   ],
+   [
+    "Cadangan baca nyaman",
+    "Daya digandakan agar lancar membaca."
+   ],
+   [
+    "Tampilan",
+    "Makin besar pembesaran, makin sempit bidang yang terlihat."
+   ]
+  ],
+  "nasil": [
+   "Hasil ini nilai awal; alat bantu dipilih dengan mencobanya bersama orangnya. Tidak menggantikan pemeriksaan dokter mata."
+  ]
+ },
+ "illuzyon": {
+  "ne": "Apa yang kita lihat dibentuk bukan hanya oleh mata, tetapi juga oleh otak. Jawab dulu pertanyaannya, lalu buka jawabannya.",
+  "ozellik": [
+   [
+    "Garis berpanah",
+    "Garis mendatar mana yang lebih panjang?"
+   ],
+   [
+    "Pita abu-abu",
+    "Apakah kedua ujung pita tengah berwarna sama?"
+   ],
+   [
+    "Segitiga tak terlihat",
+    "Apakah Anda melihat segitiga putih di tengah?"
+   ]
+  ]
+ },
+ "transpozekosu": {
+  "ne": "Transposisikan resep di luar kepala. Ada lima puluh soal; di setiap soal waktunya sedikit lebih singkat. Seekor anjing mengejar Anda: tiga kali salah dan ia menangkap Anda.",
+  "ozellik": [
+   [
+    "Tiga langkah",
+    "Tambahkan silinder ke sferis, balik tanda silinder, putar aksis 90°."
+   ],
+   [
+    "Waktu makin singkat",
+    "12 detik pada soal pertama, 3 detik pada soal terakhir."
+   ],
+   [
+    "Seekor anjing mengejar Anda",
+    "Ia mendekat saat jawaban salah atau terlambat; lima jawaban benar berturut-turut membuatnya tertinggal."
+   ]
+  ]
+ },
+ "isikodak": {
+  "ne": "Cahaya masuk ke mata dari kiri. Pasang lensa uji: saat jumlahnya sama dengan kelainan refraksi mata, fokus jatuh di retina dan huruf menjadi jelas.",
+  "ozellik": [
+   [
+    "Delapan mata",
+    "Tingkat mata miop, mata hipermetrop, dan kacamata baca."
+   ],
+   [
+    "Lensa minus dan plus",
+    "Lensa minus memundurkan fokus, lensa plus memajukannya."
+   ],
+   [
+    "Sedikit lensa, banyak bintang",
+    "Capai kekuatan yang sama dengan lensa dan percobaan sesedikit mungkin."
+   ]
+  ]
+ },
+ "damla": {
+  "ne": "Menghitung waktu pelebaran pupil dan jeda antar tetes. Hanya menghitung waktu; tidak menyarankan tetes atau dosis. Dokter menentukan tetes dan waktu pemeriksaan.",
+  "ozellik": [
+   [
+    "Pelebaran pupil",
+    "Efek tropikamid biasanya mencapai puncak dalam 20-40 menit. Pada mata gelap bisa lebih lama."
+   ],
+   [
+    "Pemeriksaan sikloplegik",
+    "Efek siklopentolat memuncak antara 25 dan 75 menit. Dokter menentukan waktu pengukuran."
+   ],
+   [
+    "Di antara dua tetes",
+    "Disarankan menunggu setidaknya 5 menit antara tetes yang berbeda. Jika brosur obat atau dokter memberi jeda lain, ikuti itu."
+   ]
+  ],
+  "nasil": [
+   "Anda dapat menghitung waktu untuk beberapa orang sekaligus. Masing-masing tampil dengan nomornya."
+  ]
+ },
+ "korneagib": {
+  "ne": "Ubah ketebalannya; lihat seberapa jauh tonometer meratakan kornea dengan gaya yang sama dan jelaskan mengapa hasil ukur dapat berubah.",
+  "ozellik": [
+   [
+    "Tipis",
+    "Hasil ukur bisa lebih rendah dari sebenarnya."
+   ],
+   [
+    "Tengah",
+    "Hasil ukur ditafsirkan bersama temuan lain."
+   ],
+   [
+    "Tebal",
+    "Hasil ukur bisa lebih tinggi dari sebenarnya."
+   ]
+  ],
+  "nasil": [
+   "Vizus tidak memberi tekanan terkoreksi: rumus koreksi ketebalan mungkin tidak andal untuk satu orang. Gambar bersifat ilustratif; ketebalan dan perataan dilebih-lebihkan."
+  ]
+ },
+ "hidroksi": {
+  "ne": "Pilih lama penggunaan obat dan faktor risiko; lihat di garis waktu kapan skrining mata dimulai.",
+  "nasil": [
+   "Layar ini tidak menghitung dosis. Dokter yang meresepkan menentukan dosis dan kelanjutannya; obat tidak dihentikan tanpa berkonsultasi. Pedoman di negara Anda mungkin berbeda."
+  ]
+ },
+ "lensilk": {
+  "ne": "Hitung lensa uji pertama dari resep kacamata dan ukuran kornea. Dokter mata memilih lensa setelah melihatnya di mata.",
+  "nasil": [
+   "Ini nilai awal lensa uji, bukan resep. Posisi tengah dan gerakan dinilai dengan lampu celah, lalu refraksi tambahan; keputusan ada pada dokter mata."
+  ]
+ },
+ "schober": {
+  "ne": "Dengan kacamata merah-hijau tiap mata melihat gambar berbeda: satu salib, satu cincin. Letak salib membantu menjelaskan arah deviasi laten.",
+  "ozellik": [
+   [
+    "Salib dan cincin",
+    "Salib di tengah: tidak ada deviasi jelas pada jarak ini."
+   ],
+   [
+    "Hanya salib",
+    "Hanya salib terlihat: mata kiri mungkin tersupresi. Periksa dulu kacamata dan penglihatan mata kiri."
+   ],
+   [
+    "Hanya cincin",
+    "Hanya cincin terlihat: mata kanan mungkin tersupresi. Periksa dulu kacamata dan penglihatan mata kanan."
+   ]
+  ],
+  "nasil": [
+   "Lensa merah di depan mata kanan dengan koreksi jauh atau dekat terpasang. Tanyakan letak salib terhadap cincin, lalu tandai jawabannya di bagian Yang dilihat pasien."
+  ]
+ },
+ "derinlik": {
+  "ne": "Dengan kacamata merah-hijau, satu dari empat kotak tampak menonjol. Pasien mengetuknya; selisihnya mengecil tiap tingkat.",
+  "nasil": [
+   "Lensa merah di mata kanan, kacamata baca dipakai jika ada. Pegang ponsel tegak lurus wajah dan jaga jarak yang dipilih. Tiga jawaban benar naik ke tingkat berikutnya; dua salah mengakhiri percobaan.",
+   "Selisih adalah nilai perkiraan yang dihitung dari ukuran piksel. Warna layar bisa bocor melalui lensa. Tidak menggantikan tes stereo tervalidasi; hasilnya tidak dipakai sendiri untuk penilaian."
+  ]
+ },
+ "yakinsama": {
+  "ne": "Masukkan titik dekat konvergensi, amplitudo akomodasi, dan hasil batang Maddox; lihat berdampingan dengan nilai yang diharapkan.",
+  "ozellik": [
+   [
+    "Titik putus",
+    "Jarak saat target tampak ganda atau satu mata menyimpang."
+   ],
+   [
+    "Titik pulih",
+    "Jarak saat kembali tunggal ketika dijauhkan."
+   ],
+   [
+    "Amplitudo akomodasi",
+    "Jarak saat teks mulai kabur."
+   ]
+  ],
+  "nasil": [
+   "Hasil ukur saja tidak menegakkan diagnosis; dokter mata menilainya bersama riwayat dan temuan lain."
+  ]
+ },
+ "evre": {
+  "ne": "Tunjukkan tahap demi tahap bagaimana penyakit berkembang di mata dan penglihatan. Ini penjelasan ilustratif; tidak menunjukkan temuan pribadi seseorang. Penentuan tahap dan pengobatan didasarkan pada pemeriksaan dokter mata.",
+  "ozellik": [
+   [
+    "Glaukoma",
+    "Kehilangan meluas berbentuk busur di lapang pandang. Karena otak mengisi bagian yang hilang dengan sekitarnya, area ini tidak tampak hitam, melainkan pudar atau buram."
+   ],
+   [
+    "Katarak",
+    "Kekeruhan bertambah, warna memudar, dan membaca perlu cahaya lebih banyak. Meski kacamata diganti, penglihatan mungkin tidak sejelas dulu."
+   ],
+   [
+    "Kapan operasi dibicarakan?",
+    "Waktunya tidak ditentukan oleh tahap saja; seberapa besar gangguan penglihatan memengaruhi kehidupan sehari-hari dan hasil pemeriksaan dinilai bersama. Pada operasi, lensa keruh diangkat dan diganti lensa intraokular."
+   ]
   ]
  }
 }

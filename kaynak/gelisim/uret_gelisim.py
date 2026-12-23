@@ -8,10 +8,8 @@ from html import escape as h
 K = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(K)); C = os.path.join(R, 'blogger/gelisim')
 sys.path.insert(0, K); from metin import M
 def oku(p): return json.load(open(p, encoding='utf-8'))
-A = oku(os.path.join(K, 'app.json')); N = oku(os.path.join(K, '../surum15/notlar15.json')); L = oku(os.path.join(K, '../araclar/liste.json'))
+A = oku(os.path.join(K, 'app.json')); L = oku(os.path.join(K, '../araclar/liste.json'))
 P = 'https://cagataygulumser.github.io/vizus/'; E = 'vizus@cagataygulumser.com'
-KART = [(0, 'simulator', 'simulator'), (1, 'miyopikontrol', 'miyopikontrol'), (2, 'kalinlikkarsi', 'kalinlikkarsi'), (3, 'defter', ''), (4, 'musteridosya', 'musteridosya'), (6, 'gorselsoru', '')]
-AYRAC = {'ar': '، ', 'zh': '、', 'ja': '、'}; NOKTA = {'zh': '。', 'ja': '。', 'hi': '।'}
 def arac(l, i): return '/p/arac.html' + ('?id=' + i if l == 'tr' else f'?lang={l}&id={i}')
 def rozet(l, ek=''):
     tr = l == 'tr'
@@ -89,21 +87,9 @@ def kitap(l):
 
 V = {}
 DUZ = oku(os.path.join(K, 'duzeltme.json'))  # ana başlık + destek sayfasındaki reklam yanıtları (cümleler gizlilik metninden)
-PUAN = oku(os.path.join(K, 'puan.json'))  # App Store puanı + izinli yorumlar; puanı olmayan dilde bölüm çıkmaz
-def puan(l):
-    p = PUAN.get(l)
-    if not p: return None
-    for y in p['yorumlar']: assert y.get('izin'), ('izinsiz yorum', y['ad'])
-    return {'p': p['puan'], 'b': p['baslik'], 's': p['say'].format(n=p['adet']), 'y': p['yildiz'].format(p=p['puan']), 'n': p['not'].format(t=p['tarih']), 'g': p['bag'],
-            'i': p['izinli'], 'k': [[y['m'], y['ad'], y.get('is', '')] for y in p['yorumlar']]}
 for l, m in M.items():
-    a, n = A[l], N[l]; b1 = oku(os.path.join(K, f'bolum1/{l}.json'))
-    PRO = ['defter', 'kumanda', 'marka', 'kaydet', 'reklamsiz']
-    V[l] = {'y15': m['y15'], 'haber': AYRAC.get(l, ', ').join(n[i][0] for i in range(4)) + NOKTA.get(l, '.'), 'and': m['and_'], 'slogan': a['slogan'], 'vid': m['vid'], 'ses': m['ses'], 'oku': m['oku'],
-        'y': [[ik, ar, n[i][0], n[i][1]] for i, ik, ar in KART],
-        't': {'u': a['ucretsiz'], 'd': a['tumu'], 's': [[m['ucr'], a['sinirsiz'], a['sinirsiz']], [a['proarac'], a['gunde'], a['sinirsiz']]] + [[a[k], 0, 1] for k in PRO]},
-        'dz': DUZ[l],
-        **({'pu': puan(l)} if PUAN.get(l) else {}),
+    a = A[l]; b1 = oku(os.path.join(K, f'bolum1/{l}.json'))
+    V[l] = {'and': m['and_'], 'oku': m['oku'], 'dz': {k: DUZ[l][k] for k in ('veri', 'soru', 'kapat', 'ek')},
         'h': [a['hesap'], m['hes']], 'o': [m['ok'][0], m['ok'][2]],
         'sayfa': {'hesap': [a['hesap'], m['hes']], 'okullar': [m['ok'][0], m['ok'][2]], 'kitap-oku': [b1['ad'] + ' · ' + b1['kitap'], m['okg'] + ' ' + m['dev'][1]]}}
     for ad, f in (('hesap', hesap), ('okullar', okullar), ('kitap-oku', kitap)):
@@ -112,12 +98,11 @@ for l, m in M.items():
     metin = json.dumps(V[l], ensure_ascii=False) + hesap(l) + okullar(l)
     for y in ('optomet', 'yönlendir', 'HOYA', 'Essilor', 'ZEISS'): assert y.lower() not in metin.lower(), (l, y)
     if l != 'tr': assert not re.search(r'Türkiye|\bTL\b', metin), l
-    for _, ik, ar in KART:
-        assert os.path.exists(os.path.join(R, f'img/ikon/{ik}.webp')); assert not ar or ar in L[l]['arac'], (l, ar)
     for u in ('mp4', 'jpg'): assert os.path.exists(os.path.join(R, f'img/tanitim/tanitim-{l}.{u}'))
 css = re.sub(r'\s*\n\s*', '', open(os.path.join(K, 'gelisim.css'), encoding='utf-8').read())
 js = open(os.path.join(K, 'gelisim.js.in'), encoding='utf-8').read()
 js = js.replace('@@V@@', json.dumps(V, ensure_ascii=False, separators=(',', ':'))).replace('@@CSS@@', json.dumps(css, ensure_ascii=False))
 yaz('gelisim.js', js)
+yaz('site20.css', '/* kaynak: kaynak/surum20/site20.css (uret_gelisim.py kopyalar) */\n' + open(os.path.join(R, 'kaynak/surum20/site20.css'), encoding='utf-8').read())
 yaz('tema-ek-gelisim.html', "<!-- vizus-gelisim (kaynak/gelisim/uret_gelisim.py) -->\n<script defer='defer' src='https://cagataygulumser.github.io/vizus/blogger/gelisim/gelisim.js'></script>\n")
 print('tamam', len(V), 'dil', len(js) // 1024, 'KB')

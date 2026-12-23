@@ -35,3 +35,10 @@
 @media (max-width:900px){.arac-k{grid-template-columns:1fr!important}.arac-k .kahraman-gorsel{order:2}}
 .arac-benzer li,.arac-dizin li{display:block;padding:0;margin:0;border:0;background:none;width:auto}.arac-benzer li a>div,.arac-dizin li a>div{flex:1;min-width:0}
 .ekran img,.arac-video video{display:block;max-width:100%;height:auto}
+
+.uclu.dortlu{grid-template-columns:repeat(2,1fr)}
+@media (max-width:820px){.uclu.dortlu{grid-template-columns:1fr}}
+.arac-ic{margin:14px 0 0}
+.arac-ic a{display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:8px 16px 8px 8px;border-radius:14px;background:var(--mavi-zemin,#e6f1ff);color:var(--mavi,#0A5FD1);font-weight:600;font-size:15px;line-height:1.35;text-decoration:none}
+[dir=rtl] .arac-ic a{padding:8px 8px 8px 16px}
+.arac-ic img{width:32px;height:32px;border-radius:8px;flex:none}
