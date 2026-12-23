@@ -1,18 +1,18 @@
 {
  "studyo": {
-  "ne": "Erklären Sie Ihrem Kunden das Glas und zeigen Sie es. Vergleichen Sie Beschichtungen, Glasdicke, die Zonen eines Gleitsichtglases sowie getönte und phototrope Gläser live auf dem Bildschirm.",
+  "ne": "Bewegen Sie das Glas mit dem Finger durch Alltagsszenen, vergleichen Sie zwei Gläser nebeneinander und trennen Sie die Schichten der Entspiegelung einzeln.",
   "ozellik": [
    [
-    "Beschichtungen nebeneinander",
-    "Zeigen Sie den sichtbaren Unterschied zwischen Entspiegelung, Blaulichtfilter und anderen Beschichtungen in einer Szene, indem Sie den gelben Regler ziehen."
+    "Mehrstärken",
+    "Dasselbe Design erscheint nebeneinander mit alter und neuer Addition. Mit steigender Addition wird der Kanal schmaler und die seitliche Verzeichnung nimmt zu."
    ],
    [
-    "Gleitsicht- und Arbeitsplatzgläser",
-    "Fern-, Zwischen- und Nahbereich sowie schmale und breite Progressionszonen in einer Schreibtischszene mit Bildschirm und Lesetext."
+    "Entspiegelung",
+    "Eine Entspiegelung verringert die Reflexion an der Glasoberfläche. Das Bild wird klarer, Geisterbilder neben Lichtern bei Nacht nehmen ab, und die Augen sind von vorn besser zu erkennen. Auf der Oberfläche kann ein schwacher grünlicher Restreflex sichtbar sein."
    ],
    [
-    "Tönungen und phototrope Gläser",
-    "Grau, Braun, Grün und Farbtönungen sowie eine Animation, wie ein phototropes Glas dunkler wird."
+    "Phototrop",
+    "Phototrope Gläser dunkeln im UV-Licht der Sonne ein und hellen drinnen langsam auf. Im Auto dunkeln sie wenig ein."
    ]
   ],
   "nasil": [
@@ -57,6 +57,10 @@
    [
     "Auf dem Gerät",
     "Die Daten bleiben nur auf Ihrem Gerät, mit Dateischutz."
+   ],
+   [
+    "Termine und Barcodes",
+    "Vergeben Sie Termine direkt in der Kundenkarte und lassen Sie sich erinnern. Scannen Sie das Auftragsetikett oder den Produkt-Barcode, um den Kunden zu finden. Mit PRO verfügbar."
    ]
   ],
   "nasil": [
@@ -145,6 +149,10 @@
    [
     "Datenschutz",
     "Das Bild verlässt das Gerät nicht; gespeichert wird es nur, wenn Sie ein Foto aufnehmen und teilen."
+   ],
+   [
+    "Eigene Fassungen anprobieren",
+    "Fügen Sie in der Virtuellen Anprobe das Foto einer Fassung aus Ihrem Geschäft hinzu, probieren Sie sie am Foto Ihres Kunden an und vergleichen Sie nebeneinander. Mit PRO verfügbar."
    ]
   ],
   "nasil": [
@@ -220,47 +228,17 @@
   ]
  },
  "mavi": {
-  "ne": "Zeigen Sie, welchen Unterschied ein Glas mit Blaulichtfilter am Bildschirm macht. Der Kunde vergleicht die Ansicht mit und ohne Filter nebeneinander.",
-  "ozellik": [
-   [
-    "Nebeneinander",
-    "Ziehen Sie den gelben Regler, um mit und ohne Filter zu vergleichen."
-   ],
-   [
-    "Bildschirmszenen",
-    "Szenen für Computer- und Telefonnutzung."
-   ],
-   [
-    "Einfache Erklärung",
-    "Was der Filter tut, in Worten, die der Kunde versteht."
-   ]
-  ],
+  "ne": "Ein Glas mit Blaulichtfilter verschiebt das kalte Weiß eines Bildschirms zu einem etwas wärmeren Ton. Manche Nutzer empfinden das bei langer Bildschirmarbeit als angenehmer; die Wirkung ist von Person zu Person verschieden.",
   "nasil": [
-   "Wählen Sie eine Szene.",
-   "Ziehen Sie den Regler, um den Unterschied zu zeigen.",
-   "Beantworten Sie Kundenfragen mit dem Erklärtext."
+   "Bewegen Sie das Glas mit dem Finger: Innen sehen Sie die Ansicht mit Blaulichtfilter-Glas, außen mit normalem Glas.",
+   "Die Bilder sind Illustrationen; Tönung und Reflex des Glases unterscheiden sich je nach Hersteller."
   ]
  },
  "surucu": {
-  "ne": "Zeigen Sie mit repräsentativen Szenen die Blendung durch Scheinwerfer bei Nacht und den Einfluss von Autofahrergläsern auf den Kontrast.",
-  "ozellik": [
-   [
-    "Nachtfahrt",
-    "Wie Blendung und Reflexe das Bild beeinflussen."
-   ],
-   [
-    "Vergleich",
-    "Beschichtetes und unbeschichtetes Glas in derselben Szene nebeneinander."
-   ],
-   [
-    "Kontrast",
-    "Der Unterschied in der Dämmerung und bei Regen."
-   ]
-  ],
+  "ne": "Zeigen Sie Scheinwerferblendung bei Nacht, die Gläser und woher die Blendung kommt.",
   "nasil": [
-   "Wählen Sie eine Szene.",
-   "Ziehen Sie den Regler, um die Gläser zu vergleichen.",
-   "Sprechen Sie über die Fahrgewohnheiten des Kunden und wählen Sie gemeinsam."
+   "Bewegen Sie das Glas mit dem Finger: Innen ist die Sicht mit Autofahrergläsern, außen die mit unbeschichteten Gläsern.",
+   "Die Bilder sind Illustrationen; Tönung und Reflex des Glases unterscheiden sich je nach Hersteller."
   ]
  },
  "polarize": {
@@ -1047,6 +1025,10 @@
    [
     "Fernbedienung",
     "Ein zweites Telefon als Fernbedienung wechselt die Zeile von der Seite des Patienten (PRO)."
+   ],
+   [
+    "Sehprobentafel auf dem großen Bildschirm",
+    "Zeigen Sie die Sehprobentafel auf Fernseher oder Computer und steuern Sie sie vom Telefon. Mit PRO verfügbar; ohne PRO zweimal täglich zum Ausprobieren."
    ]
   ],
   "nasil": [
@@ -1826,25 +1808,20 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Fertigen Sie eine Brille in sieben Stufen, vom Kunden bis zur Abgabe: Verordnung deuten, Fassung wählen, messen, Gläser bestellen und abgeben.",
+  "ne": "Zwei Kunden kommen ins Geschäft. Lesen Sie das Rezept, probieren Sie die Fassung am Gesicht, messen Sie die PD selbst, zentrieren und schleifen Sie das Glas, setzen Sie es ein und übergeben Sie die Brille.",
   "ozellik": [
    [
-    "Echte Szenarien",
-    "Jeder Kunde hat andere Bedürfnisse."
+    "2 Kunden, 8 Schritte",
+    "Rezept, Fassung, Messung, Bestellung, Zentrierung, Schliff, Einsetzen und Übergabe."
    ],
    [
-    "Sieben Stufen",
-    "Verordnung, Fassung, Messung, Werkstatt und Abgabe."
+    "Arbeiten Sie mit dem Finger",
+    "Linien ziehen, Glas zentrieren, an der Scheibe gedrückt halten und schleifen."
    ],
    [
-    "Punkte",
-    "Für richtige Entscheidungen in jeder Stufe."
+    "Millimeter entscheiden über die Sterne",
+    "Je genauer Messung und Zentrierung, desto höher die Punktzahl."
    ]
-  ],
-  "nasil": [
-   "Hören Sie dem Kunden zu.",
-   "Schließen Sie die Stufen der Reihe nach ab.",
-   "Lesen Sie Ergebnis und Erklärungen."
   ]
  },
  "gorselsoru": {
@@ -2175,6 +2152,272 @@
    "Wählen Sie ein Spiel.",
    "Spielen Sie allein oder im Team.",
    "Sehen Sie die Punkte."
+  ]
+ },
+ "sunum": {
+  "ne": "Geben Sie die Werte und einige Antworten ein; Vizus erstellt eine auf die Person abgestimmte Glaspräsentation. Mit PRO verfügbar.",
+  "ozellik": [
+   [
+    "Fernsicht mit Ihren Werten",
+    "Links die Ferne ohne Brille, rechts mit Brille. Die richtigen Werte machen die Ferne scharf; Glasdesign und Beschichtung bestimmen den Komfort."
+   ],
+   [
+    "Der Unterschied mit Entspiegelung",
+    "Lampen hinterlassen im unbeschichteten Glas ein schwaches zweites Bild. Eine Entspiegelung verringert diese Reflexe."
+   ],
+   [
+    "Drei Optionen für Sie",
+    "Die Vorschläge sind allgemein. Die Entscheidung fällt nach Fassung, Messung und Probe."
+   ]
+  ],
+  "nasil": [
+   "Szenen laufen von selbst weiter; Sie können anhalten sowie vor- und zurückgehen. Werte und Antworten werden nicht gespeichert."
+  ]
+ },
+ "sikayet": {
+  "ne": "Sehen Sie mögliche Ursachen und erste Schritte bei Beschwerden mit neuer Brille. Vergleichen Sie vor der Abgabe Ihre Messwerte mit dem Rezept.",
+  "ozellik": [
+   [
+    "Fragen an den Kunden",
+    "Sechs kurze Fragen lösen das halbe Problem."
+   ],
+   [
+    "Alte und neue Brille vergleichen",
+    "Die markierten Unterschiede können die Beschwerde erklären; prüfen Sie diese zuerst."
+   ],
+   [
+    "Wann zum Augenarzt?",
+    "Liegt eines dieser Anzeichen vor, verlieren Sie keine Zeit mit dem Ausmessen der Brille; empfehlen Sie noch heute eine Untersuchung beim Augenarzt."
+   ]
+  ],
+  "nasil": [
+   "Satz des Kunden wählen.",
+   "In kleinen Schritten anpassen; nach jedem Schritt die Brille am Gesicht prüfen.",
+   "Eine Beschwerde, die länger als zwei Wochen anhält, ist keine Eingewöhnung; prüfen Sie die Messwerte erneut.",
+   "Listet mögliche Ursachen auf, stellt keine Diagnose. Die Verordnung ändert nur der Augenarzt."
+  ]
+ },
+ "camkatalog": {
+  "ne": "Fügen Sie Glaskataloge der Firmen als PDF hinzu; sie öffnen sich ohne Internet auf der zuletzt gelesenen Seite.",
+  "nasil": [
+   "Wählen Sie in „Dateien“ ein PDF aus, das Sie per E-Mail erhalten oder heruntergeladen haben.",
+   "Kataloge bleiben auf diesem Gerät und werden nicht an Vizus gesendet. Wegen ihrer Größe sind sie nicht im passwortgeschützten Backup enthalten; bewahren Sie auch die Original-PDFs auf."
+  ]
+ },
+ "okuyucular": {
+  "ne": "Was bedeuten die Angaben auf Verordnungen, Geräteausdrucken, Fassungen, Gläsern und Linsenpackungen?",
+  "ozellik": [
+   [
+    "Verordnung",
+    "Abkürzungen auf Brillen- und Kontaktlinsenverordnungen."
+   ],
+   [
+    "Ausdruck des Autorefraktometers",
+    "Die Werte auf dem Papier aus dem Augenmessgerät."
+   ],
+   [
+    "Tonometer-Ausdruck",
+    "Ausdruck des Geräts, das den Augeninnendruck misst."
+   ],
+   [
+    "Fassungsgröße",
+    "Die Zahlen auf der Innenseite des Bügels."
+   ],
+   [
+    "Laserzeichen im Gleitsichtglas",
+    "Kleine, schwer sichtbare Zeichen auf dem Glas."
+   ],
+   [
+    "Etikett der Glastüte",
+    "Texte auf der Tüte, in der das Glas kommt."
+   ]
+  ]
+ },
+ "azgoren": {
+  "ne": "Berechnen Sie, wie viel Vergrößerung eine sehbehinderte Person für das braucht, was sie lesen oder sehen möchte.",
+  "ozellik": [
+   [
+    "Nötige Nahstärke",
+    "Die Stärke ist die Summe aus Glas und Akkommodation des Auges. Ohne Akkommodation kommt sie ganz vom Glas oder der Lupe; die Fernkorrektur kommt hinzu."
+   ],
+   [
+    "Reserve für bequemes Lesen",
+    "Für flüssiges Lesen wird die Stärke verdoppelt."
+   ],
+   [
+    "Ansicht",
+    "Mit steigender Vergrößerung wird das Sehfeld kleiner."
+   ]
+  ],
+  "nasil": [
+   "Das Ergebnis ist ein Startwert; das Hilfsmittel wird gemeinsam mit der Person erprobt. Es ersetzt keine augenärztliche Untersuchung."
+  ]
+ },
+ "illuzyon": {
+  "ne": "Was wir sehen, entsteht nicht nur im Auge, sondern auch im Gehirn. Beantworten Sie zuerst die Frage und öffnen Sie dann die Antwort.",
+  "ozellik": [
+   [
+    "Pfeillinien",
+    "Welche waagerechte Linie ist länger?"
+   ],
+   [
+    "Grauer Streifen",
+    "Haben beide Enden des mittleren Streifens dieselbe Farbe?"
+   ],
+   [
+    "Unsichtbares Dreieck",
+    "Sehen Sie in der Mitte ein weißes Dreieck?"
+   ]
+  ]
+ },
+ "transpozekosu": {
+  "ne": "Rechnen Sie das Rezept im Kopf um. Es gibt fünfzig Aufgaben; bei jeder bleibt etwas weniger Zeit. Ein Hund ist Ihnen auf den Fersen: Nach drei Fehlern holt er Sie ein.",
+  "ozellik": [
+   [
+    "Drei Schritte",
+    "Zylinder zur Sphäre addieren, Vorzeichen des Zylinders umkehren, Achse um 90° drehen."
+   ],
+   [
+    "Die Zeit wird kürzer",
+    "12 Sekunden bei der ersten Aufgabe, 3 Sekunden bei der letzten."
+   ],
+   [
+    "Ein Hund ist Ihnen auf den Fersen",
+    "Bei falscher oder später Antwort kommt er näher; fünf Richtige in Folge hängen ihn ab."
+   ]
+  ]
+ },
+ "isikodak": {
+  "ne": "Das Licht fällt von links ins Auge. Setzen Sie Messgläser ein: Entspricht ihre Summe der Fehlsichtigkeit des Auges, liegt der Brennpunkt auf der Netzhaut und der Buchstabe wird scharf.",
+  "ozellik": [
+   [
+    "Acht Augen",
+    "Kurzsichtige und weitsichtige Augen sowie Lesebrillen."
+   ],
+   [
+    "Minus- und Plusgläser",
+    "Ein Minusglas verschiebt den Brennpunkt nach hinten, ein Plusglas nach vorn."
+   ],
+   [
+    "Wenige Gläser, viele Sterne",
+    "Erreichen Sie dieselbe Stärke mit möglichst wenigen Gläsern und Versuchen."
+   ]
+  ]
+ },
+ "damla": {
+  "ne": "Misst die Zeit bis zur Pupillenerweiterung und zwischen Tropfen. Misst nur die Zeit; schlägt weder Tropfen noch Dosis vor. Der Arzt entscheidet über Tropfen und Untersuchungszeitpunkt.",
+  "ozellik": [
+   [
+    "Pupillenerweiterung",
+    "Die Wirkung von Tropicamid ist meist nach 20–40 Minuten am stärksten. Bei dunklen Augen kann es länger dauern."
+   ],
+   [
+    "Untersuchung in Zykloplegie",
+    "Die Wirkung von Cyclopentolat ist zwischen 25 und 75 Minuten am stärksten. Den Messzeitpunkt bestimmt der Arzt."
+   ],
+   [
+    "Zwischen zwei Tropfen",
+    "Zwischen verschiedenen Tropfen werden mindestens 5 Minuten Abstand empfohlen. Nennt die Packungsbeilage oder der Arzt eine andere Zeit, gilt diese."
+   ]
+  ],
+  "nasil": [
+   "Sie können die Zeit für mehrere Personen gleichzeitig messen. Jede erscheint mit eigener Nummer."
+  ]
+ },
+ "korneagib": {
+  "ne": "Ändern Sie die Dicke; sehen Sie, wie stark das Tonometer die Hornhaut mit gleicher Kraft abflacht, und erklären Sie, warum der Messwert abweichen kann.",
+  "ozellik": [
+   [
+    "Dünn",
+    "Der Messwert kann zu niedrig sein."
+   ],
+   [
+    "Mittel",
+    "Der Messwert wird mit den übrigen Befunden beurteilt."
+   ],
+   [
+    "Dick",
+    "Der Messwert kann zu hoch sein."
+   ]
+  ],
+  "nasil": [
+   "Vizus gibt keinen korrigierten Druck an: Korrekturformeln nach Dicke können beim Einzelnen unzuverlässig sein. Die Zeichnung ist schematisch; Dicke und Abflachung sind überhöht dargestellt."
+  ]
+ },
+ "hidroksi": {
+  "ne": "Wählen Sie Einnahmedauer und Risikofaktoren; die Zeitleiste zeigt, wann die Augenkontrolle beginnt.",
+  "nasil": [
+   "Dieser Bildschirm berechnet keine Dosis. Über Dosis und Fortführung entscheidet der verschreibende Arzt; das Mittel wird nicht ohne Rücksprache abgesetzt. Die Leitlinie in Ihrem Land kann abweichen."
+  ]
+ },
+ "lensilk": {
+  "ne": "Berechnen Sie die erste Probelinse aus Brillenrezept und Hornhautmaßen. Die Linse wählt der Augenarzt nach Beurteilung am Auge.",
+  "nasil": [
+   "Dies ist ein Startwert für die Probelinse, kein Rezept. Zentrierung und Bewegung werden an der Spaltlampe beurteilt, danach folgt die Überrefraktion; die Entscheidung trifft der Augenarzt."
+  ]
+ },
+ "schober": {
+  "ne": "Mit der Rot-Grün-Brille sieht jedes Auge ein anderes Bild: eines das Kreuz, das andere die Ringe. Die Lage des Kreuzes hilft, die Richtung einer latenten Abweichung zu erklären.",
+  "ozellik": [
+   [
+    "Kreuz und Ringe",
+    "Kreuz in der Mitte: In dieser Entfernung wird keine deutliche Abweichung beschrieben."
+   ],
+   [
+    "Nur das Kreuz",
+    "Nur das Kreuz ist sichtbar: Das linke Auge könnte unterdrückt sein. Prüfen Sie zuerst die Brille und das Sehen links."
+   ],
+   [
+    "Nur die Ringe",
+    "Nur die Ringe sind sichtbar: Das rechte Auge könnte unterdrückt sein. Prüfen Sie zuerst die Brille und das Sehen rechts."
+   ]
+  ],
+  "nasil": [
+   "Rotes Glas vor dem rechten Auge, Fern- oder Nahkorrektur bleibt auf. Fragen Sie, wo das Kreuz zu den Ringen steht, und tragen Sie die Antwort im Bereich Was der Patient sieht ein."
+  ]
+ },
+ "derinlik": {
+  "ne": "Mit der Rot-Grün-Brille scheint eines von vier Quadraten hervorzutreten. Der Patient tippt darauf; der Unterschied wird mit jeder Stufe kleiner.",
+  "nasil": [
+   "Rotes Glas vor dem rechten Auge; eine Nahbrille bleibt auf. Halten Sie das Telefon gerade vor das Gesicht und den gewählten Abstand ein. Drei richtige Antworten führen zur nächsten Stufe, zwei falsche beenden den Versuch.",
+   "Der Unterschied ist ein aus der Pixelgröße berechneter Näherungswert. Bildschirmfarben können durch die Gläser dringen. Ersetzt keinen validierten Stereotest; das Ergebnis allein dient nicht zur Beurteilung."
+  ]
+ },
+ "yakinsama": {
+  "ne": "Geben Sie Konvergenznahpunkt, Akkommodationsbreite und Maddox-Messung ein und sehen Sie sie neben den Erwartungswerten.",
+  "ozellik": [
+   [
+    "Abrisspunkt",
+    "Abstand, bei dem doppelt gesehen wird oder ein Auge abweicht."
+   ],
+   [
+    "Wiedervereinigungspunkt",
+    "Abstand, bei dem beim Entfernen wieder einfach gesehen wird."
+   ],
+   [
+    "Akkommodationsbreite",
+    "Abstand, bei dem die Schrift unscharf wird."
+   ]
+  ],
+  "nasil": [
+   "Messwerte allein ergeben keine Diagnose; der Augenarzt beurteilt sie mit Anamnese und weiteren Befunden."
+  ]
+ },
+ "evre": {
+  "ne": "Zeigen Sie Stadium für Stadium, wie die Krankheit im Auge und im Sehen fortschreitet. Dies ist eine beispielhafte Darstellung und zeigt nicht den persönlichen Befund. Einteilung und Behandlung beruhen auf der augenärztlichen Untersuchung.",
+  "ozellik": [
+   [
+    "Glaukom",
+    "Der Ausfall breitet sich bogenförmig im Gesichtsfeld aus. Weil das Gehirn die Lücke aus der Umgebung ergänzt, wirkt dieser Bereich nicht schwarz, sondern verschwommen oder blass."
+   ],
+   [
+    "Katarakt",
+    "Die Trübung nimmt zu, Farben verblassen, zum Lesen wird mehr Licht nötig. Auch mit neuer Brille wird das Sehen eventuell nicht mehr so scharf wie früher."
+   ],
+   [
+    "Wann wird über eine Operation gesprochen?",
+    "Der Zeitpunkt hängt nicht nur vom Stadium ab; bewertet wird gemeinsam, wie sehr das schlechtere Sehen den Alltag stört und was die Untersuchung zeigt. Bei der Operation wird die trübe Linse entfernt und durch eine Intraokularlinse ersetzt."
+   ]
   ]
  }
 }

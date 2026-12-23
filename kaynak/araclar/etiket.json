@@ -13,7 +13,10 @@
   "liste_b": "Vizus araçları",
   "liste_alt": "Bir araca dokunun; ne işe yaradığını ve nasıl kullanıldığını görün.",
   "menu": "Araçlar",
-  "pro_yalniz": "Vizus PRO ile kullanılır."
+  "pro_yalniz": "Vizus PRO ile kullanılır.",
+  "ic_n": "{x} içinde açılır.",
+  "ic_b": "Bu aracın içinde",
+  "oyun_n": "Ücretsiz; PRO olmadan meslek oyunlarında günde toplam 5 tur, PRO ile sınırsız."
  },
  "en": {
   "ne_b": "What can you do with it?",
@@ -29,7 +32,10 @@
   "liste_b": "Vizus tools",
   "liste_alt": "Tap a tool to see what it does and how to use it.",
   "menu": "Tools",
-  "pro_yalniz": "Included in Vizus PRO."
+  "pro_yalniz": "Included in Vizus PRO.",
+  "ic_n": "Opens inside {x}.",
+  "ic_b": "Inside this tool",
+  "oyun_n": "Free; without PRO a total of 5 rounds a day across the professional games, unlimited with PRO."
  },
  "es": {
   "ne_b": "¿Qué puede hacer?",
@@ -45,7 +51,10 @@
   "liste_b": "Herramientas de Vizus",
   "liste_alt": "Toque una herramienta para ver para qué sirve y cómo se usa.",
   "menu": "Herramientas",
-  "pro_yalniz": "Incluida en Vizus PRO."
+  "pro_yalniz": "Incluida en Vizus PRO.",
+  "ic_n": "Se abre dentro de {x}.",
+  "ic_b": "Dentro de esta herramienta",
+  "oyun_n": "Gratis; sin PRO, 5 rondas al día en total en los juegos profesionales; ilimitado con PRO."
  },
  "de": {
   "ne_b": "Was können Sie damit tun?",
@@ -61,7 +70,10 @@
   "liste_b": "Vizus-Werkzeuge",
   "liste_alt": "Tippen Sie auf ein Werkzeug, um zu sehen, wofür es dient und wie es verwendet wird.",
   "menu": "Werkzeuge",
-  "pro_yalniz": "In Vizus PRO enthalten."
+  "pro_yalniz": "In Vizus PRO enthalten.",
+  "ic_n": "Öffnet sich in {x}.",
+  "ic_b": "In diesem Werkzeug",
+  "oyun_n": "Kostenlos; ohne PRO insgesamt 5 Runden pro Tag in den Fachspielen, mit PRO unbegrenzt."
  },
  "pt": {
   "ne_b": "O que você pode fazer?",
@@ -77,7 +89,10 @@
   "liste_b": "Ferramentas do Vizus",
   "liste_alt": "Toque em uma ferramenta para ver para que serve e como usar.",
   "menu": "Ferramentas",
-  "pro_yalniz": "Incluída no Vizus PRO."
+  "pro_yalniz": "Incluída no Vizus PRO.",
+  "ic_n": "Abre dentro de {x}.",
+  "ic_b": "Dentro desta ferramenta",
+  "oyun_n": "Gratuito; sem PRO, 5 rodadas por dia no total nos jogos profissionais; ilimitado com PRO."
  },
  "it": {
   "ne_b": "Cosa puoi fare?",
@@ -93,7 +108,10 @@
   "liste_b": "Strumenti di Vizus",
   "liste_alt": "Tocca uno strumento per vedere a cosa serve e come si usa.",
   "menu": "Strumenti",
-  "pro_yalniz": "Incluso in Vizus PRO."
+  "pro_yalniz": "Incluso in Vizus PRO.",
+  "ic_n": "Si apre all’interno di {x}.",
+  "ic_b": "In questo strumento",
+  "oyun_n": "Gratuito; senza PRO 5 turni al giorno in totale nei giochi professionali, illimitato con PRO."
  },
  "ar": {
   "ne_b": "ماذا يمكنك أن تفعل؟",
@@ -109,7 +127,10 @@
   "liste_b": "أدوات Vizus",
   "liste_alt": "اضغط على أداة لترى ما تفعله وكيف تُستخدم.",
   "menu": "الأدوات",
-  "pro_yalniz": "متاحة ضمن Vizus PRO."
+  "pro_yalniz": "متاحة ضمن Vizus PRO.",
+  "ic_n": "تُفتح داخل {x}.",
+  "ic_b": "داخل هذه الأداة",
+  "oyun_n": "مجانية؛ من دون PRO خمس جولات يوميًا في المجموع في ألعاب المهنة، وغير محدودة مع PRO."
  },
  "az": {
   "ne_b": "Nə edə bilərsiniz?",
@@ -125,7 +146,10 @@
   "liste_b": "Vizus alətləri",
   "liste_alt": "Alətə toxunun; nə işə yaradığını və necə istifadə olunduğunu görün.",
   "menu": "Alətlər",
-  "pro_yalniz": "Vizus PRO ilə istifadə olunur."
+  "pro_yalniz": "Vizus PRO ilə istifadə olunur.",
+  "ic_n": "{x} daxilində açılır.",
+  "ic_b": "Bu alətin daxilində",
+  "oyun_n": "Pulsuz; PRO olmadan peşə oyunlarında gündə cəmi 5 tur, PRO ilə limitsiz."
  },
  "fr": {
   "ne_b": "Que pouvez-vous faire ?",
@@ -141,7 +165,10 @@
   "liste_b": "Outils Vizus",
   "liste_alt": "Touchez un outil pour voir à quoi il sert et comment l'utiliser.",
   "menu": "Outils",
-  "pro_yalniz": "Inclus dans Vizus PRO."
+  "pro_yalniz": "Inclus dans Vizus PRO.",
+  "ic_n": "S’ouvre dans {x}.",
+  "ic_b": "Dans cet outil",
+  "oyun_n": "Gratuit ; sans PRO, 5 manches par jour au total dans les jeux métier ; illimité avec PRO."
  },
  "zh": {
   "ne_b": "能做什么？",
@@ -157,7 +184,10 @@
   "liste_b": "Vizus 工具",
   "liste_alt": "点按一个工具，查看用途和使用方法。",
   "menu": "工具",
-  "pro_yalniz": "包含在 Vizus PRO 中。"
+  "pro_yalniz": "包含在 Vizus PRO 中。",
+  "ic_n": "在“{x}”中打开。",
+  "ic_b": "此工具内含",
+  "oyun_n": "免费；没有 PRO 时，专业游戏每天合计 5 轮；使用 PRO 无限制。"
  },
  "ja": {
   "ne_b": "できること",
@@ -173,7 +203,10 @@
   "liste_b": "Vizus のツール",
   "liste_alt": "ツールをタップすると、用途と使い方を確認できます。",
   "menu": "ツール",
-  "pro_yalniz": "Vizus PRO に含まれます。"
+  "pro_yalniz": "Vizus PRO に含まれます。",
+  "ic_n": "「{x}」の中で開きます。",
+  "ic_b": "このツールの中",
+  "oyun_n": "無料。PROがない場合、専門ゲーム全体で1日5ラウンドまで。PROなら無制限。"
  },
  "ko": {
   "ne_b": "무엇을 할 수 있나요?",
@@ -189,7 +222,10 @@
   "liste_b": "Vizus 도구",
   "liste_alt": "도구를 누르면 용도와 사용 방법을 볼 수 있습니다.",
   "menu": "도구",
-  "pro_yalniz": "Vizus PRO에 포함됩니다."
+  "pro_yalniz": "Vizus PRO에 포함됩니다.",
+  "ic_n": "“{x}” 안에서 열립니다.",
+  "ic_b": "이 도구 안에",
+  "oyun_n": "무료. PRO가 없으면 직무 게임을 모두 합해 하루 5라운드, PRO는 무제한."
  },
  "id": {
   "ne_b": "Apa yang bisa dilakukan?",
@@ -205,7 +241,10 @@
   "liste_b": "Alat Vizus",
   "liste_alt": "Ketuk alat untuk melihat fungsi dan cara menggunakannya.",
   "menu": "Alat",
-  "pro_yalniz": "Termasuk dalam Vizus PRO."
+  "pro_yalniz": "Termasuk dalam Vizus PRO.",
+  "ic_n": "Dibuka di dalam {x}.",
+  "ic_b": "Di dalam alat ini",
+  "oyun_n": "Gratis; tanpa PRO total 5 babak per hari di gim profesi, tanpa batas dengan PRO."
  },
  "ms": {
   "ne_b": "Apa yang boleh dilakukan?",
@@ -221,7 +260,10 @@
   "liste_b": "Alat Vizus",
   "liste_alt": "Ketik alat untuk melihat fungsinya dan cara menggunakannya.",
   "menu": "Alat",
-  "pro_yalniz": "Termasuk dalam Vizus PRO."
+  "pro_yalniz": "Termasuk dalam Vizus PRO.",
+  "ic_n": "Dibuka dalam {x}.",
+  "ic_b": "Di dalam alat ini",
+  "oyun_n": "Percuma; tanpa PRO sejumlah 5 pusingan sehari dalam permainan profesion, tanpa had dengan PRO."
  },
  "hi": {
   "ne_b": "आप क्या कर सकते हैं?",
@@ -237,6 +279,9 @@
   "liste_b": "Vizus टूल",
   "liste_alt": "किसी टूल पर टैप करें और देखें कि वह क्या करता है और कैसे इस्तेमाल होता है।",
   "menu": "टूल",
-  "pro_yalniz": "Vizus PRO में शामिल।"
+  "pro_yalniz": "Vizus PRO में शामिल।",
+  "ic_n": "{x} के अंदर खुलता है।",
+  "ic_b": "इस टूल के अंदर",
+  "oyun_n": "मुफ़्त; PRO के बिना पेशेवर खेलों में रोज़ कुल 5 राउंड, PRO के साथ असीमित।"
  }
 }

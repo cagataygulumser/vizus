@@ -1,18 +1,18 @@
 {
  "studyo": {
-  "ne": "Spiega la lente al cliente e mostrala. Confronta trattamenti, spessore, le zone di una lente progressiva, lenti colorate e fotocromatiche dal vivo sullo schermo.",
+  "ne": "Sposti la lente con il dito nelle scene quotidiane, confronti due lenti affiancate e separi uno a uno gli strati antiriflesso.",
   "ozellik": [
    [
-    "Trattamenti a confronto",
-    "Mostra la differenza visibile tra antiriflesso, filtro luce blu e altri trattamenti in un'unica scena, trascinando la maniglia gialla."
+    "Multifocali",
+    "Lo stesso design appare affiancato con la vecchia e la nuova addizione. Aumentando l'addizione, il corridoio si restringe e la distorsione laterale aumenta."
    ],
    [
-    "Progressive e da ufficio",
-    "Mostra le zone per lontano, intermedio e vicino, corridoi stretti e larghi, in una scena da scrivania con schermo e testo."
+    "Antiriflesso",
+    "Il trattamento antiriflesso riduce la riflessione sulla superficie della lente. L'immagine è più nitida, le immagini fantasma accanto alle luci di notte diminuiscono e gli occhi si vedono meglio di fronte. Sulla superficie può comparire un lieve riflesso residuo verdastro."
    ],
    [
-    "Colorazioni e fotocromatiche",
-    "Grigio, marrone, verde e colori, più un'animazione della lente fotocromatica che si scurisce."
+    "Fotocromatico",
+    "La lente fotocromatica si scurisce con la luce UV del sole e si schiarisce lentamente al chiuso. In auto si scurisce poco."
    ]
   ],
   "nasil": [
@@ -57,6 +57,10 @@
    [
     "Sul dispositivo",
     "I dati restano solo sul tuo dispositivo, con protezione dei file."
+   ],
+   [
+    "Appuntamenti e codici a barre",
+    "Fissi appuntamenti dalla scheda cliente e riceva promemoria. Legga l'etichetta dell'ordine o il codice a barre del prodotto per trovare il cliente. Disponibile con PRO."
    ]
   ],
   "nasil": [
@@ -145,6 +149,10 @@
    [
     "Privacy",
     "L'immagine non lascia il dispositivo; viene salvata solo se scatti e condividi una foto."
+   ],
+   [
+    "Provi le Sue montature",
+    "In Prova virtuale occhiali aggiunga la foto di una montatura del Suo negozio, la provi sulla foto del cliente e confronti fianco a fianco. Disponibile con PRO."
    ]
   ],
   "nasil": [
@@ -220,47 +228,17 @@
   ]
  },
  "mavi": {
-  "ne": "Mostra sullo schermo la differenza che fa una lente con filtro luce blu. Il cliente confronta affiancate le viste con e senza filtro.",
-  "ozellik": [
-   [
-    "Affiancate",
-    "Trascina la maniglia gialla per confrontare con e senza filtro."
-   ],
-   [
-    "Scene di schermo",
-    "Scene di uso di computer e telefono."
-   ],
-   [
-    "Spiegazione semplice",
-    "Cosa fa il filtro, con parole che il cliente capisce."
-   ]
-  ],
+  "ne": "Una lente con filtro luce blu sposta la luce bianca fredda di uno schermo verso un tono leggermente più caldo. Alcuni utenti la trovano più confortevole durante il lavoro prolungato allo schermo; l'effetto varia da persona a persona.",
   "nasil": [
-   "Scegli una scena.",
-   "Trascina la maniglia per mostrare la differenza.",
-   "Rispondi alle domande del cliente con il testo esplicativo."
+   "Sposta la lente con il dito: dentro si vede come con una lente con filtro luce blu, fuori come con una lente normale.",
+   "Le immagini sono illustrazioni; la tinta e il riflesso della lente variano a seconda del produttore."
   ]
  },
  "surucu": {
-  "ne": "Mostra con scene rappresentative l'abbagliamento dei fari di notte e l'effetto delle lenti da guida sul contrasto.",
-  "ozellik": [
-   [
-    "Strada di notte",
-    "Come abbagliamento e riflessi dei fari influenzano la visione."
-   ],
-   [
-    "Confronto",
-    "Lenti con e senza trattamento affiancate nella stessa scena."
-   ],
-   [
-    "Contrasto",
-    "La differenza al crepuscolo e sotto la pioggia."
-   ]
-  ],
+  "ne": "Mostrate l'abbagliamento dei fari di notte, le lenti e da dove nasce l'abbagliamento.",
   "nasil": [
-   "Scegli una scena.",
-   "Trascina la maniglia per confrontare le lenti.",
-   "Parla delle abitudini di guida del cliente e scegliete insieme."
+   "Sposta la lente con il dito: dentro c'è la visione con lenti da guida, fuori quella con lenti non trattate.",
+   "Le immagini sono illustrazioni; la tinta e il riflesso della lente variano a seconda del produttore."
   ]
  },
  "polarize": {
@@ -1047,6 +1025,10 @@
    [
     "Telecomando",
     "Un secondo telefono come telecomando cambia la riga dal lato del paziente (PRO)."
+   ],
+   [
+    "Ottotipo sul grande schermo",
+    "Mostri l'ottotipo su TV o computer e lo controlli dal telefono. Disponibile con PRO; senza PRO può provarlo 2 volte al giorno."
    ]
   ],
   "nasil": [
@@ -1826,25 +1808,20 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Realizza un paio di occhiali in sette fasi, dal cliente alla consegna: interpreta la prescrizione, scegli la montatura, misura, ordina le lenti e consegna.",
+  "ne": "In negozio arrivano due clienti. Interpreti la ricetta, provi la montatura sul viso, misuri la DP, centri la lente e la tagli alla mola, la monti e consegni gli occhiali.",
   "ozellik": [
    [
-    "Scenari reali",
-    "Ogni cliente ha esigenze diverse."
+    "2 clienti, 8 fasi",
+    "Ricetta, montatura, misura, ordine, centratura, molatura, montaggio e consegna."
    ],
    [
-    "Sette fasi",
-    "Prescrizione, montatura, misure, laboratorio e consegna."
+    "Lavori con il dito",
+    "Trascini le linee, centri la lente, tenga premuto per tagliare alla mola."
    ],
    [
-    "Punteggio",
-    "Punti per le decisioni giuste in ogni fase."
+    "I millimetri decidono le stelle",
+    "Più misura e centratura sono precise, più alto è il punteggio."
    ]
-  ],
-  "nasil": [
-   "Ascolta il cliente.",
-   "Completa le fasi in ordine.",
-   "Leggi risultato e spiegazioni."
   ]
  },
  "gorselsoru": {
@@ -2175,6 +2152,272 @@
    "Scegli un gioco.",
    "Gioca da solo o a squadre.",
    "Guarda i punteggi."
+  ]
+ },
+ "sunum": {
+  "ne": "Inserisca la prescrizione e qualche risposta; Vizus prepara una presentazione delle lenti ordinata per quella persona. Disponibile con PRO.",
+  "ozellik": [
+   [
+    "Visione da lontano con la sua prescrizione",
+    "A sinistra lontano senza occhiali, a destra con gli occhiali. La prescrizione giusta rende nitido il lontano; design e trattamento definiscono il comfort."
+   ],
+   [
+    "La differenza di una lente antiriflesso",
+    "Le lampade lasciano una seconda immagine tenue nella lente non trattata. L'antiriflesso riduce questi riflessi."
+   ],
+   [
+    "Tre opzioni per lei",
+    "I suggerimenti sono generali. La scelta finale si fa dopo montatura, misure e prova."
+   ]
+  ],
+  "nasil": [
+   "Le scene avanzano da sole; si può mettere in pausa, andare avanti e indietro. Prescrizione e risposte non vengono salvate."
+  ]
+ },
+ "sikayet": {
+  "ne": "Veda le possibili cause e i primi passi per i disturbi con occhiali nuovi. Prima della consegna confronti i valori misurati con la prescrizione.",
+  "ozellik": [
+   [
+    "Domande per il cliente",
+    "Sei domande brevi risolvono metà del problema."
+   ],
+   [
+    "Confronta occhiali vecchi e nuovi",
+    "Le differenze segnate possono spiegare il disturbo; controllatele per prime."
+   ],
+   [
+    "Quando andare dall'oculista?",
+    "Se è presente uno di questi segni, non perdete tempo a misurare gli occhiali; consigliate una visita da un oculista oggi stesso."
+   ]
+  ],
+  "nasil": [
+   "Scegliete la frase del cliente.",
+   "Regolate a piccoli passi; controllate l'occhiale sul viso dopo ogni passaggio.",
+   "Un disturbo che dura più di due settimane non è adattamento; ricontrollate le misure.",
+   "Elenca le cause possibili; non fa diagnosi. Solo l'oculista modifica la prescrizione."
+  ]
+ },
+ "camkatalog": {
+  "ne": "Aggiungi in PDF i cataloghi di lenti che ricevi dalle aziende; si aprono senza internet e riprendono dalla pagina lasciata.",
+  "nasil": [
+   "Scegli in File il PDF ricevuto per e-mail o scaricato.",
+   "I cataloghi restano su questo dispositivo e non vengono inviati a Vizus. Per le dimensioni non rientrano nel backup con password; conserva anche i PDF originali."
+  ]
+ },
+ "okuyucular": {
+  "ne": "Che cosa significano i testi su prescrizioni, stampe degli strumenti, montature, lenti e confezioni di lenti a contatto?",
+  "ozellik": [
+   [
+    "Prescrizione",
+    "Abbreviazioni delle prescrizioni per occhiali e lenti a contatto."
+   ],
+   [
+    "Stampa dell'autorefrattometro",
+    "I valori sul foglio che esce dall'apparecchio di misura degli occhi."
+   ],
+   [
+    "Stampa del tonometro",
+    "Stampa dello strumento che misura la pressione dell’occhio."
+   ],
+   [
+    "Misura della montatura",
+    "I numeri scritti all'interno dell'asta."
+   ],
+   [
+    "Segni laser della lente progressiva",
+    "Segni piccoli e poco visibili sulla lente."
+   ],
+   [
+    "Etichetta della busta della lente",
+    "Testi sulla busta in cui arriva la lente."
+   ]
+  ]
+ },
+ "azgoren": {
+  "ne": "Calcoli quanto ingrandimento serve alla persona ipovedente per ciò che desidera leggere o vedere.",
+  "ozellik": [
+   [
+    "Potere per vicino necessario",
+    "Il potere è la somma della lente e dell'accomodazione dell'occhio. Senza accomodazione proviene tutto dalla lente o dall'ingranditore; la correzione per lontano si aggiunge a parte."
+   ],
+   [
+    "Riserva per lettura agevole",
+    "Il potere viene raddoppiato per una lettura fluida."
+   ],
+   [
+    "Vista",
+    "All'aumentare dell'ingrandimento il campo visibile si riduce."
+   ]
+  ],
+  "nasil": [
+   "Il risultato è un valore di partenza; l'ausilio si sceglie provandolo con la persona. Non sostituisce la visita oculistica."
+  ]
+ },
+ "illuzyon": {
+  "ne": "Ciò che vediamo è creato non solo dall'occhio ma anche dal cervello. Risponda prima alla domanda, poi apra la risposta.",
+  "ozellik": [
+   [
+    "Linee con frecce",
+    "Quale linea orizzontale è più lunga?"
+   ],
+   [
+    "Striscia grigia",
+    "Le due estremità della striscia centrale hanno lo stesso colore?"
+   ],
+   [
+    "Triangolo invisibile",
+    "Vede un triangolo bianco al centro?"
+   ]
+  ]
+ },
+ "transpozekosu": {
+  "ne": "Trasponga la ricetta a mente. Ci sono cinquanta domande; a ognuna il tempo si accorcia un po'. Un cane la insegue: con tre errori la raggiunge.",
+  "ozellik": [
+   [
+    "Tre passi",
+    "Sommi il cilindro alla sfera, inverta il segno del cilindro, ruoti l'asse di 90°."
+   ],
+   [
+    "Il tempo si accorcia",
+    "12 secondi alla prima domanda, 3 secondi all'ultima."
+   ],
+   [
+    "Un cane la insegue",
+    "Si avvicina a ogni risposta sbagliata o tardiva; cinque risposte giuste di fila lo distanziano."
+   ]
+  ]
+ },
+ "isikodak": {
+  "ne": "La luce entra nell'occhio da sinistra. Inserisca le lenti di prova: quando la loro somma è uguale al difetto refrattivo dell'occhio, il fuoco cade sulla retina e la lettera diventa nitida.",
+  "ozellik": [
+   [
+    "Otto occhi",
+    "Livelli con occhio miope, occhio ipermetrope e occhiali da vicino."
+   ],
+   [
+    "Lenti negative e positive",
+    "La lente negativa sposta il fuoco indietro, quella positiva in avanti."
+   ],
+   [
+    "Meno lenti, più stelle",
+    "Raggiunga lo stesso potere con il minor numero di lenti e di tentativi."
+   ]
+  ]
+ },
+ "damla": {
+  "ne": "Misura il tempo di dilatazione e tra le gocce. Misura il tempo; non propone gocce né dosi. Il medico decide quale goccia usare e quando visitare.",
+  "ozellik": [
+   [
+    "Dilatazione della pupilla",
+    "L’effetto della tropicamide è di solito massimo dopo 20-40 minuti. Negli occhi scuri può richiedere più tempo."
+   ],
+   [
+    "Esame in cicloplegia",
+    "L’effetto del ciclopentolato è massimo tra 25 e 75 minuti. Il medico decide quando misurare."
+   ],
+   [
+    "Tra due gocce",
+    "Si consiglia di attendere almeno 5 minuti tra gocce diverse. Se il foglietto o il medico indicano un altro intervallo, lo segua."
+   ]
+  ],
+  "nasil": [
+   "Può misurare il tempo per più persone insieme. Ognuna appare con il proprio numero."
+  ]
+ },
+ "korneagib": {
+  "ne": "Modifichi lo spessore; osservi quanto il tonometro appiattisce la cornea con la stessa forza e spieghi perché la misura può variare.",
+  "ozellik": [
+   [
+    "Sottile",
+    "La misura può risultare inferiore al vero."
+   ],
+   [
+    "Medio",
+    "La misura si interpreta con gli altri reperti."
+   ],
+   [
+    "Spessa",
+    "La misura può risultare superiore al vero."
+   ]
+  ],
+  "nasil": [
+   "Vizus non fornisce una pressione corretta: le formule di correzione per lo spessore possono non essere affidabili per la singola persona. Il disegno è illustrativo; spessore e appiattimento sono accentuati."
+  ]
+ },
+ "hidroksi": {
+  "ne": "Scelga la durata d’uso del farmaco e i fattori di rischio; veda sulla linea del tempo quando inizia il controllo oculare.",
+  "nasil": [
+   "Questa schermata non calcola la dose. Il medico prescrittore decide la dose e la prosecuzione; il farmaco non si sospende senza consultarlo. La linea guida del suo Paese può essere diversa."
+  ]
+ },
+ "lensilk": {
+  "ne": "Calcoli la prima lente di prova dalla prescrizione degli occhiali e dalle misure corneali. L'oculista sceglie la lente osservandola sull'occhio.",
+  "nasil": [
+   "È un valore di partenza per la lente di prova, non una prescrizione. Centratura e movimento si valutano alla lampada a fessura, poi si esegue la sovrarefrazione; decide l'oculista."
+  ]
+ },
+ "schober": {
+  "ne": "Con gli occhiali rosso-verde ogni occhio vede un’immagine diversa: uno la croce, l’altro gli anelli. La posizione della croce aiuta a spiegare la direzione della deviazione latente.",
+  "ozellik": [
+   [
+    "Croce e anelli",
+    "Croce al centro: a questa distanza non è descritta una deviazione evidente."
+   ],
+   [
+    "Solo la croce",
+    "Si vede solo la croce: l’occhio sinistro potrebbe essere soppresso. Controlli prima gli occhiali e la vista dell’occhio sinistro."
+   ],
+   [
+    "Solo gli anelli",
+    "Si vedono solo gli anelli: l’occhio destro potrebbe essere soppresso. Controlli prima gli occhiali e la vista dell’occhio destro."
+   ]
+  ],
+  "nasil": [
+   "Lente rossa davanti all’occhio destro, con la correzione da lontano o da vicino. Chieda dove si trova la croce rispetto agli anelli e segni la risposta in Cosa vede il paziente."
+  ]
+ },
+ "derinlik": {
+  "ne": "Con gli occhiali rosso-verde, uno dei quattro quadrati sembra sporgere. Il paziente lo tocca; la differenza si riduce a ogni livello.",
+  "nasil": [
+   "Lente rossa sull’occhio destro e occhiali da vicino, se usati. Tenga il telefono dritto davanti al viso e mantenga la distanza scelta. Tre risposte giuste passano al livello successivo, due errate chiudono la prova.",
+   "La differenza è un valore approssimativo calcolato dalla dimensione del pixel. I colori possono filtrare attraverso le lenti. Non sostituisce un test stereo validato; il risultato da solo non serve per una valutazione."
+  ]
+ },
+ "yakinsama": {
+  "ne": "Inserisca il punto prossimo di convergenza, l'ampiezza accomodativa e la misura con la bacchetta di Maddox; li veda accanto ai valori attesi.",
+  "ozellik": [
+   [
+    "Punto di rottura",
+    "Distanza a cui la mira si sdoppia o un occhio devia."
+   ],
+   [
+    "Punto di recupero",
+    "Distanza a cui torna singola allontanandola."
+   ],
+   [
+    "Ampiezza accomodativa",
+    "Distanza a cui il testo si sfoca."
+   ]
+  ],
+  "nasil": [
+   "Le misure da sole non danno una diagnosi; l'oculista le valuta con l'anamnesi e gli altri reperti."
+  ]
+ },
+ "evre": {
+  "ne": "Mostrate fase per fase come la malattia progredisce nell'occhio e nella vista. È una spiegazione illustrativa; non mostra i referti della persona. Stadiazione e terapia si basano sulla visita dell'oculista.",
+  "ozellik": [
+   [
+    "Glaucoma",
+    "La perdita si estende ad arco nel campo visivo. Poiché il cervello riempie il vuoto con ciò che sta intorno, questa zona non appare nera ma sbiadita o sfocata."
+   ],
+   [
+    "Cataratta",
+    "L'opacità aumenta, i colori sbiadiscono e per leggere serve più luce. Anche cambiando occhiali, la vista può non tornare nitida come prima."
+   ],
+   [
+    "Quando si parla di intervento?",
+    "Il momento non dipende solo dalla fase; si valutano insieme quanto il calo visivo pesa sulla vita quotidiana e i risultati della visita. Nell'intervento il cristallino opaco viene rimosso e sostituito con una lente intraoculare."
+   ]
   ]
  }
 }

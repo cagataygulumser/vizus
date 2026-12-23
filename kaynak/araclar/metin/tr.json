@@ -1,18 +1,18 @@
 {
  "studyo": {
-  "ne": "Müşteriye camı anlatın ve gösterin. Kaplamaların farkını, camın kalınlığını, progresif camın bölgelerini, renkli ve fotokromik camları ekranda canlı olarak karşılaştırın.",
+  "ne": "Camı günlük hayat sahnelerinde parmağınızla gezdirin, iki camı yan yana karşılaştırın, Antirefle katmanlarını tek tek ayırın.",
   "ozellik": [
    [
-    "Kaplamalar yan yana",
-    "Antirefle, mavi ışık filtresi ve diğer kaplamaların görünüşteki farkını aynı sahnede, sarı tutamacı kaydırarak gösterin."
+    "Çok Odaklı",
+    "Aynı tasarım, eski ve yeni ilaveyle yan yana gelir. İlave arttıkça koridor daralır, yanlardaki bozulma artar."
    ],
    [
-    "Progresif ve ofis camı",
-    "Uzak, ara ve yakın bölgeleri; dar ve geniş kanalı masa sahnesinde, ekran ve okuma metniyle gösterin."
+    "Antirefle",
+    "Antirefle kaplama, cam yüzeyindeki yansımayı azaltır. Görüntü daha berrak olur, gece ışıklarının yanındaki hayalet görüntüler azalır, karşıdan bakıldığında gözler daha rahat seçilir. Yüzeyde hafif yeşilimsi bir kalıntı yansıma görülebilir."
    ],
    [
-    "Renkli ve fotokromik",
-    "Füme, kahverengi, yeşil ve renkli tonları; fotokromik camın kararmasını canlandırarak gösterin."
+    "Fotokromik",
+    "Fotokromik cam güneşin UV ışığıyla koyulaşır, içeride yavaş yavaş açılır. Araç içinde az koyulaşır."
    ]
   ],
   "nasil": [
@@ -57,6 +57,10 @@
    [
     "Cihazda saklanır",
     "Kayıtlar yalnızca cihazınızda, dosya korumasıyla saklanır."
+   ],
+   [
+    "Randevu ve barkod",
+    "Müşteri kartından randevu verin, hatırlatma alın. Sipariş etiketini ya da ürün barkodunu okutup ilgili müşteriyi bulun. PRO ile kullanılır."
    ]
   ],
   "nasil": [
@@ -145,6 +149,10 @@
    [
     "Gizlilik",
     "Görüntü cihazdan çıkmaz; yalnızca siz fotoğraf çekip paylaşırsanız kaydedilir."
+   ],
+   [
+    "Kendi çerçevelerinizi deneyin",
+    "Sanal Gözlük Deneme'de mağazanızdaki çerçevenin fotoğrafını ekleyin, müşterinizin fotoğrafında deneyin ve yan yana karşılaştırın. PRO ile kullanılır."
    ]
   ],
   "nasil": [
@@ -220,47 +228,17 @@
   ]
  },
  "mavi": {
-  "ne": "Mavi ışık filtreli camın ekran başında görüntüde yarattığı farkı gösterin. Müşteri filtreli ve filtresiz görünümü yan yana karşılaştırır.",
-  "ozellik": [
-   [
-    "Yan yana",
-    "Sarı tutamacı kaydırarak filtreli ve filtresiz görünümü karşılaştırın."
-   ],
-   [
-    "Ekran başı sahnesi",
-    "Bilgisayar ve telefon kullanımına uygun sahneler."
-   ],
-   [
-    "Sade açıklama",
-    "Filtrenin ne yaptığı müşterinin anlayacağı dille."
-   ]
-  ],
+  "ne": "Mavi ışık filtreli cam, ekranın soğuk beyaz ışığını hafif sıcak bir tona çeker. Uzun ekran çalışmasında bazı kullanıcılar bunu daha rahat bulur; etkisi kişiden kişiye değişir.",
   "nasil": [
-   "Sahneyi seçin.",
-   "Tutamacı kaydırarak farkı gösterin.",
-   "Müşterinin sorularını açıklama metniyle yanıtlayın."
+   "Camı parmağınızla gezdirin: camın içi mavi ışık filtreli camla, dışı normal camla görünüştür.",
+   "Görseller temsilîdir; camın tonu ve yansıması üreticiye göre değişir."
   ]
  },
  "surucu": {
-  "ne": "Gece sürüşünde karşıdan gelen farların yarattığı parlamayı ve sürücü camlarının kontrasta etkisini temsilî sahnelerle gösterin.",
-  "ozellik": [
-   [
-    "Gece yolu",
-    "Far parlaması ve yansımaların görüntüye etkisi."
-   ],
-   [
-    "Karşılaştırma",
-    "Kaplamalı ve kaplamasız camı aynı sahnede yan yana gösterin."
-   ],
-   [
-    "Kontrast",
-    "Alacakaranlık ve yağmurlu sahnelerde fark."
-   ]
-  ],
+  "ne": "Gece sürüşünde far parlamasını, camları ve parlamanın kaynaklarını gösterin.",
   "nasil": [
-   "Sahneyi seçin.",
-   "Tutamacı kaydırarak camları karşılaştırın.",
-   "Müşteriyle sürüş alışkanlıklarını konuşarak seçimi yapın."
+   "Camı parmağınızla gezdirin: camın içi sürücü camıyla, dışı kaplamasız camla görünüştür.",
+   "Görseller temsilîdir; camın tonu ve yansıması üreticiye göre değişir."
   ]
  },
  "polarize": {
@@ -1069,6 +1047,10 @@
    [
     "Uzaktan kumanda",
     "İkinci bir telefonu kumanda yapın; satırı hastanın yanından değiştirin (PRO)."
+   ],
+   [
+    "Eşel büyük ekranda",
+    "Görme eşelini televizyonda ya da bilgisayarda gösterin, telefondan yönetin. PRO ile kullanılır; PRO olmadan günde 2 kez denenebilir."
    ]
   ],
   "nasil": [
@@ -1958,25 +1940,20 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Müşteriden teslime yedi aşamada gözlük yapın: reçeteyi yorumlayın, çerçeveyi seçin, ölçün, camı sipariş edin ve teslim edin.",
+  "ne": "Mağazaya iki müşteri geliyor. Reçeteyi yorumlayın, çerçeveyi yüzde deneyin, PD'yi kendiniz ölçün, camı ortalayıp taşta kesin, çerçeveye takın ve teslim edin.",
   "ozellik": [
    [
-    "Gerçek senaryolar",
-    "Her müşterinin farklı ihtiyacı var."
+    "2 müşteri, 8 aşama",
+    "Reçete, çerçeve, ölçüm, sipariş, ortalama, kesim, takma ve teslim."
    ],
    [
-    "Yedi aşama",
-    "Reçete, çerçeve, ölçüm, atölye, teslim."
+    "Parmağınızla çalışın",
+    "Çizgileri sürükleyin, camı ortalayın, taşta basılı tutarak kesin."
    ],
    [
-    "Puan",
-    "Her aşamadaki doğru kararlar."
+    "Milimetre yıldızı belirler",
+    "Ölçü ve merkez ne kadar isabetliyse puan o kadar yüksek olur."
    ]
-  ],
-  "nasil": [
-   "Müşteriyi dinleyin.",
-   "Aşamaları sırayla tamamlayın.",
-   "Sonucu ve açıklamaları okuyun."
   ]
  },
  "gorselsoru": {
@@ -2307,6 +2284,275 @@
    "Oyunu seçin.",
    "Tek başınıza ya da takımla oynayın.",
    "Puanları görün."
+  ]
+ },
+ "sunum": {
+  "ne": "Numarayı ve birkaç yanıtı girin; Vizus kişiye göre sıralanan bir cam anlatımı hazırlar. PRO ile kullanılır.",
+  "ozellik": [
+   [
+    "Numaranızla uzağa bakış",
+    "Solda gözlüksüz, sağda gözlükle uzağa bakış var. Doğru numara uzağı netleştirir; camın tasarımı ve kaplaması rahatlığı belirler."
+   ],
+   [
+    "Yansımasız camın farkı",
+    "Lambalar kaplamasız camda soluk ikinci bir görüntü bırakır. Antirefle kaplama bu yansımaları azaltır."
+   ],
+   [
+    "Size uygun üç seçenek",
+    "Öneriler genel yaklaşımdır. Son karar çerçeve, ölçü ve deneme sonrasında verilir."
+   ]
+  ],
+  "nasil": [
+   "Sahneler kendiliğinden ilerler; duraklatabilir, ileri ve geri geçebilirsiniz. Numara ve yanıtlar kaydedilmez."
+  ]
+ },
+ "sikayet": {
+  "ne": "Yeni gözlükte olası nedenleri ve ilk adımları görün. Teslimden önce ölçtüğünüz değerleri reçeteyle karşılaştırın.",
+  "ozellik": [
+   [
+    "Müşteriye sorulacaklar",
+    "Altı kısa soru, sorunun yarısını çözer."
+   ],
+   [
+    "Eski ve yeni gözlüğü karşılaştır",
+    "İşaretli farklar şikâyeti açıklayabilir; önce bunları kontrol edin."
+   ],
+   [
+    "Ne zaman göz hekimi?",
+    "Bu belirtilerden biri varsa gözlüğü ölçmekle zaman kaybetmeyin; bugün bir göz hekimine muayene olunmasını önerin."
+   ]
+  ],
+  "nasil": [
+   "Müşterinin cümlesini seçin.",
+   "Ayarı küçük adımlarla yapın; her adımdan sonra gözlüğü yüzde kontrol edin.",
+   "İki haftayı aşan şikâyet alışma sayılmaz; ölçüyü yeniden gözden geçirin.",
+   "Olası nedenleri sıralar, tanı koymaz. Reçeteyi yalnız göz hekimi değiştirir."
+  ]
+ },
+ "camkatalog": {
+  "ne": "Firmalardan aldığınız cam kataloglarını PDF olarak ekleyin; internet olmadan açılır ve kaldığınız sayfadan sürer.",
+  "nasil": [
+   "E-postayla gelen ya da indirdiğiniz PDF’i Dosyalar’dan seçin.",
+   "Kataloglar yalnızca bu cihazda durur, Vizus’a gönderilmez. Boyutları büyük olduğu için parolalı yedeğe girmez; PDF’lerin aslını da saklayın."
+  ]
+ },
+ "okuyucular": {
+  "ne": "Reçete, cihaz çıktısı, çerçeve, cam ve lens kutusundaki yazılar ne demek?",
+  "ozellik": [
+   [
+    "Reçete",
+    "Gözlük ve kontakt lens reçetesindeki kısaltmalar."
+   ],
+   [
+    "Otorefraktometre çıktısı",
+    "Göz ölçüm cihazından çıkan kâğıttaki değerler."
+   ],
+   [
+    "Tonometre çıktısı",
+    "Göz içi basıncını ölçen cihazın çıktısı."
+   ],
+   [
+    "Çerçeve ölçüsü",
+    "Gözlük sapının içinde yazan sayılar."
+   ],
+   [
+    "Progresif camdaki lazer işaretleri",
+    "Camın üstündeki zor görünen küçük işaretler."
+   ],
+   [
+    "Cam zarfı etiketi",
+    "Camın geldiği zarfın üstündeki yazılar."
+   ]
+  ]
+ },
+ "azgoren": {
+  "ne": "Az gören kişinin okumak ya da görmek istediği şey için ne kadar büyütme gerektiğini hesaplayın.",
+  "ozellik": [
+   [
+    "Gereken yakın güç",
+    "Güç, camın ve gözün uyumunun toplamıdır. Uyum yapamayan kişide tamamı camdan ya da büyüteçten gelir; uzak düzeltmesi ayrıca eklenir."
+   ],
+   [
+    "Rahat okuma payı",
+    "Akıcı okuma için güç iki katına çıkarılır."
+   ],
+   [
+    "Görünüm",
+    "Büyütme arttıkça görülen alan daralır."
+   ]
+  ],
+  "nasil": [
+   "Sonuç bir başlangıç değeridir; yardımcı araç kişinin kendisiyle denenerek seçilir. Göz hekimi muayenesinin yerini tutmaz."
+  ]
+ },
+ "illuzyon": {
+  "ne": "Gördüğümüzü yalnızca göz değil, beyin de oluşturur. Önce soruyu yanıtlayın, sonra cevabı açın.",
+  "ozellik": [
+   [
+    "Oklu çizgiler",
+    "Hangi yatay çizgi daha uzun?"
+   ],
+   [
+    "Gri şerit",
+    "Ortadaki şeridin iki ucu aynı renk mi?"
+   ],
+   [
+    "Görünmeyen üçgen",
+    "Ortada beyaz bir üçgen görüyor musunuz?"
+   ]
+  ]
+ },
+ "transpozekosu": {
+  "ne": "Reçeteyi kafadan transpoze edin. Elli soru var; her soruda süre biraz daha kısalır. Köpek peşinizde: üç yanlışta sizi yakalar.",
+  "ozellik": [
+   [
+    "Üç adım",
+    "Küreye silindiri ekleyin, silindirin işaretini çevirin, aksı 90° döndürün."
+   ],
+   [
+    "Süre kısalır",
+    "İlk soruda 12 saniye, son soruda 3 saniye."
+   ],
+   [
+    "Köpek peşinizde",
+    "Yanlış ya da geç yanıtta yaklaşır; art arda beş doğru onu geride bırakır."
+   ]
+  ]
+ },
+ "isikodak": {
+  "ne": "Göze soldan ışık gelir. Deneme camlarını takın: camların toplamı gözün kusuruna eşit olunca odak ağ tabakaya oturur ve harf netleşir.",
+  "ozellik": [
+   [
+    "Sekiz göz",
+    "Miyop, hipermetrop ve yakın gözlüğü bölümleri."
+   ],
+   [
+    "Eksi ve artı camlar",
+    "Eksi cam odağı geriye, artı cam öne taşır."
+   ],
+   [
+    "Az cam, çok yıldız",
+    "Aynı güce en az camla ve az denemeyle ulaşın."
+   ]
+  ]
+ },
+ "sartlar": {
+  "ne": "Ehliyete ve mesleklere göre görme koşulları. SGK, ehliyet, meslek ve engel oranı araçları genel bilgilendirme amaçlıdır. Güncel mevzuat ve yetkili kurum kararları esastır."
+ },
+ "damla": {
+  "ne": "Göz bebeği büyürken ve iki damla arasında süre tutar. Süre tutar; damla ya da doz önermez. Hangi damlanın kullanılacağına ve muayenenin zamanına hekim karar verir.",
+  "ozellik": [
+   [
+    "Göz bebeği büyütme",
+    "Tropikamidin etkisi genellikle 20-40 dakikada en yüksek düzeye çıkar. Koyu renkli gözlerde daha uzun sürebilir."
+   ],
+   [
+    "Sikloplejili muayene",
+    "Siklopentolatın etkisi 25-75 dakika arasında en yüksek düzeye çıkar. Ölçümün zamanını hekim belirler."
+   ],
+   [
+    "İki damla arası",
+    "Farklı damlalar arasında en az 5 dakika beklenmesi önerilir. İlacın kullanma talimatı ya da hekim başka süre verdiyse ona uyun."
+   ]
+  ],
+  "nasil": [
+   "Aynı anda birden çok kişi için süre tutabilirsiniz. Her biri sıra numarasıyla görünür."
+  ]
+ },
+ "korneagib": {
+  "ne": "Kalınlığı değiştirin; tonometrenin aynı kuvvetle korneayı ne kadar düzleştirdiğini izleyin ve ölçümün neden değişebildiğini anlatın.",
+  "ozellik": [
+   [
+    "İnce kornea",
+    "Ölçüm gerçek değerden düşük çıkabilir."
+   ],
+   [
+    "Orta",
+    "Ölçüm, diğer bulgularla birlikte yorumlanır."
+   ],
+   [
+    "Kalın kornea",
+    "Ölçüm gerçek değerden yüksek çıkabilir."
+   ]
+  ],
+  "nasil": [
+   "Vizus düzeltilmiş tansiyon değeri vermez: kalınlığa göre düzeltme formülleri tek bir kişi için güvenilir sonuç vermeyebilir. Çizim temsilîdir; kalınlık ve düzleşme büyütülmüştür."
+  ]
+ },
+ "hidroksi": {
+  "ne": "İlacın kullanım süresini ve risk etkenlerini seçin; göz taramasının ne zaman başladığını zaman çizgisinde görün.",
+  "nasil": [
+   "Bu ekran ilaç dozu hesaplamaz ve ülkenizdeki kılavuz farklı olabilir. Doza ve ilacın sürdürülmesine ilacı yazan hekim karar verir; ilaç hekime danışılmadan bırakılmaz."
+  ]
+ },
+ "lensilk": {
+  "ne": "Gözlük reçetesi ve kornea ölçülerinden denenecek ilk lensi hesaplayın. Lensi göz hekimi, gözde görerek seçer.",
+  "nasil": [
+   "Deneme lensinin başlangıç değeridir, reçete değildir. Merkezlenme, hareket ve üstten refraksiyon biyomikroskopla değerlendirilir; karar göz hekimindedir."
+  ]
+ },
+ "schober": {
+  "ne": "Kırmızı-yeşil gözlükle iki göz ayrı görüntüler görür: biri haçı, öbürü halkaları. Haçın yeri, gözlerin gizli kayma yönünü anlatmaya yardım eder.",
+  "ozellik": [
+   [
+    "Haç ve halkalar",
+    "Haç tam ortada: bu mesafede belirgin bir kayma tarif edilmiyor."
+   ],
+   [
+    "Yalnız haç",
+    "Yalnız haç görülüyor: sol göz baskılanıyor olabilir. Önce gözlüğü ve sol gözün görmesini denetleyin."
+   ],
+   [
+    "Yalnız halkalar",
+    "Yalnız halkalar görülüyor: sağ göz baskılanıyor olabilir. Önce gözlüğü ve sağ gözün görmesini denetleyin."
+   ]
+  ],
+  "nasil": [
+   "Kırmızı cam sağ gözün önünde olsun; uzak ya da yakın düzeltmesi takılı kalsın. Hastaya haçın halkalara göre nerede durduğunu sorun, sonra yanıtı Hastanın gördüğü bölümünde işaretleyin."
+  ]
+ },
+ "derinlik": {
+  "ne": "Kırmızı-yeşil gözlük takılıyken dört kareden biri öne çıkmış görünür. Hasta öne çıkan kareye dokunur; ayrım her basamakta küçülür.",
+  "nasil": [
+   "Kırmızı cam sağ gözde, yakın gözlüğü varsa takılı olsun. Telefonu yüze dik tutun ve seçilen mesafeyi koruyun. Her basamakta üç doğru yanıt sonraki basamağa geçirir, iki yanlış yanıt denemeyi bitirir.",
+   "Ayrım, ekranın piksel boyundan hesaplanan yaklaşık değerdir. Ekran renkleri gözlük camından sızabilir. Doğrulanmış bir stereo testin yerini tutmaz; sonuç tek başına değerlendirme için kullanılmaz."
+  ]
+ },
+ "yakinsama": {
+  "ne": "Yakınsama yakın noktasını, uyum genliğini ve Maddox çubuğu ölçümünü girin; beklenen değerlerle yan yana görün.",
+  "ozellik": [
+   [
+    "Kırılma noktası",
+    "Hedefin çift görüldüğü ya da bir gözün kaydığı uzaklık."
+   ],
+   [
+    "Toparlanma noktası",
+    "Uzaklaştırırken yeniden tek görüldüğü uzaklık."
+   ],
+   [
+    "Uyum genliği",
+    "Yazının bulanıklaştığı uzaklık."
+   ]
+  ],
+  "nasil": [
+   "Ölçümler tek başına tanı koydurmaz; öykü ve öteki bulgularla birlikte göz hekimi değerlendirir."
+  ]
+ },
+ "evre": {
+  "ne": "Hastalığın gözde ve görmede nasıl ilerlediğini evre evre gösterin. Temsilî bir anlatımdır; kişinin kendi bulgularını göstermez. Evreleme ve tedavi kararı göz hekiminin muayenesine dayanır.",
+  "ozellik": [
+   [
+    "Glokom",
+    "Kayıp görme alanında yay biçiminde genişler. Beyin eksik yeri çevresiyle doldurduğu için bu bölüm siyah değil, silik ya da bulanık algılanır."
+   ],
+   [
+    "Katarakt",
+    "Pus artar, renkler solar, okumak için daha çok ışık gerekir. Gözlük değişse de görme eskisi kadar netleşmeyebilir."
+   ],
+   [
+    "Ameliyat ne zaman konuşulur?",
+    "Zamanlama yalnız evreye göre belirlenmez; görme kaybının günlük yaşamı ne kadar etkilediği ve muayene bulguları birlikte değerlendirilir. Ameliyatta bulanık mercek alınır, yerine göz içi lens konur."
+   ]
   ]
  }
 }

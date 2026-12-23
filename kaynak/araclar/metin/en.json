@@ -1,18 +1,18 @@
 {
  "studyo": {
-  "ne": "Explain the lens to your customer and show it. Compare coatings, lens thickness, the zones of a progressive lens, tinted and photochromic lenses live on screen.",
+  "ne": "Move the lens around everyday scenes with your finger, compare two lenses side by side and separate the anti-reflective layers one by one.",
   "ozellik": [
    [
-    "Coatings side by side",
-    "Show the visible difference between anti-reflective, blue-light filter and other coatings in one scene by dragging the yellow handle."
+    "Multifocal",
+    "The same design appears side by side with the old and the new addition. As the addition increases, the corridor narrows and distortion at the sides increases."
    ],
    [
-    "Progressive and office lenses",
-    "Show the distance, intermediate and near zones, narrow and wide corridors, in a desk scene with a screen and reading text."
+    "Anti-reflective",
+    "An anti-reflective coating reduces reflection at the lens surface. The image becomes clearer, ghost images beside lights at night are reduced, and the eyes are easier to see from the front. A faint greenish residual reflection may be visible on the surface."
    ],
    [
-    "Tints and photochromics",
-    "Grey, brown, green and colour tints, plus an animation of a photochromic lens darkening."
+    "Photochromic",
+    "Photochromic lenses darken in the sun's UV light and slowly clear indoors. They darken little inside a car."
    ]
   ],
   "nasil": [
@@ -57,6 +57,10 @@
    [
     "Stored on the device",
     "Records stay only on your device, with file protection."
+   ],
+   [
+    "Appointments and barcodes",
+    "Set appointments from the customer card and get reminders. Scan an order label or a product barcode to find the customer. Available with PRO."
    ]
   ],
   "nasil": [
@@ -145,6 +149,10 @@
    [
     "Privacy",
     "The image never leaves the device; it is saved only if you take and share a photo."
+   ],
+   [
+    "Try on your own frames",
+    "In Virtual Try-On, add a photo of a frame from your store, try it on your customer's photo and compare side by side. Available with PRO."
    ]
   ],
   "nasil": [
@@ -220,47 +228,17 @@
   ]
  },
  "mavi": {
-  "ne": "Show the difference a blue-light filter lens makes on screen. The customer compares filtered and unfiltered views side by side.",
-  "ozellik": [
-   [
-    "Side by side",
-    "Drag the yellow handle to compare filtered and unfiltered views."
-   ],
-   [
-    "Screen scenes",
-    "Scenes for computer and phone use."
-   ],
-   [
-    "Plain explanation",
-    "What the filter does, in words the customer understands."
-   ]
-  ],
+  "ne": "A blue light filter lens shifts the cold white light of a screen to a slightly warmer tone. Some users find this more comfortable during long screen work; the effect varies from person to person.",
   "nasil": [
-   "Choose a scene.",
-   "Drag the handle to show the difference.",
-   "Answer the customer's questions with the explanation text."
+   "Move the lens with your finger: inside the lens is the view through a blue light filter lens, outside it the view through a regular lens.",
+   "The images are illustrations; the tint and reflection of the lens vary by manufacturer."
   ]
  },
  "surucu": {
-  "ne": "Show with representative scenes the glare from oncoming headlights at night and the effect of driving lenses on contrast.",
-  "ozellik": [
-   [
-    "Night road",
-    "How headlight glare and reflections affect the view."
-   ],
-   [
-    "Comparison",
-    "Coated and uncoated lenses side by side in the same scene."
-   ],
-   [
-    "Contrast",
-    "The difference at dusk and in the rain."
-   ]
-  ],
+  "ne": "Show headlight glare at night, the lenses and where glare comes from.",
   "nasil": [
-   "Choose a scene.",
-   "Drag the handle to compare the lenses.",
-   "Talk about the customer's driving habits and choose together."
+   "Move the lens with your finger: inside it is the view with driving lenses, outside it the view with uncoated lenses.",
+   "The images are illustrations; the tint and reflection of the lens vary by manufacturer."
   ]
  },
  "polarize": {
@@ -1047,6 +1025,10 @@
    [
     "Remote control",
     "Use a second phone as a remote and change the line from the patient's side (PRO)."
+   ],
+   [
+    "Eye chart on a big screen",
+    "Show the eye chart on a TV or computer and control it from your phone. Available with PRO; without PRO you can try it twice a day."
    ]
   ],
   "nasil": [
@@ -1826,25 +1808,20 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Make a pair of glasses in seven stages, from customer to delivery: interpret the prescription, choose the frame, measure, order the lenses and deliver.",
+  "ne": "Two customers come to the store. Read the prescription, try the frame on the face, measure the PD yourself, centre the lens and cut it on the wheel, mount it and deliver the glasses.",
   "ozellik": [
    [
-    "Real scenarios",
-    "Every customer has different needs."
+    "2 customers, 8 stages",
+    "Prescription, frame, measurement, order, centring, cutting, mounting and delivery."
    ],
    [
-    "Seven stages",
-    "Prescription, frame, measurement, workshop and delivery."
+    "Work with your finger",
+    "Drag the lines, centre the lens, press and hold to cut on the wheel."
    ],
    [
-    "Score",
-    "Points for the right decisions at each stage."
+    "Millimetres decide the stars",
+    "The more accurate the measurement and centring, the higher the score."
    ]
-  ],
-  "nasil": [
-   "Listen to the customer.",
-   "Complete the stages in order.",
-   "Read the result and explanations."
   ]
  },
  "gorselsoru": {
@@ -2175,6 +2152,272 @@
    "Choose a game.",
    "Play alone or in teams.",
    "See the scores."
+  ]
+ },
+ "sunum": {
+  "ne": "Enter the prescription and a few answers; Vizus prepares a lens presentation ordered for that person. Available with PRO.",
+  "ozellik": [
+   [
+    "Distance view with your prescription",
+    "Left: distance without glasses. Right: with glasses. The right prescription clears the distance; lens design and coating shape the comfort."
+   ],
+   [
+    "The difference of an anti-reflective lens",
+    "Lamps leave a faint second image in an uncoated lens. An anti-reflective coating reduces these reflections."
+   ],
+   [
+    "Three options for you",
+    "Suggestions are general. The final choice is made after the frame, measurements and a trial."
+   ]
+  ],
+  "nasil": [
+   "Scenes advance on their own; you can pause and move forwards or back. The prescription and answers are not saved."
+  ]
+ },
+ "sikayet": {
+  "ne": "See possible causes and first steps for new-glasses complaints. Compare your measured values with the prescription before delivery.",
+  "ozellik": [
+   [
+    "Questions for the customer",
+    "Six short questions solve half the problem."
+   ],
+   [
+    "Compare old and new glasses",
+    "The marked differences may explain the complaint; check these first."
+   ],
+   [
+    "When to see an eye doctor?",
+    "If any of these signs is present, don't spend time measuring the glasses; recommend an examination by an eye doctor today."
+   ]
+  ],
+  "nasil": [
+   "Choose the customer's sentence.",
+   "Adjust in small steps; check the glasses on the face after each step.",
+   "A complaint lasting more than two weeks is not adaptation; review the measurements again.",
+   "Lists possible causes; it does not diagnose. Only an eye doctor changes the prescription."
+  ]
+ },
+ "camkatalog": {
+  "ne": "Add the lens catalogues you receive from companies as PDFs; they open offline and resume at the page you left.",
+  "nasil": [
+   "Choose a PDF you received by email or downloaded from Files.",
+   "Catalogues stay on this device and are not sent to Vizus. Because of their size they are not included in the password-protected backup; keep the original PDFs too."
+  ]
+ },
+ "okuyucular": {
+  "ne": "What does the text on prescriptions, device printouts, frames, lenses and contact lens boxes mean?",
+  "ozellik": [
+   [
+    "Prescription",
+    "Abbreviations on glasses and contact lens prescriptions."
+   ],
+   [
+    "Autorefractor printout",
+    "The values on the paper from the eye-measuring device."
+   ],
+   [
+    "Tonometer printout",
+    "The printout of the device that measures eye pressure."
+   ],
+   [
+    "Frame size",
+    "The numbers printed inside the temple."
+   ],
+   [
+    "Laser marks on progressive lenses",
+    "Small, hard-to-see marks on the lens."
+   ],
+   [
+    "Lens envelope label",
+    "The text on the envelope the lens comes in."
+   ]
+  ]
+ },
+ "azgoren": {
+  "ne": "Calculate how much magnification a person with low vision needs for what they want to read or see.",
+  "ozellik": [
+   [
+    "Near power needed",
+    "The power is the sum of the lens and the eye's accommodation. Without accommodation, all of it comes from the lens or magnifier; the distance correction is added separately."
+   ],
+   [
+    "Comfortable reading reserve",
+    "Power is doubled for fluent reading."
+   ],
+   [
+    "View",
+    "As magnification increases, the visible field narrows."
+   ]
+  ],
+  "nasil": [
+   "The result is a starting value; the aid is chosen by trying it with the person. It does not replace an eye doctor's examination."
+  ]
+ },
+ "illuzyon": {
+  "ne": "What we see is shaped not only by the eye but also by the brain. Answer the question first, then reveal the answer.",
+  "ozellik": [
+   [
+    "Arrow lines",
+    "Which horizontal line is longer?"
+   ],
+   [
+    "Grey strip",
+    "Are the two ends of the middle strip the same colour?"
+   ],
+   [
+    "Invisible triangle",
+    "Do you see a white triangle in the middle?"
+   ]
+  ]
+ },
+ "transpozekosu": {
+  "ne": "Transpose the prescription in your head. There are fifty questions; each one gives you a little less time. A dog is chasing you: three mistakes and it catches you.",
+  "ozellik": [
+   [
+    "Three steps",
+    "Add the cylinder to the sphere, flip the sign of the cylinder, rotate the axis by 90°."
+   ],
+   [
+    "Time gets shorter",
+    "12 seconds for the first question, 3 seconds for the last."
+   ],
+   [
+    "A dog is chasing you",
+    "It gets closer on a wrong or late answer; five correct in a row leave it behind."
+   ]
+  ]
+ },
+ "isikodak": {
+  "ne": "Light enters the eye from the left. Insert trial lenses: when their sum equals the eye's refractive error, the focus lands on the retina and the letter becomes sharp.",
+  "ozellik": [
+   [
+    "Eight eyes",
+    "Myopic, hyperopic and reading-glasses levels."
+   ],
+   [
+    "Minus and plus lenses",
+    "A minus lens moves the focus backward, a plus lens moves it forward."
+   ],
+   [
+    "Fewer lenses, more stars",
+    "Reach the same power with the fewest lenses and the fewest tries."
+   ]
+  ]
+ },
+ "damla": {
+  "ne": "Times pupil dilation and the wait between drops. It keeps time; it does not suggest a drop or a dose. The doctor decides which drop to use and when to examine.",
+  "ozellik": [
+   [
+    "Pupil dilation",
+    "The effect of tropicamide usually peaks at 20–40 minutes. It may take longer in dark eyes."
+   ],
+   [
+    "Cycloplegic examination",
+    "The effect of cyclopentolate peaks between 25 and 75 minutes. The doctor decides when to measure."
+   ],
+   [
+    "Between two drops",
+    "Waiting at least 5 minutes between different drops is advised. If the leaflet or the doctor gives another interval, follow that."
+   ]
+  ],
+  "nasil": [
+   "You can time several people at once. Each appears with its own number."
+  ]
+ },
+ "korneagib": {
+  "ne": "Change the thickness; watch how much the tonometer flattens the cornea with the same force and explain why the reading may change.",
+  "ozellik": [
+   [
+    "Thin",
+    "The reading may be lower than the true value."
+   ],
+   [
+    "Mid",
+    "The reading is interpreted with the other findings."
+   ],
+   [
+    "Thick",
+    "The reading may be higher than the true value."
+   ]
+  ],
+  "nasil": [
+   "Vizus does not give a corrected pressure: thickness correction formulas may not be reliable for an individual. The drawing is illustrative; thickness and flattening are exaggerated."
+  ]
+ },
+ "hidroksi": {
+  "ne": "Choose how long the medicine has been used and the risk factors; see on the timeline when eye screening starts.",
+  "nasil": [
+   "This screen does not calculate a dose. The prescribing doctor decides on the dose and on continuing; the medicine is not stopped without asking the doctor. The guideline in your country may differ."
+  ]
+ },
+ "lensilk": {
+  "ne": "Calculate the first lens to try from the glasses prescription and corneal measurements. The eye doctor chooses the lens after seeing it on the eye.",
+  "nasil": [
+   "This is a starting value for a trial lens, not a prescription. Centration and movement are assessed at the slit lamp, followed by over-refraction; the decision is the eye doctor's."
+  ]
+ },
+ "schober": {
+  "ne": "With red-green glasses each eye sees a different image: one the cross, the other the rings. The position of the cross helps explain the direction of a latent deviation.",
+  "ozellik": [
+   [
+    "Cross and rings",
+    "Cross in the centre: no clear deviation is described at this distance."
+   ],
+   [
+    "Cross only",
+    "Only the cross is seen: the left eye may be suppressed. First check the glasses and the left eye's vision."
+   ],
+   [
+    "Rings only",
+    "Only the rings are seen: the right eye may be suppressed. First check the glasses and the right eye's vision."
+   ]
+  ],
+  "nasil": [
+   "Keep the red lens over the right eye with the distance or near correction on. Ask the patient where the cross sits relative to the rings, then mark the answer in What the patient sees."
+  ]
+ },
+ "derinlik": {
+  "ne": "With red-green glasses on, one of four squares appears to stand out. The patient taps that square; the difference gets smaller at each step.",
+  "nasil": [
+   "Red lens over the right eye, with near glasses on if used. Hold the phone square to the face and keep the chosen distance. Three correct answers move to the next step; two wrong answers end the trial.",
+   "The difference is an approximate value calculated from the pixel size. Screen colours may leak through the lenses. It does not replace a validated stereo test; the result is not used on its own for assessment."
+  ]
+ },
+ "yakinsama": {
+  "ne": "Enter the near point of convergence, amplitude of accommodation and Maddox rod measurement; see them beside expected values.",
+  "ozellik": [
+   [
+    "Break point",
+    "Distance where the target doubles or one eye drifts."
+   ],
+   [
+    "Recovery point",
+    "Distance where it becomes single again when moved away."
+   ],
+   [
+    "Amplitude of accommodation",
+    "Distance where print blurs."
+   ]
+  ],
+  "nasil": [
+   "Measurements alone do not make a diagnosis; the eye doctor assesses them with the history and other findings."
+  ]
+ },
+ "evre": {
+  "ne": "Show stage by stage how the disease progresses in the eye and in vision. This is an illustrative explanation; it does not show a person's own findings. Staging and treatment decisions rest on the eye doctor's examination.",
+  "ozellik": [
+   [
+    "Glaucoma",
+    "The loss spreads through the visual field in an arc. Because the brain fills the gap using the surroundings, this area is perceived as faded or blurred rather than black."
+   ],
+   [
+    "Cataract",
+    "The haze increases, colours fade and reading needs more light. Even with new glasses, vision may not become as clear as before."
+   ],
+   [
+    "When is surgery discussed?",
+    "Timing is not set by stage alone; how much the vision loss affects daily life and the examination findings are considered together. In surgery the cloudy lens is removed and an intraocular lens is placed instead."
+   ]
   ]
  }
 }

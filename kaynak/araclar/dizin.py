@@ -117,7 +117,7 @@ JS = r'''(function(){
 
 
 def dizin(d, et, L, bag, varlik, rozet):
-    t = DZ.get(d, DZ['en']); G = L[d]['grup']; A = L[d]['arac']
+    t = DZ.get(d, DZ['en']); G = L[d]['grup']; A = {j: b for j, b in L[d]['arac'].items() if not b.get('ic')}  # başka aracın içinde açılanlar listelenmez
     gr = [(g, ad, [(j, b) for j, b in A.items() if b['grup'] == g]) for g, ad in G.items()]
     gr = [x for x in gr if x[2]]
     say = lambda n: e(t[2].format(n=n))

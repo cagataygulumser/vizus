@@ -1,18 +1,18 @@
 {
  "studyo": {
-  "ne": "Linzanı müştəriyə izah edin və göstərin. Örtükləri, qalınlığı, proqressiv linzanın zonalarını, rəngli və fotoxrom linzaları ekranda canlı müqayisə edin.",
+  "ne": "Linzanı gündəlik səhnələrdə barmağınızla gəzdirin, iki linzanı yan-yana müqayisə edin, antirefleks qatlarını bir-bir ayırın.",
   "ozellik": [
    [
-    "Örtüklər yan-yana",
-    "Sarı tutacağı sürüşdürərək antirefleks, mavi işıq filtri və digər örtüklər arasındakı görünən fərqi bir səhnədə göstərin."
+    "Multifokal",
+    "Eyni dizayn köhnə və yeni əlavə ilə yan-yana gəlir. Əlavə artdıqca dəhliz daralır, yanlardakı təhrif artır."
    ],
    [
-    "Proqressiv və ofis linzaları",
-    "Uzaq, ara və yaxın zonaları, dar və geniş dəhlizləri ekran və mətn olan iş masası səhnəsində göstərin."
+    "Antirefleks",
+    "Antirefleks örtük linza səthindəki əks olunmanı azaldır. Görüntü daha aydın olur, gecə işıqlarının yanındakı kabus görüntülər azalır, qarşıdan baxanda gözlər daha rahat seçilir. Səthdə yüngül yaşılımtıl qalıq əks görünə bilər."
    ],
    [
-    "Rənglər və fotoxromlar",
-    "Boz, qəhvəyi, yaşıl və rəngli tonlar, həmçinin fotoxrom linzanın tündləşmə animasiyası."
+    "Fotoxrom",
+    "Fotoxrom linza günəşin UB işığında tündləşir, içəridə yavaş-yavaş açılır. Avtomobildə az tündləşir."
    ]
   ],
   "nasil": [
@@ -57,6 +57,10 @@
    [
     "Cihazda saxlanılır",
     "Qeydlər yalnız cihazınızda, fayl qorunması ilə qalır."
+   ],
+   [
+    "Görüş vaxtı və barkod",
+    "Müştəri kartından görüş vaxtı təyin edin, xatırlatma alın. Sifariş etiketini və ya məhsul barkodunu oxudub müştərini tapın. PRO ilə istifadə olunur."
    ]
   ],
   "nasil": [
@@ -145,6 +149,10 @@
    [
     "Məxfilik",
     "Görüntü cihazdan çıxmır; yalnız foto çəkib paylaşsanız saxlanılır."
+   ],
+   [
+    "Öz çərçivələrinizi sınayın",
+    "Virtual Eynək Sınağı'nda mağazanızdakı çərçivənin fotosunu əlavə edin, müştərinizin fotosunda sınayın və yan-yana müqayisə edin. PRO ilə istifadə olunur."
    ]
   ],
   "nasil": [
@@ -220,47 +228,17 @@
   ]
  },
  "mavi": {
-  "ne": "Mavi işıq filtrli linzanın yaratdığı fərqi ekranda göstərin. Müştəri filtrli və filtrsiz görünüşü yan-yana müqayisə edir.",
-  "ozellik": [
-   [
-    "Yan-yana",
-    "Sarı tutacağı sürüşdürüb filtrli və filtrsizi müqayisə edin."
-   ],
-   [
-    "Ekran səhnələri",
-    "Kompüter və telefon istifadəsi səhnələri."
-   ],
-   [
-    "Sadə izah",
-    "Filtrin nə etdiyi müştərinin anlayacağı sözlərlə."
-   ]
-  ],
+  "ne": "Mavi işıq filtrli linza ekranın soyuq ağ işığını yüngül isti tona çəkir. Uzun ekran işində bəzi istifadəçilər bunu daha rahat hesab edir; təsiri şəxsdən şəxsə dəyişir.",
   "nasil": [
-   "Səhnə seçin.",
-   "Fərqi göstərmək üçün tutacağı sürüşdürün.",
-   "Müştərinin suallarını izah mətni ilə cavablandırın."
+   "Linzanı barmağınızla gəzdirin: linzanın içi mavi işıq filtrli linza ilə, kənarı adi linza ilə görünüşdür.",
+   "Şəkillər şərtidir; linzanın tonu və əksi istehsalçıya görə dəyişir."
   ]
  },
  "surucu": {
-  "ne": "Gecə qarşıdan gələn faraların parıltısını və sürücü linzalarının kontrasta təsirini nümunəvi səhnələrlə göstərin.",
-  "ozellik": [
-   [
-    "Gecə yolu",
-    "Fara parıltısı və əkslərin görməyə necə təsir etdiyi."
-   ],
-   [
-    "Müqayisə",
-    "Örtüklü və örtüksüz linzalar eyni səhnədə yan-yana."
-   ],
-   [
-    "Kontrast",
-    "Alaqaranlıqda və yağışda fərq."
-   ]
-  ],
+  "ne": "Gecə sürüşündə fara parıltısını, linzaları və parıltının mənbələrini göstərin.",
   "nasil": [
-   "Səhnə seçin.",
-   "Linzaları müqayisə etmək üçün tutacağı sürüşdürün.",
-   "Müştərinin sürücülük vərdişlərindən danışın və birlikdə seçin."
+   "Linzanı barmağınızla gəzdirin: içində sürücü linzası ilə, kənarında örtüksüz linza ilə görünüş var.",
+   "Şəkillər şərtidir; linzanın tonu və əksi istehsalçıya görə dəyişir."
   ]
  },
  "polarize": {
@@ -1047,6 +1025,10 @@
    [
     "Uzaqdan idarə",
     "İkinci telefon pult kimi pasiyentin yanından sətri dəyişir (PRO)."
+   ],
+   [
+    "Görmə cədvəli böyük ekranda",
+    "Görmə cədvəlini televizorda və ya kompüterdə göstərin, telefondan idarə edin. PRO ilə istifadə olunur; PRO olmadan gündə 2 dəfə sınaqdan keçirilə bilər."
    ]
   ],
   "nasil": [
@@ -1826,25 +1808,20 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Müştəridən təhvilə yeddi mərhələdə eynək hazırlayın: resepti şərh edin, çərçivə seçin, ölçün, linza sifariş edin və təhvil verin.",
+  "ne": "Mağazaya iki müştəri gəlir. Resepti şərh edin, çərçivəni üzdə sınayın, PD-ni özünüz ölçün, linzanı mərkəzləyib daşda kəsin, çərçivəyə taxın və təhvil verin.",
   "ozellik": [
    [
-    "Real ssenarilər",
-    "Hər müştərinin ehtiyacı fərqlidir."
+    "2 müştəri, 8 mərhələ",
+    "Resept, çərçivə, ölçmə, sifariş, mərkəzləmə, kəsim, taxma və təhvil."
    ],
    [
-    "Yeddi mərhələ",
-    "Resept, çərçivə, ölçmə, emalatxana və təhvil."
+    "Barmağınızla işləyin",
+    "Xətləri sürüşdürün, linzanı mərkəzləyin, daşda basıb saxlayaraq kəsin."
    ],
    [
-    "Bal",
-    "Hər mərhələdə düzgün qərarlara görə bal."
+    "Ulduzu millimetr müəyyən edir",
+    "Ölçü və mərkəz nə qədər dəqiqdirsə, xal o qədər yüksək olur."
    ]
-  ],
-  "nasil": [
-   "Müştərini dinləyin.",
-   "Mərhələləri ardıcıl tamamlayın.",
-   "Nəticəni və izahları oxuyun."
   ]
  },
  "gorselsoru": {
@@ -2175,6 +2152,272 @@
    "Oyun seçin.",
    "Tək və ya komanda ilə oynayın.",
    "Ballara baxın."
+  ]
+ },
+ "sunum": {
+  "ne": "Nömrəni və bir neçə cavabı daxil edin; Vizus həmin şəxsə görə sıralanan linza təqdimatı hazırlayır. PRO ilə istifadə olunur.",
+  "ozellik": [
+   [
+    "Nömrənizlə uzağa baxış",
+    "Solda eynəksiz, sağda eynəklə uzağa baxış var. Düzgün nömrə uzağı aydınlaşdırır; linzanın dizaynı və örtüyü rahatlığı müəyyən edir."
+   ],
+   [
+    "Antirefleks linzanın fərqi",
+    "Lampalar örtüksüz linzada solğun ikinci görüntü yaradır. Antirefleks örtük bu əksləri azaldır."
+   ],
+   [
+    "Sizə uyğun üç seçim",
+    "Təkliflər ümumi yanaşmadır. Son qərar çərçivə, ölçü və sınaqdan sonra verilir."
+   ]
+  ],
+  "nasil": [
+   "Səhnələr özü irəliləyir; dayandıra, irəli və geri keçə bilərsiniz. Nömrə və cavablar yadda saxlanmır."
+  ]
+ },
+ "sikayet": {
+  "ne": "Yeni eynəkdə mümkün səbəbləri və ilk addımları görün. Təhvildən əvvəl ölçdüyünüz dəyərləri reseptlə müqayisə edin.",
+  "ozellik": [
+   [
+    "Müştəriyə veriləcək suallar",
+    "Altı qısa sual problemin yarısını həll edir."
+   ],
+   [
+    "Köhnə və yeni eynəyi müqayisə et",
+    "İşarələnmiş fərqlər şikayəti izah edə bilər; əvvəlcə bunları yoxlayın."
+   ],
+   [
+    "Nə vaxt göz həkimi?",
+    "Bu əlamətlərdən biri varsa, eynəyi ölçməklə vaxt itirməyin; bu gün göz həkimində müayinə olunmağı tövsiyə edin."
+   ]
+  ],
+  "nasil": [
+   "Müştərinin cümləsini seçin.",
+   "Tənzimləməni kiçik addımlarla edin; hər addımdan sonra eynəyi üzdə yoxlayın.",
+   "İki həftədən çox davam edən şikayət alışma sayılmır; ölçünü yenidən nəzərdən keçirin.",
+   "Mümkün səbəbləri sadalayır, diaqnoz qoymur. Resepti yalnız göz həkimi dəyişir."
+  ]
+ },
+ "camkatalog": {
+  "ne": "Firmalardan aldığınız linza kataloqlarını PDF olaraq əlavə edin; internetsiz açılır və qaldığınız səhifədən davam edir.",
+  "nasil": [
+   "E-poçtla gələn və ya endirdiyiniz PDF-i Fayllardan seçin.",
+   "Kataloqlar yalnız bu cihazda qalır, Vizus-a göndərilmir. Ölçüləri böyük olduğu üçün parollu ehtiyat nüsxəyə daxil edilmir; PDF-lərin əslini də saxlayın."
+  ]
+ },
+ "okuyucular": {
+  "ne": "Resept, cihaz çapı, çərçivə, linza və kontakt linza qutusundakı yazılar nə deməkdir?",
+  "ozellik": [
+   [
+    "Resept",
+    "Eynək və kontakt linza reseptindəki qısaltmalar."
+   ],
+   [
+    "Avtorefraktometr çıxarışı",
+    "Göz ölçmə cihazından çıxan kağızdakı qiymətlər."
+   ],
+   [
+    "Tonometr çapı",
+    "Gözdaxili təzyiqi ölçən cihazın çapı."
+   ],
+   [
+    "Çərçivə ölçüsü",
+    "Eynək qolunun içində yazılan rəqəmlər."
+   ],
+   [
+    "Proqressiv linzadakı lazer işarələri",
+    "Linzanın üstündəki çətin görünən kiçik işarələr."
+   ],
+   [
+    "Linza zərfinin etiketi",
+    "Linzanın gəldiyi zərfin üstündəki yazılar."
+   ]
+  ]
+ },
+ "azgoren": {
+  "ne": "Zəif görən şəxsin oxumaq və ya görmək istədiyi şey üçün nə qədər böyütmə lazım olduğunu hesablayın.",
+  "ozellik": [
+   [
+    "Lazım olan yaxın güc",
+    "Güc linzanın və gözün akkomodasiyasının cəmidir. Akkomodasiya yoxdursa, hamısı linzadan və ya böyüdücüdən gəlir; uzaq korreksiyası ayrıca əlavə olunur."
+   ],
+   [
+    "Rahat oxuma payı",
+    "Axıcı oxu üçün güc iki dəfə artırılır."
+   ],
+   [
+    "Görünüş",
+    "Böyütmə artdıqca görünən sahə daralır."
+   ]
+  ],
+  "nasil": [
+   "Nəticə başlanğıc dəyərdir; köməkçi vasitə şəxslə birlikdə sınanaraq seçilir. Göz həkiminin müayinəsini əvəz etmir."
+  ]
+ },
+ "illuzyon": {
+  "ne": "Gördüyümüzü təkcə göz deyil, beyin də yaradır. Əvvəlcə suala cavab verin, sonra cavabı açın.",
+  "ozellik": [
+   [
+    "Oxlu xətlər",
+    "Hansı üfüqi xətt daha uzundur?"
+   ],
+   [
+    "Boz zolaq",
+    "Ortadakı zolağın iki ucu eyni rəngdədir?"
+   ],
+   [
+    "Görünməyən üçbucaq",
+    "Ortada ağ üçbucaq görürsünüz?"
+   ]
+  ]
+ },
+ "transpozekosu": {
+  "ne": "Resepti fikrinizdə transpoza edin. Əlli sual var; hər sualda vaxt bir az da qısalır. İt arxanızcadır: üç səhvdə sizi tutur.",
+  "ozellik": [
+   [
+    "Üç addım",
+    "Sferaya silindri əlavə edin, silindrin işarəsini dəyişin, oxu 90° döndərin."
+   ],
+   [
+    "Vaxt qısalır",
+    "İlk sualda 12 saniyə, son sualda 3 saniyə."
+   ],
+   [
+    "İt arxanızcadır",
+    "Səhv və ya gec cavabda yaxınlaşır; ardıcıl beş düzgün cavab onu geridə qoyur."
+   ]
+  ]
+ },
+ "isikodak": {
+  "ne": "Gözə işıq soldan gəlir. Sınaq linzalarını taxın: linzaların cəmi gözün qüsuruna bərabər olanda fokus tor qişaya oturur və hərf aydınlaşır.",
+  "ozellik": [
+   [
+    "Səkkiz göz",
+    "Miop, hipermetrop və yaxın eynəyi bölmələri."
+   ],
+   [
+    "Mənfi və müsbət linzalar",
+    "Mənfi linza fokusu arxaya, müsbət linza önə aparır."
+   ],
+   [
+    "Az linza, çox ulduz",
+    "Eyni gücə ən az linza və az cəhdlə çatın."
+   ]
+  ]
+ },
+ "damla": {
+  "ne": "Göz bəbəyi genişlənərkən və iki damla arasında vaxtı ölçür. Vaxtı ölçür; damla və ya doza təklif etmir. Hansı damlanın istifadə olunacağına və müayinə vaxtına həkim qərar verir.",
+  "ozellik": [
+   [
+    "Göz bəbəyinin genişləndirilməsi",
+    "Tropikamidin təsiri adətən 20-40 dəqiqədə ən yüksək səviyyəyə çatır. Tünd gözlərdə daha uzun çəkə bilər."
+   ],
+   [
+    "Sikloplegiyalı müayinə",
+    "Siklopentolatın təsiri 25-75 dəqiqə arasında ən yüksək səviyyəyə çatır. Ölçmə vaxtını həkim müəyyən edir."
+   ],
+   [
+    "İki damla arası",
+    "Fərqli damlalar arasında ən azı 5 dəqiqə gözləmək tövsiyə olunur. Təlimat və ya həkim başqa vaxt veribsə, ona əməl edin."
+   ]
+  ],
+  "nasil": [
+   "Eyni anda bir neçə nəfər üçün vaxt ölçə bilərsiniz. Hər biri sıra nömrəsi ilə görünür."
+  ]
+ },
+ "korneagib": {
+  "ne": "Qalınlığı dəyişin; tonometrin eyni qüvvə ilə buynuz qişanı nə qədər yastıladığını izləyin və ölçmənin niyə dəyişə bildiyini izah edin.",
+  "ozellik": [
+   [
+    "Nazik",
+    "Ölçmə həqiqi qiymətdən aşağı çıxa bilər."
+   ],
+   [
+    "Orta",
+    "Ölçmə digər tapıntılarla birlikdə şərh olunur."
+   ],
+   [
+    "Qalın",
+    "Ölçmə həqiqi qiymətdən yüksək çıxa bilər."
+   ]
+  ],
+  "nasil": [
+   "Vizus düzəldilmiş təzyiq qiyməti vermir: qalınlığa görə düzəliş düsturları tək bir şəxs üçün etibarlı nəticə verməyə bilər. Çəkiliş təmsilidir; qalınlıq və yastılanma böyüdülüb."
+  ]
+ },
+ "hidroksi": {
+  "ne": "Dərmanın istifadə müddətini və risk amillərini seçin; göz taramasının nə vaxt başladığını zaman xəttində görün.",
+  "nasil": [
+   "Bu ekran dərman dozasını hesablamır. Doza və davam etməyə dərmanı yazan həkim qərar verir; dərman həkimlə məsləhətləşmədən dayandırılmır. Ölkənizdəki təlimat fərqli ola bilər."
+  ]
+ },
+ "lensilk": {
+  "ne": "Eynək resepti və buynuz qişa ölçülərindən sınanacaq ilk linzanı hesablayın. Linzanı göz həkimi gözdə görərək seçir.",
+  "nasil": [
+   "Bu, sınaq linzasının başlanğıc dəyəridir, resept deyil. Mərkəzlənmə və hərəkət biomikroskopla qiymətləndirilir, sonra üstdən refraksiya edilir; qərar göz həkimindədir."
+  ]
+ },
+ "schober": {
+  "ne": "Qırmızı-yaşıl eynəklə hər göz ayrı təsvir görür: biri xaçı, digəri halqaları. Xaçın yeri gözlərin gizli meylinin istiqamətini izah etməyə kömək edir.",
+  "ozellik": [
+   [
+    "Xaç və halqalar",
+    "Xaç tam ortada: bu məsafədə aydın meyl təsvir edilmir."
+   ],
+   [
+    "Yalnız xaç",
+    "Yalnız xaç görünür: sol göz supressiya oluna bilər. Əvvəlcə eynəyi və sol gözün görməsini yoxlayın."
+   ],
+   [
+    "Yalnız halqalar",
+    "Yalnız halqalar görünür: sağ göz supressiya oluna bilər. Əvvəlcə eynəyi və sağ gözün görməsini yoxlayın."
+   ]
+  ],
+  "nasil": [
+   "Qırmızı şüşə sağ gözün qarşısında olsun; uzaq və ya yaxın korreksiyası taxılı qalsın. Xəstədən xaçın halqalara görə harada durduğunu soruşun, sonra cavabı Xəstənin gördüyü bölməsində qeyd edin."
+  ]
+ },
+ "derinlik": {
+  "ne": "Qırmızı-yaşıl eynək taxılı ikən dörd kvadratdan biri önə çıxmış görünür. Xəstə həmin kvadrata toxunur; fərq hər pillədə kiçilir.",
+  "nasil": [
+   "Qırmızı şüşə sağ gözdə, yaxın eynəyi varsa taxılı olsun. Telefonu üzə düz tutun və seçilən məsafəni saxlayın. Hər pillədə üç düzgün cavab növbəti pilləyə keçirir, iki səhv cavab sınağı bitirir.",
+   "Fərq ekranın piksel ölçüsündən hesablanan təxmini qiymətdir. Ekran rəngləri eynək şüşəsindən sıza bilər. Təsdiqlənmiş stereo testi əvəz etmir; nəticə təkbaşına qiymətləndirmə üçün istifadə olunmur."
+  ]
+ },
+ "yakinsama": {
+  "ne": "Konvergensiyanın yaxın nöqtəsini, akkomodasiya amplitudunu və Maddox çubuğu ölçməsini daxil edin; gözlənilən dəyərlərlə yan-yana görün.",
+  "ozellik": [
+   [
+    "Qırılma nöqtəsi",
+    "Hədəfin iki göründüyü və ya bir gözün sürüşdüyü məsafə."
+   ],
+   [
+    "Bərpa nöqtəsi",
+    "Uzaqlaşdırarkən yenidən tək göründüyü məsafə."
+   ],
+   [
+    "Akkomodasiya amplitudu",
+    "Yazının bulanıqlaşdığı məsafə."
+   ]
+  ],
+  "nasil": [
+   "Ölçmələr təkbaşına diaqnoz qoymur; göz həkimi onları anamnez və digər tapıntılarla birlikdə qiymətləndirir."
+  ]
+ },
+ "evre": {
+  "ne": "Xəstəliyin gözdə və görmədə necə irəlilədiyini mərhələ-mərhələ göstərin. Bu, təsviri izahdır; şəxsin öz tapıntılarını göstərmir. Mərhələ və müalicə qərarı göz həkiminin müayinəsinə əsaslanır.",
+  "ozellik": [
+   [
+    "Qlaukoma",
+    "İtki görmə sahəsində qövs şəklində genişlənir. Beyin çatışmayan yeri ətrafı ilə doldurduğu üçün bu hissə qara deyil, solğun və ya bulanıq qəbul edilir."
+   ],
+   [
+    "Katarakta",
+    "Duman artır, rənglər solur, oxumaq üçün daha çox işıq lazım olur. Eynək dəyişsə də, görmə əvvəlki qədər aydın olmaya bilər."
+   ],
+   [
+    "Əməliyyat nə vaxt müzakirə olunur?",
+    "Vaxt yalnız mərhələyə görə təyin edilmir; görmə itkisinin gündəlik həyata təsiri və müayinə nəticələri birlikdə qiymətləndirilir. Əməliyyatda bulanıq büllur çıxarılır, yerinə göz içi linza qoyulur."
+   ]
   ]
  }
 }
