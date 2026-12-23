@@ -10,7 +10,7 @@ ARAC = [dict(zip(('id', 'ad', 'kisa', 'kitle', 'grup'), m)) for m in re.findall(
 YENI = 'sunum sikayet camkatalog okuyucular azgoren illuzyon transpozekosu isikodak sartlar damla korneagib hidroksi lensilk schober derinlik yakinsama evre'.split()
 PRO = {'sunum', 'camkatalog', 'evre'}
 TR = {'sartlar'}  # yalnız Türkçe sitede
-IC = {'mavi': 'studyo', 'surucu': 'studyo', 'kalinlikkarsi': 'studyo', 't-sesli': 't-keskinlik', 'anizo': 'formuller',
+IC = {'polarize': 'guneskat', 'prentice': 'simulator', 'fokoyaris': 'foko', 'mavi': 'studyo', 'surucu': 'studyo', 'kalinlikkarsi': 'studyo', 't-sesli': 't-keskinlik', 'anizo': 'formuller',
       'receteoku': 'okuyucular', 'cerceve': 'okuyucular', 'lenskutu': 'okuyucular',
       'ehliyet': 'sartlar', 'meslek': 'sartlar', 'engel': 'sartlar'}
 # PRO olmadan günde toplam 5 tur (OyunHakki.sinirli)
@@ -128,6 +128,7 @@ if __name__ == '__main__':
             if i in TR and d != 'tr': continue
             k = KAT[i]; eski[i] = dict(ad=Y(k['ad'], d), kisa=Y(k['kisa'], d), grup=k['grup'], pro=i in PRO)
             assert k['grup'] in L[d]['grup'], (i, k['grup'])
+        eski['bilgikarti']['grup'] = 'magaza'  # optisyen düzenindeki yeri
         for i, a in eski.items():
             a.pop('ic', None); a.pop('sinirli', None)
             if i in IC and IC[i] in eski: a['ic'] = IC[i]

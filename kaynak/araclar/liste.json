@@ -100,7 +100,8 @@
 "ad": "Polarize Testi",
 "kisa": "Camın polarize olup olmadığını gösterin",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Yüz Şekli Testi",
@@ -200,7 +201,8 @@
 "ad": "Prentice Alıştırması",
 "kisa": "Optik merkez kayınca oluşan prizmayı ve taban yönünü bulun",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Atölye Simülatörü",
@@ -306,6 +308,7 @@
 "kisa": "Hedefi okuyun, reçeteyi süre dolmadan yazın",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -607,7 +610,7 @@
 "bilgikarti": {
 "ad": "Bilgilendirme Kartları",
 "kisa": "Katarakt, glokom, kuru göz ve daha fazlası için yazdırılabilir kartlar",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -868,7 +871,8 @@
 "ad": "Polarization Test",
 "kisa": "Show whether a lens is polarized",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Face Shape Test",
@@ -962,7 +966,8 @@
 "ad": "Prentice Practice",
 "kisa": "Find the prism and base direction when the optical centre is displaced",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Workshop Simulator",
@@ -1062,6 +1067,7 @@
 "kisa": "Read the target and write the prescription before time runs out",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -1330,7 +1336,7 @@
 "bilgikarti": {
 "ad": "Information Cards",
 "kisa": "Printable cards on cataract, glaucoma, dry eye and more",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -1591,7 +1597,8 @@
 "ad": "Test de polarización",
 "kisa": "Muestra si una lente es polarizada",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Test de la forma de la cara",
@@ -1685,7 +1692,8 @@
 "ad": "Práctica de Prentice",
 "kisa": "Calcula el prisma y la dirección de la base cuando el centro óptico se desplaza",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Simulador de taller",
@@ -1785,6 +1793,7 @@
 "kisa": "Lee la mira y escribe la receta antes de que se acabe el tiempo",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -2053,7 +2062,7 @@
 "bilgikarti": {
 "ad": "Fichas informativas",
 "kisa": "Fichas imprimibles sobre catarata, glaucoma, ojo seco y más",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -2314,7 +2323,8 @@
 "ad": "Polarisationstest",
 "kisa": "Zeigen, ob ein Glas polarisierend ist",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Gesichtsform-Test",
@@ -2408,7 +2418,8 @@
 "ad": "Prentice-Übung",
 "kisa": "Prisma und Basislage bei verschobenem optischem Mittelpunkt bestimmen",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Werkstatt-Simulator",
@@ -2508,6 +2519,7 @@
 "kisa": "Lesen Sie die Testmarke ab und schreiben Sie die Werte auf, bevor die Zeit abläuft",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -2776,7 +2788,7 @@
 "bilgikarti": {
 "ad": "Informationskarten",
 "kisa": "Druckbare Karten zu Katarakt, Glaukom, trockenem Auge und mehr",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -3037,7 +3049,8 @@
 "ad": "Teste de polarização",
 "kisa": "Mostre se uma lente é polarizada",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Teste do formato do rosto",
@@ -3131,7 +3144,8 @@
 "ad": "Prática de Prentice",
 "kisa": "Encontre o prisma e a direção da base quando o centro óptico se desloca",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Simulador de oficina",
@@ -3231,6 +3245,7 @@
 "kisa": "Leia o alvo e escreva a receita antes de o tempo acabar",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -3499,7 +3514,7 @@
 "bilgikarti": {
 "ad": "Cartões informativos",
 "kisa": "Cartões para imprimir sobre catarata, glaucoma, olho seco e mais",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -3760,7 +3775,8 @@
 "ad": "Test di polarizzazione",
 "kisa": "Mostra se una lente è polarizzata",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Test della forma del viso",
@@ -3854,7 +3870,8 @@
 "ad": "Esercizio di Prentice",
 "kisa": "Trova il prisma e la direzione della base quando il centro ottico si sposta",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Simulatore di laboratorio",
@@ -3954,6 +3971,7 @@
 "kisa": "Leggi la mira e scrivi la prescrizione prima che scada il tempo",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -4222,7 +4240,7 @@
 "bilgikarti": {
 "ad": "Schede informative",
 "kisa": "Schede stampabili su cataratta, glaucoma, occhio secco e altro",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -4483,7 +4501,8 @@
 "ad": "اختبار الاستقطاب",
 "kisa": "أظهر هل العدسة مستقطِبة",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "اختبار شكل الوجه",
@@ -4577,7 +4596,8 @@
 "ad": "تمرين قاعدة برنتيس",
 "kisa": "احسب المنشور واتجاه قاعدته عند انزياح المركز البصري",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "محاكي الورشة",
@@ -4677,6 +4697,7 @@
 "kisa": "اقرأ الهدف واكتب الوصفة قبل انتهاء الوقت",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -4945,7 +4966,7 @@
 "bilgikarti": {
 "ad": "بطاقات توعية",
 "kisa": "بطاقات قابلة للطباعة عن الساد والزرق وجفاف العين وغيرها",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -5206,7 +5227,8 @@
 "ad": "Polyarizə Testi",
 "kisa": "Linzanın polyarizə olub-olmadığını göstərin",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Üz Forması Testi",
@@ -5300,7 +5322,8 @@
 "ad": "Prentice tapşırığı",
 "kisa": "Optik mərkəz sürüşəndə yaranan prizmanı və onun əsas istiqamətini tapın",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Emalatxana Simulyatoru",
@@ -5400,6 +5423,7 @@
 "kisa": "Hədəfi oxuyun, resepti vaxt bitmədən yazın",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -5668,7 +5692,7 @@
 "bilgikarti": {
 "ad": "Məlumat Kartları",
 "kisa": "Katarakta, qlaukoma, quru göz və daha çoxu üçün çap edilə bilən kartlar",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -5929,7 +5953,8 @@
 "ad": "Test de polarisation",
 "kisa": "Montrer si un verre est polarisé",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Test de la forme du visage",
@@ -6023,7 +6048,8 @@
 "ad": "Exercice de Prentice",
 "kisa": "Trouvez le prisme et l'orientation de sa base quand le centre optique est décalé",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Simulateur d'atelier",
@@ -6123,6 +6149,7 @@
 "kisa": "Lisez la mire et écrivez l'ordonnance avant la fin du temps",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -6391,7 +6418,7 @@
 "bilgikarti": {
 "ad": "Fiches d'information",
 "kisa": "Fiches imprimables sur la cataracte, le glaucome, la sécheresse oculaire et plus",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -6652,7 +6679,8 @@
 "ad": "偏光测试",
 "kisa": "显示镜片是否为偏光",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "脸型测试",
@@ -6746,7 +6774,8 @@
 "ad": "Prentice 练习",
 "kisa": "光学中心偏移时，求出产生的棱镜度和基底方向",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "加工模拟器",
@@ -6846,6 +6875,7 @@
 "kisa": "在时间用完前读出视标并写出处方",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -7114,7 +7144,7 @@
 "bilgikarti": {
 "ad": "信息卡片",
 "kisa": "关于白内障、青光眼、干眼等的可打印卡片",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -7375,7 +7405,8 @@
 "ad": "偏光テスト",
 "kisa": "レンズが偏光かどうかを見せる",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "顔の形テスト",
@@ -7469,7 +7500,8 @@
 "ad": "プレンティスの練習",
 "kisa": "光学中心がずれたときに生じるプリズムと基底方向を求めます",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "加工室シミュレーター",
@@ -7569,6 +7601,7 @@
 "kisa": "時間切れになる前に視標を読み、処方を書こう",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -7837,7 +7870,7 @@
 "bilgikarti": {
 "ad": "説明カード",
 "kisa": "白内障、緑内障、ドライアイなどの印刷できるカード",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -8098,7 +8131,8 @@
 "ad": "편광 검사",
 "kisa": "렌즈가 편광인지 보여 주기",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "얼굴형 테스트",
@@ -8192,7 +8226,8 @@
 "ad": "프렌티스 연습",
 "kisa": "광학 중심이 어긋날 때 생기는 프리즘과 기저 방향을 찾아보세요",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "작업실 시뮬레이터",
@@ -8292,6 +8327,7 @@
 "kisa": "시간이 다 되기 전에 표적을 읽고 처방을 쓰세요",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -8560,7 +8596,7 @@
 "bilgikarti": {
 "ad": "안내 카드",
 "kisa": "백내장, 녹내장, 안구건조증 등의 인쇄용 카드",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -8821,7 +8857,8 @@
 "ad": "Uji Polarisasi",
 "kisa": "Tunjukkan apakah lensa terpolarisasi",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Uji Bentuk Wajah",
@@ -8915,7 +8952,8 @@
 "ad": "Latihan Prentice",
 "kisa": "Temukan prisma dan arah basis saat pusat optik bergeser",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Simulator Bengkel",
@@ -9015,6 +9053,7 @@
 "kisa": "Baca target dan tulis resep sebelum waktu habis",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -9283,7 +9322,7 @@
 "bilgikarti": {
 "ad": "Kartu Informasi",
 "kisa": "Kartu yang dapat dicetak tentang katarak, glaukoma, mata kering, dan lainnya",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -9544,7 +9583,8 @@
 "ad": "Uji Polarisasi",
 "kisa": "Tunjukkan apakah kanta terpolarisasi",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "Uji Bentuk Wajah",
@@ -9638,7 +9678,8 @@
 "ad": "Latihan Prentice",
 "kisa": "Temukan prisma dan arah tapak semasa pusat optik beralih",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "Simulator Bengkel",
@@ -9738,6 +9779,7 @@
 "kisa": "Baca target dan tulis preskripsi sebelum waktu habis",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -10006,7 +10048,7 @@
 "bilgikarti": {
 "ad": "Kad Maklumat",
 "kisa": "Kad yang dapat dicetak tentang katarak, glaukoma, mata kering, dan lainnya",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {
@@ -10267,7 +10309,8 @@
 "ad": "पोलराइज़ेशन परीक्षण",
 "kisa": "दिखाएँ कि लेंस पोलराइज़्ड है या नहीं",
 "grup": "magaza",
-"pro": false
+"pro": false,
+"ic": "guneskat"
 },
 "yuzsekli": {
 "ad": "चेहरे के आकार का परीक्षण",
@@ -10361,7 +10404,8 @@
 "ad": "प्रेंटिस अभ्यास",
 "kisa": "ऑप्टिकल केंद्र खिसकने पर प्रिज़्म और बेस दिशा ज्ञात करें",
 "grup": "egitim",
-"pro": false
+"pro": false,
+"ic": "simulator"
 },
 "atolye": {
 "ad": "वर्कशॉप सिम्युलेटर",
@@ -10461,6 +10505,7 @@
 "kisa": "समय समाप्त होने से पहले लक्ष्य पढ़ें और प्रिस्क्रिप्शन लिखें",
 "grup": "oyun",
 "pro": false,
+"ic": "foko",
 "sinirli": true
 },
 "transpoze": {
@@ -10729,7 +10774,7 @@
 "bilgikarti": {
 "ad": "जानकारी कार्ड",
 "kisa": "मोतियाबिंद, ग्लूकोमा, सूखी आँख और अन्य विषयों पर प्रिंट करने योग्य कार्ड",
-"grup": "egitim",
+"grup": "magaza",
 "pro": false
 },
 "icd": {

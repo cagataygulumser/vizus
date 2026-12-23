@@ -1,0 +1,1052 @@
+{
+ "tr": [
+  [
+   "Baştan sona yenilenen görünüm",
+   "Karşılama, tanıtım turu ve ekranlar daha sade, ortak bir çizgide yeniden tasarlandı."
+  ],
+  [
+   "Yenilenen ana ekran",
+   "Günün işleri, sık kullandığınız araçlar ve tek arama kutusu ilk ekranda. Müşteriler artık kendi sekmesinde."
+  ],
+  [
+   "Ana ekranı düzenleyin",
+   "“Düzenle” ile kategorileri ve Optisyenlik 101 kartını ana ekranda gösterin ya da gizleyin. Gizlediğiniz kategorinin araçları, Araçlar sekmesinde ve aramada durur."
+  ],
+  [
+   "Kitap ve araç widget'ları",
+   "Optisyenlik 101'i kaldığınız yerden, seçtiğiniz araçları tek dokunuşla açın. Ekleme adımları: Ayarlar › Araçlar › Widget'lar."
+  ],
+  [
+   "Yenilenen Cam Gösterim Stüdyosu",
+   "Camı günlük hayat sahnelerinde parmağınızla gezdirin, iki camı yan yana karşılaştırın, Antirefle katmanlarını tek tek ayırın."
+  ],
+  [
+   "Müşteriye Özel Sunum",
+   "Numarayı ve birkaç yanıtı girin; Vizus kişiye göre sıralanan bir cam anlatımı hazırlar. PRO ile kullanılır."
+  ],
+  [
+   "Reçeteyi fotoğraftan okuyun",
+   "Basılı reçetenin ya da otorefraktometre çıktısının fotoğrafındaki değerleri aktarın, kontrol edip kullanın. Girdiğiniz reçete öbür araçlara da taşınır."
+  ],
+  [
+   "Şikâyet Çözücü ve teslim kontrolü",
+   "Yeni gözlükte olası nedenleri ve ilk adımları görün. Teslimden önce ölçtüğünüz değerleri reçeteyle karşılaştırın."
+  ],
+  [
+   "Randevu ve barkod",
+   "Müşteri kartından randevu verin, hatırlatma alın. Sipariş etiketini ya da ürün barkodunu okutup ilgili müşteriyi bulun. PRO ile kullanılır."
+  ],
+  [
+   "Kendi çerçevelerinizi deneyin",
+   "Sanal Gözlük Deneme'de mağazanızdaki çerçevenin fotoğrafını ekleyin, müşterinizin fotoğrafında deneyin ve yan yana karşılaştırın. PRO ile kullanılır."
+  ],
+  [
+   "Yeni klinik araçlar",
+   "Glokom ve katarakt evreleri, göz içi lens anlatımı, damla zamanlayıcısı, kontakt lens ilk seçimi, az görenler için büyütme ve daha fazlası. Muayene notuna çizim eklenir, önceki muayene yanda görünür. Evreler ve göz içi lens anlatımı PRO ile kullanılır."
+  ],
+  [
+   "Daha gerçekçi çizimler",
+   "Örtme testi, gonyoskopi, kapsüloreksis ve indirekt oftalmoskopi ekranları yeniden çizildi. Atölye Simülatörü'nde çerçeve ve ham cam da yenilendi."
+  ],
+  [
+   "Eşel büyük ekranda",
+   "Görme eşelini televizyonda ya da bilgisayarda gösterin, telefondan yönetin. PRO ile kullanılır; PRO olmadan günde 2 kez denenebilir."
+  ],
+  [
+   "Yenilenen oyunlar",
+   "Gözlük Yapalım baştan yapıldı; Transpoze Koşusu ve Işığı Odakla eklendi. Rekorlarınız yerinde. Vizus PRO olmadan meslek oyunlarında günde toplam 5 tur oynanır; PRO ile sınır yoktur."
+  ],
+  [
+   "Otomatik yedek",
+   "İsterseniz kayıtlarınız parolayla şifrelenip günde bir kez seçtiğiniz klasöre yedeklenir. Kapalı gelir, Ayarlar'dan açılır. Parola unutulursa yedek açılamaz."
+  ],
+  [
+   "Kitaptan araca, araçtan kitaba",
+   "Optisyenlik 101 baştan sona yeniden tasarlandı. Konudan ilgili araca, araçtan ilgili konuya geçin."
+  ],
+  [
+   "Ömür boyu PRO",
+   "Yıllık PRO'nun yanında tek ödemelik seçenek. Vizus yayında olduğu sürece geçerlidir."
+  ]
+ ],
+ "en": [
+  [
+   "A new look throughout",
+   "The welcome screens, the tour and the app's screens were redesigned in one simpler, shared style."
+  ],
+  [
+   "Redesigned home screen",
+   "Today's tasks, your favourite tools and a single search box are on the first screen. Customers now have their own tab."
+  ],
+  [
+   "Arrange your home screen",
+   "Use “Edit” to show or hide categories and the Opticianry 101 card on the home screen. Tools in a hidden category stay in the Tools tab and in search."
+  ],
+  [
+   "Book and tool widgets",
+   "Open Opticianry 101 where you left off and the tools you choose with one tap. Steps to add them: Settings › Tools › Widgets."
+  ],
+  [
+   "Redesigned Lens Demo Studio",
+   "Move the lens around everyday scenes with your finger, compare two lenses side by side and separate the anti-reflective layers one by one."
+  ],
+  [
+   "Personal Lens Presentation",
+   "Enter the prescription and a few answers; Vizus prepares a lens presentation ordered for that person. Available with PRO."
+  ],
+  [
+   "Read a prescription from a photo",
+   "Bring in the values from a photo of a printed prescription or autorefractor printout, check them and use them. The prescription you enter carries over to other tools."
+  ],
+  [
+   "Complaint Solver and delivery check",
+   "See possible causes and first steps for new-glasses complaints. Compare your measured values with the prescription before delivery."
+  ],
+  [
+   "Appointments and barcodes",
+   "Set appointments from the customer card and get reminders. Scan an order label or a product barcode to find the customer. Available with PRO."
+  ],
+  [
+   "Try on your own frames",
+   "In Virtual Try-On, add a photo of a frame from your store, try it on your customer's photo and compare side by side. Available with PRO."
+  ],
+  [
+   "New clinical tools",
+   "Glaucoma and cataract stages, intraocular lens explanation, eye drop timer, contact lens first choice, magnification for low vision and more. You can add drawings to an exam note and see the previous exam beside it. The stages and the intraocular lens explanation are available with PRO."
+  ],
+  [
+   "More realistic drawings",
+   "The cover test, gonioscopy, capsulorhexis and indirect ophthalmoscopy screens have been redrawn. The frame and lens blank in the Workshop Simulator are new too."
+  ],
+  [
+   "Eye chart on a big screen",
+   "Show the eye chart on a TV or computer and control it from your phone. Available with PRO; without PRO you can try it twice a day."
+  ],
+  [
+   "Refreshed games",
+   "Let's Make Glasses was rebuilt; Transposition Run and Focus the Light were added. Your records are kept. Without Vizus PRO, you can play 5 rounds a day in total across the professional games; with PRO there is no limit."
+  ],
+  [
+   "Automatic backup",
+   "If you wish, your records are encrypted with a password and backed up once a day to a folder you choose. It is off by default; turn it on in Settings. If the password is forgotten, the backup cannot be opened."
+  ],
+  [
+   "From book to tool, from tool to book",
+   "Opticianry 101 has been redesigned throughout. Go from a topic to its tool and from a tool to its topic."
+  ],
+  [
+   "Lifetime PRO",
+   "A one-time payment option alongside yearly PRO. Valid for as long as Vizus is available."
+  ]
+ ],
+ "es": [
+  [
+   "Un aspecto totalmente renovado",
+   "La bienvenida, el recorrido y las pantallas se han rediseñado con un estilo común más sencillo."
+  ],
+  [
+   "Pantalla de inicio renovada",
+   "Las tareas del día, sus herramientas habituales y un único buscador están en la primera pantalla. Los clientes tienen ahora su propia pestaña."
+  ],
+  [
+   "Organiza la pantalla de inicio",
+   "Con “Editar” muestre u oculte las categorías y la tarjeta de Óptica 101 en la pantalla de inicio. Las herramientas de una categoría oculta siguen en la pestaña Herramientas y en la búsqueda."
+  ],
+  [
+   "Widgets del libro y de las herramientas",
+   "Abra Óptica 101 donde lo dejó y las herramientas que elija con un toque. Pasos para añadirlos: Ajustes › Herramientas › Widgets."
+  ],
+  [
+   "Estudio de demostración de lentes renovado",
+   "Mueva la lente con el dedo por escenas cotidianas, compare dos lentes y separe una a una las capas antirreflejantes."
+  ],
+  [
+   "Presentación personalizada",
+   "Introduzca la graduación y unas respuestas; Vizus prepara una presentación de lentes ordenada para esa persona. Disponible con PRO."
+  ],
+  [
+   "Lea la receta desde una foto",
+   "Traiga los valores de la foto de una receta impresa o del autorrefractómetro, revíselos y úselos. La receta que introduce pasa también a otras herramientas."
+  ],
+  [
+   "Solucionador de Quejas y control de entrega",
+   "Vea las posibles causas y los primeros pasos ante quejas con gafas nuevas. Compare los valores medidos con la receta antes de entregar."
+  ],
+  [
+   "Citas y códigos de barras",
+   "Programe citas desde la ficha del cliente y reciba recordatorios. Escanee la etiqueta del pedido o el código de barras del producto para encontrar al cliente. Disponible con PRO."
+  ],
+  [
+   "Pruebe sus propias monturas",
+   "En el Probador virtual de gafas, añada la foto de una montura de su tienda, pruébela en la foto de su cliente y compare lado a lado. Disponible con PRO."
+  ],
+  [
+   "Nuevas herramientas clínicas",
+   "Fases del glaucoma y la catarata, explicación de lentes intraoculares, temporizador de gotas, primera elección de lente de contacto, ampliación para baja visión y más. Puede añadir dibujos a la nota y ver al lado la exploración anterior. Las fases y la explicación de lentes intraoculares están disponibles con PRO."
+  ],
+  [
+   "Dibujos más realistas",
+   "Se han redibujado las pantallas de cover test, gonioscopia, capsulorrexis y oftalmoscopia indirecta. También se han renovado la montura y la lente sin cortar del Simulador de taller."
+  ],
+  [
+   "Optotipo en pantalla grande",
+   "Muestre el optotipo en un televisor u ordenador y contrólelo desde el teléfono. Disponible con PRO; sin PRO puede probarlo 2 veces al día."
+  ],
+  [
+   "Juegos renovados",
+   "Hagamos unas gafas se ha rehecho; se añaden Carrera de transposición y Enfoca la luz. Sus récords se conservan. Sin Vizus PRO se juegan 5 rondas al día en total en los juegos profesionales; con PRO no hay límite."
+  ],
+  [
+   "Copia automática",
+   "Si lo desea, sus registros se cifran con contraseña y se copian una vez al día en la carpeta que elija. Viene desactivado; actívelo en Ajustes. Si olvida la contraseña, la copia no se puede abrir."
+  ],
+  [
+   "Del libro a la herramienta y viceversa",
+   "Óptica 101 se ha rediseñado por completo. Pase del tema a su herramienta y de la herramienta a su tema."
+  ],
+  [
+   "PRO de por vida",
+   "Una opción de pago único junto al PRO anual. Válida mientras Vizus esté disponible."
+  ]
+ ],
+ "de": [
+  [
+   "Durchgehend neues Erscheinungsbild",
+   "Begrüßung, Rundgang und Bildschirme wurden in einem schlichteren, gemeinsamen Stil neu gestaltet."
+  ],
+  [
+   "Neuer Startbildschirm",
+   "Tagesaufgaben, Ihre häufigsten Werkzeuge und ein einziges Suchfeld auf dem ersten Bildschirm. Kunden haben jetzt einen eigenen Tab."
+  ],
+  [
+   "Startbildschirm anpassen",
+   "Mit „Bearbeiten“ blenden Sie Kategorien und die Karte Augenoptik 101 auf dem Startbildschirm ein oder aus. Werkzeuge einer ausgeblendeten Kategorie bleiben im Tab Tools und in der Suche."
+  ],
+  [
+   "Widgets für Buch und Werkzeuge",
+   "Öffnen Sie Augenoptik 101 an der letzten Stelle und ausgewählte Werkzeuge mit einem Tippen. So fügen Sie sie hinzu: Einstellungen › Tools › Widgets."
+  ],
+  [
+   "Neues Brillenglas-Studio",
+   "Bewegen Sie das Glas mit dem Finger durch Alltagsszenen, vergleichen Sie zwei Gläser nebeneinander und trennen Sie die Schichten der Entspiegelung einzeln."
+  ],
+  [
+   "Persönliche Präsentation",
+   "Geben Sie die Werte und einige Antworten ein; Vizus erstellt eine auf die Person abgestimmte Glaspräsentation. Mit PRO verfügbar."
+  ],
+  [
+   "Rezept vom Foto lesen",
+   "Übernehmen Sie die Werte aus dem Foto eines gedruckten Rezepts oder Autorefraktometer-Ausdrucks, prüfen und verwenden Sie sie. Das eingegebene Rezept steht auch in anderen Werkzeugen bereit."
+  ],
+  [
+   "Beschwerde-Löser und Endkontrolle",
+   "Sehen Sie mögliche Ursachen und erste Schritte bei Beschwerden mit neuer Brille. Vergleichen Sie vor der Abgabe Ihre Messwerte mit dem Rezept."
+  ],
+  [
+   "Termine und Barcodes",
+   "Vergeben Sie Termine direkt in der Kundenkarte und lassen Sie sich erinnern. Scannen Sie das Auftragsetikett oder den Produkt-Barcode, um den Kunden zu finden. Mit PRO verfügbar."
+  ],
+  [
+   "Eigene Fassungen anprobieren",
+   "Fügen Sie in der Virtuellen Anprobe das Foto einer Fassung aus Ihrem Geschäft hinzu, probieren Sie sie am Foto Ihres Kunden an und vergleichen Sie nebeneinander. Mit PRO verfügbar."
+  ],
+  [
+   "Neue klinische Werkzeuge",
+   "Stadien von Glaukom und Katarakt, Erklärung von Intraokularlinsen, Augentropfen-Timer, erste Kontaktlinsenwahl, Vergrößerung bei Sehbehinderung und mehr. Befundnotizen können Zeichnungen enthalten, die vorige Untersuchung steht daneben. Die Stadien und die Intraokularlinsen-Erklärung sind mit PRO verfügbar."
+  ],
+  [
+   "Realistischere Zeichnungen",
+   "Die Ansichten für Abdecktest, Gonioskopie, Kapsulorhexis und indirekte Ophthalmoskopie wurden neu gezeichnet. Auch Fassung und Rohglas im Werkstatt-Simulator sind neu."
+  ],
+  [
+   "Sehprobentafel auf dem großen Bildschirm",
+   "Zeigen Sie die Sehprobentafel auf Fernseher oder Computer und steuern Sie sie vom Telefon. Mit PRO verfügbar; ohne PRO zweimal täglich zum Ausprobieren."
+  ],
+  [
+   "Überarbeitete Spiele",
+   "„Wir bauen eine Brille“ wurde neu gestaltet; „Umrechnungslauf“ und „Licht fokussieren“ sind neu. Ihre Rekorde bleiben erhalten. Ohne Vizus PRO sind in den Fachspielen insgesamt 5 Runden pro Tag möglich; mit PRO gibt es keine Begrenzung."
+  ],
+  [
+   "Automatisches Backup",
+   "Auf Wunsch werden Ihre Daten mit Passwort verschlüsselt und einmal täglich in einem Ordner Ihrer Wahl gesichert. Standardmäßig aus; in den Einstellungen einschaltbar. Ohne Passwort lässt sich das Backup nicht öffnen."
+  ],
+  [
+   "Vom Buch zum Werkzeug und zurück",
+   "Augenoptik 101 wurde durchgehend neu gestaltet. Wechseln Sie vom Thema zum passenden Werkzeug und zurück."
+  ],
+  [
+   "PRO auf Lebenszeit",
+   "Eine Option mit Einmalzahlung neben dem jährlichen PRO. Gültig, solange Vizus angeboten wird."
+  ]
+ ],
+ "pt": [
+  [
+   "Visual renovado de ponta a ponta",
+   "As boas-vindas, o tour e as telas foram redesenhados em um estilo comum e mais simples."
+  ],
+  [
+   "Tela inicial renovada",
+   "As tarefas do dia, suas ferramentas mais usadas e uma única busca ficam na primeira tela. Os clientes agora têm uma aba própria."
+  ],
+  [
+   "Organize a tela inicial",
+   "Em “Editar”, mostre ou oculte as categorias e o cartão Óptica 101 na tela inicial. As ferramentas de uma categoria oculta continuam na aba Ferramentas e na busca."
+  ],
+  [
+   "Widgets do livro e das ferramentas",
+   "Abra Óptica 101 de onde parou e as ferramentas escolhidas com um toque. Passos para adicionar: Ajustes › Ferramentas › Widgets."
+  ],
+  [
+   "Estúdio de demonstração de lentes renovado",
+   "Mova a lente com o dedo por cenas do dia a dia, compare duas lentes lado a lado e separe as camadas do antirreflexo uma a uma."
+  ],
+  [
+   "Apresentação personalizada",
+   "Informe o grau e algumas respostas; o Vizus prepara uma apresentação de lentes ordenada para essa pessoa. Disponível com o PRO."
+  ],
+  [
+   "Leia a receita a partir de uma foto",
+   "Traga os valores da foto de uma receita impressa ou do autorrefrator, confira e use. A receita informada segue para as outras ferramentas."
+  ],
+  [
+   "Solucionador de Queixas e conferência de entrega",
+   "Veja possíveis causas e primeiros passos em queixas com óculos novos. Compare os valores medidos com a receita antes da entrega."
+  ],
+  [
+   "Agendamentos e códigos de barras",
+   "Marque agendamentos na ficha do cliente e receba lembretes. Leia a etiqueta do pedido ou o código de barras do produto para encontrar o cliente. Disponível com o PRO."
+  ],
+  [
+   "Experimente suas próprias armações",
+   "No Provador virtual de óculos, adicione a foto de uma armação da sua loja, experimente na foto do cliente e compare lado a lado. Disponível com o PRO."
+  ],
+  [
+   "Novas ferramentas clínicas",
+   "Fases do glaucoma e da catarata, explicação de lentes intraoculares, temporizador de colírio, primeira escolha de lente de contato, ampliação para baixa visão e mais. É possível adicionar desenhos à nota e ver o exame anterior ao lado. As fases e a explicação de lentes intraoculares estão disponíveis com o PRO."
+  ],
+  [
+   "Desenhos mais realistas",
+   "As telas de teste de cobertura, gonioscopia, capsulorrexe e oftalmoscopia indireta foram redesenhadas. A armação e a lente bruta do Simulador de oficina também foram renovadas."
+  ],
+  [
+   "Tabela de optotipos na tela grande",
+   "Mostre a tabela de optotipos na TV ou no computador e controle pelo celular. Disponível com o PRO; sem o PRO, você pode experimentar 2 vezes por dia."
+  ],
+  [
+   "Jogos renovados",
+   "Vamos fazer óculos foi refeito; Corrida da transposição e Foque a luz são novos. Seus recordes continuam salvos. Sem o Vizus PRO, são 5 rodadas por dia no total nos jogos profissionais; com o PRO não há limite."
+  ],
+  [
+   "Backup automático",
+   "Se quiser, seus registros são criptografados com senha e salvos uma vez por dia na pasta escolhida. Vem desativado; ative em Ajustes. Se a senha for esquecida, o backup não pode ser aberto."
+  ],
+  [
+   "Do livro à ferramenta e de volta",
+   "Óptica 101 foi redesenhado por completo. Vá do tema à ferramenta e da ferramenta ao tema."
+  ],
+  [
+   "PRO vitalício",
+   "Uma opção de pagamento único além do PRO anual. Válida enquanto o Vizus estiver disponível."
+  ]
+ ],
+ "it": [
+  [
+   "Un aspetto tutto nuovo",
+   "Il benvenuto, il tour e le schermate sono stati ridisegnati con uno stile comune e più semplice."
+  ],
+  [
+   "Schermata iniziale rinnovata",
+   "Le attività del giorno, gli strumenti più usati e un'unica ricerca sono nella prima schermata. I clienti hanno ora una scheda dedicata."
+  ],
+  [
+   "Organizza la schermata iniziale",
+   "Con “Modifica” mostri o nasconda le categorie e la scheda Ottica 101 nella schermata iniziale. Gli strumenti di una categoria nascosta restano nella scheda Strumenti e nella ricerca."
+  ],
+  [
+   "Widget per libro e strumenti",
+   "Apra Ottica 101 dal punto in cui ha interrotto la lettura e gli strumenti scelti con un tocco. Come aggiungerli: Impostazioni › Strumenti › Widget."
+  ],
+  [
+   "Studio dimostrazione lenti rinnovato",
+   "Sposti la lente con il dito nelle scene quotidiane, confronti due lenti affiancate e separi uno a uno gli strati antiriflesso."
+  ],
+  [
+   "Presentazione personalizzata",
+   "Inserisca la prescrizione e qualche risposta; Vizus prepara una presentazione delle lenti ordinata per quella persona. Disponibile con PRO."
+  ],
+  [
+   "Legga la prescrizione da una foto",
+   "Importi i valori dalla foto di una prescrizione stampata o dell'autorefrattometro, li controlli e li usi. La prescrizione inserita passa anche agli altri strumenti."
+  ],
+  [
+   "Risolutore di Reclami e controllo alla consegna",
+   "Veda le possibili cause e i primi passi per i disturbi con occhiali nuovi. Prima della consegna confronti i valori misurati con la prescrizione."
+  ],
+  [
+   "Appuntamenti e codici a barre",
+   "Fissi appuntamenti dalla scheda cliente e riceva promemoria. Legga l'etichetta dell'ordine o il codice a barre del prodotto per trovare il cliente. Disponibile con PRO."
+  ],
+  [
+   "Provi le Sue montature",
+   "In Prova virtuale occhiali aggiunga la foto di una montatura del Suo negozio, la provi sulla foto del cliente e confronti fianco a fianco. Disponibile con PRO."
+  ],
+  [
+   "Nuovi strumenti clinici",
+   "Fasi di glaucoma e cataratta, spiegazione delle lenti intraoculari, timer per gocce, prima scelta della lente a contatto, ingrandimento per ipovisione e altro. Può aggiungere disegni alla nota e vedere accanto l'esame precedente. Le fasi e la spiegazione delle lenti intraoculari sono disponibili con PRO."
+  ],
+  [
+   "Disegni più realistici",
+   "Le schermate di cover test, gonioscopia, capsuloressi e oftalmoscopia indiretta sono state ridisegnate. Nel Simulatore di laboratorio sono nuove anche la montatura e la lente grezza."
+  ],
+  [
+   "Ottotipo sul grande schermo",
+   "Mostri l'ottotipo su TV o computer e lo controlli dal telefono. Disponibile con PRO; senza PRO può provarlo 2 volte al giorno."
+  ],
+  [
+   "Giochi rinnovati",
+   "Facciamo un occhiale è stato rifatto; si aggiungono Corsa di trasposizione e Metti a fuoco la luce. I Suoi record restano. Senza Vizus PRO si giocano in totale 5 turni al giorno nei giochi professionali; con PRO non c'è limite."
+  ],
+  [
+   "Backup automatico",
+   "Se lo desidera, i Suoi dati vengono cifrati con password e salvati una volta al giorno nella cartella scelta. È disattivato; lo attivi in Impostazioni. Se dimentica la password, il backup non si può aprire."
+  ],
+  [
+   "Dal libro allo strumento e viceversa",
+   "Ottica 101 è stato ridisegnato da cima a fondo. Passi dall'argomento allo strumento e viceversa."
+  ],
+  [
+   "PRO a vita",
+   "Un'opzione a pagamento unico accanto al PRO annuale. Valida finché Vizus è disponibile."
+  ]
+ ],
+ "ar": [
+  [
+   "مظهر متجدد بالكامل",
+   "أُعيد تصميم شاشات الترحيب والجولة التعريفية وبقية الشاشات بأسلوب موحّد وأبسط."
+  ],
+  [
+   "شاشة رئيسية جديدة",
+   "مهام اليوم وأدواتك المفضلة ومربع بحث واحد في الشاشة الأولى. أصبح للعملاء تبويب خاص."
+  ],
+  [
+   "رتّب الشاشة الرئيسية",
+   "من «تعديل» أظهر الفئات وبطاقة البصريات 101 في الشاشة الرئيسية أو أخفها. تبقى أدوات الفئة المخفية في تبويب الأدوات وفي البحث."
+  ],
+  [
+   "أدوات مصغّرة للكتاب والأدوات",
+   "افتح البصريات 101 من حيث توقفت، والأدوات التي تختارها بلمسة واحدة. خطوات الإضافة: الإعدادات › الأدوات › الأدوات المصغّرة."
+  ],
+  [
+   "استوديو عرض العدسات بحلّة جديدة",
+   "حرّك العدسة بإصبعك في مشاهد من الحياة اليومية، وقارن بين عدستين جنبًا إلى جنب، وافصل طبقات مقاومة الانعكاس واحدة تلو الأخرى."
+  ],
+  [
+   "عرض مخصص للعميل",
+   "أدخل القياس وبضع إجابات، فيُعدّ Vizus عرضًا للعدسات مرتبًا بحسب الشخص. متاح مع PRO."
+  ],
+  [
+   "اقرأ الوصفة من صورة",
+   "انقل القيم من صورة وصفة مطبوعة أو ورقة جهاز قياس الانكسار، ثم راجعها واستخدمها. تنتقل الوصفة التي تدخلها إلى الأدوات الأخرى."
+  ],
+  [
+   "حلّال الشكاوى وفحص التسليم",
+   "اطّلع على الأسباب المحتملة والخطوات الأولى عند الشكوى من نظارة جديدة. قارن القيم المقاسة بالوصفة قبل التسليم."
+  ],
+  [
+   "المواعيد والباركود",
+   "حدّد المواعيد من بطاقة العميل واحصل على تذكير. امسح ملصق الطلب أو باركود المنتج للعثور على العميل. متاح مع PRO."
+  ],
+  [
+   "جرّب إطاراتك الخاصة",
+   "في التجربة الافتراضية للنظارات، أضف صورة إطار من متجرك وجرّبه على صورة العميل وقارن جنبًا إلى جنب. متاح مع PRO."
+  ],
+  [
+   "أدوات سريرية جديدة",
+   "مراحل الغلوكوما والساد، وشرح العدسات داخل العين، ومؤقت القطرات، والاختيار الأول للعدسة اللاصقة، والتكبير لضعاف البصر وغيرها. يمكنك إضافة رسوم إلى ملاحظة الفحص ورؤية الفحص السابق بجانبها. المراحل وشرح العدسات داخل العين متاحان مع PRO."
+  ],
+  [
+   "رسوم أكثر واقعية",
+   "أُعيد رسم شاشات اختبار التغطية وتنظير الزاوية وشق المحفظة وتنظير قاع العين غير المباشر. كما جُدّد الإطار والعدسة الخام في محاكي الورشة."
+  ],
+  [
+   "لوحة فحص النظر على شاشة كبيرة",
+   "اعرض لوحة فحص النظر على التلفاز أو الحاسوب وتحكّم بها من هاتفك. متاح مع PRO، ومن دونه يمكن تجربته مرتين يوميًا."
+  ],
+  [
+   "ألعاب متجددة",
+   "أُعيد بناء «لنصنع نظارة»، وأُضيف «سباق التحويل» و«ركّز الضوء». أرقامك القياسية محفوظة. من دون Vizus PRO يمكن لعب 5 جولات يوميًا في المجموع في ألعاب المهنة؛ ومع PRO لا يوجد حد."
+  ],
+  [
+   "نسخ احتياطي تلقائي",
+   "إن رغبت، تُشفَّر سجلاتك بكلمة مرور وتُنسخ مرة يوميًا إلى مجلد تختاره. الميزة متوقفة افتراضيًا وتُفعَّل من الإعدادات. إذا نُسيت كلمة المرور فلا يمكن فتح النسخة."
+  ],
+  [
+   "من الكتاب إلى الأداة وبالعكس",
+   "أُعيد تصميم «البصريات 101» بالكامل. انتقل من الموضوع إلى أداته ومن الأداة إلى موضوعها."
+  ],
+  [
+   "PRO مدى الحياة",
+   "خيار بدفعة واحدة إلى جانب PRO السنوي. صالح ما دام Vizus متاحًا."
+  ]
+ ],
+ "az": [
+  [
+   "Başdan-başa yenilənmiş görünüş",
+   "Qarşılama, tanıtım turu və ekranlar daha sadə, ortaq üslubda yenidən hazırlandı."
+  ],
+  [
+   "Yenilənmiş ana ekran",
+   "Günün işləri, tez-tez istifadə etdiyiniz alətlər və tək axtarış qutusu ilk ekrandadır. Müştərilər artıq öz bölməsindədir."
+  ],
+  [
+   "Ana ekranı düzənləyin",
+   "“Redaktə et” ilə kateqoriyaları və Optika 101 kartını ana ekranda göstərin və ya gizlədin. Gizlətdiyiniz kateqoriyanın alətləri Alətlər bölməsində və axtarışda qalır."
+  ],
+  [
+   "Kitab və alət vidcetləri",
+   "Optika 101 kitabını qaldığınız yerdən, seçdiyiniz alətləri bir toxunuşla açın. Əlavə etmə addımları: Ayarlar › Alətlər › Vidcetlər."
+  ],
+  [
+   "Yenilənmiş Linza Nümayiş Studiyası",
+   "Linzanı gündəlik səhnələrdə barmağınızla gəzdirin, iki linzanı yan-yana müqayisə edin, antirefleks qatlarını bir-bir ayırın."
+  ],
+  [
+   "Müştəriyə Özəl Təqdimat",
+   "Nömrəni və bir neçə cavabı daxil edin; Vizus həmin şəxsə görə sıralanan linza təqdimatı hazırlayır. PRO ilə istifadə olunur."
+  ],
+  [
+   "Resepti fotodan oxuyun",
+   "Çap olunmuş reseptin və ya avtorefraktometr çıxışının fotosundakı dəyərləri köçürün, yoxlayıb istifadə edin. Daxil etdiyiniz resept digər alətlərə də keçir."
+  ],
+  [
+   "Şikayət Həlledici və təhvil yoxlaması",
+   "Yeni eynəkdə mümkün səbəbləri və ilk addımları görün. Təhvildən əvvəl ölçdüyünüz dəyərləri reseptlə müqayisə edin."
+  ],
+  [
+   "Görüş vaxtı və barkod",
+   "Müştəri kartından görüş vaxtı təyin edin, xatırlatma alın. Sifariş etiketini və ya məhsul barkodunu oxudub müştərini tapın. PRO ilə istifadə olunur."
+  ],
+  [
+   "Öz çərçivələrinizi sınayın",
+   "Virtual Eynək Sınağı'nda mağazanızdakı çərçivənin fotosunu əlavə edin, müştərinizin fotosunda sınayın və yan-yana müqayisə edin. PRO ilə istifadə olunur."
+  ],
+  [
+   "Yeni klinik alətlər",
+   "Qlaukoma və katarakta mərhələləri, göz içi linza izahı, damla taymeri, kontakt linza ilk seçimi, zəif görənlər üçün böyütmə və daha çoxu. Müayinə qeydinə rəsm əlavə olunur, əvvəlki müayinə yanda görünür. Mərhələlər və göz içi linza izahı PRO ilə istifadə olunur."
+  ],
+  [
+   "Daha real çəkilişlər",
+   "Örtmə testi, qonioskopiya, kapsuloreksis və indirekt oftalmoskopiya ekranları yenidən çəkildi. Emalatxana Simulyatoru'nda çərçivə və xam linza da yeniləndi."
+  ],
+  [
+   "Görmə cədvəli böyük ekranda",
+   "Görmə cədvəlini televizorda və ya kompüterdə göstərin, telefondan idarə edin. PRO ilə istifadə olunur; PRO olmadan gündə 2 dəfə sınaqdan keçirilə bilər."
+  ],
+  [
+   "Yenilənmiş oyunlar",
+   "Gəlin Eynək Hazırlayaq yenidən quruldu; Transpoza qaçışı və İşığı fokusla əlavə olundu. Rekordlarınız yerindədir. Vizus PRO olmadan peşə oyunlarında gündə cəmi 5 tur oynanılır; PRO ilə limit yoxdur."
+  ],
+  [
+   "Avtomatik ehtiyat nüsxə",
+   "İstəsəniz, qeydləriniz parolla şifrələnib gündə bir dəfə seçdiyiniz qovluğa köçürülür. Bağlı gəlir, Ayarlardan açılır. Parol unudulsa, ehtiyat nüsxə açılmır."
+  ],
+  [
+   "Kitabdan alətə, alətdən kitaba",
+   "Optika 101 başdan-başa yenidən tərtib edildi. Mövzudan uyğun alətə, alətdən uyğun mövzuya keçin."
+  ],
+  [
+   "Ömürlük PRO",
+   "İllik PRO ilə yanaşı birdəfəlik ödəniş seçimi. Vizus yayımda olduğu müddətcə keçərlidir."
+  ]
+ ],
+ "fr": [
+  [
+   "Une présentation entièrement repensée",
+   "L'accueil, la visite guidée et les écrans ont été redessinés dans un style commun, plus simple."
+  ],
+  [
+   "Écran d'accueil repensé",
+   "Les tâches du jour, vos outils favoris et une recherche unique dès le premier écran. Les clients ont désormais leur propre onglet."
+  ],
+  [
+   "Organisez l'écran d'accueil",
+   "Avec « Modifier », affichez ou masquez les catégories et la carte Optique 101 sur l'écran d'accueil. Les outils d'une catégorie masquée restent dans l'onglet Outils et dans la recherche."
+  ],
+  [
+   "Widgets du livre et des outils",
+   "Ouvrez Optique 101 à l'endroit de votre dernière lecture et les outils choisis d'un seul toucher. Pour les ajouter : Réglages › Outils › Widgets."
+  ],
+  [
+   "Studio de démonstration des verres repensé",
+   "Déplacez le verre du doigt dans des scènes du quotidien, comparez deux verres côte à côte et séparez une à une les couches antireflet."
+  ],
+  [
+   "Présentation personnalisée",
+   "Saisissez la correction et quelques réponses ; Vizus prépare une présentation des verres ordonnée pour cette personne. Disponible avec PRO."
+  ],
+  [
+   "Lisez l'ordonnance depuis une photo",
+   "Récupérez les valeurs depuis la photo d'une ordonnance imprimée ou d'un ticket d'autoréfractomètre, vérifiez-les et utilisez-les. La correction saisie suit dans les autres outils."
+  ],
+  [
+   "Solveur de Plaintes et contrôle à la livraison",
+   "Consultez les causes possibles et les premières étapes en cas de gêne avec des lunettes neuves. Comparez vos mesures à l'ordonnance avant la livraison."
+  ],
+  [
+   "Rendez-vous et codes-barres",
+   "Fixez des rendez-vous depuis la fiche client et recevez des rappels. Scannez l'étiquette de commande ou le code-barres du produit pour retrouver le client. Disponible avec PRO."
+  ],
+  [
+   "Essayez vos propres montures",
+   "Dans Essayage virtuel, ajoutez la photo d'une monture de votre magasin, essayez-la sur la photo de votre client et comparez côte à côte. Disponible avec PRO."
+  ],
+  [
+   "Nouveaux outils cliniques",
+   "Stades du glaucome et de la cataracte, explication des implants intraoculaires, minuteur de gouttes, premier choix de lentille, grossissement pour la basse vision et plus. La note d'examen accepte des dessins et l'examen précédent s'affiche à côté. Les stades et l'explication des implants intraoculaires sont disponibles avec PRO."
+  ],
+  [
+   "Des dessins plus réalistes",
+   "Les écrans de cover test, gonioscopie, capsulorhexis et ophtalmoscopie indirecte ont été redessinés. La monture et le verre brut du Simulateur d'atelier sont aussi renouvelés."
+  ],
+  [
+   "L'échelle d'acuité sur grand écran",
+   "Affichez l'échelle d'acuité sur un téléviseur ou un ordinateur et pilotez-la depuis le téléphone. Disponible avec PRO ; sans PRO, 2 essais par jour."
+  ],
+  [
+   "Jeux repensés",
+   "Faisons des lunettes a été refait ; Course de transposition et Focalise la lumière s'ajoutent. Vos records sont conservés. Sans Vizus PRO, les jeux métier sont limités à 5 manches par jour au total ; avec PRO, il n'y a pas de limite."
+  ],
+  [
+   "Sauvegarde automatique",
+   "Si vous le souhaitez, vos données sont chiffrées par mot de passe et sauvegardées une fois par jour dans le dossier choisi. Désactivé par défaut, à activer dans Réglages. Sans le mot de passe, la sauvegarde ne peut pas être ouverte."
+  ],
+  [
+   "Du livre à l'outil, de l'outil au livre",
+   "Optique 101 a été entièrement redessiné. Passez du sujet à l'outil et de l'outil au sujet."
+  ],
+  [
+   "PRO à vie",
+   "Une option à paiement unique en plus du PRO annuel. Valable tant que Vizus est disponible."
+  ]
+ ],
+ "zh": [
+  [
+   "全面焕新的外观",
+   "欢迎页、导览和各界面均以更简洁统一的风格重新设计。"
+  ],
+  [
+   "全新主屏幕",
+   "今日事项、常用工具和统一搜索框都在首屏。顾客现在有单独的标签页。"
+  ],
+  [
+   "整理首页",
+   "点按“编辑”，可在主屏幕显示或隐藏分类和《配镜学 101》卡片。隐藏分类中的工具仍可在“工具”标签页和搜索中找到。"
+  ],
+  [
+   "图书和工具小组件",
+   "从上次读到的位置打开《配镜学 101》，一触即可打开所选工具。添加步骤：设置 › 工具 › 小组件。"
+  ],
+  [
+   "全新镜片演示工作室",
+   "用手指在日常场景中移动镜片，并排比较两款镜片，逐层分开减反射膜。"
+  ],
+  [
+   "顾客专属演示",
+   "输入度数和几个回答，Vizus 会按个人情况排列镜片讲解。需 PRO。"
+  ],
+  [
+   "从照片读取处方",
+   "从打印处方或电脑验光单的照片中导入数值，核对后使用。输入的处方也会带到其他工具。"
+  ],
+  [
+   "投诉解决器与交付检查",
+   "查看新眼镜不适的可能原因和首要步骤。交付前将测得的数值与处方对比。"
+  ],
+  [
+   "预约与条码",
+   "在顾客卡片中安排预约并接收提醒。扫描订单标签或商品条码即可找到对应顾客。需 PRO。"
+  ],
+  [
+   "试戴您自己的镜架",
+   "在“虚拟试戴”中添加店内镜架的照片，在顾客照片上试戴并并排比较。需 PRO。"
+  ],
+  [
+   "新的临床工具",
+   "青光眼与白内障分期、人工晶状体讲解、滴眼计时器、隐形眼镜首片选择、低视力放大等。检查记录可添加绘图，旁边显示上次检查。分期展示和人工晶状体讲解需使用 PRO。"
+  ],
+  [
+   "更逼真的图示",
+   "遮盖试验、前房角镜检查、撕囊和间接检眼镜界面已重新绘制。加工模拟器中的镜架和毛坯镜片也已更新。"
+  ],
+  [
+   "大屏显示视力表",
+   "在电视或电脑上显示视力表，用手机控制。需 PRO；未开通 PRO 时每天可试用 2 次。"
+  ],
+  [
+   "焕新的游戏",
+   "“我们来配眼镜”全新重做，新增“处方转换跑酷”和“聚焦光线”。您的纪录保持不变。未开通 Vizus PRO 时，专业游戏每天共可玩 5 轮；开通 PRO 后不限次数。"
+  ],
+  [
+   "自动备份",
+   "您可选择用密码加密记录，每天一次备份到所选文件夹。默认关闭，可在设置中开启。忘记密码将无法打开备份。"
+  ],
+  [
+   "从书到工具，从工具到书",
+   "《配镜学 101》已全面重新设计。可从主题进入相关工具，也可从工具回到主题。"
+  ],
+  [
+   "PRO 终身版",
+   "除年度 PRO 外的一次性付款选项。在 Vizus 提供服务期间有效。"
+  ]
+ ],
+ "ja": [
+  [
+   "全体を一新したデザイン",
+   "ようこそ画面、ツアー、各画面を、よりシンプルで統一されたデザインに作り直しました。"
+  ],
+  [
+   "新しいホーム画面",
+   "今日の作業、よく使うツール、ひとつにまとめた検索欄が最初の画面に。お客様は専用タブになりました。"
+  ],
+  [
+   "ホーム画面を編集",
+   "「編集」で、カテゴリーと「眼鏡技術 101」カードをホーム画面に表示するかどうかを選べます。非表示にしたカテゴリーのツールは「ツール」タブと検索に残ります。"
+  ],
+  [
+   "本とツールのウィジェット",
+   "「眼鏡技術 101」を続きから、選んだツールをワンタップで開けます。追加の手順：設定 › ツール › ウィジェット。"
+  ],
+  [
+   "新しいレンズデモスタジオ",
+   "日常のシーンでレンズを指で動かし、2枚を並べて比較し、反射防止コートの層を1枚ずつ分けて見られます。"
+  ],
+  [
+   "お客様専用プレゼン",
+   "度数といくつかの回答を入力すると、その方に合わせた順番のレンズ説明を用意します。PROで使えます。"
+  ],
+  [
+   "写真から処方を読み取る",
+   "印刷された処方箋やオートレフの用紙の写真から数値を取り込み、確認して使えます。入力した度数はほかのツールにも引き継がれます。"
+  ],
+  [
+   "訴えの解決ガイドと納品時の確認",
+   "新しい眼鏡の不調について、考えられる原因と最初の手順を確認できます。お渡し前に測定値と処方を比較できます。"
+  ],
+  [
+   "予約とバーコード",
+   "顧客カードから予約を入れ、リマインダーを受け取れます。注文ラベルや商品バーコードを読み取って該当する顧客を探せます。PROで利用できます。"
+  ],
+  [
+   "自店のフレームを試着",
+   "「バーチャル試着」で店頭のフレームの写真を追加し、お客様の写真に合わせて並べて比較できます。PROで利用できます。"
+  ],
+  [
+   "新しい臨床ツール",
+   "緑内障と白内障の段階、眼内レンズの説明、点眼タイマー、コンタクトレンズの初回選択、ロービジョン向けの拡大など。検査メモに図を追加でき、前回の検査を横に表示します。段階の説明と眼内レンズの説明は PRO で利用できます。"
+  ],
+  [
+   "よりリアルな図",
+   "遮閉試験、隅角鏡検査、CCC、倒像鏡検査の画面を描き直しました。加工室シミュレーターのフレームと未加工レンズも新しくなりました。"
+  ],
+  [
+   "視力表を大画面で",
+   "視力表をテレビやパソコンに表示し、スマートフォンで操作できます。PROで利用できます。PROがない場合は1日2回まで試せます。"
+  ],
+  [
+   "リニューアルしたゲーム",
+   "「眼鏡を作ろう」を作り直し、「度数転換ラン」と「光の焦点合わせ」を追加しました。記録はそのまま残ります。Vizus PRO がない場合、専門ゲームは合計で1日5ラウンドまで遊べます。PRO なら無制限です。"
+  ],
+  [
+   "自動バックアップ",
+   "ご希望の場合、記録をパスワードで暗号化し、1日1回、選んだフォルダに保存します。初期設定はオフで、設定から有効にできます。パスワードを忘れるとバックアップは開けません。"
+  ],
+  [
+   "本からツールへ、ツールから本へ",
+   "「眼鏡技術 101」のデザインを一新しました。テーマから関連ツールへ、ツールから関連テーマへ移動できます。"
+  ],
+  [
+   "PRO買い切り版",
+   "年額PROに加え、1回払いの選択肢。Vizusの提供期間中有効です。"
+  ]
+ ],
+ "ko": [
+  [
+   "전체가 새로워진 디자인",
+   "환영 화면, 둘러보기, 각 화면을 더 단순하고 통일된 스타일로 다시 디자인했습니다."
+  ],
+  [
+   "새로워진 홈 화면",
+   "오늘 할 일, 자주 쓰는 도구, 하나로 합친 검색창이 첫 화면에 있습니다. 고객은 이제 별도 탭에 있습니다."
+  ],
+  [
+   "홈 화면을 정리하세요",
+   "‘편집’에서 카테고리와 안경광학 101 카드를 홈 화면에 표시하거나 숨기세요. 숨긴 카테고리의 도구는 ‘도구’ 탭과 검색에 그대로 있습니다."
+  ],
+  [
+   "책과 도구 위젯",
+   "읽던 곳부터 안경광학 101, 그리고 선택한 도구를 한 번의 탭으로 여세요. 추가 방법: 설정 › 도구 › 위젯."
+  ],
+  [
+   "새로워진 렌즈 데모 스튜디오",
+   "일상 장면에서 손가락으로 렌즈를 움직이고, 두 렌즈를 나란히 비교하고, 반사 방지 층을 하나씩 분리해 보세요."
+  ],
+  [
+   "고객 맞춤 프레젠테이션",
+   "도수와 몇 가지 답변을 입력하면 그 사람에 맞춘 순서로 렌즈 설명을 준비합니다. PRO에서 사용할 수 있습니다."
+  ],
+  [
+   "사진에서 처방 읽기",
+   "인쇄된 처방전이나 자동굴절검사 결과지 사진에서 값을 가져와 확인 후 사용하세요. 입력한 처방은 다른 도구에도 이어집니다."
+  ],
+  [
+   "불편 해결 도우미와 인도 전 점검",
+   "새 안경 불편의 가능한 원인과 첫 단계를 확인하세요. 인도 전에 측정값을 처방과 비교하세요."
+  ],
+  [
+   "예약과 바코드",
+   "고객 카드에서 예약을 잡고 알림을 받으세요. 주문 라벨이나 제품 바코드를 스캔해 해당 고객을 찾을 수 있습니다. PRO에서 사용할 수 있습니다."
+  ],
+  [
+   "매장의 안경테를 착용해 보세요",
+   "‘가상 안경 착용’에서 매장 안경테 사진을 추가해 고객 사진에 씌워 보고 나란히 비교하세요. PRO에서 사용할 수 있습니다."
+  ],
+  [
+   "새 임상 도구",
+   "녹내장과 백내장 단계, 인공수정체 설명, 안약 타이머, 콘택트렌즈 첫 선택, 저시력을 위한 확대 등. 검진 메모에 그림을 추가하고 이전 검진을 옆에서 볼 수 있습니다. 단계 설명과 인공수정체 설명은 PRO에서 사용할 수 있습니다."
+  ],
+  [
+   "더 사실적인 그림",
+   "가림 검사, 전방각경 검사, 전낭절개, 간접검안경 화면을 새로 그렸습니다. 작업실 시뮬레이터의 안경테와 가공 전 렌즈도 새로워졌습니다."
+  ],
+  [
+   "큰 화면의 시력표",
+   "시력표를 TV나 컴퓨터에 띄우고 휴대전화로 조작하세요. PRO에서 사용할 수 있으며, PRO가 없으면 하루 2번 체험할 수 있습니다."
+  ],
+  [
+   "새로워진 게임",
+   "‘안경을 만들어 봐요’를 새로 만들고 ‘처방 전환 달리기’와 ‘빛의 초점 맞추기’를 추가했습니다. 기록은 그대로입니다. Vizus PRO가 없으면 직무 게임은 모두 합해 하루 5라운드까지 할 수 있으며, PRO에서는 제한이 없습니다."
+  ],
+  [
+   "자동 백업",
+   "원하시면 기록을 비밀번호로 암호화해 하루 한 번 선택한 폴더에 백업합니다. 기본은 꺼짐이며 설정에서 켤 수 있습니다. 비밀번호를 잊으면 백업을 열 수 없습니다."
+  ],
+  [
+   "책에서 도구로, 도구에서 책으로",
+   "안경광학 101을 전체적으로 다시 디자인했습니다. 주제에서 관련 도구로, 도구에서 관련 주제로 이동하세요."
+  ],
+  [
+   "PRO 평생 이용권",
+   "연간 PRO와 함께 한 번 결제하는 옵션입니다. Vizus가 제공되는 동안 유효합니다."
+  ]
+ ],
+ "id": [
+  [
+   "Tampilan yang sepenuhnya baru",
+   "Layar sambutan, tur, dan layar lainnya dirancang ulang dengan gaya seragam yang lebih sederhana."
+  ],
+  [
+   "Layar utama baru",
+   "Tugas hari ini, alat favorit, dan satu kotak pencarian ada di layar pertama. Pelanggan kini punya tab sendiri."
+  ],
+  [
+   "Atur beranda Anda",
+   "Dengan “Edit”, tampilkan atau sembunyikan kategori dan kartu Optik 101 di layar utama. Alat dari kategori yang disembunyikan tetap ada di tab Alat dan pencarian."
+  ],
+  [
+   "Widget buku dan alat",
+   "Buka Optik 101 dari bagian terakhir yang dibaca dan alat pilihan Anda dengan sekali ketuk. Cara menambahkan: Pengaturan › Alat › Widget."
+  ],
+  [
+   "Studio Demonstrasi Lensa yang baru",
+   "Gerakkan lensa dengan jari di suasana sehari-hari, bandingkan dua lensa berdampingan, dan pisahkan lapisan antirefleksi satu per satu."
+  ],
+  [
+   "Presentasi Khusus Pelanggan",
+   "Masukkan ukuran dan beberapa jawaban; Vizus menyiapkan presentasi lensa yang diurutkan untuk orang tersebut. Tersedia dengan PRO."
+  ],
+  [
+   "Baca resep dari foto",
+   "Ambil nilai dari foto resep cetak atau hasil autorefraktometer, periksa, lalu gunakan. Resep yang dimasukkan terbawa ke alat lain."
+  ],
+  [
+   "Pemecah Keluhan dan pemeriksaan serah terima",
+   "Lihat kemungkinan penyebab dan langkah awal untuk keluhan kacamata baru. Bandingkan hasil ukur dengan resep sebelum diserahkan."
+  ],
+  [
+   "Janji temu dan barcode",
+   "Buat janji temu dari kartu pelanggan dan terima pengingat. Pindai label pesanan atau barcode produk untuk menemukan pelanggan. Tersedia dengan PRO."
+  ],
+  [
+   "Coba bingkai Anda sendiri",
+   "Di Coba Kacamata Virtual, tambahkan foto bingkai dari toko Anda, coba pada foto pelanggan, lalu bandingkan berdampingan. Tersedia dengan PRO."
+  ],
+  [
+   "Alat klinis baru",
+   "Tahap glaukoma dan katarak, penjelasan lensa intraokular, pengatur waktu tetes mata, pilihan awal lensa kontak, pembesaran untuk low vision, dan lainnya. Catatan pemeriksaan bisa diberi gambar dan pemeriksaan sebelumnya tampil di samping. Tahap penyakit dan penjelasan lensa intraokular tersedia dengan PRO."
+  ],
+  [
+   "Gambar yang lebih realistis",
+   "Layar uji tutup, gonioskopi, kapsuloreksis, dan oftalmoskopi indirek digambar ulang. Bingkai dan lensa mentah di Simulator Bengkel juga diperbarui."
+  ],
+  [
+   "Bagan visus di layar besar",
+   "Tampilkan bagan visus di TV atau komputer dan kendalikan dari ponsel. Tersedia dengan PRO; tanpa PRO dapat dicoba 2 kali sehari."
+  ],
+  [
+   "Permainan yang diperbarui",
+   "Ayo Membuat Kacamata dibuat ulang; Lari Transposisi dan Fokuskan Cahaya ditambahkan. Rekor Anda tetap tersimpan. Tanpa Vizus PRO, gim profesi dapat dimainkan total 5 babak per hari; dengan PRO tidak ada batas."
+  ],
+  [
+   "Cadangan otomatis",
+   "Jika mau, catatan Anda dienkripsi dengan kata sandi dan dicadangkan sekali sehari ke folder pilihan. Awalnya nonaktif; aktifkan di Pengaturan. Jika kata sandi lupa, cadangan tidak bisa dibuka."
+  ],
+  [
+   "Dari buku ke alat, dari alat ke buku",
+   "Optik 101 dirancang ulang sepenuhnya. Beralih dari topik ke alat terkait dan sebaliknya."
+  ],
+  [
+   "PRO seumur hidup",
+   "Opsi sekali bayar di samping PRO tahunan. Berlaku selama Vizus tersedia."
+  ]
+ ],
+ "ms": [
+  [
+   "Rupa baharu sepenuhnya",
+   "Skrin alu-aluan, jelajah dan skrin lain direka semula dengan gaya seragam yang lebih ringkas."
+  ],
+  [
+   "Skrin utama baharu",
+   "Tugasan hari ini, alat kegemaran dan satu kotak carian ada pada skrin pertama. Pelanggan kini ada tab sendiri."
+  ],
+  [
+   "Atur laman utama anda",
+   "Dengan “Edit”, paparkan atau sembunyikan kategori dan kad Optik 101 pada skrin utama. Alat dalam kategori yang disembunyikan kekal di tab Alat dan carian."
+  ],
+  [
+   "Widget buku dan alat",
+   "Buka Optik 101 dari tempat terakhir dibaca dan alat pilihan anda dengan satu ketikan. Cara menambah: Tetapan › Alat › Widget."
+  ],
+  [
+   "Studio Demonstrasi Kanta baharu",
+   "Gerakkan kanta dengan jari dalam suasana harian, bandingkan dua kanta sebelah-menyebelah dan asingkan lapisan antipantulan satu demi satu."
+  ],
+  [
+   "Persembahan Khas Pelanggan",
+   "Masukkan preskripsi dan beberapa jawapan; Vizus menyediakan persembahan kanta yang disusun untuk orang itu. Tersedia dengan PRO."
+  ],
+  [
+   "Baca preskripsi daripada foto",
+   "Ambil nilai daripada foto preskripsi bercetak atau cetakan autorefraktometer, semak dan gunakan. Preskripsi yang dimasukkan dibawa ke alat lain."
+  ],
+  [
+   "Penyelesai Aduan dan semakan serahan",
+   "Lihat punca yang mungkin dan langkah awal bagi aduan cermin mata baharu. Bandingkan nilai ukuran dengan preskripsi sebelum serahan."
+  ],
+  [
+   "Janji temu dan kod bar",
+   "Tetapkan janji temu daripada kad pelanggan dan terima peringatan. Imbas label pesanan atau kod bar produk untuk mencari pelanggan. Tersedia dengan PRO."
+  ],
+  [
+   "Cuba bingkai anda sendiri",
+   "Dalam Cuba cermin mata Maya, tambah foto bingkai dari kedai anda, cuba pada foto pelanggan dan bandingkan sebelah-menyebelah. Tersedia dengan PRO."
+  ],
+  [
+   "Alat klinikal baharu",
+   "Peringkat glaukoma dan katarak, penerangan kanta intraokular, pemasa titisan mata, pilihan pertama kanta lekap, pembesaran untuk penglihatan terhad dan banyak lagi. Nota pemeriksaan boleh ditambah lukisan dan pemeriksaan terdahulu dipaparkan di sebelah. Peringkat dan penerangan kanta intraokular tersedia dengan PRO."
+  ],
+  [
+   "Lukisan yang lebih realistik",
+   "Skrin ujian tutup, gonioskopi, kapsuloreksis dan oftalmoskopi tidak langsung telah dilukis semula. Bingkai dan kanta mentah dalam Simulator Bengkel juga diperbaharui."
+  ],
+  [
+   "Carta visus pada skrin besar",
+   "Paparkan carta visus pada TV atau komputer dan kawal dari telefon. Tersedia dengan PRO; tanpa PRO boleh dicuba 2 kali sehari."
+  ],
+  [
+   "Permainan diperbaharui",
+   "Mari Membuat Cermin Mata dibina semula; Larian Transposisi dan Fokuskan Cahaya ditambah. Rekod anda kekal. Tanpa Vizus PRO, permainan profesion boleh dimainkan sebanyak 5 pusingan sehari secara keseluruhan; dengan PRO tiada had."
+  ],
+  [
+   "Sandaran automatik",
+   "Jika mahu, rekod anda disulitkan dengan kata laluan dan disandarkan sekali sehari ke folder pilihan. Asalnya dimatikan; hidupkan dalam Tetapan. Jika kata laluan terlupa, sandaran tidak boleh dibuka."
+  ],
+  [
+   "Dari buku ke alat, dari alat ke buku",
+   "Optik 101 direka semula sepenuhnya. Beralih daripada topik ke alat berkaitan dan sebaliknya."
+  ],
+  [
+   "PRO seumur hidup",
+   "Pilihan bayaran sekali di samping PRO tahunan. Sah selagi Vizus tersedia."
+  ]
+ ],
+ "hi": [
+  [
+   "पूरी तरह नया रूप",
+   "स्वागत स्क्रीन, टूर और बाकी स्क्रीन एक सरल, समान शैली में फिर से डिज़ाइन की गईं।"
+  ],
+  [
+   "नई होम स्क्रीन",
+   "आज के काम, आपके पसंदीदा टूल और एक ही खोज बॉक्स पहली स्क्रीन पर। ग्राहकों का अब अपना टैब है।"
+  ],
+  [
+   "अपनी होम स्क्रीन व्यवस्थित करें",
+   "“संपादित करें” से होम स्क्रीन पर श्रेणियाँ और ऑप्टिशियनरी 101 कार्ड दिखाएँ या छिपाएँ। छिपाई गई श्रेणी के टूल टूल टैब और खोज में रहते हैं।"
+  ],
+  [
+   "किताब और टूल के विजेट",
+   "ऑप्टिशियनरी 101 को वहीं से खोलें जहाँ छोड़ा था और चुने हुए टूल एक टैप में। जोड़ने के चरण: सेटिंग्स › टूल › विजेट।"
+  ],
+  [
+   "नया लेंस प्रदर्शन स्टूडियो",
+   "रोज़मर्रा के दृश्यों में लेंस को उंगली से घुमाएँ, दो लेंसों की साथ-साथ तुलना करें और एंटी-रिफ़्लेक्टिव परतें एक-एक कर अलग करें।"
+  ],
+  [
+   "ग्राहक के लिए खास प्रस्तुति",
+   "नंबर और कुछ उत्तर भरें; Vizus उस व्यक्ति के अनुसार क्रम में लेंस प्रस्तुति तैयार करता है। PRO के साथ उपलब्ध।"
+  ],
+  [
+   "फ़ोटो से पर्चा पढ़ें",
+   "छपे पर्चे या ऑटोरिफ़्रैक्टोमीटर के प्रिंट की फ़ोटो से मान लें, जाँचें और उपयोग करें। डाला गया नंबर दूसरे टूल में भी पहुँचता है।"
+  ],
+  [
+   "शिकायत समाधान और डिलीवरी जाँच",
+   "नए चश्मे की शिकायत में संभावित कारण और पहले कदम देखें। डिलीवरी से पहले मापे गए मान पर्चे से मिलाएँ।"
+  ],
+  [
+   "अपॉइंटमेंट और बारकोड",
+   "ग्राहक कार्ड से अपॉइंटमेंट तय करें और रिमाइंडर पाएँ। ऑर्डर लेबल या उत्पाद का बारकोड स्कैन करके ग्राहक खोजें। PRO के साथ उपलब्ध।"
+  ],
+  [
+   "अपने फ़्रेम आज़माएँ",
+   "वर्चुअल ट्राई-ऑन में अपनी दुकान के फ़्रेम की फ़ोटो जोड़ें, ग्राहक की फ़ोटो पर आज़माएँ और साथ-साथ तुलना करें। PRO के साथ उपलब्ध।"
+  ],
+  [
+   "नए क्लिनिकल टूल",
+   "ग्लूकोमा और मोतियाबिंद के चरण, इंट्राओकुलर लेंस की व्याख्या, आई ड्रॉप टाइमर, कॉन्टैक्ट लेंस का पहला चयन, कम दृष्टि के लिए आवर्धन और अन्य। जाँच नोट में चित्र जोड़ सकते हैं और पिछली जाँच साथ में दिखती है। चरण और इंट्राओकुलर लेंस की व्याख्या PRO के साथ उपलब्ध है।"
+  ],
+  [
+   "ज़्यादा यथार्थ चित्र",
+   "कवर टेस्ट, गोनियोस्कोपी, कैप्सुलोरेक्सिस और इनडायरेक्ट ऑफ्थैल्मोस्कोपी की स्क्रीन फिर से बनाई गईं। वर्कशॉप सिम्युलेटर में फ़्रेम और बिना कटा लेंस भी नया है।"
+  ],
+  [
+   "बड़ी स्क्रीन पर विज़न चार्ट",
+   "विज़न चार्ट को टीवी या कंप्यूटर पर दिखाएँ और फ़ोन से चलाएँ। PRO के साथ उपलब्ध; PRO के बिना दिन में 2 बार आज़मा सकते हैं।"
+  ],
+  [
+   "नए रूप में खेल",
+   "चलो चश्मा बनाएँ नए सिरे से बना; ट्रांसपोज़िशन दौड़ और प्रकाश को फ़ोकस करें जोड़े गए। आपके रिकॉर्ड सुरक्षित हैं। Vizus PRO के बिना पेशेवर खेलों में कुल मिलाकर रोज़ 5 राउंड खेले जा सकते हैं; PRO के साथ कोई सीमा नहीं है।"
+  ],
+  [
+   "स्वचालित बैकअप",
+   "चाहें तो आपके रिकॉर्ड पासवर्ड से एन्क्रिप्ट होकर दिन में एक बार चुने गए फ़ोल्डर में सहेजे जाते हैं। यह शुरू में बंद है; सेटिंग्स से चालू करें। पासवर्ड भूलने पर बैकअप नहीं खुलेगा।"
+  ],
+  [
+   "किताब से टूल, टूल से किताब",
+   "ऑप्टिशियनरी 101 को पूरी तरह फिर से डिज़ाइन किया गया है। विषय से संबंधित टूल और टूल से संबंधित विषय पर जाएँ।"
+  ],
+  [
+   "आजीवन PRO",
+   "सालाना PRO के साथ एक बार भुगतान का विकल्प। Vizus उपलब्ध रहने तक मान्य।"
+  ]
+ ]
+}
