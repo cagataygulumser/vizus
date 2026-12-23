@@ -4,7 +4,7 @@ Yalnız 2.0 App Store'da yayına girdikten ve kullanıcı yayını onayladıktan
 
 ## Önceki gün
 1. 2.0'dan yeni çekilen görüntüleri yerine koy:
-   - Ana sayfa: `img/site20/ekran/<dil>/{pd,antirefle,kalinlik,esel,okunur}.webp` (600x1304). Beşi de varsa "Uygulamadan görüntüler" bölümü kendiliğinden görünür; yoksa bölüm gizli kalır.
+   - Ana sayfa: `img/site20/ekran/<dil>/01…10.webp` (600x1304) yerinde (23 Aralık, 2.0 mağaza görselleri).
    - Araç sayfaları: `img/araclar/<dil>/` (eski görünümdeki görüntüler).
    - Simülasyonlar: studyo-1, studyo-3, gorus-1, iol-1 (960x548).
    - Sonra `python3 kaynak/surum20/ana20.py`.

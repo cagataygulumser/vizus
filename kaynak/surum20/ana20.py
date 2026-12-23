@@ -14,7 +14,7 @@ SON = {'tr': 'Vizus’u ücretsiz indirin', 'en': 'Download Vizus for free', 'es
        'id': 'Unduh Vizus gratis', 'ms': 'Muat turun Vizus secara percuma', 'hi': 'Vizus मुफ़्त डाउनलोड करें'}
 FIYAT = {'tr': ('₺449', '₺4.449,99'), 'en': ('US $19.99', 'US $199.99')}  # öbür dillerde mağaza gösterir
 SIMK = [('studyo-1', 'studyo', 0, 'Nafinia Putra'), ('studyo-3', 'studyo', 3, None), ('gorus-1', 'gorus', 1, 'Ben Garratt'), ('iol-1', 'iol', 5, '')]
-EKRAN = ['pd', 'antirefle', 'kalinlik', 'esel', 'okunur']  # onaylı 2.0 görselleri img/site20/ekran/<dil>/ altına girince bölüm görünür
+EKRAN = {'01': 'studyo', '02': 'studyo', '03': 'pdolcer', '04': 'atlas3b', '05': 'studyo', '06': 'esel', '07': 'kitap', '08': 'gozlukyap', '09': 'okuyucular', '10': 'studyo'}  # 2.0 mağaza görselleri, img/site20/ekran/<dil>/NN.webp
 def site(d):
     """Siteye özgü metinler: uygulama + hesap/okul metinleri + yayındaki sayfanın kendi cümleleri."""
     t = open(os.path.join(K, 'kaynak/surum20/ana-tr-1.5.html' if d == 'tr' else f'blogger/surum-1.5/{d}.html'), encoding='utf-8').read()
@@ -80,7 +80,7 @@ def uret(d):
     yk = ''.join(f'<li class="kart">{f"<span class=sim>{CIZIM[i]}</span>" if i in CIZIM else sim(i)}<h3>{U(b)}</h3><p>{U(N[b])}</p></li>' for i, j, b in YENI)
     o.append(f'<section><div class="baslik-orta"><h2>{s["y_b"]}</h2><p class="buyuk-yazi">{s["y_t"]}</p></div><ul class="yeni2">{yk}</ul><p class="orta"><a class="bagla" href="{s["yen"]}">{s["y_h"]}</a></p></section>')
     ek = [g for g in EKRAN if os.path.exists(f'{K}/img/site20/ekran/{d}/{g}.webp')]
-    if ek: o.append(f'<section><div class="baslik-orta"><h2>{s["e_b"]}</h2></div><div class="ekran-sira">' + ''.join(f'<figure><img src="{P}img/site20/ekran/{d}/{g}.webp" alt="" width="600" height="1304" loading="lazy"></figure>' for g in ek) + '</div></section>')
+    if ek: o.append(f'<section><div class="baslik-orta"><h2>{s["e_b"]}</h2></div><div class="ekran-sira" tabindex="0" role="group" aria-label="{s["e_b"]}">' + ''.join(f'<figure><img src="{P}img/site20/ekran/{d}/{g}.webp" alt="{h(A[EKRAN[g]]["ad"])}" width="600" height="1304" loading="lazy"></figure>' for g in ek) + '</div></section>')
     pu = json.load(open(os.path.join(K, 'kaynak/gelisim/puan.json'), encoding='utf-8')).get(d)
     pk = f'<div class="puan"><b>{pu["puan"]}</b><p>{pu["baslik"]}<br>{pu["say"].replace("{n}", str(pu["adet"]))}</p></div>' if pu else ''
     o.append(f'<section><div class="kart vid"><div><h2>{s["v_b"]}</h2><p class="buyuk-yazi" style="margin-top:14px">{s["v_t"]}</p>{pk}</div><button class="oynat" type="button" aria-label="{s["v_b"]}" data-video="{P}img/tanitim/tanitim-{d}.mp4"><img src="{P}img/tanitim/tanitim-{d}.jpg" alt="" width="720" height="1280" loading="lazy"><i></i></button></div></section>')

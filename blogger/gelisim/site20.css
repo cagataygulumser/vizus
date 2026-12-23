@@ -70,8 +70,10 @@ footer.alt p{color:var(--soluk)!important}
 .v2 .yeni2 p{font-size:15.5px}
 .v2 .orta{text-align:center;margin-top:22px}
 /* ekranlar */
-.v2 .ekran-sira{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
-.v2 .ekran-sira figure{margin:0;border:1px solid var(--cizgi);border-radius:26px;overflow:hidden}
+.v2 .ekran-sira{display:flex;overflow-x:auto;border:1px solid var(--cizgi);border-radius:26px;background:#fff;scrollbar-width:thin;scrollbar-color:#b9cdea transparent;-webkit-overflow-scrolling:touch}
+.v2 .ekran-sira:focus-visible{outline:3px solid var(--mavi);outline-offset:3px}
+.v2 .ekran-sira figure{margin:0;flex:0 0 clamp(210px,24vw,270px)}
+[dir=rtl] .v2 .ekran-sira{gap:10px}
 .v2 .ekran-sira img{width:100%;height:auto;display:block}
 
 
@@ -127,8 +129,7 @@ footer.alt p{color:var(--soluk)!important}
  .v2 .yeni2{grid-template-columns:repeat(2,minmax(0,1fr))}
  .v2 .kat{grid-template-columns:repeat(2,minmax(0,1fr))}
  .v2 .pro2{grid-template-columns:1fr}
- .v2 .ekran-sira,.v2 .sim-sira{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*clamp(20px,5vw,56px));padding-inline:clamp(20px,5vw,56px);scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding-inline:clamp(20px,5vw,56px)}
- .v2 .ekran-sira>*{flex:0 0 min(230px,58vw);scroll-snap-align:start}
+ .v2 .sim-sira{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*clamp(20px,5vw,56px));padding-inline:clamp(20px,5vw,56px);scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding-inline:clamp(20px,5vw,56px)}
  .v2 .sim-sira>*{flex:0 0 min(290px,76vw);scroll-snap-align:start}
  .v2 .ikili2{grid-template-columns:1fr}
 }
