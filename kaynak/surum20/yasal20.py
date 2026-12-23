@@ -80,8 +80,15 @@ def uyg(k, loc): return X[swift(k)]['localizations'][loc]['stringUnit']['value']
 araclar_tr = html.unescape(re.search(r'TrueDepth kamerayı ve ARKit yüz izlemeyi kullanır: (.*?)\.</p>', tr_giz).group(1)).split(', ')
 araclar_tr[-1:] = araclar_tr[-1].rsplit(' ve ', 1)
 # "Son güncelleme" satırı: yasal_diller.py'deki 15 Aralık tarihi yayın günüyle değişir.
+AY = [('ديسمبر 2026', 'يناير 2027'), ('dekabr 2026', 'yanvar 2027'), ('Dezember 2026', 'Januar 2027'), ('diciembre de 2026', 'enero de 2027'),
+      ('décembre 2026', 'janvier 2027'), ('दिसंबर 2026', 'जनवरी 2027'), ('Desember 2026', 'Januari 2027'), ('dicembre 2026', 'gennaio 2027'),
+      ('2026年12月', '2027年1月'), ('2026년 12월', '2027년 1월'), ('Disember 2026', 'Januari 2027'), ('dezembro de 2026', 'janeiro de 2027'),
+      ('2026 年 12 月', '2027 年 1 月')]
 def guncel(t):
     s = t['guncel']; assert s.count('15') == 1, s
+    if OCAK:
+        for a, b in AY: s = s.replace(a, b)
+        assert '2027' in s and s.count('2027') == 1, s
     return s.replace('15', GUN)
 for d, t in YD.D.items():
     loc = DILLER[d]['loc']; iki = '：' if d in ('zh', 'ja') else ': '
