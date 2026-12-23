@@ -7,6 +7,7 @@
 3. Google Formu aç: E-posta, Meslek, Ülke, Cihaz, Model, Dil, Kanal (hepsi kısa yanıt; e-posta doğrulama ve oturum açma şartı kapalı). Yanıtlar tabloya bağlanır.
 4. `ayar.json`: form (`…/formResponse`), `entry.…` numaraları, grup adresi. Sonra `python3 kaynak/android-test/ekle.py`.
 5. Gerçek bir başvuru dene: tabloya düştü mü, grup ve Play sayfası açıldı mı.
-6. Paylaşım adresleri: `/#android-reels`, `/#android-ig`, `/#android-fb`, `/#android-li` (Kanal sütununa yazılır).
+6. Gizlilik politikası: `python3 kaynak/android-test/gizlilik.py <gün>` 15 dilde "Android test başvurusu" bölümünü ekler (çıktı `blogger/android-test/`). Bölümü açmadan ÖNCE 15 sayfa Blogger'a yapıştırılır. Canlı politika 2.0'dan sonra değiştiyse önce `blogger/surum-2.0/` güncellenir.
+7. Paylaşım adresleri: `/#android-reels`, `/#android-ig`, `/#android-fb`, `/#android-li` (Kanal sütununa yazılır).
 
 `ana20.py` yeniden çalıştırılırsa ardından `ekle.py` de çalıştırılır. Android herkese açılınca `PLAY_URL` dolar, bölüm kendiliğinden yüklenmez. Destek sayfalarındaki Android yanıtı çağrıyla birlikte gözden geçirilir.
