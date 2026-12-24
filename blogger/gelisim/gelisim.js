@@ -25,6 +25,7 @@
   if(anaBasladi)return;var m=$('main');if(!m)return;anaBasladi=1;
   m.style.opacity='0';var ac=function(){m.style.opacity='';};setTimeout(ac,2500);
   getir('blogger/gelisim/'+(d||'ana')+'/'+l+'.html').then(function(t){m.innerHTML=t;if(d&&innerWidth<=640)$$('.kk',m).forEach(function(k,i){k.open=!i;});magaza();play();marka();ac();
+   if(!PLAY_URL&&$('#android',m)){var at=el('script');at.src=K+'blogger/gelisim/android-test.js';document.head.appendChild(at);}
    /* açılış: görseller inince simgeler fırlar */
    var tt=$('.tut',m);if(tt){var oy=function(){tt.classList.add('oyna');};setTimeout(oy,3000);Promise.all($$('img',tt).map(function(i){return i.decode?i.decode().catch(function(){}):0;})).then(oy);}
    var b=$('.v2 .oynat',m);if(b)b.addEventListener('click',function(){var w=el('video'),k=el('div','oynat');w.src=b.dataset.video;w.poster=$('img',b).src;w.controls=true;w.playsInline=true;w.setAttribute('playsinline','');k.appendChild(w);b.replaceWith(k);w.focus();var o=w.play();if(o&&o.catch)o.catch(function(){});});
