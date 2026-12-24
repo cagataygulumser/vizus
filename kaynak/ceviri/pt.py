@@ -3,7 +3,7 @@ SUBJ='Contribuição para Óptica 101'
 B=[
 'Dentro do Vizus',
 'Óptica 101',
-'Um guia prático para profissionais e estudantes de óptica. Dezoito capítulos destilados de cerca de dez anos de balcão; dentro do Vizus, ao lado das ferramentas.',
+'Um guia prático para profissionais e estudantes de óptica. Dezoito capítulos destilados de cerca de dez anos na óptica; dentro do Vizus, ao lado das ferramentas.',
 'Optisyen Çağatay Gülümser',
 'capítulos','apêndices','partes','idiomas',
 'O que tem dentro?',
