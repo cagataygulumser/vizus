@@ -18,3 +18,6 @@
 5. Blogger'da adresi `/p/pro-kod.html` olan sayfa açılır, gövde `blogger/gelisim/sayfa-pro-kod.html`. Dal vizus-site'a birleşir.
 6. Gizlilik sayfaları `blogger/pro-kod-gizlilik/`dan yapıştırılır.
 7. Betikte `ac` çalıştırılır, kendi adresimizle Türkçe ve İngilizce birer gerçek istek denenir.
+
+## Yapılanlar (24 Aralık 2026)
+Sayfa `/p/pro-kod.html` (Blogger kimliği 7120541199503563798), 15 gizlilik sayfası ve temadaki listeler canlıda; Google betiğinde gönderim açık (`ac`). Durdurmak için `kapat`. Temaya elle eklenenler: sayfa başlığı ve paylaşım açıklaması, dil bağlantıları, paylaşım görseli.
