@@ -5,7 +5,7 @@ ayar.json'da form adresi ve grup boşken bölüm sitede GÖRÜNMEZ (yalnız ?and
 import json, os, re, sys
 from html import escape
 K = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(K)); C = os.path.join(R, 'blogger/gelisim')
-sys.path.insert(0, K); from metin import M
+sys.path.insert(0, K); from metin import M, OKB
 P = 'https://cagataygulumser.github.io/vizus/'; E = 'vizus@cagataygulumser.com'
 h = lambda x: escape(x, quote=True)
 MES, CIH = ['Optisyen', 'Göz doktoru', 'Öğrenci', 'Göz sağlığında başka meslek', 'Alan dışı'], ['Telefon', 'Tablet', 'İkisi de']  # yanıt tablosuna giden değerler, her dilde aynı
@@ -21,7 +21,7 @@ def bolum(d):
         f'<input class="at-bos" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">'
         f'<p class="kucuk gen">{h(m["ay"])} <a href="mailto:{E}"><bdi>{E}</bdi></a> · <a href="{giz}">{h(m["gz"])}</a></p>'
         f'<p class="at-hata gen" role="alert" data-ha="{h(m["ha"])}" data-hg="{h(m["hg"])}"></p><button class="gen" type="submit">{h(m["d"])}</button></form>'
-        f'<div class="at-tamam" tabindex="-1" hidden><h3>{h(m["ok"])}</h3><p>{h(m["okt"])}</p><ol>' + ''.join(f'<li>{h(x)}</li>' for x in m['k'])
+        f'<div class="at-tamam" tabindex="-1" hidden><h3>{h(m["ok"])}</h3><p data-on="{h(OKB[d])}">{h(m["okt"])}</p><ol>' + ''.join(f'<li>{h(x)}</li>' for x in m['k'])
         + f'</ol><div class="at-dug"><a data-at="grup" target="_blank" rel="noopener">{h(m["kb"][0])}</a><a data-at="play" target="_blank" rel="noopener">{h(m["kb"][1])}</a></div></div>'
         f'<p class="kucuk at-tm">{h(m["tm"])}</p></div></div></section>')
 B, S, BB, BS = '<!--android-test-->', '<!--/android-test-->', '<!--at-bag-->', '<!--/at-bag-->'

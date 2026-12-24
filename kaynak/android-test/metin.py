@@ -110,3 +110,21 @@ M = {
  'डेटा नियंत्रक Seviye Gülümser (Vizus) हैं। आपकी जानकारी का उपयोग केवल टेस्ट टीम बनाने और देश, पेशे व डिवाइस के अनुसार आवेदन गिनने के लिए होता है। आवेदन Google Forms में रखे जाते हैं और टेस्ट समाप्त होने के बाद अधिकतम 3 महीने में हटा दिए जाते हैं। इससे पहले हटवाने के लिए हमें लिखें:', 'गोपनीयता नीति',
  'आवेदन करें', 'कृपया चिह्नित फ़ील्ड भरें।', 'आवेदन नहीं भेजा जा सका। अपना कनेक्शन जाँचें और फिर कोशिश करें।', 'आपका आवेदन मिल गया', 'तीन चरणों में जुड़ना पूरा करें। वही Google खाता इस्तेमाल करें।', 'Android और Google Play, Google LLC के ट्रेडमार्क हैं।'),
 }
+# Ön başvuru: ayar.json "acik": false iken başvuru sonrası görünen metin (Play testi henüz açılmamış)
+OKB = {
+ 'tr': 'Test grubuna katılın. Test açılınca size e-postayla haber vereceğiz.',
+ 'en': 'Join the test group. We will email you when the test opens.',
+ 'es': 'Únete al grupo de prueba. Te avisaremos por correo cuando se abra la prueba.',
+ 'de': 'Treten Sie der Testgruppe bei. Wir schreiben Ihnen per E-Mail, sobald der Test beginnt.',
+ 'pt': 'Entre no grupo de teste. Avisaremos por e-mail quando o teste for aberto.',
+ 'it': 'Entra nel gruppo di test. Ti avviseremo via email quando il test sarà aperto.',
+ 'ar': 'انضم إلى مجموعة الاختبار. سنخبرك بالبريد الإلكتروني عند بدء الاختبار.',
+ 'az': 'Test qrupuna qoşulun. Test açılanda sizə e-poçtla xəbər verəcəyik.',
+ 'fr': 'Rejoignez le groupe de test. Nous vous préviendrons par e-mail à l’ouverture du test.',
+ 'zh': '请加入测试群组。测试开放后，我们会通过电子邮件通知您。',
+ 'ja': 'テストグループにご参加ください。テストが始まりましたら、メールでお知らせします。',
+ 'ko': '테스트 그룹에 참여해 주세요. 테스트가 열리면 이메일로 알려 드리겠습니다.',
+ 'id': 'Bergabunglah dengan grup pengujian. Kami akan memberi tahu Anda lewat email saat pengujian dibuka.',
+ 'ms': 'Sertai kumpulan ujian. Kami akan memaklumkan anda melalui e-mel apabila ujian dibuka.',
+ 'hi': 'टेस्ट ग्रुप से जुड़ें। टेस्ट खुलने पर हम आपको ईमेल से सूचित करेंगे।',
+}

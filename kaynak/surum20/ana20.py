@@ -3,6 +3,7 @@ Metinlerin çoğu uygulamadan (15 dil); siteye özel metinler SITE sözlüğünd
 import json, os, re, sys
 from html import escape as h
 from ortak20 import K, Y, DIL, yaz
+from acilis import ZEMIN, sahne
 P = 'https://cagataygulumser.github.io/vizus/'
 L = json.load(open(os.path.join(K, 'kaynak/araclar/liste.json'), encoding='utf-8'))
 sys.path[:0] = [os.path.join(K, 'kaynak/gelisim')]
@@ -68,9 +69,9 @@ def uret(d):
     nesne = lambda n, ek='loading="lazy"': f'<div class="nesne"><img src="{P}img/site20/{n}.webp" alt="" width="800" height="800" {ek}></div>'
     sim = lambda j, pro=False: f'<span class="sim"><img src="{P}img/ikon/{j}.webp" alt="" width="96" height="96" loading="lazy">{"<i class=pro>PRO</i>" if pro else ""}</span>'
     r = s['rozet']; ind = f'<a class="as-rozet" href="{r[1]}"><img src="{P}img/rozet/{r[0]}" alt="{r[2]}" height="54" width="204"></a>'
-    o = [f'''<div class="v2"><section class="acilis"><div><a class="hap" href="{s['yen']}"><b>{s['yeni']}</b>{s['haber']}</a><h1>{s['slogan']}</h1>
+    o = [f'''<div class="v2"><section class="acilis sahne">{ZEMIN}<div><a class="hap" href="{s['yen']}"><b>{s['yeni']}</b>{s['haber']}</a><h1>{s['slogan']}</h1>
 <p class="buyuk-yazi">{U('Optisyenler, göz hekimleri ve öğrenciler için eğitim ve iş araçları. Tanı ya da tedavi amacı taşımaz.')}</p><p class="sayi">{U('%lld+ araç · %lld oyun · Optisyenlik 101 kitabı').replace(str(oyun), '120', 1)}</p>
-<div class="indir">{ind}<p class="kucuk">{s['not_']}<span class="android"><br>{s['and_']}</span></p></div></div>{nesne('gozluk', 'fetchpriority="high"')}</section>''']
+<div class="indir">{ind}<p class="kucuk">{s['not_']}<span class="android"><br>{s['and_']}</span></p></div></div>{sahne(d)}</section>''']
     o.append(f'<section><div class="baslik-orta"><h2>{s["kim"]}</h2></div><div class="uc">' + ''.join(f'<a class="kart kim2" href="{dizin(g)}">{nesne(n)}<h3>{U(b)}</h3><p>{U(t)}</p></a>' for n, b, t, g in KIM) + '</div></section>')
     for i, (n, u, b, t, a) in enumerate(KONU + ([TR_KONU] if d == 'tr' else [])):
         o.append(f'<section class="konu{" ters" if i % 2 else ""}">{nesne(n)}<div><p class="ust-soz">{U(u)}</p><h2>{U(b)}</h2><p class="buyuk-yazi">{U(t)}</p><div class="kart uclu-arac">'

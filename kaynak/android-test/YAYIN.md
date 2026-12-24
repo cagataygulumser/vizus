@@ -13,3 +13,5 @@
 7. Paylaşım adresleri: `/#android-reels`, `/#android-ig`, `/#android-fb`, `/#android-li` (Kanal sütununa yazılır).
 
 `ana20.py` yeniden çalıştırılırsa ardından `ekle.py` de çalıştırılır. Android herkese açılınca `PLAY_URL` dolar, bölüm kendiliğinden yüklenmez. Destek sayfalarındaki Android yanıtı çağrıyla birlikte gözden geçirilir.
+
+**Ön başvuru:** `ayar.json` içinde `"acik": false` iken başvuran yalnız gruba katılır ve "test açılınca haber vereceğiz" yazısını görür; Play düğmesi gizlidir. Play testi Google onayından geçip katılım sayfası denenince `true` yapılır, `ekle.py` çalıştırılır, gruba ve başvuranlara haber verilir.

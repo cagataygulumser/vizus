@@ -1,6 +1,15 @@
 {
  "form": "https://docs.google.com/forms/d/e/1FAIpQLSfm3qMstBYtWNj5fTvBfYY-Aoai2AePImzxY1T0MQmMTUSoYQ/formResponse",
- "giris": {"eposta": "entry.401649080", "meslek": "entry.1705182810", "ulke": "entry.853606318", "cihaz": "entry.391624675", "model": "entry.1591395217", "dil": "entry.1872461486", "kanal": "entry.1155071069"},
+ "giris": {
+  "eposta": "entry.401649080",
+  "meslek": "entry.1705182810",
+  "ulke": "entry.853606318",
+  "cihaz": "entry.391624675",
+  "model": "entry.1591395217",
+  "dil": "entry.1872461486",
+  "kanal": "entry.1155071069"
+ },
  "grup": "https://groups.google.com/g/vizus-android-test",
- "play": "https://play.google.com/apps/testing/com.gulumser.vizus"
+ "play": "https://play.google.com/apps/testing/com.gulumser.vizus",
+ "acik": false
 }
