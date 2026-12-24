@@ -20,7 +20,7 @@
  function getir(y){function al(b){return fetch(b+y).then(function(c){if(!c.ok)throw 0;return c.text();});}return al(K).catch(function(){return al(RAW);});}
 
  /* ---- ana sayfa ve kitap sayfası: gövde blogger/gelisim/{ana,kitap}/<dil>.html (kaynak/surum20/ana20.py, kitap20.py) ---- */
- var anaBasladi=0,KITAP=['tr'];/* yeni kitap sayfası yayında olan diller */
+ var anaBasladi=0,KITAP=['tr','en','es','de','pt','it','ar','az','fr','zh','ja','ko','id','ms','hi'];/* yeni kitap sayfası yayında olan diller */
  function ana(l,d){
   if(anaBasladi)return;var m=$('main');if(!m)return;anaBasladi=1;
   m.style.opacity='0';var ac=function(){m.style.opacity='';};setTimeout(ac,2500);
