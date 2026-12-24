@@ -14,7 +14,7 @@ D = list(M)  # tr en es de pt it ar az fr zh ja ko id ms hi
 HL = {'zh': 'zh-Hans'}
 hl = lambda l: HL.get(l, l)
 DESTEK = {'tr': 'destek', 'en': 'support', 'es': 'soporte', 'de': 'hilfe', 'pt': 'suporte', 'it': 'assistenza', 'ar': 'daam', 'az': 'destek-az'}
-TRX = ('ana', 'yz', 'hesap', 'okullar', 'kitap-oku')
+TRX = ('ana', 'yz', 'hesap', 'okullar', 'kitap-oku', 'pro-kod')
 def p(s): return f'{S}/p/{s}.html'
 GRUP = {
  'ana':     {l: (S + '/' if l == 'tr' else p(l)) for l in D},
@@ -23,14 +23,14 @@ GRUP = {
  'destek':  {l: (p(DESTEK[l]) if l in DESTEK else p('support') + '?lang=' + l) for l in D},
  'gizlilik':{l: (p('gizlilik') if l == 'tr' else p('privacy') if l == 'en' else p('privacy-' + l)) for l in D},
  'yz':      {l: (p('yapay-zeka') + ('' if l == 'tr' else '?lang=' + l)) for l in D},
- **{g: {l: (p(g) + ('' if l == 'tr' else '?lang=' + l)) for l in D} for g in ('hesap', 'okullar', 'kitap-oku')},
+ **{g: {l: (p(g) + ('' if l == 'tr' else '?lang=' + l)) for l in D} for g in ('hesap', 'okullar', 'kitap-oku', 'pro-kod')},
  'kosullar':{l: (p('kosullar') if l == 'tr' else p('terms') if l == 'en' else p('terms-' + l)) for l in D},
 }
 def arac_url(l, i): return p('arac') + ('?id=' + i if l == 'tr' else f'?lang={l}&id={i}')
 def a(s): return html.escape(s, quote=True)
 
 # ---------- 1) <head> parçası (Blogger XML) ----------
-sorgulu = [p('arac'), p('book'), p('whats-new'), p('support'), p('yapay-zeka'), p('hesap'), p('okullar'), p('kitap-oku')]
+sorgulu = [p('arac'), p('book'), p('whats-new'), p('support'), p('yapay-zeka'), p('hesap'), p('okullar'), p('kitap-oku'), p('pro-kod')]
 b = ['<!-- vizus-seo-bas (kaynak/seo/uret_seo.py) -->']
 b.append("<b:if cond='!(data:view.url.canonical in [" + ', '.join('&quot;%s&quot;' % u for u in sorgulu) + "])'>"
          "<link expr:href='data:view.url.canonical' rel='canonical'/></b:if>")
@@ -77,7 +77,7 @@ open(os.path.join(R, 'blogger/seo/tema-bas-seo.xml'), 'w', encoding='utf-8').wri
 
 # paylaşım görseli: Türkçe sayfalarda tr, kalanında İngilizce kapak (canlı temadaki tek og:image satırının yerine).
 # DİKKAT: liste kısa tutulur; 50 adreslik "in [...]" listesi Blogger'da tüm siteye HTTP 500 verdirdi (22 Ara 2026).
-turkce = [S + '/'] + [p(x) for x in ('destek', 'kitap', 'yenilikler', 'gizlilik', 'kosullar', 'arac', 'yapay-zeka', 'hesap', 'okullar', 'kitap-oku')]
+turkce = [S + '/'] + [p(x) for x in ('destek', 'kitap', 'yenilikler', 'gizlilik', 'kosullar', 'arac', 'yapay-zeka', 'hesap', 'okullar', 'kitap-oku', 'pro-kod')]
 og = lambda d: f"<meta content='https://cagataygulumser.github.io/vizus/img/paylasim-{d}.jpg' property='og:image'/>"
 open(os.path.join(R, 'blogger/seo/tema-og-gorsel.xml'), 'w', encoding='utf-8').write(
     f"<b:if cond='{kosul(turkce)}'>{og('tr')}<b:else/>{og('en')}</b:if>\n")
