@@ -1,0 +1,16 @@
+<!-- vizus-bekle (kaynak/surum20/tema-bekle.html): yeni gövde inene kadar eski gövde boyanmaz; </head> önüne -->
+<style>html.vz-bekle main{visibility:hidden;min-height:100vh}</style>
+<script>//<![CDATA[
+(function(){
+ var y=location.pathname,r=window.vizusLocaleRoute,h=document.documentElement,K='https://cagataygulumser.github.io/vizus/blogger/gelisim/';
+ var t=y==='/'||/^\/p\/[a-z]{2}\.html$/.test(y)?'ana':/^\/p\/(kitap|book)\.html$/.test(y)?'kitap':'';
+ if(!t)return;
+ h.classList.add('vz-bekle');setTimeout(function(){h.classList.remove('vz-bekle')},6000);
+ if(!r)return;
+ function l(rel,u,as){var e=document.createElement('link');e.rel=rel;if(as)e.as=as;e.href=u;document.head.appendChild(e);return e;}
+ l('stylesheet',K+'site20.css').id='vz-stil';
+ l('preload',K+'gelisim.js','script');
+ var g=t+'/'+r.lang+'.html';
+ if(window.fetch){var p=fetch(K+g).then(function(c){if(!c.ok)throw 0;return c.text();});p.catch(function(){});window.VIZUS_GOVDE={y:'blogger/gelisim/'+g,p:p};}
+})();
+//]]></script>
