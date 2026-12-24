@@ -7,7 +7,7 @@ B=[
 'Optisyen Çağatay Gülümser',
 'bab','lampiran','bahagian','bahasa',
 'Apa kandungannya?',
-'18 bab, 6 lampiran',
+'18 bab, 7 lampiran',
 'Semua yang anda perlukan di kedai: daripada preskripsi hingga kanta, bengkel, penyelesaian aduan dan pengurusan kedai.',
 'Soalan dan jawapan',
 'Ringkasan dan soalan uji kendiri di akhir setiap bab; satu ketikan menunjukkan jawapan.',

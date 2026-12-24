@@ -7,7 +7,7 @@ B=[
 'Optisyen Çağatay Gülümser',
 'capítulos','apêndices','partes','idiomas',
 'O que tem dentro?',
-'18 capítulos, 6 apêndices',
+'18 capítulos, 7 apêndices',
 'Tudo o que você precisa na ótica: da receita às lentes, a oficina, a solução de reclamações e a gestão da loja.',
 'Perguntas e respostas',
 'Um resumo e perguntas de autoavaliação no fim de cada capítulo; um toque mostra a resposta.',
