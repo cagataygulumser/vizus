@@ -1,6 +1,6 @@
 # 7 gün PRO formu
 
-**Durum, 24 Aralık 2026:** görünüm beğenildi, 15 dil hazır, YAYINDA DEĞİL. Yayın için Çağatay Bey'in ayrıca onayı gerekir. `ayar.json` boşken form veri göndermez.
+**Durum, 24 Aralık 2026:** Çağatay Bey yayın onayını verdi ("Şimdi yayınlayın"), yayına alındı. VIZUS7 gerçek hesapta henüz denenmedi.
 
 - Metin: Türkçe `metin-tr.json`, öbür 14 dil `diller.py`. Üretim: `uret.py`, ardından `kaynak/gelisim/uret_gelisim.py` ve `gizlilik.py [gün]`.
 - Kod (VIZUS7) sayfada yazmaz, e-postayla gider (`eposta/<dil>.html`). 1.000 kullanım sınırı yeterli koruma sayılır.
