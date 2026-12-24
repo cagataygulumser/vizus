@@ -10,7 +10,7 @@
 "ic_b": "Kitapta ne var?",
 "ic_t": "Mesleğin ilk gününden şikâyet çözümüne, sahada gereken her konu.",
 "ekler": "Ekler",
-"ekler_x": "Tezgâhta elinizin altında duracak tablolar, formlar ve sözlük.",
+"ekler_x": "Mağazada elinizin altında duracak tablolar, formlar ve sözlük.",
 "kul_b": "Okuyun, sınayın, işinizde kullanın",
 "kul": [
 [
@@ -80,7 +80,7 @@
 "ic_b": "What’s in the book?",
 "ic_t": "Every topic you need on the shop floor, from your first day in the profession to solving complaints.",
 "ekler": "Appendices",
-"ekler_x": "Tables, forms and a glossary to keep within reach at the counter.",
+"ekler_x": "Tables, forms and a glossary to keep within reach in the shop.",
 "kul_b": "Read it, test yourself, use it at work",
 "kul": [
 [
@@ -150,7 +150,7 @@
 "ic_b": "¿Qué hay en el libro?",
 "ic_t": "Todos los temas que necesitas en la óptica, desde el primer día en la profesión hasta la resolución de reclamaciones.",
 "ekler": "Anexos",
-"ekler_x": "Tablas, formularios y un glosario para tener a mano en el mostrador.",
+"ekler_x": "Tablas, formularios y un glosario para tener a mano en la óptica.",
 "kul_b": "Lee, ponte a prueba y úsalo en el trabajo",
 "kul": [
 [
@@ -220,7 +220,7 @@
 "ic_b": "Was steht im Buch?",
 "ic_t": "Alle Themen, die Sie im Geschäft brauchen, vom ersten Tag im Beruf bis zur Lösung von Reklamationen.",
 "ekler": "Anhänge",
-"ekler_x": "Tabellen, Formulare und ein Glossar, griffbereit am Verkaufstisch.",
+"ekler_x": "Tabellen, Formulare und ein Glossar, griffbereit im Geschäft.",
 "kul_b": "Lesen, Wissen testen, im Beruf nutzen",
 "kul": [
 [
@@ -283,14 +283,14 @@
 "tablet": "Óptica 101 no iPad",
 "hap": "E-book",
 "icinde": "Dentro do Vizus",
-"giris": "Um guia prático para ópticos e estudantes. Destilado de cerca de dez anos de balcão; funciona lado a lado com as ferramentas do Vizus.",
+"giris": "Um guia prático para ópticos e estudantes. Destilado de cerca de dez anos na óptica; funciona lado a lado com as ferramentas do Vizus.",
 "sayi": "18 capítulos · 7 apêndices · 18 provas de capítulo · 15 idiomas",
 "oku": "Ler o capítulo 1 grátis",
 "yazar": "Autor: Optisyen Çağatay Gülümser",
 "ic_b": "O que há no livro?",
 "ic_t": "Todos os temas de que você precisa na ótica, do primeiro dia na profissão à solução de reclamações.",
 "ekler": "Apêndices",
-"ekler_x": "Tabelas, formulários e um glossário para ter à mão no balcão.",
+"ekler_x": "Tabelas, formulários e um glossário para ter à mão na óptica.",
 "kul_b": "Leia, teste-se e use no trabalho",
 "kul": [
 [
@@ -360,7 +360,7 @@
 "ic_b": "Che cosa c’è nel libro?",
 "ic_t": "Tutti gli argomenti che servono in negozio, dal primo giorno nella professione alla gestione dei reclami.",
 "ekler": "Appendici",
-"ekler_x": "Tabelle, moduli e un glossario da tenere a portata di mano al banco.",
+"ekler_x": "Tabelle, moduli e un glossario da tenere a portata di mano in negozio.",
 "kul_b": "Leggi, mettiti alla prova, usalo al lavoro",
 "kul": [
 [
@@ -430,7 +430,7 @@
 "ic_b": "ماذا في الكتاب؟",
 "ic_t": "كل موضوع تحتاجه في المحل، من يومك الأول في المهنة إلى حل الشكاوى.",
 "ekler": "الملاحق",
-"ekler_x": "جداول ونماذج ومعجم تبقى في متناول يدك عند طاولة الخدمة.",
+"ekler_x": "جداول ونماذج ومعجم تبقى في متناول يدك في المتجر.",
 "kul_b": "اقرأ، واختبر نفسك، واستخدمه في عملك",
 "kul": [
 [
@@ -500,7 +500,7 @@
 "ic_b": "Kitabda nə var?",
 "ic_t": "Peşənin ilk günündən şikayətlərin həllinə qədər mağazada lazım olan hər mövzu.",
 "ekler": "Əlavələr",
-"ekler_x": "Piştaxtada əlinizin altında olacaq cədvəllər, formlar və lüğət.",
+"ekler_x": "Mağazada əlinizin altında olacaq cədvəllər, formlar və lüğət.",
 "kul_b": "Oxuyun, özünüzü sınayın, işinizdə istifadə edin",
 "kul": [
 [
@@ -570,7 +570,7 @@
 "ic_b": "Que contient le livre ?",
 "ic_t": "Tous les sujets utiles en magasin, du premier jour dans le métier au traitement des réclamations.",
 "ekler": "Annexes",
-"ekler_x": "Des tableaux, des formulaires et un glossaire à garder sous la main au comptoir.",
+"ekler_x": "Des tableaux, des formulaires et un glossaire à garder sous la main en magasin.",
 "kul_b": "Lisez, testez-vous, utilisez-le au travail",
 "kul": [
 [
@@ -640,7 +640,7 @@
 "ic_b": "书里有什么？",
 "ic_t": "从入行第一天到处理客诉，门店里需要的每个主题。",
 "ekler": "附录",
-"ekler_x": "放在柜台随手可查的表格、表单和术语表。",
+"ekler_x": "放在店里随手可查的表格、表单和术语表。",
 "kul_b": "阅读、自测、用于工作",
 "kul": [
 [
@@ -710,7 +710,7 @@
 "ic_b": "本の内容",
 "ic_t": "仕事を始めた最初の日から苦情対応まで、店頭で必要なテーマをすべて。",
 "ekler": "付録",
-"ekler_x": "カウンターで手元に置ける表、書式、用語集。",
+"ekler_x": "店舗で手元に置ける表、書式、用語集。",
 "kul_b": "読んで、試して、仕事に使う",
 "kul": [
 [
@@ -780,7 +780,7 @@
 "ic_b": "책에 담긴 내용",
 "ic_t": "일을 시작한 첫날부터 고객 불만 해결까지, 매장에서 필요한 모든 주제.",
 "ekler": "부록",
-"ekler_x": "카운터에서 바로 찾아볼 수 있는 표, 양식, 용어집.",
+"ekler_x": "매장에서 바로 찾아볼 수 있는 표, 양식, 용어집.",
 "kul_b": "읽고, 확인하고, 일에 활용하세요",
 "kul": [
 [
@@ -850,7 +850,7 @@
 "ic_b": "Apa isi bukunya?",
 "ic_t": "Semua topik yang Anda butuhkan di toko, dari hari pertama bekerja hingga penanganan keluhan.",
 "ekler": "Lampiran",
-"ekler_x": "Tabel, formulir, dan glosarium yang selalu dekat di meja layanan.",
+"ekler_x": "Tabel, formulir, dan glosarium yang selalu dekat di toko.",
 "kul_b": "Baca, uji diri, gunakan saat bekerja",
 "kul": [
 [
@@ -920,7 +920,7 @@
 "ic_b": "Apa ada dalam buku?",
 "ic_t": "Setiap topik yang anda perlukan di kedai, dari hari pertama bekerja hingga penyelesaian aduan.",
 "ekler": "Lampiran",
-"ekler_x": "Jadual, borang dan glosari yang sentiasa dekat di kaunter.",
+"ekler_x": "Jadual, borang dan glosari yang sentiasa dekat di kedai.",
 "kul_b": "Baca, uji diri, gunakan di tempat kerja",
 "kul": [
 [
@@ -990,7 +990,7 @@
 "ic_b": "किताब में क्या है?",
 "ic_t": "पेशे के पहले दिन से शिकायतों के समाधान तक, दुकान पर ज़रूरी हर विषय।",
 "ekler": "परिशिष्ट",
-"ekler_x": "काउंटर पर हाथ के पास रखने लायक तालिकाएँ, फ़ॉर्म और शब्दावली।",
+"ekler_x": "दुकान में हाथ के पास रखने लायक तालिकाएँ, फ़ॉर्म और शब्दावली।",
 "kul_b": "पढ़ें, ख़ुद को परखें, काम में लाएँ",
 "kul": [
 [
