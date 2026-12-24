@@ -1,6 +1,8 @@
 # Android test ekibi çağrısı
 
-Çağatay Bey Android'i deneyip onay vermeden yayınlanmaz. `ayar.json` boşken bölüm sitede görünmez (birleşse bile). Önizleme: adresin sonuna `?android-deneme`.
+Çağatay Bey Android'i deneyip onay vermeden yayınlanmaz. `ayar.json` artık DOLU: PR birleştiği an bölüm sitede açılır. Önizleme: adresin sonuna `?android-deneme`.
+
+**Durum, 24 Aralık 2026:** 1-5 kuruldu (gerçek deneme başvurusu tabloya düştü; satırda Model = DENEME). Play'de "Test ekibi" kanalı grup ve 178 ülkeyle kaydedildi, incelemeye GÖNDERİLMEDİ, içinde sürüm yok. Kalan: Android 2.0 yapısını bu kanala da eklemek, Google onayından sonra katılım sayfasını denemek, gizlilik sayfaları, birleştirme.
 
 1. Google Grubu aç (vizus.app hesabı): herkes katılabilir; üye listesini ve gönderileri yalnız yöneticiler görür; gönderiyi yalnız yöneticiler yazar.
 2. Play Console: grup için AYRI bir kapalı test kanalı aç. Bugünkü Alpha kanalının e-posta listesine dokunma (12 kişinin 14 günü bozulmasın).
