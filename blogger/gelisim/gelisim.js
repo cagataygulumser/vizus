@@ -20,7 +20,7 @@
  function getir(y){function al(b){return fetch(b+y).then(function(c){if(!c.ok)throw 0;return c.text();});}return al(K).catch(function(){return al(RAW);});}
 
  /* ---- ana sayfa ve kitap sayfası: gövde blogger/gelisim/{ana,kitap}/<dil>.html (kaynak/surum20/ana20.py, kitap20.py) ---- */
- var anaBasladi=0;
+ var anaBasladi=0,KITAP=['tr'];/* yeni kitap sayfası yayında olan diller */
  function ana(l,d){
   if(anaBasladi)return;var m=$('main');if(!m)return;anaBasladi=1;
   m.style.opacity='0';var ac=function(){m.style.opacity='';};setTimeout(ac,2500);
@@ -110,7 +110,7 @@
   al(K).catch(function(){return al('https://raw.githubusercontent.com/cagataygulumser/vizus/vizus-site/');}).then(function(t){
    var h=$('main'),k=el('div','sayfa-govde');k.innerHTML=t;h.replaceChildren(k);if(s==='hesap')hesap(l);magaza();});
  }
- function hepsi(l,v){if(s)document.title=v.sayfa[s][0]+' \u00b7 Vizus';if(yol==='/'||/^\/p\/[a-z]{2}\.html$/.test(yol))ana(l);else if(/^\/p\/(kitap|book)\.html$/.test(yol))ana(l,'kitap');kitap(l,v);destek(v);android(v);oklar();alt(l,v);magaza();}
+ function hepsi(l,v){if(s)document.title=v.sayfa[s][0]+' \u00b7 Vizus';if(yol==='/'||/^\/p\/[a-z]{2}\.html$/.test(yol))ana(l);else if(KITAP.indexOf(l)>=0&&/^\/p\/(kitap|book)\.html$/.test(yol))ana(l,'kitap');kitap(l,v);destek(v);android(v);oklar();alt(l,v);magaza();}
  function bas(){var l=dil(),v=V[l];if(s)sayfa(l,v);hepsi(l,v);markaIzle();var n=0,t=setInterval(function(){hepsi(l,v);if(++n>25)clearInterval(t);},300);}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bas);else bas();
 })();
