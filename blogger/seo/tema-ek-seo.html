@@ -17,7 +17,7 @@
     else if(++n>60)clearInterval(t);},150);
   }else{kanon(S+yol+(dil==='tr'?'':'?lang='+dil));meta('description',V.m[dil]);meta('og:description',V.m[dil],1);
    V.d.forEach(function(x){link('alternate',S+yol+(x==='tr'?'':'?lang='+x),x==='zh'?'zh-Hans':x);});}
- }else if(/^\/p\/(yapay-zeka|hesap|okullar|kitap-oku)\.html$/.test(yol)){kanon(S+yol+(l&&l!=='tr'?'?lang='+l:''));
+ }else if(/^\/p\/(yapay-zeka|hesap|okullar|kitap-oku|pro-kod)\.html$/.test(yol)){kanon(S+yol+(l&&l!=='tr'?'?lang='+l:''));
  }else if(yol==='/p/book.html'||yol==='/p/whats-new.html'||yol==='/p/support.html'){
   kanon(S+yol+(l&&l!=='en'?'?lang='+l:''));
  }
