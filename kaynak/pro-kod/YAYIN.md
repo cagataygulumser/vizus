@@ -21,3 +21,4 @@
 
 ## Yapılanlar (24 Aralık 2026)
 Sayfa `/p/pro-kod.html` (Blogger kimliği 7120541199503563798), 15 gizlilik sayfası ve temadaki listeler canlıda; Google betiğinde gönderim açık (`ac`). Durdurmak için `kapat`. Temaya elle eklenenler: sayfa başlığı ve paylaşım açıklaması, dil bağlantıları, paylaşım görseli.
+Ana sayfa düğmesi: `ana_dugme.py` (Çağatay Bey'in onayıyla). `ana20.py` çalışırsa ardından `ekle.py`, sonra `ana_dugme.py` çalıştırılır; `ana_dugme.py kaldir` düğmeyi kaldırır.
