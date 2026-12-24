@@ -1,0 +1,30 @@
+name: Ana sayfadaki son videolar
+# cagataygulumser.com ana sayfasının okuduğu kisisel-site/videolar.json dosyasını yeniler
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: ['claude/project-thread-x8tq90']
+    paths: ['kisisel-site/otomatik/**', '.github/workflows/son-videolar.yml']
+permissions:
+  contents: write
+concurrency: son-videolar
+jobs:
+  yenile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-x8tq90 # kişisel sitenin kaynak dalı
+      - name: Kanalın son videolarını al
+        run: python3 kisisel-site/otomatik/son_videolar.py
+      - name: Değiştiyse kaydet
+        run: |
+          git add kisisel-site/videolar.json
+          git diff --cached --quiet && { echo "Yeni video yok"; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Ana sayfadaki son videolar yenilendi'
+          git push origin HEAD:claude/project-thread-x8tq90
