@@ -7,7 +7,7 @@ B=[
 'Optisyen Çağatay Gülümser',
 'capitoli','appendici','parti','lingue',
 'Cosa contiene?',
-'18 capitoli, 6 appendici',
+'18 capitoli, 7 appendici',
 'Tutto ciò che serve in negozio: dalla prescrizione alle lenti, il laboratorio, la gestione dei reclami e del negozio.',
 'Domande e risposte',
 'Un riepilogo e domande di autoverifica alla fine di ogni capitolo; un tocco mostra la risposta.',

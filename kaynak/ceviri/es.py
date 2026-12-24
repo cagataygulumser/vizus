@@ -7,7 +7,7 @@ B=[
 'Optisyen Çağatay Gülümser',
 'capítulos','anexos','partes','idiomas',
 '¿Qué incluye?',
-'18 capítulos, 6 anexos',
+'18 capítulos, 7 anexos',
 'Todo lo que necesitas en la óptica: de la receta a las lentes, el taller, la resolución de reclamaciones y la gestión del negocio.',
 'Preguntas y respuestas',
 'Un resumen y preguntas de autoevaluación al final de cada capítulo; un toque muestra la respuesta.',

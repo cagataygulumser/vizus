@@ -7,7 +7,7 @@ B=[
 'Optisyen Çağatay Gülümser',
 'fəsil','əlavə','hissə','dil',
 'İçində nə var?',
-'18 fəsil, 6 əlavə',
+'18 fəsil, 7 əlavə',
 'Mağazada lazım olan hər şey: reseptdən linzalara, emalatxanadan şikayətlərin həllinə və mağazanın idarə olunmasına qədər.',
 'Suallar və cavablar',
 'Hər fəslin sonunda xülasə və özünüyoxlama sualları; bir toxunuşla cavab görünür.',
