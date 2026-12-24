@@ -27,7 +27,10 @@
   m.style.opacity='0';var ac=function(){m.style.opacity='';document.documentElement.classList.remove('vz-bekle');};setTimeout(ac,6000);
   /* gövde sayfa başında istenmiş olabilir (tema-bekle.html); stil inmeden gösterilmez */
   var gy='blogger/gelisim/'+(d||'ana')+'/'+l+'.html',G=window.VIZUS_GOVDE;
-  Promise.all([G&&G.y===gy?G.p.catch(function(){return getir(gy);}):getir(gy),gsHazir]).then(function(t){t=t[0];m.innerHTML=t;if(d&&innerWidth<=640)$$('.kk',m).forEach(function(k,i){k.open=!i;});magaza();play();marka();ac();
+  Promise.all([G&&G.y===gy?G.p.catch(function(){return getir(gy);}):getir(gy),gsHazir]).then(function(t){t=t[0];m.innerHTML=t;
+   /* tema eski sayfa gövdesini sonradan ekleyebilir: yeni sayfanın altında kalmasın */
+   new MutationObserver(function(k){k.forEach(function(x){x.addedNodes.forEach(function(e){if(e.nodeType===1&&e.classList.contains('sayfa-govde'))e.remove();});});}).observe(m,{childList:true});
+   if(d&&innerWidth<=640)$$('.kk',m).forEach(function(k,i){k.open=!i;});magaza();play();marka();ac();
    if(!PLAY_URL&&$('#android',m)){var at=el('script');at.src=K+'blogger/gelisim/android-test.js';document.head.appendChild(at);}
    /* açılış: görseller inince simgeler fırlar */
    var tt=$('.tut',m);if(tt){var oy=function(){tt.classList.add('oyna');};setTimeout(oy,3000);Promise.all($$('img',tt).map(function(i){return i.decode?i.decode().catch(function(){}):0;})).then(oy);}
