@@ -1,5 +1,5 @@
 /* kaynak: kaynak/pro-kod/uret.py */
-window.PK_AYAR={"izin":false,"form":"","giris":{"eposta":"","meslek":"","izin":"","ad":"","dil":"","kanal":""}};
+window.PK_AYAR={"izin":false,"form":"https://docs.google.com/forms/d/e/1FAIpQLSeoA9-37frfu7AYvzuXHx_ncQzh1xPKonNAtV6YhadymbO4xg/formResponse","giris":{"eposta":"entry.676305915","meslek":"entry.967197302","izin":"entry.2011844708","ad":"entry.1717654032","dil":"entry.1076313721","kanal":"entry.2061863810"}};
 /* 7 gün PRO formu. AYAR.form boşken hiçbir yere veri gönderilmez (önizleme). Kod sayfada YAZMAZ; e-postayla gider. */
 (function(){
  var A=window.PK_AYAR||{},k=document.querySelector('.pk');if(!k||k.dataset.hazir)return;k.dataset.hazir='1';
