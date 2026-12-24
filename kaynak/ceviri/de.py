@@ -7,7 +7,7 @@ B=[
 'Optisyen Çağatay Gülümser',
 'Kapitel','Anhänge','Teile','Sprachen',
 'Was steckt drin?',
-'18 Kapitel, 6 Anhänge',
+'18 Kapitel, 7 Anhänge',
 'Alles, was Sie im Geschäft brauchen: vom Rezept über Gläser und Werkstatt bis zu Reklamationen und Geschäftsführung.',
 'Fragen und Antworten',
 'Am Ende jedes Kapitels eine Zusammenfassung und Fragen zur Selbstkontrolle; ein Tippen zeigt die Antwort.',
