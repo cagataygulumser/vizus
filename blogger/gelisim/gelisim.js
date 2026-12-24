@@ -15,7 +15,8 @@
  var st=el('style');st.textContent=CSS;document.head.appendChild(st);
 
  /* ---- ortak görünüm (kaynak/surum20/site20.css) ---- */
- var gs=el('link');gs.rel='stylesheet';gs.href=K+'blogger/gelisim/site20.css';document.head.appendChild(gs);
+ var gs=document.getElementById('vz-stil');if(!gs){gs=el('link');gs.rel='stylesheet';gs.href=K+'blogger/gelisim/site20.css';document.head.appendChild(gs);}
+ var gsHazir=new Promise(function(h){if(gs.sheet)return h();gs.addEventListener('load',h);gs.addEventListener('error',h);setTimeout(h,3000);});
  var RAW='https://raw.githubusercontent.com/cagataygulumser/vizus/vizus-site/';
  function getir(y){function al(b){return fetch(b+y).then(function(c){if(!c.ok)throw 0;return c.text();});}return al(K).catch(function(){return al(RAW);});}
 
@@ -23,8 +24,10 @@
  var anaBasladi=0,KITAP=['tr','en','es','de','pt','it','ar','az','fr','zh','ja','ko','id','ms','hi'];/* yeni kitap sayfası yayında olan diller */
  function ana(l,d){
   if(anaBasladi)return;var m=$('main');if(!m)return;anaBasladi=1;
-  m.style.opacity='0';var ac=function(){m.style.opacity='';};setTimeout(ac,2500);
-  getir('blogger/gelisim/'+(d||'ana')+'/'+l+'.html').then(function(t){m.innerHTML=t;if(d&&innerWidth<=640)$$('.kk',m).forEach(function(k,i){k.open=!i;});magaza();play();marka();ac();
+  m.style.opacity='0';var ac=function(){m.style.opacity='';document.documentElement.classList.remove('vz-bekle');};setTimeout(ac,6000);
+  /* gövde sayfa başında istenmiş olabilir (tema-bekle.html); stil inmeden gösterilmez */
+  var gy='blogger/gelisim/'+(d||'ana')+'/'+l+'.html',G=window.VIZUS_GOVDE;
+  Promise.all([G&&G.y===gy?G.p.catch(function(){return getir(gy);}):getir(gy),gsHazir]).then(function(t){t=t[0];m.innerHTML=t;if(d&&innerWidth<=640)$$('.kk',m).forEach(function(k,i){k.open=!i;});magaza();play();marka();ac();
    if(!PLAY_URL&&$('#android',m)){var at=el('script');at.src=K+'blogger/gelisim/android-test.js';document.head.appendChild(at);}
    /* açılış: görseller inince simgeler fırlar */
    var tt=$('.tut',m);if(tt){var oy=function(){tt.classList.add('oyna');};setTimeout(oy,3000);Promise.all($$('img',tt).map(function(i){return i.decode?i.decode().catch(function(){}):0;})).then(oy);}
@@ -111,7 +114,7 @@
   al(K).catch(function(){return al('https://raw.githubusercontent.com/cagataygulumser/vizus/vizus-site/');}).then(function(t){
    var h=$('main'),k=el('div','sayfa-govde');k.innerHTML=t;h.replaceChildren(k);if(s==='hesap')hesap(l);magaza();});
  }
- function hepsi(l,v){if(s)document.title=v.sayfa[s][0]+' \u00b7 Vizus';if(yol==='/'||/^\/p\/[a-z]{2}\.html$/.test(yol))ana(l);else if(KITAP.indexOf(l)>=0&&/^\/p\/(kitap|book)\.html$/.test(yol))ana(l,'kitap');kitap(l,v);destek(v);android(v);oklar();alt(l,v);magaza();}
+ function hepsi(l,v){if(s)document.title=v.sayfa[s][0]+' \u00b7 Vizus';if(yol==='/'||/^\/p\/[a-z]{2}\.html$/.test(yol))ana(l);else if(KITAP.indexOf(l)>=0&&/^\/p\/(kitap|book)\.html$/.test(yol))ana(l,'kitap');else document.documentElement.classList.remove('vz-bekle');kitap(l,v);destek(v);android(v);oklar();alt(l,v);magaza();}
  function bas(){var l=dil(),v=V[l];if(s)sayfa(l,v);hepsi(l,v);markaIzle();var n=0,t=setInterval(function(){hepsi(l,v);if(++n>25)clearInterval(t);},300);}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bas);else bas();
 })();
