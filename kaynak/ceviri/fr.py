@@ -7,7 +7,7 @@ B=[
 'Optisyen Çağatay Gülümser',
 'chapitres','annexes','parties','langues',
 'Que contient-il ?',
-'18 chapitres, 6 annexes',
+'18 chapitres, 7 annexes',
 'Tout ce qu’il faut en magasin : de l’ordonnance aux verres, l’atelier, le traitement des réclamations et la gestion du magasin.',
 'Questions et réponses',
 'Un résumé et des questions d’autoévaluation à la fin de chaque chapitre ; un toucher affiche la réponse.',
