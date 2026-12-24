@@ -87,13 +87,13 @@ def kitap(l):
 
 V = {}
 sys.path.insert(0, os.path.join(R, 'kaynak/pro-kod'))
-from uret import M as PK  # 7 gün PRO formu (sayfa: kaynak/pro-kod/uret.py)
+from uret import AND as AT, M as PK  # 7 gün PRO formu (sayfa: kaynak/pro-kod/uret.py)
 DUZ = oku(os.path.join(K, 'duzeltme.json'))  # ana başlık + destek sayfasındaki reklam yanıtları (cümleler gizlilik metninden)
 for l, m in M.items():
     a = A[l]; b1 = oku(os.path.join(K, f'bolum1/{l}.json'))
     V[l] = {'and': m['and_'], 'oku': m['oku'], 'dz': {k: DUZ[l][k] for k in ('veri', 'soru', 'kapat', 'ek')},
         'h': [a['hesap'], m['hes']], 'o': [m['ok'][0], m['ok'][2]],
-        'sayfa': {'hesap': [a['hesap'], m['hes']], 'okullar': [m['ok'][0], m['ok'][2]], 'kitap-oku': [b1['ad'] + ' · ' + b1['kitap'], m['okg'] + ' ' + m['dev'][1]], 'pro-kod': [' '.join(PK[l]['h1']), PK[l]['giris']]}}
+        'sayfa': {'hesap': [a['hesap'], m['hes']], 'okullar': [m['ok'][0], m['ok'][2]], 'kitap-oku': [b1['ad'] + ' · ' + b1['kitap'], m['okg'] + ' ' + m['dev'][1]], 'pro-kod': [' '.join(PK[l]['h1']), PK[l]['giris']], 'android': [AT[l]['b'], AT[l]['t']]}}
     for ad, f in (('hesap', hesap), ('okullar', okullar), ('kitap-oku', kitap)):
         g = f(l) + '\n'; yaz(f'{ad}/{l}.html', g)
         if l == 'tr': yaz(f'sayfa-{ad}.html', f'<div id="vizus-gelisim"><div class="sayfa-govde">{g}</div></div>\n')

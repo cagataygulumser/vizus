@@ -39,7 +39,7 @@ def sayfa(d):
       f'<button type="submit">{h(m["dugme"])}</button><p class="pk-kv">{h(m["kisa_kvkk"])} <a href="#aydinlatma" data-ay>{h(m["kvkk_bag"])}</a></p></form>'
       f'<div class="pk-tamam" tabindex="-1" hidden><i>{TIK}</i><h2>{h(m["tamam_b"])}</h2><p>{h(m["tamam"])}</p><b><bdi></bdi></b><p>{h(m["tamam_alt"])} <a href="mailto:{E}" dir="ltr">{E}</a></p></div></div></section>')
     o.append(f'<section><div class="baslik-orta"><h2>{h(m["adim_b"])}</h2></div><ol class="pk-adim">' + ''.join(f'<li><em>{i}</em><h3>{h(b)}</h3><p>{h(t)}</p></li>' for i, (b, t) in enumerate(m['adimlar'], 1)) + '</ol></section>')
-    bil = [f'<details><summary>{h(b)}</summary><p>{h(t)}' + (f' <a href="{ev}#android">{h(m["android_bag"])}</a>' if i == len(m['bil']) - 1 else '') + '</p></details>' for i, (b, t) in enumerate(m['bil'])]
+    bil = [f'<details><summary>{h(b)}</summary><p>{h(t)}' + (f' <a href="/p/android.html{"" if d == "tr" else "?lang=" + d}">{h(m["android_bag"])}</a>' if i == len(m['bil']) - 1 else '') + '</p></details>' for i, (b, t) in enumerate(m['bil'])]
     ay = f'<details class="pk-ay" id="aydinlatma"><summary>{h(m["ay_b"])}</summary>' + ''.join(f'<h3>{h(b)}</h3><p>{posta(t)}</p>' for b, t in m['ay']) + '</details>'
     o.append(f'<section class="pk-bil"><div class="baslik-orta"><h2>{h(m["bil_b"])}</h2></div><div class="kart">{"".join(bil)}{ay}</div><p class="pk-marka">{h(m["marka"])}</p></section></div>')
     return '\n'.join(o) + '\n'
