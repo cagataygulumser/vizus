@@ -4,6 +4,7 @@
 
 - Metin: Türkçe `metin-tr.json`, öbür 14 dil `diller.py`. Üretim: `uret.py`, ardından `kaynak/gelisim/uret_gelisim.py` ve `gizlilik.py [gün]`.
 - Kod (VIZUS7) sayfada yazmaz, e-postayla gider (`eposta/<dil>.html`). 1.000 kullanım sınırı yeterli koruma sayılır.
+- **Tanıtım onayı kutusu KAPALI** (Çağatay Bey, 24 Aralık 2026: İYS kaydı olana kadar). `ayar.json` içinde `"izin": false`; onayla ilgili cümleleri `kutusuz.py` çıkarır. Bu adreslere tanıtım e-postası atılmaz. İYS olunca `true` yapılır, üretim yinelenir. Aşağıdaki onay kuralları o gün geçerlidir.
 - Tanıtım onayı kutusu boş gelir ve kod ona bağlanmaz: Ticari İleti Yönetmeliği m. 7/8 ve 7/9; KVKK Kurulu 2023/1610 (250.000 TL ceza).
 - Ad soyad yalnız Türkçede ve yalnız onay verenden istenir (m. 7/1). Onayın bilgisi 24 saat içinde kişiye gider (m. 7/3): e-postadaki ONAY bölümü. Türkçe onaylar 3 iş günü içinde İYS'ye kaydedilir, yoksa geçersizdir (m. 7/11-12).
 - Türkçe olmayan onay verenlere ilk tanıtım e-postasından önce çift onay (e-postadaki bağlantıyla doğrulama) kurulmalı; özellikle Almanya'da adresin sahibini kanıtlamak gerekir.
@@ -11,7 +12,7 @@
 
 ## Yayın sırası
 1. VIZUS7, PRO almamış gerçek bir Apple hesabında denenir.
-2. İYS hesabı açılır (Çağatay Bey). Açılmadan yayına girilirse Türkçe sayfadan onay kutusu kaldırılır.
+2. Kutu kapalıyken İYS kaydı gerekmez; kutu İYS kaydından sonra açılır.
 3. Google betiğinde `kur` bir kez çalıştırılır (izni Çağatay Bey verir); günlükteki AYAR satırı `ayar.json`'a yazılır, üretim yinelenir.
 4. Tema: `pro-kod` iki sayfa listesine eklenir (`blogger/araclar/tema-ek-bas.html`, `blogger/seo/tema-ek-seo.html`). Eklenmezse menü öbür dillerde Türkçe kalır.
 5. Blogger'da adresi `/p/pro-kod.html` olan sayfa açılır, gövde `blogger/gelisim/sayfa-pro-kod.html`. Dal vizus-site'a birleşir.

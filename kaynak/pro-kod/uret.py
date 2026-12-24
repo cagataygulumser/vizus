@@ -7,6 +7,7 @@ import importlib.util, json, os, re, sys
 from html import escape
 K = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(K)); sys.path.insert(0, K)
 from diller import D, AYAR
+from kutusuz import cikar
 _s = importlib.util.spec_from_file_location('android_metin', os.path.join(R, 'kaynak/android-test/metin.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); AND = _m.M
 P = 'https://cagataygulumser.github.io/vizus/'; E = 'vizus@cagataygulumser.com'
 oku = lambda a: open(os.path.join(K, a), encoding='utf-8').read()
@@ -22,7 +23,9 @@ def metinler():
         m = dict(m, h1=['Vizus PRO', m['h2']], ay_b=m['kvkk_bag'], android_bag=AND[l]['bag'], hata_ad='')
         m['meslekler'] = [x.replace('k-g', 'k\u00adg').replace('/ ', '/\u200b') for x in m['meslekler']]; o[l] = m
     return o
+IZIN = json.loads(oku('ayar.json'))['izin']  # tanıtım onayı kutusu açık mı
 M = metinler()
+if not IZIN: M = {l: cikar(l, m) for l, m in M.items()}
 def sayfa(d):
     m = M[d]; css = re.sub(r'\n\s*', '', oku('pro-kod.css')); o = []; ev = '/' if d == 'tr' else f'/p/{d}.html'
     ad = (f'<label class="pk-al pk-ad" hidden>{h(m["ad"])}<input name="ad" type="text" autocomplete="name" maxlength="80"><small>{h(m["ad_alt"])}</small></label>' if d == 'tr' else '')
@@ -30,7 +33,7 @@ def sayfa(d):
       + f'</ul><img class="pk-cihaz" src="{P}img/site20/acilis/cihaz-{d}.webp" alt="" width="1500" height="1165"></div><div class="kart pk-form"><h2 class="pk-fb">{h(m["form_b"])}</h2><form novalidate>'
       f'<label class="pk-al">{h(m["eposta"])}<input name="eposta" type="email" inputmode="email" autocomplete="email" maxlength="120" dir="ltr" required></label>'
       f'<fieldset><legend>{h(m["meslek"])}</legend><div class="pk-sec">' + ''.join(f'<label><input type="radio" name="meslek" value="{h(v)}"><span>{h(x)}</span></label>' for v, x in zip(MES, m['meslekler'])) + '</div></fieldset>'
-      f'<div class="pk-izin"><label><input type="checkbox" name="izin" autocomplete="off"><span><span data-izin>{h(m["izin"])}</span><small>{h(m["izin_alt"])}</small></span></label>{ad}</div>'
+      + (f'<div class="pk-izin"><label><input type="checkbox" name="izin" autocomplete="off"><span><span data-izin>{h(m["izin"])}</span><small>{h(m["izin_alt"])}</small></span></label>{ad}</div>' if IZIN else '') +
       f'<input class="pk-bos" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">'
       f'<p class="pk-hata" role="alert" data-eposta="{h(m["hata_eposta"])}" data-meslek="{h(m["hata_meslek"])}" data-ad="{h(m["hata_ad"])}" data-ag="{h(m["hata_ag"])}"></p>'
       f'<button type="submit">{h(m["dugme"])}</button><p class="pk-kv">{h(m["kisa_kvkk"])} <a href="#aydinlatma" data-ay>{h(m["kvkk_bag"])}</a></p></form>'
