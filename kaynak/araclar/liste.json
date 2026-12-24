@@ -327,7 +327,7 @@
 },
 "isikodak": {
 "ad": "Işığı Odakla",
-"kisa": "Deneme camlarını takın, odağı retinaya getirin",
+"kisa": "Deneme camlarını takın, odağı ağ tabakaya getirin",
 "grup": "oyun",
 "pro": false,
 "sinirli": true
@@ -501,7 +501,7 @@
 },
 "schober": {
 "ad": "Schober Testi",
-"kisa": "Artı ve halkalarla iki gözün gizli kaymasını gösterin",
+"kisa": "Haç ve halkalarla iki gözün gizli kaymasını gösterin",
 "grup": "sasilik",
 "pro": false
 },

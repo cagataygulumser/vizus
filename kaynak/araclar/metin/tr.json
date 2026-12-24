@@ -2420,7 +2420,7 @@
   ]
  },
  "isikodak": {
-  "ne": "Göze soldan ışık gelir. Deneme camlarını takın: camların toplamı gözün kusuruna eşit olunca odak retinaya oturur ve harf netleşir.",
+  "ne": "Göze soldan ışık gelir. Deneme camlarını takın: camların toplamı gözün kusuruna eşit olunca odak ağ tabakaya oturur ve harf netleşir.",
   "ozellik": [
    [
     "Sekiz göz",
@@ -2492,15 +2492,15 @@
   ]
  },
  "schober": {
-  "ne": "Kırmızı-yeşil gözlükle iki göz ayrı görüntüler görür: biri artıyı, öbürü halkaları. Artının yeri, gözlerin gizli kayma yönünü anlatmaya yardım eder.",
+  "ne": "Kırmızı-yeşil gözlükle iki göz ayrı görüntüler görür: biri haçı, öbürü halkaları. Haçın yeri, gözlerin gizli kayma yönünü anlatmaya yardım eder.",
   "ozellik": [
    [
-    "Artı ve halkalar",
-    "Artı tam ortada: bu mesafede belirgin bir kayma tarif edilmiyor."
+    "Haç ve halkalar",
+    "Haç tam ortada: bu mesafede belirgin bir kayma tarif edilmiyor."
    ],
    [
-    "Yalnız artı",
-    "Yalnız artı görülüyor: sol göz baskılanıyor olabilir. Önce gözlüğü ve sol gözün görmesini denetleyin."
+    "Yalnız haç",
+    "Yalnız haç görülüyor: sol göz baskılanıyor olabilir. Önce gözlüğü ve sol gözün görmesini denetleyin."
    ],
    [
     "Yalnız halkalar",
@@ -2508,7 +2508,7 @@
    ]
   ],
   "nasil": [
-   "Kırmızı cam sağ gözün önünde olsun; uzak ya da yakın düzeltmesi takılı kalsın. Hastaya artının halkalara göre nerede durduğunu sorun, sonra yanıtı Hastanın gördüğü bölümünde işaretleyin."
+   "Kırmızı cam sağ gözün önünde olsun; uzak ya da yakın düzeltmesi takılı kalsın. Hastaya haçın halkalara göre nerede durduğunu sorun, sonra yanıtı Hastanın gördüğü bölümünde işaretleyin."
   ]
  },
  "derinlik": {
