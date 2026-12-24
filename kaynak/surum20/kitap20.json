@@ -1,0 +1,1052 @@
+{
+"tr": {
+"tablet": "iPad'de Optisyenlik 101",
+"hap": "E-kitap",
+"icinde": "Vizus içinde",
+"giris": "Optisyenler ve öğrenciler için saha rehberi. Yaklaşık on yıllık mağaza tecrübesinden süzüldü; Vizus araçlarıyla birlikte çalışır.",
+"sayi": "18 bölüm · 7 ek · 18 bölüm sınavı · 15 dil",
+"oku": "1. bölümü ücretsiz oku",
+"yazar": "Yazan: Optisyen Çağatay Gülümser",
+"ic_b": "Kitapta ne var?",
+"ic_t": "Mesleğin ilk gününden şikâyet çözümüne, sahada gereken her konu.",
+"ekler": "Ekler",
+"ekler_x": "Tezgâhta elinizin altında duracak tablolar, formlar ve sözlük.",
+"kul_b": "Okuyun, sınayın, işinizde kullanın",
+"kul": [
+[
+"Rahat okuyun",
+"Yazı boyutunu ayarlayın, yer imi ve not ekleyin, kaldığınız yerden devam edin."
+],
+[
+"Kendinizi sınayın",
+"Her bölümün sonunda bir sınav var. Sonucunuz kitapta kayıtlı kalır."
+],
+[
+"Formları yazdırın",
+"Teslim kontrol listesi ile şikâyet kayıt formunu paylaşın ya da yazdırın."
+]
+],
+"kucuk": [
+[
+"23 mağaza kartı",
+"Kitabın tabloları tam ekranda, müşterinin yanında."
+],
+[
+"Araçlarla bağlantılı",
+"Okuduğunuz konunun Vizus aracı tek dokunuşla açılır."
+],
+[
+"İnternetsiz okunur",
+"Kitabın tamamı uygulamanın içindedir."
+]
+],
+"ilk_b": "İlk bölüm bizden",
+"ilk_t": "1. bölümün tamamını şimdi, tarayıcınızda okuyun. Uygulamayı indirmeniz gerekmez.",
+"uc_b": "Ne ücretsiz, ne ücretli?",
+"uc_t": "Tek satın alma 15 dilin hepsini açar ve aynı Apple hesabındaki bütün cihazlarınızda geçerlidir.",
+"fiyat": [
+[
+"Ücretsiz",
+"₺0",
+"İçindekiler, 1. bölümün tamamı ve her bölümün ilk başlığı."
+],
+[
+"Kitabın tamamı",
+"₺399,99",
+"Tek seferlik satın alma; abonelik değildir."
+],
+[
+"Vizus PRO aboneleri",
+"₺249,99",
+"Aynı kitap, indirimli fiyatla."
+]
+],
+"not": "Kitaptaki mevzuat bilgileri yazım tarihindeki duruma göredir; uygulamada her zaman güncel metni esas alın. Göz sağlığı bölümleri bir optisyenin gözüyle yazılmıştır; hiçbir cümlesi tanı ya da tedavi amacı taşımaz.",
+"kat_b": "Kitaba katkınız olsun",
+"kat_t": "Eklenmesini istediğiniz bir bilgi, örnek ya da düzeltme varsa yazın. Uygun bulunan katkılar, bölümün sonuna adınızla eklenir.",
+"kat_d": "Katkı gönder",
+"konu": "Optisyenlik%20101%20katk%C4%B1",
+"son": "Okumaya bugün başlayın",
+"alt": "Ücretsiz indirilir · iPhone ve iPad · Android yakında"
+},
+"en": {
+"tablet": "Opticianry 101 on iPad",
+"hap": "E-book",
+"icinde": "Inside Vizus",
+"giris": "A field guide for opticians and students. Distilled from about ten years on the shop floor; works side by side with the Vizus tools.",
+"sayi": "18 chapters · 7 appendices · 18 chapter quizzes · 15 languages",
+"oku": "Read chapter 1 free",
+"yazar": "By Optician Çağatay Gülümser",
+"ic_b": "What’s in the book?",
+"ic_t": "Every topic you need on the shop floor, from your first day in the profession to solving complaints.",
+"ekler": "Appendices",
+"ekler_x": "Tables, forms and a glossary to keep within reach at the counter.",
+"kul_b": "Read it, test yourself, use it at work",
+"kul": [
+[
+"Read in comfort",
+"Adjust the text size, add bookmarks and notes, and pick up where you left off."
+],
+[
+"Test yourself",
+"There is a quiz at the end of every chapter. Your result stays saved in the book."
+],
+[
+"Print the forms",
+"Share or print the dispensing checklist and the complaint record form."
+]
+],
+"kucuk": [
+[
+"23 in-store cards",
+"The book’s tables in full screen, next to your customer."
+],
+[
+"Works with the tools",
+"The Vizus tool for the topic you are reading opens with one tap."
+],
+[
+"Reads offline",
+"The whole book is inside the app."
+]
+],
+"ilk_b": "The first chapter is on us",
+"ilk_t": "Read all of chapter 1 now, in your browser. No need to download the app.",
+"uc_b": "What’s free, what’s paid?",
+"uc_t": "One purchase unlocks all 15 languages and works on every device with the same Apple account.",
+"fiyat": [
+[
+"Free",
+"$0",
+"The table of contents, all of chapter 1 and the first section of every chapter."
+],
+[
+"The full book",
+"US $24.99",
+"A one-time purchase, not a subscription. The App Store shows the price in your currency."
+],
+[
+"Vizus PRO subscribers",
+"US $14.99",
+"The same book at a lower price."
+]
+],
+"kat_b": "Contribute to the book",
+"kat_t": "If there is information, an example or a correction you would like to see, write to us. Suitable contributions are added at the end of the chapter, with your name.",
+"kat_d": "Send a contribution",
+"son": "Start reading today",
+"not": "The regulatory chapter describes the framework in Türkiye as an example and reflects the situation at the time of writing. The eye health chapters are written from an optician's point of view; not one sentence in them is meant for diagnosis or treatment.",
+"alt": "Free to download · iPhone and iPad · Android coming soon",
+"konu": "Opticianry%20101%20%E2%80%93%20Send%20a%20contribution"
+},
+"es": {
+"tablet": "Óptica 101 en el iPad",
+"hap": "E-book",
+"icinde": "Dentro de Vizus",
+"giris": "Una guía práctica para ópticos y estudiantes. Destilada de unos diez años de trabajo en la óptica; funciona junto a las herramientas de Vizus.",
+"sayi": "18 capítulos · 7 anexos · 18 exámenes de capítulo · 15 idiomas",
+"oku": "Leer gratis el capítulo 1",
+"yazar": "Autor: Optisyen Çağatay Gülümser",
+"ic_b": "¿Qué hay en el libro?",
+"ic_t": "Todos los temas que necesitas en la óptica, desde el primer día en la profesión hasta la resolución de reclamaciones.",
+"ekler": "Anexos",
+"ekler_x": "Tablas, formularios y un glosario para tener a mano en el mostrador.",
+"kul_b": "Lee, ponte a prueba y úsalo en el trabajo",
+"kul": [
+[
+"Lee con comodidad",
+"Ajusta el tamaño del texto, añade marcadores y notas, y sigue donde lo dejaste."
+],
+[
+"Ponte a prueba",
+"Hay un examen al final de cada capítulo. Tu resultado queda guardado en el libro."
+],
+[
+"Imprime los formularios",
+"Comparte o imprime la lista de entrega y el formulario de registro de reclamaciones."
+]
+],
+"kucuk": [
+[
+"23 tarjetas para la óptica",
+"Las tablas del libro a pantalla completa, junto al cliente."
+],
+[
+"Conectado con las herramientas",
+"La herramienta de Vizus del tema que lees se abre con un toque."
+],
+[
+"Lectura sin conexión",
+"El libro completo está dentro de la app."
+]
+],
+"ilk_b": "El primer capítulo es gratis",
+"ilk_t": "Lee ahora todo el capítulo 1 en tu navegador. No hace falta descargar la app.",
+"uc_b": "¿Qué es gratis y qué es de pago?",
+"uc_t": "Una sola compra desbloquea los 15 idiomas y funciona en todos tus dispositivos con la misma cuenta de Apple.",
+"fiyat": [
+[
+"Gratis",
+"0 US$",
+"El índice, todo el capítulo 1 y la primera sección de cada capítulo."
+],
+[
+"El libro completo",
+"24,99 US$",
+"Una compra única, no una suscripción. El App Store muestra el precio en tu moneda."
+],
+[
+"Suscriptores de Vizus PRO",
+"14,99 US$",
+"El mismo libro a un precio menor."
+]
+],
+"kat_b": "Aporta algo al libro",
+"kat_t": "Si hay información, un ejemplo o una corrección que te gustaría ver, escríbenos. Las aportaciones adecuadas se añaden al final del capítulo, con tu nombre.",
+"kat_d": "Enviar una aportación",
+"son": "Empieza a leer hoy",
+"not": "El capítulo normativo describe como ejemplo el marco de Turquía y refleja la situación en el momento de redactarlo. Los capítulos de salud ocular están escritos desde el punto de vista del óptico; ninguna frase pretende servir para diagnosticar ni tratar.",
+"alt": "Descarga gratuita · iPhone y iPad · Android, próximamente",
+"konu": "%C3%93ptica%20101%20%E2%80%93%20Enviar%20una%20aportaci%C3%B3n"
+},
+"de": {
+"tablet": "Augenoptik 101 auf dem iPad",
+"hap": "E-Book",
+"icinde": "In Vizus",
+"giris": "Ein Praxisleitfaden für Augenoptiker und Auszubildende. Aus rund zehn Jahren Arbeit im Geschäft entstanden; arbeitet Hand in Hand mit den Vizus-Werkzeugen.",
+"sayi": "18 Kapitel · 7 Anhänge · 18 Kapitel-Quiz · 15 Sprachen",
+"oku": "Kapitel 1 kostenlos lesen",
+"yazar": "Autor: Optisyen Çağatay Gülümser",
+"ic_b": "Was steht im Buch?",
+"ic_t": "Alle Themen, die Sie im Geschäft brauchen, vom ersten Tag im Beruf bis zur Lösung von Reklamationen.",
+"ekler": "Anhänge",
+"ekler_x": "Tabellen, Formulare und ein Glossar, griffbereit am Verkaufstisch.",
+"kul_b": "Lesen, Wissen testen, im Beruf nutzen",
+"kul": [
+[
+"Bequem lesen",
+"Schriftgröße anpassen, Lesezeichen und Notizen hinzufügen und dort weiterlesen, wo Sie aufgehört haben."
+],
+[
+"Wissen testen",
+"Am Ende jedes Kapitels wartet ein Quiz. Ihr Ergebnis bleibt im Buch gespeichert."
+],
+[
+"Formulare drucken",
+"Teilen oder drucken Sie die Abgabe-Checkliste und das Reklamationsprotokoll."
+]
+],
+"kucuk": [
+[
+"23 Karten fürs Geschäft",
+"Die Tabellen des Buches im Vollbild, direkt beim Kunden."
+],
+[
+"Verbunden mit den Werkzeugen",
+"Das Vizus-Werkzeug zum gelesenen Thema öffnet sich mit einem Tippen."
+],
+[
+"Offline lesbar",
+"Das ganze Buch ist in der App."
+]
+],
+"ilk_b": "Das erste Kapitel ist gratis",
+"ilk_t": "Lesen Sie das ganze Kapitel 1 jetzt in Ihrem Browser. Sie müssen die App dafür nicht laden.",
+"uc_b": "Was ist kostenlos, was kostet etwas?",
+"uc_t": "Ein Kauf schaltet alle 15 Sprachen frei und gilt auf allen Geräten mit demselben Apple Account.",
+"fiyat": [
+[
+"Kostenlos",
+"0 US-$",
+"Das Inhaltsverzeichnis, das ganze Kapitel 1 und der erste Abschnitt jedes Kapitels."
+],
+[
+"Das ganze Buch",
+"24,99 US-$",
+"Ein einmaliger Kauf, kein Abo. Der App Store zeigt den Preis in Ihrer Währung."
+],
+[
+"Vizus PRO im Abo",
+"14,99 US-$",
+"Dasselbe Buch zu einem niedrigeren Preis."
+]
+],
+"kat_b": "Tragen Sie zum Buch bei",
+"kat_t": "Gibt es Informationen, ein Beispiel oder eine Korrektur, die Sie im Buch sehen möchten? Schreiben Sie uns. Passende Beiträge werden mit Ihrem Namen am Kapitelende ergänzt.",
+"kat_d": "Beitrag senden",
+"son": "Beginnen Sie heute zu lesen",
+"not": "Das Kapitel zu den Vorschriften beschreibt beispielhaft den Rahmen in der Türkei und gibt den Stand zum Zeitpunkt des Schreibens wieder. Die Kapitel zur Augengesundheit sind aus Sicht des Augenoptikers geschrieben; kein Satz darin dient der Diagnose oder Behandlung.",
+"alt": "Kostenloser Download · iPhone und iPad · Android folgt in Kürze",
+"konu": "Augenoptik%20101%20%E2%80%93%20Beitrag%20senden"
+},
+"pt": {
+"tablet": "Óptica 101 no iPad",
+"hap": "E-book",
+"icinde": "Dentro do Vizus",
+"giris": "Um guia prático para ópticos e estudantes. Destilado de cerca de dez anos de balcão; funciona lado a lado com as ferramentas do Vizus.",
+"sayi": "18 capítulos · 7 apêndices · 18 provas de capítulo · 15 idiomas",
+"oku": "Ler o capítulo 1 grátis",
+"yazar": "Autor: Optisyen Çağatay Gülümser",
+"ic_b": "O que há no livro?",
+"ic_t": "Todos os temas de que você precisa na ótica, do primeiro dia na profissão à solução de reclamações.",
+"ekler": "Apêndices",
+"ekler_x": "Tabelas, formulários e um glossário para ter à mão no balcão.",
+"kul_b": "Leia, teste-se e use no trabalho",
+"kul": [
+[
+"Leia com conforto",
+"Ajuste o tamanho do texto, adicione marcadores e notas e continue de onde parou."
+],
+[
+"Teste-se",
+"Há uma prova no fim de cada capítulo. Seu resultado fica salvo no livro."
+],
+[
+"Imprima os formulários",
+"Compartilhe ou imprima a lista de entrega e o formulário de registro de reclamações."
+]
+],
+"kucuk": [
+[
+"23 cartões para a ótica",
+"As tabelas do livro em tela cheia, ao lado do cliente."
+],
+[
+"Integrado às ferramentas",
+"A ferramenta do Vizus do tema que você lê abre com um toque."
+],
+[
+"Leitura offline",
+"O livro inteiro está dentro do app."
+]
+],
+"ilk_b": "O primeiro capítulo é por nossa conta",
+"ilk_t": "Leia agora todo o capítulo 1 no seu navegador. Não é preciso baixar o app.",
+"uc_b": "O que é grátis e o que é pago?",
+"uc_t": "Uma única compra libera os 15 idiomas e vale em todos os dispositivos com a mesma conta Apple.",
+"fiyat": [
+[
+"Grátis",
+"US$ 0",
+"O sumário, todo o capítulo 1 e a primeira seção de cada capítulo."
+],
+[
+"O livro completo",
+"US$ 24,99",
+"Uma compra única, não uma assinatura. A App Store mostra o preço na sua moeda."
+],
+[
+"Assinantes do Vizus PRO",
+"US$ 14,99",
+"O mesmo livro por um preço menor."
+]
+],
+"kat_b": "Contribua com o livro",
+"kat_t": "Se há uma informação, um exemplo ou uma correção que você gostaria de ver, escreva para nós. As contribuições adequadas são adicionadas ao fim do capítulo, com o seu nome.",
+"kat_d": "Enviar uma contribuição",
+"son": "Comece a ler hoje",
+"not": "O capítulo sobre legislação descreve como exemplo o marco da Turquia e reflete a situação no momento da redação. Os capítulos de saúde ocular são escritos do ponto de vista do profissional de óptica; nenhuma frase serve para diagnóstico ou tratamento.",
+"alt": "Download gratuito · iPhone e iPad · Android em breve",
+"konu": "%C3%93ptica%20101%20%E2%80%93%20Enviar%20uma%20contribui%C3%A7%C3%A3o"
+},
+"it": {
+"tablet": "Ottica 101 su iPad",
+"hap": "E-book",
+"icinde": "Dentro Vizus",
+"giris": "Una guida pratica per ottici e studenti. Distillata da circa dieci anni in negozio; lavora fianco a fianco con gli strumenti di Vizus.",
+"sayi": "18 capitoli · 7 appendici · 18 quiz dei capitoli · 15 lingue",
+"oku": "Leggi gratis il capitolo 1",
+"yazar": "Autore: Optisyen Çağatay Gülümser",
+"ic_b": "Che cosa c’è nel libro?",
+"ic_t": "Tutti gli argomenti che servono in negozio, dal primo giorno nella professione alla gestione dei reclami.",
+"ekler": "Appendici",
+"ekler_x": "Tabelle, moduli e un glossario da tenere a portata di mano al banco.",
+"kul_b": "Leggi, mettiti alla prova, usalo al lavoro",
+"kul": [
+[
+"Leggi con comodità",
+"Regola la dimensione del testo, aggiungi segnalibri e note e riprendi da dove eri rimasto."
+],
+[
+"Mettiti alla prova",
+"C’è un quiz alla fine di ogni capitolo. Il risultato resta salvato nel libro."
+],
+[
+"Stampa i moduli",
+"Condividi o stampa la lista di consegna e il modulo di registrazione dei reclami."
+]
+],
+"kucuk": [
+[
+"23 schede per il negozio",
+"Le tabelle del libro a tutto schermo, accanto al cliente."
+],
+[
+"Collegato agli strumenti",
+"Lo strumento Vizus dell’argomento che leggi si apre con un tocco."
+],
+[
+"Si legge offline",
+"L’intero libro è nell’app."
+]
+],
+"ilk_b": "Il primo capitolo lo offriamo noi",
+"ilk_t": "Leggi subito tutto il capitolo 1 nel browser. Non serve scaricare l’app.",
+"uc_b": "Cosa è gratis e cosa è a pagamento?",
+"uc_t": "Un solo acquisto sblocca tutte le 15 lingue e vale su tutti i dispositivi con lo stesso account Apple.",
+"fiyat": [
+[
+"Gratis",
+"0 USD",
+"L’indice, tutto il capitolo 1 e la prima sezione di ogni capitolo."
+],
+[
+"Il libro completo",
+"24,99 USD",
+"Un acquisto unico, non un abbonamento. L’App Store mostra il prezzo nella tua valuta."
+],
+[
+"Abbonati a Vizus PRO",
+"14,99 USD",
+"Lo stesso libro a un prezzo inferiore."
+]
+],
+"kat_b": "Contribuisci al libro",
+"kat_t": "Se c’è un’informazione, un esempio o una correzione che vorresti vedere, scrivici. I contributi adatti vengono aggiunti alla fine del capitolo, con il tuo nome.",
+"kat_d": "Invia un contributo",
+"son": "Inizia a leggere oggi",
+"not": "Il capitolo normativo descrive come esempio il quadro della Turchia e riflette la situazione al momento della stesura. I capitoli sulla salute degli occhi sono scritti dal punto di vista dell’ottico; nessuna frase serve a diagnosi o terapia.",
+"alt": "Download gratuito · iPhone e iPad · Android in arrivo",
+"konu": "Ottica%20101%20%E2%80%93%20Invia%20un%20contributo"
+},
+"ar": {
+"tablet": "البصريات 101 على iPad",
+"hap": "كتاب إلكتروني",
+"icinde": "داخل Vizus",
+"giris": "دليل عملي لأخصائيي البصريات والطلاب. خلاصة نحو عشر سنوات من العمل في المحل، ويعمل جنبًا إلى جنب مع أدوات Vizus.",
+"sayi": "18 فصلًا · 7 ملاحق · 18 اختبارًا للفصول · 15 لغة",
+"oku": "اقرأ الفصل الأول مجانًا",
+"yazar": "تأليف: Optisyen Çağatay Gülümser",
+"ic_b": "ماذا في الكتاب؟",
+"ic_t": "كل موضوع تحتاجه في المحل، من يومك الأول في المهنة إلى حل الشكاوى.",
+"ekler": "الملاحق",
+"ekler_x": "جداول ونماذج ومعجم تبقى في متناول يدك عند طاولة الخدمة.",
+"kul_b": "اقرأ، واختبر نفسك، واستخدمه في عملك",
+"kul": [
+[
+"اقرأ براحة",
+"اضبط حجم الخط، وأضف إشارات مرجعية وملاحظات، وتابع من حيث توقفت."
+],
+[
+"اختبر نفسك",
+"في نهاية كل فصل اختبار، وتبقى نتيجتك محفوظة في الكتاب."
+],
+[
+"اطبع النماذج",
+"شارك قائمة التسليم ونموذج تسجيل الشكوى أو اطبعهما."
+]
+],
+"kucuk": [
+[
+"23 بطاقة للمحل",
+"جداول الكتاب بملء الشاشة، بجانب الزبون."
+],
+[
+"مرتبط بالأدوات",
+"أداة Vizus الخاصة بالموضوع الذي تقرؤه تُفتح بلمسة واحدة."
+],
+[
+"قراءة دون اتصال",
+"الكتاب كاملًا داخل التطبيق."
+]
+],
+"ilk_b": "الفصل الأول هدية منا",
+"ilk_t": "اقرأ الفصل الأول كاملًا الآن في متصفحك، دون الحاجة إلى تنزيل التطبيق.",
+"uc_b": "ما المجاني وما المدفوع؟",
+"uc_t": "شراء واحد يفتح اللغات الخمس عشرة كلها ويعمل على كل أجهزتك بحساب Apple نفسه.",
+"fiyat": [
+[
+"مجاني",
+"‎$0",
+"الفهرس والفصل الأول كاملًا وأول قسم من كل فصل."
+],
+[
+"الكتاب كاملًا",
+"‎US $24.99",
+"شراء لمرة واحدة وليس اشتراكًا. يعرض App Store السعر بعملتك."
+],
+[
+"مشتركو Vizus PRO",
+"‎US $14.99",
+"الكتاب نفسه بسعر أقل."
+]
+],
+"kat_b": "ساهم في الكتاب",
+"kat_t": "إن كانت لديك معلومة أو مثال أو تصحيح تودّ رؤيته في الكتاب فراسلنا. تُضاف المساهمات المناسبة في نهاية الفصل باسمك.",
+"kat_d": "أرسل مساهمة",
+"son": "ابدأ القراءة اليوم",
+"not": "يصف فصل الأنظمة الإطار المعمول به في تركيا كمثال، ويعكس الوضع وقت الكتابة. كُتبت فصول صحة العين من منظور أخصائي البصريات، ولا تهدف أي جملة فيها إلى التشخيص أو العلاج.",
+"alt": "تنزيل مجاني · iPhone وiPad · Android قريبًا",
+"konu": "%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA%20101%20%E2%80%93%20%D8%A3%D8%B1%D8%B3%D9%84%20%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9"
+},
+"az": {
+"tablet": "iPad-də Optika 101",
+"hap": "E-kitab",
+"icinde": "Vizus-un içində",
+"giris": "Optiklər və tələbələr üçün sahə bələdçisi. Mağazada keçən təxminən on ilin təcrübəsindən süzülüb; Vizus alətləri ilə birlikdə işləyir.",
+"sayi": "18 fəsil · 7 əlavə · 18 fəsil imtahanı · 15 dil",
+"oku": "1-ci fəsli pulsuz oxuyun",
+"yazar": "Müəllif: Optisyen Çağatay Gülümser",
+"ic_b": "Kitabda nə var?",
+"ic_t": "Peşənin ilk günündən şikayətlərin həllinə qədər mağazada lazım olan hər mövzu.",
+"ekler": "Əlavələr",
+"ekler_x": "Piştaxtada əlinizin altında olacaq cədvəllər, formlar və lüğət.",
+"kul_b": "Oxuyun, özünüzü sınayın, işinizdə istifadə edin",
+"kul": [
+[
+"Rahat oxuyun",
+"Yazı ölçüsünü tənzimləyin, əlfəcin və qeyd əlavə edin, qaldığınız yerdən davam edin."
+],
+[
+"Özünüzü sınayın",
+"Hər fəslin sonunda bir imtahan var. Nəticəniz kitabda saxlanılır."
+],
+[
+"Formları çap edin",
+"Təhvil yoxlama siyahısını və şikayət qeyd formunu paylaşın və ya çap edin."
+]
+],
+"kucuk": [
+[
+"23 mağaza kartı",
+"Kitabın cədvəlləri tam ekranda, müştərinin yanında."
+],
+[
+"Alətlərlə bağlı",
+"Oxuduğunuz mövzunun Vizus aləti bir toxunuşla açılır."
+],
+[
+"İnternetsiz oxunur",
+"Bütün kitab tətbiqin içindədir."
+]
+],
+"ilk_b": "İlk fəsil bizdən",
+"ilk_t": "1-ci fəslin hamısını elə indi brauzerinizdə oxuyun. Tətbiqi yükləməyə ehtiyac yoxdur.",
+"uc_b": "Nə pulsuzdur, nə ödənişlidir?",
+"uc_t": "Bir alış 15 dilin hamısını açır və eyni Apple hesabı olan bütün cihazlarınızda işləyir.",
+"fiyat": [
+[
+"Pulsuz",
+"0 $",
+"Mündəricat, 1-ci fəslin hamısı və hər fəslin ilk bölməsi."
+],
+[
+"Bütün kitab",
+"24,99 $",
+"Abunə deyil, birdəfəlik alış. App Store qiyməti sizin valyutanızda göstərir."
+],
+[
+"Vizus PRO abunəçiləri",
+"14,99 $",
+"Eyni kitab daha aşağı qiymətə."
+]
+],
+"kat_b": "Kitaba töhfə verin",
+"kat_t": "Görmək istədiyiniz məlumat, nümunə və ya düzəliş varsa, bizə yazın. Uyğun töhfələr adınızla fəslin sonuna əlavə olunur.",
+"kat_d": "Töhfə göndər",
+"son": "Oxumağa bu gün başlayın",
+"not": "Qanunvericilik fəsli nümunə olaraq Türkiyədəki çərçivəni təsvir edir və yazıldığı dövrün vəziyyətini əks etdirir. Göz sağlamlığı fəsilləri optikin baxış bucağından yazılıb; heç bir cümlə diaqnoz və ya müalicə məqsədi daşımır.",
+"alt": "Pulsuz yükləmə · iPhone və iPad · Android tezliklə",
+"konu": "Optika%20101%20%E2%80%93%20T%C3%B6hf%C9%99%20g%C3%B6nd%C9%99r"
+},
+"fr": {
+"tablet": "Optique 101 sur iPad",
+"hap": "E-book",
+"icinde": "Dans Vizus",
+"giris": "Un guide pratique pour les opticiens et les étudiants. Tiré d’une dizaine d’années en magasin ; il fonctionne main dans la main avec les outils Vizus.",
+"sayi": "18 chapitres · 7 annexes · 18 quiz de chapitre · 15 langues",
+"oku": "Lire le chapitre 1 gratuitement",
+"yazar": "Auteur : Optisyen Çağatay Gülümser",
+"ic_b": "Que contient le livre ?",
+"ic_t": "Tous les sujets utiles en magasin, du premier jour dans le métier au traitement des réclamations.",
+"ekler": "Annexes",
+"ekler_x": "Des tableaux, des formulaires et un glossaire à garder sous la main au comptoir.",
+"kul_b": "Lisez, testez-vous, utilisez-le au travail",
+"kul": [
+[
+"Lisez confortablement",
+"Réglez la taille du texte, ajoutez des signets et des notes, et reprenez là où vous vous étiez arrêté."
+],
+[
+"Testez-vous",
+"Un quiz vous attend à la fin de chaque chapitre. Votre résultat reste enregistré dans le livre."
+],
+[
+"Imprimez les formulaires",
+"Partagez ou imprimez la liste de livraison et la fiche de réclamation."
+]
+],
+"kucuk": [
+[
+"23 fiches pour le magasin",
+"Les tableaux du livre en plein écran, à côté du client."
+],
+[
+"Relié aux outils",
+"L’outil Vizus du sujet que vous lisez s’ouvre d’un toucher."
+],
+[
+"Lecture hors ligne",
+"Le livre entier est dans l’app."
+]
+],
+"ilk_b": "Le premier chapitre est offert",
+"ilk_t": "Lisez tout le chapitre 1 dès maintenant dans votre navigateur. Pas besoin de télécharger l’app.",
+"uc_b": "Qu’est-ce qui est gratuit, qu’est-ce qui est payant ?",
+"uc_t": "Un seul achat débloque les 15 langues et vaut sur tous vos appareils avec le même compte Apple.",
+"fiyat": [
+[
+"Gratuit",
+"0 $ US",
+"Le sommaire, tout le chapitre 1 et la première section de chaque chapitre."
+],
+[
+"Le livre complet",
+"24,99 $ US",
+"Un achat unique, pas un abonnement. L’App Store affiche le prix dans votre devise."
+],
+[
+"Abonnés Vizus PRO",
+"14,99 $ US",
+"Le même livre à prix réduit."
+]
+],
+"kat_b": "Contribuez au livre",
+"kat_t": "S’il y a une information, un exemple ou une correction que vous aimeriez y voir, écrivez-nous. Les contributions retenues sont ajoutées à la fin du chapitre, avec votre nom.",
+"kat_d": "Envoyer une contribution",
+"son": "Commencez à lire dès aujourd’hui",
+"not": "Le chapitre réglementaire décrit à titre d’exemple le cadre en Turquie et reflète la situation au moment de la rédaction. Les chapitres sur la santé oculaire sont écrits du point de vue de l’opticien ; aucune phrase n’a vocation à diagnostiquer ni à traiter.",
+"alt": "Téléchargement gratuit · iPhone et iPad · Android bientôt disponible",
+"konu": "Optique%20101%20%E2%80%93%20Envoyer%20une%20contribution"
+},
+"zh": {
+"tablet": "iPad 上的配镜学 101",
+"hap": "电子书",
+"icinde": "Vizus 内置",
+"giris": "写给配镜师和学生的实战指南。凝练自约十年的门店经验，与 Vizus 工具配合使用。",
+"sayi": "18 章 · 7 个附录 · 18 个章节测验 · 15 种语言",
+"oku": "免费阅读第 1 章",
+"yazar": "作者：Optisyen Çağatay Gülümser",
+"ic_b": "书里有什么？",
+"ic_t": "从入行第一天到处理客诉，门店里需要的每个主题。",
+"ekler": "附录",
+"ekler_x": "放在柜台随手可查的表格、表单和术语表。",
+"kul_b": "阅读、自测、用于工作",
+"kul": [
+[
+"舒适阅读",
+"调整字号，添加书签和笔记，从上次的位置继续阅读。"
+],
+[
+"自我测验",
+"每章末尾都有测验，成绩会保存在书中。"
+],
+[
+"打印表单",
+"分享或打印交付核对清单和客诉登记表。"
+]
+],
+"kucuk": [
+[
+"23 张门店卡片",
+"全屏显示书中的表格，在顾客身边使用。"
+],
+[
+"与工具联动",
+"轻点一下，即可打开所读主题的 Vizus 工具。"
+],
+[
+"离线阅读",
+"整本书都在 App 内。"
+]
+],
+"ilk_b": "第一章免费送给你",
+"ilk_t": "现在就在浏览器中阅读第 1 章全文，无需下载 App。",
+"uc_b": "哪些免费，哪些付费？",
+"uc_t": "一次购买即可解锁全部 15 种语言，并在使用同一 Apple 账户的所有设备上可用。",
+"fiyat": [
+[
+"免费",
+"0 美元",
+"目录、第 1 章全文以及每章的第一节。"
+],
+[
+"完整版",
+"24.99 美元",
+"一次性购买，不是订阅。App Store 会以你的货币显示价格。"
+],
+[
+"Vizus PRO 订阅用户",
+"14.99 美元",
+"同一本书，更低价格。"
+]
+],
+"kat_b": "为本书投稿",
+"kat_t": "如果有你希望在书中看到的信息、案例或更正，请写信给我们。合适的投稿会署上你的名字，加在章节末尾。",
+"kat_d": "发送投稿",
+"son": "今天就开始阅读",
+"not": "法规章节以土耳其的框架为例，反映的是写作时的情况。眼健康章节从配镜师的角度撰写，其中没有任何内容用于诊断或治疗。",
+"alt": "免费下载 · iPhone 和 iPad · Android 版即将推出",
+"konu": "%E9%85%8D%E9%95%9C%E5%AD%A6%20101%20%E2%80%93%20%E5%8F%91%E9%80%81%E6%8A%95%E7%A8%BF"
+},
+"ja": {
+"tablet": "iPadで開いた眼鏡技術 101",
+"hap": "電子書籍",
+"icinde": "Vizusの中に",
+"giris": "眼鏡技術者と学生のための実践ガイド。約10年の店頭経験から凝縮し、Vizusのツールと一緒に使えます。",
+"sayi": "全18章 · 付録7点 · 章末テスト18回 · 15言語",
+"oku": "第1章を無料で読む",
+"yazar": "著者：Optisyen Çağatay Gülümser",
+"ic_b": "本の内容",
+"ic_t": "仕事を始めた最初の日から苦情対応まで、店頭で必要なテーマをすべて。",
+"ekler": "付録",
+"ekler_x": "カウンターで手元に置ける表、書式、用語集。",
+"kul_b": "読んで、試して、仕事に使う",
+"kul": [
+[
+"読みやすく",
+"文字サイズを調整し、しおりやメモを付けて、続きから読めます。"
+],
+[
+"理解度を確認",
+"各章の終わりにテストがあります。結果は本の中に保存されます。"
+],
+[
+"書式を印刷",
+"お渡しチェックリストと苦情記録シートを共有・印刷できます。"
+]
+],
+"kucuk": [
+[
+"店頭カード23枚",
+"本の表を全画面で、お客様のそばで使えます。"
+],
+[
+"ツールと連携",
+"読んでいるテーマのVizusツールがタップで開きます。"
+],
+[
+"オフラインで読める",
+"本全体がアプリの中にあります。"
+]
+],
+"ilk_b": "第1章は無料です",
+"ilk_t": "第1章の全文を今すぐブラウザで読めます。アプリのダウンロードは不要です。",
+"uc_b": "無料と有料の範囲",
+"uc_t": "一度の購入で15言語すべてが解放され、同じApple Accountのすべてのデバイスで使えます。",
+"fiyat": [
+[
+"無料",
+"0米ドル",
+"目次、第1章の全文、各章の最初の節。"
+],
+[
+"完全版",
+"24.99米ドル",
+"サブスクリプションではなく一度きりの購入。App Storeではお使いの通貨で価格が表示されます。"
+],
+[
+"Vizus PRO 会員",
+"14.99米ドル",
+"同じ本をより安い価格で。"
+]
+],
+"kat_b": "本づくりに参加する",
+"kat_t": "載せてほしい情報、事例、訂正があればお寄せください。適切な寄稿は、お名前とともに章末に追加されます。",
+"kat_d": "寄稿する",
+"son": "今日から読み始めましょう",
+"not": "法規の章はトルコの枠組みを例として説明しており、執筆時点の状況を反映しています。眼の健康に関する章は眼鏡技術者の視点で書かれており、診断や治療を目的とした記述は一切ありません。",
+"alt": "無料ダウンロード · iPhone・iPad · Android 版は近日公開",
+"konu": "%E7%9C%BC%E9%8F%A1%E6%8A%80%E8%A1%93%20101%20%E2%80%93%20%E5%AF%84%E7%A8%BF%E3%81%99%E3%82%8B"
+},
+"ko": {
+"tablet": "iPad에서 보는 안경광학 101",
+"hap": "전자책",
+"icinde": "Vizus 안에서",
+"giris": "안경사와 학생을 위한 실전 가이드. 약 10년의 매장 경험에서 추려 냈으며 Vizus 도구와 함께 사용할 수 있습니다.",
+"sayi": "18개 장 · 7개 부록 · 장별 퀴즈 18개 · 15개 언어",
+"oku": "1장 무료로 읽기",
+"yazar": "지은이: Optisyen Çağatay Gülümser",
+"ic_b": "책에 담긴 내용",
+"ic_t": "일을 시작한 첫날부터 고객 불만 해결까지, 매장에서 필요한 모든 주제.",
+"ekler": "부록",
+"ekler_x": "카운터에서 바로 찾아볼 수 있는 표, 양식, 용어집.",
+"kul_b": "읽고, 확인하고, 일에 활용하세요",
+"kul": [
+[
+"편하게 읽기",
+"글자 크기를 조절하고 책갈피와 메모를 추가하며 멈춘 곳부터 이어 읽으세요."
+],
+[
+"스스로 확인하기",
+"각 장 끝에 퀴즈가 있으며 결과는 책에 저장됩니다."
+],
+[
+"양식 인쇄",
+"인도 체크리스트와 불만 접수 양식을 공유하거나 인쇄하세요."
+]
+],
+"kucuk": [
+[
+"매장 카드 23장",
+"책의 표를 전체 화면으로, 고객 곁에서."
+],
+[
+"도구와 연결",
+"읽고 있는 주제의 Vizus 도구가 탭 한 번으로 열립니다."
+],
+[
+"오프라인 읽기",
+"책 전체가 앱 안에 있습니다."
+]
+],
+"ilk_b": "첫 장은 무료입니다",
+"ilk_t": "지금 브라우저에서 1장 전체를 읽어 보세요. 앱을 다운로드하지 않아도 됩니다.",
+"uc_b": "무료와 유료",
+"uc_t": "한 번 구매하면 15개 언어가 모두 열리고 같은 Apple 계정의 모든 기기에서 사용할 수 있습니다.",
+"fiyat": [
+[
+"무료",
+"US$0",
+"목차, 1장 전체, 각 장의 첫 절."
+],
+[
+"전체 책",
+"US$24.99",
+"구독이 아닌 1회 구매. App Store에서 사용하는 통화로 가격이 표시됩니다."
+],
+[
+"Vizus PRO 구독자",
+"US$14.99",
+"같은 책을 더 저렴하게."
+]
+],
+"kat_b": "책에 기고하기",
+"kat_t": "책에 실렸으면 하는 정보, 사례, 수정 사항이 있다면 보내 주세요. 적합한 기고는 이름과 함께 해당 장 끝에 추가됩니다.",
+"kat_d": "기고 보내기",
+"son": "오늘부터 읽어 보세요",
+"not": "법규 장은 튀르키예의 제도를 예로 들어 설명하며 집필 당시의 상황을 반영합니다. 눈 건강 장은 안경사의 관점에서 쓰였으며, 진단이나 치료를 위한 문장은 하나도 없습니다.",
+"alt": "무료 다운로드 · iPhone 및 iPad · Android 버전 곧 출시",
+"konu": "%EC%95%88%EA%B2%BD%EA%B4%91%ED%95%99%20101%20%E2%80%93%20%EA%B8%B0%EA%B3%A0%20%EB%B3%B4%EB%82%B4%EA%B8%B0"
+},
+"id": {
+"tablet": "Optik 101 di iPad",
+"hap": "E-book",
+"icinde": "Di dalam Vizus",
+"giris": "Panduan lapangan untuk optisien dan mahasiswa. Disarikan dari sekitar sepuluh tahun di toko optik; bekerja berdampingan dengan alat-alat Vizus.",
+"sayi": "18 bab · 7 lampiran · 18 kuis bab · 15 bahasa",
+"oku": "Baca bab 1 gratis",
+"yazar": "Penulis: Optisyen Çağatay Gülümser",
+"ic_b": "Apa isi bukunya?",
+"ic_t": "Semua topik yang Anda butuhkan di toko, dari hari pertama bekerja hingga penanganan keluhan.",
+"ekler": "Lampiran",
+"ekler_x": "Tabel, formulir, dan glosarium yang selalu dekat di meja layanan.",
+"kul_b": "Baca, uji diri, gunakan saat bekerja",
+"kul": [
+[
+"Membaca dengan nyaman",
+"Atur ukuran teks, tambahkan penanda dan catatan, lalu lanjutkan dari bagian terakhir."
+],
+[
+"Uji diri Anda",
+"Ada kuis di akhir setiap bab. Hasil Anda tersimpan di dalam buku."
+],
+[
+"Cetak formulir",
+"Bagikan atau cetak daftar periksa penyerahan dan formulir pencatatan keluhan."
+]
+],
+"kucuk": [
+[
+"23 kartu toko",
+"Tabel buku dalam layar penuh, di samping pelanggan."
+],
+[
+"Terhubung dengan alat",
+"Alat Vizus untuk topik yang Anda baca terbuka dengan satu ketukan."
+],
+[
+"Dibaca tanpa internet",
+"Seluruh buku ada di dalam aplikasi."
+]
+],
+"ilk_b": "Bab pertama gratis dari kami",
+"ilk_t": "Baca seluruh bab 1 sekarang di peramban Anda. Tidak perlu mengunduh aplikasi.",
+"uc_b": "Apa yang gratis, apa yang berbayar?",
+"uc_t": "Satu pembelian membuka semua 15 bahasa dan berlaku di semua perangkat dengan akun Apple yang sama.",
+"fiyat": [
+[
+"Gratis",
+"US$0",
+"Daftar isi, seluruh bab 1, dan bagian pertama setiap bab."
+],
+[
+"Buku lengkap",
+"US$24,99",
+"Pembelian sekali, bukan langganan. App Store menampilkan harga dalam mata uang Anda."
+],
+[
+"Pelanggan Vizus PRO",
+"US$14,99",
+"Buku yang sama dengan harga lebih rendah."
+]
+],
+"kat_b": "Berkontribusi pada buku",
+"kat_t": "Jika ada informasi, contoh, atau koreksi yang ingin Anda lihat, kirimkan kepada kami. Kontribusi yang sesuai ditambahkan di akhir bab, dengan nama Anda.",
+"kat_d": "Kirim kontribusi",
+"son": "Mulai membaca hari ini",
+"not": "Bab regulasi menjelaskan kerangka di Türkiye sebagai contoh dan mencerminkan keadaan saat ditulis. Bab kesehatan mata ditulis dari sudut pandang optisien; tidak ada satu kalimat pun yang dimaksudkan untuk diagnosis atau pengobatan.",
+"alt": "Gratis diunduh · iPhone dan iPad · Android segera hadir",
+"konu": "Optik%20101%20%E2%80%93%20Kirim%20kontribusi"
+},
+"ms": {
+"tablet": "Optik 101 pada iPad",
+"hap": "E-buku",
+"icinde": "Di dalam Vizus",
+"giris": "Panduan lapangan untuk pakar optik dan pelajar. Disaring daripada kira-kira sepuluh tahun di kedai; berfungsi seiring dengan alat Vizus.",
+"sayi": "18 bab · 7 lampiran · 18 kuiz bab · 15 bahasa",
+"oku": "Baca bab 1 secara percuma",
+"yazar": "Penulis: Optisyen Çağatay Gülümser",
+"ic_b": "Apa ada dalam buku?",
+"ic_t": "Setiap topik yang anda perlukan di kedai, dari hari pertama bekerja hingga penyelesaian aduan.",
+"ekler": "Lampiran",
+"ekler_x": "Jadual, borang dan glosari yang sentiasa dekat di kaunter.",
+"kul_b": "Baca, uji diri, gunakan di tempat kerja",
+"kul": [
+[
+"Baca dengan selesa",
+"Laraskan saiz teks, tambah penanda buku dan nota, dan sambung dari tempat anda berhenti."
+],
+[
+"Uji diri anda",
+"Ada kuiz di akhir setiap bab. Keputusan anda kekal tersimpan dalam buku."
+],
+[
+"Cetak borang",
+"Kongsi atau cetak senarai semak penyerahan dan borang rekod aduan."
+]
+],
+"kucuk": [
+[
+"23 kad kedai",
+"Jadual buku dalam skrin penuh, di sisi pelanggan."
+],
+[
+"Berkait dengan alat",
+"Alat Vizus bagi topik yang anda baca dibuka dengan satu ketikan."
+],
+[
+"Dibaca di luar talian",
+"Seluruh buku ada dalam aplikasi."
+]
+],
+"ilk_b": "Bab pertama percuma daripada kami",
+"ilk_t": "Baca seluruh bab 1 sekarang dalam pelayar anda. Tidak perlu memuat turun aplikasi.",
+"uc_b": "Apa yang percuma, apa yang berbayar?",
+"uc_t": "Satu pembelian membuka kesemua 15 bahasa dan berfungsi pada setiap peranti dengan akaun Apple yang sama.",
+"fiyat": [
+[
+"Percuma",
+"US$0",
+"Kandungan, seluruh bab 1 dan bahagian pertama setiap bab."
+],
+[
+"Buku penuh",
+"US$24.99",
+"Pembelian sekali, bukan langganan. App Store menunjukkan harga dalam mata wang anda."
+],
+[
+"Pelanggan Vizus PRO",
+"US$14.99",
+"Buku yang sama pada harga lebih rendah."
+]
+],
+"kat_b": "Sumbang kepada buku",
+"kat_t": "Jika ada maklumat, contoh atau pembetulan yang anda ingin lihat, tulis kepada kami. Sumbangan yang sesuai ditambah di akhir bab, dengan nama anda.",
+"kat_d": "Hantar sumbangan",
+"son": "Mula membaca hari ini",
+"not": "Bab peraturan menerangkan kerangka di Türkiye sebagai contoh dan mencerminkan keadaan semasa ditulis. Bab kesihatan mata ditulis dari sudut pandangan ahli optik; tiada satu ayat pun bertujuan untuk diagnosis atau rawatan.",
+"alt": "Muat turun percuma · iPhone dan iPad · Android akan datang",
+"konu": "Optik%20101%20%E2%80%93%20Hantar%20sumbangan"
+},
+"hi": {
+"tablet": "iPad पर ऑप्टिशियनरी 101",
+"hap": "ई-बुक",
+"icinde": "Vizus के अंदर",
+"giris": "ऑप्टिशियनों और विद्यार्थियों के लिए एक व्यावहारिक मार्गदर्शिका। दुकान पर लगभग दस साल के अनुभव से निकली; Vizus टूल्स के साथ मिलकर काम करती है।",
+"sayi": "18 अध्याय · 7 परिशिष्ट · 18 अध्याय क्विज़ · 15 भाषाएँ",
+"oku": "अध्याय 1 मुफ़्त पढ़ें",
+"yazar": "लेखक: Optisyen Çağatay Gülümser",
+"ic_b": "किताब में क्या है?",
+"ic_t": "पेशे के पहले दिन से शिकायतों के समाधान तक, दुकान पर ज़रूरी हर विषय।",
+"ekler": "परिशिष्ट",
+"ekler_x": "काउंटर पर हाथ के पास रखने लायक तालिकाएँ, फ़ॉर्म और शब्दावली।",
+"kul_b": "पढ़ें, ख़ुद को परखें, काम में लाएँ",
+"kul": [
+[
+"आराम से पढ़ें",
+"अक्षरों का आकार बदलें, बुकमार्क और नोट जोड़ें, और जहाँ छोड़ा था वहीं से आगे पढ़ें।"
+],
+[
+"ख़ुद को परखें",
+"हर अध्याय के अंत में एक क्विज़ है। आपका परिणाम किताब में सहेजा रहता है।"
+],
+[
+"फ़ॉर्म प्रिंट करें",
+"डिलीवरी जाँच सूची और शिकायत रिकॉर्ड फ़ॉर्म शेयर या प्रिंट करें।"
+]
+],
+"kucuk": [
+[
+"23 दुकान कार्ड",
+"किताब की तालिकाएँ पूरी स्क्रीन पर, ग्राहक के पास।"
+],
+[
+"टूल्स से जुड़ी",
+"जो विषय आप पढ़ रहे हैं, उसका Vizus टूल एक टैप से खुलता है।"
+],
+[
+"ऑफ़लाइन पढ़ें",
+"पूरी किताब ऐप के अंदर है।"
+]
+],
+"ilk_b": "पहला अध्याय हमारी ओर से",
+"ilk_t": "पूरा अध्याय 1 अभी अपने ब्राउज़र में पढ़ें। ऐप डाउनलोड करने की ज़रूरत नहीं।",
+"uc_b": "क्या मुफ़्त है, क्या सशुल्क?",
+"uc_t": "एक ख़रीद से सभी 15 भाषाएँ खुल जाती हैं और एक ही Apple खाते वाले हर डिवाइस पर काम करती है।",
+"fiyat": [
+[
+"मुफ़्त",
+"US $0",
+"विषय-सूची, पूरा अध्याय 1 और हर अध्याय का पहला खंड।"
+],
+[
+"पूरी किताब",
+"US $24.99",
+"एक बार की ख़रीद, सदस्यता नहीं। App Store आपकी मुद्रा में कीमत दिखाता है।"
+],
+[
+"Vizus PRO सदस्य",
+"US $14.99",
+"वही किताब कम कीमत पर।"
+]
+],
+"kat_b": "किताब में योगदान दें",
+"kat_t": "अगर कोई जानकारी, उदाहरण या सुधार है जिसे आप देखना चाहेंगे, तो हमें लिखें। उपयुक्त योगदान आपके नाम के साथ अध्याय के अंत में जोड़े जाते हैं।",
+"kat_d": "योगदान भेजें",
+"son": "आज ही पढ़ना शुरू करें",
+"not": "नियमों वाला अध्याय उदाहरण के तौर पर तुर्किये के ढाँचे का वर्णन करता है और लिखे जाने के समय की स्थिति दर्शाता है। आँखों के स्वास्थ्य वाले अध्याय ऑप्टिशियन के नज़रिए से लिखे गए हैं; इनका कोई भी वाक्य निदान या इलाज के लिए नहीं है।",
+"alt": "मुफ़्त डाउनलोड · iPhone और iPad · Android जल्द आ रहा है",
+"konu": "%E0%A4%91%E0%A4%AA%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%A8%E0%A4%B0%E0%A5%80%20101%20%E2%80%93%20%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%BE%E0%A4%A8%20%E0%A4%AD%E0%A5%87%E0%A4%9C%E0%A5%87%E0%A4%82"
+}
+}
