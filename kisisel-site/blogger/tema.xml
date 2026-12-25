@@ -131,7 +131,7 @@ a.vr:hover{box-shadow:0 14px 30px rgba(12,40,100,.12)}
 #c_eski :is([id^=cg],.rk-wrap){--b1:#0A5FD1;--b2:#0A5FD1;--b:#0A5FD1;--blue:#0A5FD1;--ink:#132958;--fg:#132958;--t:#132958;--text:#132958;--mut:#4A5674;--m:#4A5674;--line:#CDDDF5;--l:#CDDDF5;--border:#CDDDF5;--bg:#fff;--soft:#F0F6FF;--soft2:#E2EEFE;--paper:#fff;--ok:#0f7a4a;--warn:#7a5200;--warnbg:#FFF9EA;--warnln:#F2DFAE;max-width:none;margin:0;padding:0;background:none;border-radius:0;font-family:Inter,system-ui,sans-serif}
 #c_eski :is([id^=cg],.rk-wrap) :is(h2,h3,h4):not(#x){color:var(--ink)!important;font-family:"Exo 2",Inter,sans-serif;font-weight:800;letter-spacing:-.01em}
 #c_eski :is([id^=cg],.rk-wrap) :is(input,select,button,label,summary){font-family:Inter,system-ui,sans-serif!important}
-#c_eski :is([id^=cg],.rk-wrap) a{color:#0A5FD1;text-underline-offset:3px}
+#c_eski :is([id^=cg],.rk-wrap) a:not([class]){color:#0A5FD1;text-underline-offset:3px}
 /* mavi şerit yerine sade giriş */
 #c_eski :is([id^=cg],.rk-wrap)>.hd{background:none;padding:0;margin:0 0 24px;border-radius:0}#c_eski :is([id^=cg],.rk-wrap)>.hd p,#c_eski :is([id^=cg],.rk-wrap) .lead{margin:0;padding:0;border:0;background:none;max-width:44em;font-size:clamp(17px,1.6vw,19px);font-weight:400;line-height:1.55;color:var(--mut)!important}
 #c_eski :is([id^=cg],.rk-wrap) .hero{background:none;padding:0;gap:14px;border-radius:0}#c_eski :is([id^=cg],.rk-wrap) .hero .k{display:none}#c_eski :is([id^=cg],.rk-wrap) .hero p{color:var(--mut);opacity:1;max-width:44em;font-size:clamp(17px,1.6vw,19px);line-height:1.55}
@@ -195,6 +195,9 @@ a.vr:hover{box-shadow:0 14px 30px rgba(12,40,100,.12)}
 .sfm{display:none}
 #c_eski .rk-wrap .rk-plate{max-width:min(380px,100%)}#c_eski .rk-wrap .rk-card{scroll-margin-top:92px}#c_eski #cgd .next>*{min-width:0}#c_eski #cgd .soon li{flex-wrap:wrap;gap:2px 10px}
 @media(min-width:981px) and (max-width:1200px){#c_eski :is(#cg-il,#cg-gm) .cg-card{padding:18px 16px}#c_eski :is(#cg-il,#cg-gm) .cgd2 a{padding:0 10px;font-size:14px;gap:6px}.cgd2{gap:6px}}
+/* karne, günlük, mit, renk avı */
+#c_eski .cgt .cgt-lead{max-width:44em;font-size:clamp(17px,1.6vw,19px);line-height:1.55;color:var(--mut);margin:0 0 22px}#c_eski .cgt .cgt-panel{border-radius:20px;border-color:#CDDDF5;box-shadow:none;padding:18px 20px}
+#c_eski .cgt .cgt-h{text-transform:none;letter-spacing:0;font:800 18px/1.3 "Exo 2",Inter,sans-serif;color:var(--ink)}#c_eski .cgt .cgt-btn{border-radius:14px;min-height:46px;font-family:Inter,sans-serif;font-size:15px}#c_eski .cgt .cgt-btn.y{background:#0A5FD1;border-color:#0A5FD1;color:#fff}#c_eski .cgt a.cgt-btn.b{display:inline-flex;align-items:center;min-height:50px;color:#fff;text-decoration:none}
 
 ]]></b:skin>
 <template id='cg-analytics-template'>
