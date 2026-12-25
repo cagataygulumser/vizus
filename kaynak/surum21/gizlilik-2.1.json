@@ -1,0 +1,188 @@
+{
+ "Mikrofon": {
+  "tr": {
+   "baslik": "Mikrofon",
+   "metin": "Mikrofon yalnızca Sesli Görme Testi'nde, Yazarak Konuşma'da ve notları sesle yazarken, siz başlatınca kullanılır. Ses cihazınızda işlenir, kaydedilmez ve bize gönderilmez."
+  },
+  "en": {
+   "baslik": "Microphone",
+   "metin": "The microphone is used only in the Voice Vision Test, in Talk by Typing and when you dictate notes, when you start it. Audio is processed on your device; it is not recorded or sent to us."
+  },
+  "es": {
+   "baslik": "Micrófono",
+   "metin": "El micrófono se usa solo en el Test de visión por voz, en Hablar por escrito y al dictar notas, cuando tú lo inicias. El audio se procesa en tu dispositivo; no se graba ni se nos envía."
+  },
+  "de": {
+   "baslik": "Mikrofon",
+   "metin": "Das Mikrofon wird nur im Sprach-Sehtest, in „Gespräch per Text“ und beim Diktieren von Notizen verwendet, wenn Sie es starten. Der Ton wird auf Ihrem Gerät verarbeitet; er wird weder aufgezeichnet noch an uns gesendet."
+  },
+  "pt-BR": {
+   "baslik": "Microfone",
+   "metin": "O microfone é usado só no teste de visão por voz, em Conversa por escrito e ao ditar notas, quando você inicia. O áudio é processado no seu aparelho; não é gravado nem enviado para nós."
+  },
+  "it": {
+   "baslik": "Microfono",
+   "metin": "Il microfono viene usato solo in “Test della vista a voce”, in Conversazione scritta e quando detti le note, quando lo avvii tu. L'audio viene elaborato sul tuo dispositivo; non viene registrato né inviato a noi."
+  },
+  "ar": {
+   "baslik": "الميكروفون",
+   "metin": "يُستخدم الميكروفون فقط في اختبار النظر الصوتي وفي «التحدث كتابةً» وعند إملاء الملاحظات، عندما تبدأه أنت. يُعالَج الصوت على جهازك، ولا يُسجَّل ولا يُرسَل إلينا."
+  },
+  "az": {
+   "baslik": "Mikrofon",
+   "metin": "Mikrofon yalnız Səsli Görmə Testində, Yazaraq Danışma alətində və qeydləri səslə yazanda, siz başladanda istifadə olunur. Səs cihazınızda emal edilir; qeyd olunmur və bizə göndərilmir."
+  },
+  "fr": {
+   "baslik": "Microphone",
+   "metin": "Le micro n'est utilisé que dans le test de vision vocal, dans Conversation écrite et pour dicter des notes, quand vous le lancez. L'audio est traité sur votre appareil ; il n'est ni enregistré ni envoyé."
+  },
+  "zh-Hans": {
+   "baslik": "麦克风",
+   "metin": "麦克风仅在语音视力测试、“文字交谈”和听写笔记时，由您启动后使用。音频在您的设备上处理，不会被录制，也不会发送给我们。"
+  },
+  "ja": {
+   "baslik": "マイク",
+   "metin": "マイクは、音声視力検査、「筆談」、メモの音声入力で、あなたが開始したときだけ使用します。音声は端末上で処理され、録音や当方への送信はされません。"
+  },
+  "ko": {
+   "baslik": "마이크",
+   "metin": "마이크는 음성 시력 검사, '글로 대화하기', 메모 받아쓰기에서 직접 시작할 때만 사용합니다. 음성은 기기에서 처리되며 녹음하거나 저희에게 보내지 않습니다."
+  },
+  "id": {
+   "baslik": "Mikrofon",
+   "metin": "Mikrofon hanya digunakan dalam Uji Penglihatan Suara, Bicara Lewat Tulisan, dan saat mendikte catatan, ketika Anda memulainya. Audio diproses di perangkat Anda; tidak direkam atau dikirim kepada kami."
+  },
+  "ms": {
+   "baslik": "Mikrofon",
+   "metin": "Mikrofon hanya digunakan dalam Uji Penglihatan Suara, Berbual Secara Bertulis dan semasa mengimlak nota, apabila anda memulakannya. Audio diproses pada peranti anda; tidak dirakam atau dihantar kepada kami."
+  },
+  "hi": {
+   "baslik": "माइक्रोफ़ोन",
+   "metin": "माइक्रोफ़ोन केवल आवाज़ दृष्टि परीक्षण, \"लिखकर बातचीत\" और नोट बोलकर लिखने में, आपके शुरू करने पर ही इस्तेमाल होता है। ऑडियो आपके डिवाइस पर संसाधित होता है; न रिकॉर्ड होता है, न हमें भेजा जाता है।"
+  }
+ },
+ "Otomatik yedek": {
+  "tr": {
+   "baslik": "Otomatik yedek",
+   "metin": "Otomatik yedek kapalı gelir; yalnızca siz açarsanız çalışır. Açıkken seçtiğiniz bölümler parolanızla şifrelenip günde bir kez seçtiğiniz yere yazılır. iCloud Drive'ı seçerseniz müşteri ve hasta kayıtları ile kaydettiğiniz test sonuçları yedeğe girmez. iCloud Drive ya da Google Drive gibi bir yer seçerseniz dosya o hizmetin sunucularında, belki yurt dışında saklanır ve o hizmetin kuralları geçerli olur. Dosya bize gönderilmez; parolanızı bilmeyiz ve saklamayız. Otomatik yedeği kapatmak yazılmış dosyaları silmez; onları siz silersiniz."
+  },
+  "en": {
+   "baslik": "Automatic backup",
+   "metin": "Automatic backup is off by default and runs only if you turn it on. While it is on, the sections you choose are encrypted with your password and written once a day to the location you choose. If you choose iCloud Drive, customer and patient records and your saved test results are not included in the backup. If you choose a location such as iCloud Drive or Google Drive, the file is stored on that service’s servers, possibly abroad, and that service’s rules apply. The file is not sent to us; we do not know or store your password. Turning automatic backup off does not delete files already written; you delete those yourself."
+  },
+  "es": {
+   "baslik": "Copia automática",
+   "metin": "La copia de seguridad automática viene desactivada y solo funciona si usted la activa. Mientras está activada, las secciones que elija se cifran con su contraseña y se guardan una vez al día en el lugar que elija. Si elige iCloud Drive, los registros de clientes y pacientes y sus resultados de pruebas guardados no entran en la copia. Si elige un lugar como iCloud Drive o Google Drive, el archivo se guarda en los servidores de ese servicio, posiblemente en el extranjero, y se aplican sus normas. El archivo no se nos envía; no conocemos ni guardamos su contraseña. Al desactivar la copia automática no se borran los archivos ya guardados; debe borrarlos usted."
+  },
+  "de": {
+   "baslik": "Automatisches Backup",
+   "metin": "Die automatische Sicherung ist zunächst ausgeschaltet und läuft nur, wenn Sie sie einschalten. Solange sie eingeschaltet ist, werden die gewählten Bereiche mit Ihrem Passwort verschlüsselt und einmal täglich am gewählten Ort gespeichert. Wählen Sie iCloud Drive, sind Kunden- und Patientendaten sowie gespeicherte Testergebnisse nicht in der Sicherung enthalten. Wählen Sie einen Ort wie iCloud Drive oder Google Drive, liegt die Datei auf den Servern dieses Dienstes, möglicherweise im Ausland, und es gelten dessen Regeln. Die Datei wird nicht an uns gesendet; wir kennen und speichern Ihr Passwort nicht. Beim Ausschalten werden bereits gespeicherte Dateien nicht gelöscht; diese löschen Sie selbst."
+  },
+  "pt-BR": {
+   "baslik": "Backup automático",
+   "metin": "O backup automático vem desativado e só funciona se você ativá-lo. Enquanto estiver ativado, as seções que você escolher são criptografadas com a sua senha e gravadas uma vez por dia no local que você escolher. Se escolher o iCloud Drive, os registros de clientes e pacientes e os resultados de testes salvos não entram no backup. Se escolher um local como o iCloud Drive ou o Google Drive, o arquivo fica nos servidores desse serviço, possivelmente no exterior, e valem as regras dele. O arquivo não é enviado a nós; não conhecemos nem guardamos a sua senha. Desativar o backup automático não apaga os arquivos já gravados; você mesmo os apaga."
+  },
+  "it": {
+   "baslik": "Backup automatico",
+   "metin": "Il backup automatico è disattivato all’inizio e funziona solo se lo attivate. Quando è attivo, le sezioni scelte vengono cifrate con la vostra password e salvate una volta al giorno nella posizione scelta. Se scegliete iCloud Drive, i dati di clienti e pazienti e i risultati dei test salvati non rientrano nel backup. Se scegliete una posizione come iCloud Drive o Google Drive, il file si trova sui server di quel servizio, eventualmente all’estero, e valgono le sue regole. Il file non viene inviato a noi; non conosciamo né conserviamo la vostra password. Disattivare il backup automatico non elimina i file già salvati; dovete eliminarli voi."
+  },
+  "ar": {
+   "baslik": "نسخ احتياطي تلقائي",
+   "metin": "النسخ الاحتياطي التلقائي متوقف في البداية ولا يعمل إلا إذا شغّلته أنت. عند تشغيله تُشفَّر الأقسام التي تختارها بكلمة مرورك وتُحفظ مرة واحدة يوميًا في المكان الذي تختاره. إذا اخترت iCloud Drive، فلا تدخل في النسخة سجلات العملاء والمرضى ولا نتائج الاختبارات المحفوظة. إذا اخترت مكانًا مثل iCloud Drive أو Google Drive، فسيُحفظ الملف على خوادم تلك الخدمة، وربما خارج بلدك، وتسري عليه قواعدها. لا يُرسل الملف إلينا، ولا نعرف كلمة مرورك ولا نحتفظ بها. إيقاف النسخ التلقائي لا يحذف الملفات المحفوظة سابقًا، بل تحذفها أنت."
+  },
+  "az": {
+   "baslik": "Avtomatik ehtiyat nüsxə",
+   "metin": "Avtomatik ehtiyat nüsxə əvvəlcə söndürülüb və yalnız siz aktiv etsəniz işləyir. Aktiv olduqda seçdiyiniz bölmələr parolunuzla şifrələnir və gündə bir dəfə seçdiyiniz yerə yazılır. iCloud Drive seçsəniz, müştəri və pasiyent qeydləri ilə saxladığınız test nəticələri ehtiyat nüsxəyə düşmür. iCloud Drive və ya Google Drive kimi bir yer seçsəniz, fayl həmin xidmətin serverlərində, ola bilsin, xaricdə saxlanılır və həmin xidmətin qaydaları keçərlidir. Fayl bizə göndərilmir; parolunuzu bilmirik və saxlamırıq. Avtomatik ehtiyat nüsxəni söndürmək yazılmış faylları silmir; onları özünüz silirsiniz."
+  },
+  "fr": {
+   "baslik": "Sauvegarde automatique",
+   "metin": "La sauvegarde automatique est désactivée au départ et ne fonctionne que si vous l’activez. Lorsqu’elle est active, les sections choisies sont chiffrées avec votre mot de passe et enregistrées une fois par jour à l’emplacement choisi. Si vous choisissez iCloud Drive, les données des clients et des patients ainsi que vos résultats de tests enregistrés ne sont pas inclus dans la sauvegarde. Si vous choisissez un emplacement comme iCloud Drive ou Google Drive, le fichier se trouve sur les serveurs de ce service, éventuellement à l’étranger, et ses règles s’appliquent. Le fichier ne nous est pas envoyé ; nous ne connaissons ni ne conservons votre mot de passe. Désactiver la sauvegarde automatique ne supprime pas les fichiers déjà enregistrés ; c’est à vous de les supprimer."
+  },
+  "zh-Hans": {
+   "baslik": "自动备份",
+   "metin": "自动备份默认关闭，只有您开启后才会运行。开启后，您选择的部分会用您的密码加密，每天一次写入您选择的位置。如果您选择 iCloud Drive，顾客和患者记录以及您保存的测试结果不会包含在备份中。如果您选择 iCloud Drive 或 Google Drive 等位置，文件会保存在该服务的服务器上，可能位于境外，并适用该服务的规则。文件不会发送给我们；我们不知道也不保存您的密码。关闭自动备份不会删除已写入的文件，这些文件需由您自行删除。"
+  },
+  "ja": {
+   "baslik": "自動バックアップ",
+   "metin": "自動バックアップは初期設定ではオフで、ご自身でオンにした場合のみ動作します。オンの間、選んだ項目はパスワードで暗号化され、1日1回、選んだ場所に保存されます。iCloud Driveを選ぶと、顧客と患者の記録と保存した検査結果はバックアップに含まれません。iCloud DriveやGoogle Driveなどを選ぶと、ファイルはそのサービスのサーバー（国外の場合もあります）に保存され、そのサービスの規則が適用されます。ファイルが当方に送信されることはなく、パスワードを当方が知ることも保存することもありません。自動バックアップをオフにしても、保存済みのファイルは削除されません。ご自身で削除してください。"
+  },
+  "ko": {
+   "baslik": "자동 백업",
+   "metin": "자동 백업은 기본적으로 꺼져 있으며 직접 켠 경우에만 작동합니다. 켜져 있는 동안 선택한 항목은 비밀번호로 암호화되어 하루에 한 번 선택한 위치에 저장됩니다. iCloud Drive를 선택하면 고객 및 환자 기록과 저장한 검사 결과는 백업에 포함되지 않습니다. iCloud Drive나 Google Drive 같은 위치를 선택하면 파일은 해당 서비스의 서버(해외일 수 있음)에 저장되며 그 서비스의 규정이 적용됩니다. 파일은 저희에게 전송되지 않으며, 저희는 비밀번호를 알지도 저장하지도 않습니다. 자동 백업을 꺼도 이미 저장된 파일은 삭제되지 않으므로 직접 삭제해야 합니다."
+  },
+  "id": {
+   "baslik": "Cadangan otomatis",
+   "metin": "Cadangan otomatis nonaktif pada awalnya dan hanya berjalan jika Anda mengaktifkannya. Saat aktif, bagian yang Anda pilih dienkripsi dengan kata sandi Anda dan disimpan sekali sehari di lokasi yang Anda pilih. Jika Anda memilih iCloud Drive, catatan pelanggan dan pasien serta hasil tes yang disimpan tidak masuk cadangan. Jika Anda memilih lokasi seperti iCloud Drive atau Google Drive, file disimpan di server layanan tersebut, mungkin di luar negeri, dan aturan layanan itu berlaku. File tidak dikirim kepada kami; kami tidak mengetahui atau menyimpan kata sandi Anda. Menonaktifkan cadangan otomatis tidak menghapus file yang sudah disimpan; Anda sendiri yang menghapusnya."
+  },
+  "ms": {
+   "baslik": "Sandaran automatik",
+   "metin": "Sandaran automatik dimatikan pada mulanya dan hanya berjalan jika anda menghidupkannya. Semasa dihidupkan, bahagian yang anda pilih disulitkan dengan kata laluan anda dan disimpan sekali sehari di lokasi yang anda pilih. Jika anda memilih iCloud Drive, rekod pelanggan dan pesakit serta keputusan ujian yang disimpan tidak dimasukkan dalam sandaran. Jika anda memilih lokasi seperti iCloud Drive atau Google Drive, fail disimpan pada pelayan perkhidmatan itu, mungkin di luar negara, dan peraturan perkhidmatan itu terpakai. Fail tidak dihantar kepada kami; kami tidak mengetahui atau menyimpan kata laluan anda. Mematikan sandaran automatik tidak memadamkan fail yang telah disimpan; anda sendiri yang memadamkannya."
+  },
+  "hi": {
+   "baslik": "स्वचालित बैकअप",
+   "metin": "स्वचालित बैकअप शुरू में बंद रहता है और केवल तभी चलता है जब आप इसे चालू करें। चालू रहने पर आपके चुने हिस्से आपके पासवर्ड से एन्क्रिप्ट होकर दिन में एक बार आपकी चुनी हुई जगह पर सहेजे जाते हैं। यदि आप iCloud Drive चुनते हैं, तो ग्राहक और मरीज़ के रिकॉर्ड और आपके सहेजे परीक्षण परिणाम बैकअप में शामिल नहीं होते। यदि आप iCloud Drive या Google Drive जैसी जगह चुनते हैं, तो फ़ाइल उस सेवा के सर्वर पर, संभवतः विदेश में, रहती है और उस सेवा के नियम लागू होते हैं। फ़ाइल हमें नहीं भेजी जाती; हम आपका पासवर्ड न जानते हैं, न सहेजते हैं। स्वचालित बैकअप बंद करने से पहले से सहेजी गई फ़ाइलें नहीं मिटतीं; उन्हें आप स्वयं मिटाते हैं।"
+  }
+ },
+ "Bildirimler": {
+  "tr": {
+   "baslik": "Bildirimler",
+   "metin": "Önemli gün, günlük bilgi, teslim ve kontrol hatırlatmaları ile ekran molası cihazınızda zamanlanır; bunun için sunucuya bilgi gönderilmez. İstediğiniz an kapatabilirsiniz."
+  },
+  "en": {
+   "baslik": "Notifications",
+   "metin": "Awareness day, daily tip, delivery and check-up reminders and the screen break are scheduled on your device; no information is sent to a server for this. You can turn them off at any time."
+  },
+  "es": {
+   "baslik": "Notificaciones",
+   "metin": "Los avisos de días señalados, información diaria, entregas y revisiones y la pausa de pantalla se programan en tu dispositivo; para ello no se envía información a ningún servidor. Puedes desactivarlos cuando quieras."
+  },
+  "de": {
+   "baslik": "Mitteilungen",
+   "metin": "Erinnerungen an Aktionstage, tägliche Informationen, Abholungen und Kontrollen sowie die Bildschirmpause werden auf Ihrem Gerät geplant; dafür werden keine Daten an einen Server gesendet. Sie können sie jederzeit ausschalten."
+  },
+  "pt-BR": {
+   "baslik": "Notificações",
+   "metin": "Os lembretes de datas importantes, informação diária, entregas e consultas de controle e a pausa de tela são programados no seu aparelho; nenhuma informação é enviada a um servidor para isso. Você pode desativá-los quando quiser."
+  },
+  "it": {
+   "baslik": "Notifiche",
+   "metin": "I promemoria per giornate importanti, informazioni quotidiane, consegne e controlli e la pausa dallo schermo sono programmati sul tuo dispositivo; per questo non viene inviata alcuna informazione a un server. Puoi disattivarli in qualsiasi momento."
+  },
+  "ar": {
+   "baslik": "الإشعارات",
+   "metin": "تُجدوَل تذكيرات الأيام المهمة والمعلومة اليومية والتسليم والمراجعة واستراحة الشاشة على جهازك، ولا تُرسل أي معلومات إلى خادم لهذا الغرض. يمكنك إيقافها متى شئت."
+  },
+  "az": {
+   "baslik": "Bildirişlər",
+   "metin": "Əlamətdar gün, günün məlumatı, təhvil və yoxlama xatırlatmaları ilə ekran fasiləsi cihazınızda planlaşdırılır; bunun üçün serverə məlumat göndərilmir. İstədiyiniz vaxt söndürə bilərsiniz."
+  },
+  "fr": {
+   "baslik": "Notifications",
+   "metin": "Les rappels de journées importantes, d'information quotidienne, de livraison et de contrôle, ainsi que la pause écran, sont programmés sur votre appareil ; aucune information n'est envoyée à un serveur pour cela. Vous pouvez les désactiver à tout moment."
+  },
+  "zh-Hans": {
+   "baslik": "通知",
+   "metin": "重要日子、每日知识、取件和复查提醒以及屏幕休息均在您的设备上安排；不会为此向服务器发送信息。您可以随时关闭。"
+  },
+  "ja": {
+   "baslik": "通知",
+   "metin": "記念日、毎日の豆知識、お渡しと定期検査のリマインダー、画面休憩は端末上で設定され、そのためにサーバーへ情報を送ることはありません。いつでもオフにできます。"
+  },
+  "ko": {
+   "baslik": "알림",
+   "metin": "주요 기념일, 오늘의 정보, 수령 및 검진 알림과 화면 휴식은 기기에서 예약되며, 이를 위해 서버로 정보를 보내지 않습니다. 언제든지 끌 수 있습니다."
+  },
+  "id": {
+   "baslik": "Notifikasi",
+   "metin": "Pengingat hari penting, informasi harian, pengambilan, dan pemeriksaan ulang serta jeda layar dijadwalkan di perangkat Anda; tidak ada informasi yang dikirim ke server untuk ini. Anda dapat mematikannya kapan saja."
+  },
+  "ms": {
+   "baslik": "Pemberitahuan",
+   "metin": "Peringatan hari penting, maklumat harian, pengambilan dan pemeriksaan semula serta rehat skrin dijadualkan pada peranti anda; tiada maklumat dihantar ke pelayan untuk tujuan ini. Anda boleh mematikannya pada bila-bila masa."
+  },
+  "hi": {
+   "baslik": "सूचनाएँ",
+   "metin": "महत्वपूर्ण दिन, दैनिक जानकारी, डिलीवरी और जाँच के रिमाइंडर तथा स्क्रीन विराम आपके डिवाइस पर निर्धारित होते हैं; इसके लिए किसी सर्वर को जानकारी नहीं भेजी जाती। आप इन्हें कभी भी बंद कर सकते हैं।"
+  }
+ }
+}
