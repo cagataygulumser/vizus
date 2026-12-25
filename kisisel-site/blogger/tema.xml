@@ -79,6 +79,9 @@ a.vzl{display:inline-flex;align-items:center;gap:7px}.vzl svg{width:20px;height:
 .vo .bagla{color:#fff}
 @media(max-height:480px){.vo{width:min(calc(100vw - 32px),calc((100dvh - 76px)*var(--o)))}.vo .bagla{display:none}.vo .vob button{min-height:40px}.vo .voi{gap:8px}.vo.dik .vob b{display:none}}
 
+/* fırlayan öğe telefonda sayfayı bir an genişletmesin */
+body{overflow-x:clip}
+
 ]]></b:skin>
 <template id='cg-analytics-template'>
 <!-- Google tag (gtag.js) -->
