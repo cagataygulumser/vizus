@@ -65,6 +65,20 @@ a.vzl{display:inline-flex;align-items:center;gap:7px}.vzl svg{width:20px;height:
 @media(max-width:640px){.acilis .sh{margin-bottom:14px}}
 @media(prefers-reduced-motion:reduce){.sh .og,.sh .og img{animation:none}}
 
+/* site içi video oynatıcı */
+.vok{overflow:hidden}
+.vo{border:0;padding:0;margin:auto;background:none;max-width:none;max-height:none;--o:1.7778;width:min(1040px,calc(100vw - 32px),calc((100vh - 150px)*var(--o)));width:min(1040px,calc(100vw - 32px),calc((100dvh - 150px)*var(--o)));overflow:visible}
+.vo.dik{--o:.5625}
+.vo::backdrop{background:rgba(6,18,54,.94)}
+.vo .voi{display:grid;gap:12px;justify-items:start}
+.vo .vob{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%}
+.vo .vob b{color:#fff;font:700 17px/1.3 "Exo 2",Inter,sans-serif;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vo .vob button{flex:none;min-height:44px}
+.vo .vof{width:100%;aspect-ratio:var(--o);border-radius:18px;overflow:hidden;background:#000}
+.vo iframe{display:block;width:100%;height:100%;border:0}
+.vo .bagla{color:#fff}
+@media(max-height:480px){.vo{width:min(calc(100vw - 32px),calc((100dvh - 76px)*var(--o)))}.vo .bagla{display:none}.vo .vob button{min-height:40px}.vo .voi{gap:8px}.vo.dik .vob b{display:none}}
+
 ]]></b:skin>
 <template id='cg-analytics-template'>
 <!-- Google tag (gtag.js) -->
@@ -193,6 +207,12 @@ const P=location.pathname;
 // menü
 const kapa=o=>{$('nv').classList.toggle('on',o);$('ac').setAttribute('aria-expanded',o)};$('ac').onclick=()=>kapa(!$('nv').classList.contains('on'));
 document.querySelectorAll('#c_nv a').forEach(a=>{const h=a.getAttribute('href');if(h==P||h=='/search'&&/^\/(search|\d{4}\/)/.test(P))a.setAttribute('aria-current','page')});
+// video kartları YouTube'a gitmez, sayfanın üstünde açılır
+const vo=document.createElement('dialog');vo.className='vo';vo.innerHTML='<div class="voi"><div class="vob"><b></b><button type="button" class="dg iki">Kapat</button></div><div class="vof"></div><a class="bagla" target="_blank" rel="noopener">YouTube\'da izleyin</a></div>';
+if(vo.showModal){document.body.append(vo);const kp=()=>vo.close();vo.querySelector('button').onclick=kp;vo.onclick=e=>{if(e.target==vo)kp()};vo.onclose=()=>{vo.querySelector('.vof').textContent='';document.documentElement.classList.remove('vok')};
+document.addEventListener('click',e=>{if(e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const a=e.target.closest('.sh a,a.vd,a.ks');const m=a&&a.href.match(/youtube\.com\/(watch\?v=|shorts\/)([\w-]{11})/);if(!m)return;e.preventDefault();
+const ad=(a.querySelector('.bi b,:scope>b')||{}).textContent||(a.getAttribute('aria-label')||'Video').replace(/^(Kısa video|Video): /,''),f=document.createElement('iframe');f.title=ad;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube-nocookie.com/embed/'+m[2]+'?autoplay=1&playsinline=1&rel=0&hl=tr';
+vo.classList.toggle('dik',m[1]=='shorts/');vo.querySelector('b').textContent=ad;vo.querySelector('.bagla').href=a.href;vo.querySelector('.vof').replaceChildren(f);document.documentElement.classList.add('vok');vo.showModal()})}
 // ana sayfa
 if($('son')){
 // kanalın son videoları: altı saatte bir yenilenen liste; gelmezse sayfadaki liste kalır
