@@ -1,0 +1,4 @@
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path');
+const sv=http.createServer((q,s)=>{const f=path.join(__dirname,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{s.writeHead(e?404:200,{'content-type':f.endsWith('.js')?'text/javascript':'text/html;charset=utf-8'});s.end(d)})}).listen(8140,async()=>{
+const b=await chromium.launch({args:['--use-gl=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage();p.on('pageerror',e=>console.log(e.message));p.on('console',m=>m.type()=='error'&&console.log(m.text()));await p.goto('http://127.0.0.1:8140/oge.html');await p.waitForFunction('window.hazir',{timeout:20000});
+for(const a of(process.argv[2]||'gozluk,goz,lens,kap,gunes').split(','))fs.writeFileSync(a+'.png',Buffer.from((await p.evaluate(a=>ciz(a),a)).split(',')[1],'base64'));await b.close();sv.close()})
