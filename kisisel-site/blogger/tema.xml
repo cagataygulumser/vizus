@@ -193,6 +193,8 @@ a.vr:hover{box-shadow:0 14px 30px rgba(12,40,100,.12)}
 #c_eski #cgd :is(.card-next,.month,.note){border-radius:20px;border-color:#CDDDF5;box-shadow:none}#c_eski #cgd .card-next{padding:20px 22px}#c_eski #cgd .card-next .k{text-transform:none;letter-spacing:0;font-size:14.5px}#c_eski #cgd :is(.nt,.count b){font-family:"Exo 2",Inter,sans-serif;font-weight:800}#c_eski #cgd .soon li{border-bottom:1px solid #E2EBF8;font-size:15px}
 #c_eski #cgd .chip{min-height:44px;padding:0 17px;font:600 15px Inter,sans-serif;border-color:#C3D5F0!important}#c_eski #cgd .legend,#c_eski #cgd .hint,#c_eski #cgd .item p,#c_eski #cgd .item .sub{font-size:14px}#c_eski #cgd .mh{font:800 17px "Exo 2",Inter,sans-serif;padding:11px 16px}#c_eski #cgd .item{padding:11px 14px;border-left-width:3px}#c_eski #cgd .item .it{font-size:15.5px}#c_eski #cgd .item.past{opacity:.72}
 .sfm{display:none}
+#c_eski .rk-wrap .rk-plate{max-width:min(380px,100%)}#c_eski .rk-wrap .rk-card{scroll-margin-top:92px}#c_eski #cgd .next>*{min-width:0}#c_eski #cgd .soon li{flex-wrap:wrap;gap:2px 10px}
+@media(min-width:981px) and (max-width:1200px){#c_eski :is(#cg-il,#cg-gm) .cg-card{padding:18px 16px}#c_eski :is(#cg-il,#cg-gm) .cgd2 a{padding:0 10px;font-size:14px;gap:6px}.cgd2{gap:6px}}
 
 ]]></b:skin>
 <template id='cg-analytics-template'>
