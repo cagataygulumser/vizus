@@ -1,0 +1,406 @@
+<div class="rk-wrap" id="rk-wrap">
+<style>
+.rk-wrap{--blue:#004aad;--blue2:#2f86ff;--ink:#243247;--muted:#5f6b7d;--line:#dce3ec;--v:#0a5fd1;--vy:#132958;--vs:#4a5674;--vc:#cdddf5;--vz:#f0f6ff;--vm:#e2eefe;max-width:860px;margin:auto;color:var(--ink);font:17px/1.72 Arial,Helvetica,sans-serif}
+.rk-wrap *{box-sizing:border-box}
+.rk-wrap h2{color:var(--blue);font-size:1.35em;margin:34px 0 10px;line-height:1.3}
+.rk-wrap h3{font-size:1.08em;margin:22px 0 6px;color:var(--ink)}
+.rk-wrap p{margin:0 0 14px}
+.rk-wrap a{color:var(--blue);font-weight:700}
+.rk-lead{font-size:1.12em;font-weight:600;border-left:5px solid var(--blue);padding:14px 18px;background:#f3f7ff;border-radius:8px;margin:0 0 18px}
+.rk-app{background:linear-gradient(180deg,#fff,#f0f6ff 55%,#e3edfe);border:1px solid var(--vc);border-radius:24px;padding:18px;margin:0 0 22px;color:var(--vy)}
+.rk-app button{font-family:inherit;-webkit-tap-highlight-color:transparent}
+.rk-kart{background:#fff;border:1px solid var(--vc);border-radius:22px;padding:14px}
+.rk-giris{display:flex;align-items:center;gap:16px}
+.rk-giris img{width:84px;height:84px;border-radius:50%;flex:none;display:block}
+.rk-wrap .rk-giris h2{margin:0;font-size:1.3em;color:var(--vy)!important;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.rk-rozet{font-size:11px;font-weight:800;letter-spacing:.5px;color:var(--v);background:var(--vm);border-radius:999px;padding:3px 9px;line-height:1.4}
+.rk-wrap .rk-giris p{margin:2px 0 0;color:var(--vs);font-size:.92em;line-height:1.45}
+.rk-serit{display:flex;gap:10px;align-items:flex-start;background:#fff8e6;border:1px solid #f0d998;border-radius:16px;padding:11px 14px;margin:12px 0;font-size:.9em;line-height:1.5;color:#5a4300}
+.rk-serit svg{flex:none;margin-top:2px}
+.rk-nasil{border:1px solid var(--vc);border-radius:16px;background:#fff;margin:0 0 12px;padding:0 14px}
+.rk-nasil summary{cursor:pointer;font-weight:700;color:var(--v);padding:11px 0;text-align:center;list-style:none}
+.rk-nasil summary::-webkit-details-marker{display:none}
+.rk-nasil dl{margin:0;padding:0 0 10px}
+.rk-nasil dt{font-weight:800;color:var(--v);font-size:.92em;margin-top:8px}
+.rk-nasil dd{margin:0;font-size:.92em;line-height:1.5;color:var(--vy)}
+.rk-wrap .rk-ana{display:block;width:100%;border:0;border-radius:14px;background:var(--v);color:#fff!important;font-weight:700;font-size:1.05em;padding:14px 20px;cursor:pointer;transition:opacity .12s,transform .12s}
+.rk-ana:hover{opacity:.92}
+.rk-ana:active{transform:scale(.98)}
+.rk-wrap .rk-not{font-size:12.5px;line-height:1.5;color:var(--vs);margin:12px 2px 0}
+.rk-ust{display:flex;align-items:center;gap:12px;height:44px;padding:0 2px}
+.rk-vazgec{border:0;background:none;color:var(--v);font-weight:600;font-size:14.5px;cursor:pointer;padding:8px 4px;display:flex;align-items:center;gap:5px}
+.rk-cubuk{flex:1;height:5px;background:#dfe8f7;border-radius:999px;overflow:hidden}
+.rk-cubuk i{display:block;height:100%;width:0;background:var(--v);border-radius:999px;transition:width .25s}
+.rk-sayac{font-weight:700;font-size:14.5px;color:var(--vs);font-variant-numeric:tabular-nums}
+.rk-sahne{display:flex;flex-direction:column;align-items:center;gap:12px}
+.rk-plaka{width:min(100%,460px);aspect-ratio:1;border-radius:50%;overflow:hidden;background:#f7f5ee;flex:none}
+.rk-plaka img{display:block;width:100%;height:100%;transition:opacity .2s}
+.rk-yanit{width:100%;max-width:440px;display:flex;flex-direction:column;gap:9px;padding:12px}
+.rk-etiket{text-align:center;font-size:13px;font-weight:600;color:var(--vs);line-height:1.3}
+.rk-girilen{height:50px;border-radius:14px;background:var(--vz);display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;color:var(--vy);font-variant-numeric:tabular-nums;line-height:1}
+.rk-girilen.bos{color:#a9b4cc}
+.rk-tuslar{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.rk-wrap .rk-tus{height:44px;border:1px solid var(--vc);border-radius:14px;background:var(--vz);color:var(--vy)!important;font-size:22px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .12s,opacity .12s;padding:0;touch-action:manipulation}
+.rk-tus:active{transform:scale(.97);opacity:.6}
+.rk-wrap .rk-tus.yazi{font-size:16px}
+.rk-wrap .rk-tus.tamam{background:var(--v);border-color:var(--v);color:#fff!important}
+.rk-tus:disabled{opacity:.4;cursor:default}
+.rk-wrap .rk-yok{height:42px;border:1px solid var(--vc);border-radius:14px;background:#fff;color:var(--vs)!important;font-size:15px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;touch-action:manipulation}
+.rk-yok:active{opacity:.6}
+.rk-sonuc{display:flex;flex-direction:column;gap:14px}
+.rk-wrap .rk-sonuc h3{margin:0 0 6px;font-size:16px;color:var(--vy)}
+.rk-satir{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--vy);padding:2px 0}
+.rk-satir b{font-size:17px;font-weight:800;font-variant-numeric:tabular-nums}
+.rk-wrap .rk-yorum{font-size:14.5px;line-height:1.55;color:var(--vy);margin:6px 0 0}
+.rk-liste{list-style:none;margin:0;padding:0}
+.rk-liste li{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--vy);padding:5px 0;line-height:1.3}
+.rk-liste li span{flex:1}
+.rk-liste li b{font-weight:600;font-variant-numeric:tabular-nums}
+.rk-liste svg{flex:none}
+.rk-dugmeler{display:flex;flex-wrap:wrap;gap:10px}
+.rk-wrap .rk-ikinci{border:1px solid var(--vc);background:#fff;color:var(--v)!important;border-radius:12px;padding:10px 18px;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.rk-wrap .rk-ikinci.dolu{background:var(--blue2);border-color:var(--blue2);color:#fff!important}
+.rk-wrap .rk-kaynak{font-size:12px;line-height:1.5;color:var(--vs);margin:0}
+.rk-wrap .rk-sonuc .rk-not{margin:0}
+.rk-vizus{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px;padding:16px}
+.rk-vizus div{flex:1 1 240px;line-height:1.45}
+.rk-vizus b{display:block;font-size:16px;color:var(--vy)}
+.rk-vizus span{font-size:13.5px;color:var(--vs)}
+.rk-wrap .rk-magaza{display:inline-flex;align-items:center;gap:8px;background:var(--v);color:#fff!important;border-radius:12px;padding:11px 18px;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap}
+@media(min-width:700px){
+.rk-sahne{flex-direction:row;align-items:center;justify-content:center;gap:24px}
+.rk-plaka{width:min(460px,calc(100% - 364px))}
+.rk-yanit{width:340px;flex:none}
+}
+@media(min-width:700px) and (max-height:520px){
+.rk-plaka{width:min(460px,calc(100% - 364px),calc(100vh - 80px))}
+.rk-wrap .rk-tus{height:36px}
+.rk-girilen{height:40px;font-size:26px}
+.rk-wrap .rk-yok{height:36px}
+.rk-yanit{gap:7px;padding:10px}
+}
+.rk-box{padding:16px 18px;margin:22px 0;border-radius:10px;background:#eef5ff;border:1px solid #c9dcff}
+.rk-warn{background:#fff8e8;border-color:#f1d28a}
+.rk-table{width:100%;border-collapse:collapse;margin:10px 0 20px;font-size:.95em}
+.rk-table th,.rk-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.rk-table th{background:#f3f7ff;color:var(--blue)}
+.rk-faq details{border:1px solid var(--line);border-radius:10px;padding:0 16px;margin:0 0 10px;background:#fff}
+.rk-faq summary{cursor:pointer;font-weight:700;padding:13px 0;color:var(--blue);list-style:none}
+.rk-faq summary::-webkit-details-marker{display:none}
+.rk-faq summary::before{content:"+";display:inline-block;width:22px;font-size:1.2em;color:var(--blue2)}
+.rk-faq details[open] summary::before{content:"\2013 "}
+.rk-faq p{padding:0 0 12px 22px;margin:0}
+.rk-list{padding-left:22px;margin:0 0 14px}
+.rk-list li{margin:0 0 6px}
+@media(max-width:600px){.rk-wrap{font-size:16px}.rk-app{padding:12px;border-radius:20px}.rk-lead,.rk-box{padding:13px 14px}.rk-giris img{width:64px;height:64px}.rk-table{font-size:.86em}.rk-table th,.rk-table td{padding:7px 8px}}
+</style>
+
+<p class="rk-lead">Kırmızı ile yeşili karıştırdığınızı söyleyen oldu mu? :) Bu ücretsiz renk körlüğü testi, gerçek Ishihara plakalarından yedisiyle kırmızı-yeşil renk görmenizi yaklaşık bir dakikada tarar. Vizus uygulamasındaki Ishihara Testi ile aynıdır.</p>
+
+<div class="rk-app" id="rk-app">
+  <div id="rk-menu">
+    <div class="rk-kart rk-giris">
+      <img alt="" height="84" src="https://cdn.jsdelivr.net/gh/cagataygulumser/vizus@b0324289a179f5ee9c029b9cb230481249846d43/img/kisisel/renk/ishihara-4.webp" width="84" />
+      <div>
+        <h2>Ishihara Testi <span class="rk-rozet">7 PLAKA</span></h2>
+        <p>Gerçek Ishihara plakalarıyla kırmızı-yeşil tarama: 7 plaka, bir dakika. Vizus uygulamasındaki testle aynıdır.</p>
+      </div>
+    </div>
+    <div class="rk-serit"><svg aria-hidden="true" fill="none" height="20" stroke="#b07a00" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24" width="20"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><span>Başlamadan gece modunu, mavi ışık filtresini ve renk filtrelerini kapatın, ekran parlaklığını yükseltin; ekran rengi sonucu etkiler.</span></div>
+    <details class="rk-nasil"><summary>Nasıl uygulanır?</summary>
+      <dl>
+        <dt>Ortam</dt><dd>Gün ışığına yakın, parlamasız bir ortamda uygulayın. Ekran parlaklığını yükseltin; gece modunu, otomatik renk ayarını ve renk filtrelerini kapatın.</dd>
+        <dt>Mesafe</dt><dd>Ekran gözden yaklaşık 50–75 cm uzakta ve bakışa dik olsun.</dd>
+        <dt>Gözler</dt><dd>Edinsel bozukluk şüphesinde her göz ayrı ayrı sınanır; doğuştan bozukluk taramasında iki göz birlikte bakabilir.</dd>
+        <dt>Süre</dt><dd>Her plakaya birkaç saniye içinde yanıt verilmesi beklenir; uzun süre incelemek sonucu değiştirir.</dd>
+        <dt>Sınırlar</dt><dd>Ekranların renkleri basılı test kitaplarındaki gibi standart değildir. Sonuç tarama niteliğindedir; kesin değerlendirme için standart testler ve klinik muayene gerekir.</dd>
+      </dl>
+    </details>
+    <button class="rk-ana" id="rk-basla" type="button">Teste başla</button>
+    <p class="rk-not">Tarama amaçlıdır; tanı koymaz. Ekran renkleri kalibre edilmediği için sonuçlar standart basılı testlerle birebir aynı değildir. Tıbbi cihaz değildir.</p>
+  </div>
+
+  <div id="rk-test" style="display: none;">
+    <div class="rk-ust">
+      <button class="rk-vazgec" id="rk-vazgec" type="button"><svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-width="2.4" viewBox="0 0 12 12" width="12"><path d="M1 1l10 10M11 1L1 11"></path></svg>Vazgeç</button>
+      <div class="rk-cubuk"><i id="rk-cubuk"></i></div>
+      <span class="rk-sayac" id="rk-sayac">1 / 7</span>
+    </div>
+    <div class="rk-sahne">
+      <div class="rk-plaka"><img alt="Renk plakası" height="760" id="rk-plaka" src="https://cdn.jsdelivr.net/gh/cagataygulumser/vizus@b0324289a179f5ee9c029b9cb230481249846d43/img/kisisel/renk/ishihara-1.webp" width="760" /></div>
+      <div class="rk-kart rk-yanit">
+        <div class="rk-etiket">Gördüğünüz sayı</div>
+        <div aria-live="polite" class="rk-girilen bos" id="rk-girilen">–</div>
+        <div class="rk-tuslar" id="rk-tuslar"></div>
+        <button class="rk-yok" id="rk-yok" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="18"><path d="M3 3l18 18M10.6 6.2A9.9 9.9 0 0 1 12 6c5 0 9 6 9 6a15.600000000000001 15.600000000000001 0 0 1-3.2 3.6M6.5 7.6A15.4 15.4 0 0 0 3 12s4 6 9 6a8.6 8.6 0 0 0 3.6-.8M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg>Bir şey göremiyorum</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="rk-sonuc" id="rk-sonuc" style="display: none;">
+    <div class="rk-kart">
+      <h3>Sonuç</h3>
+      <div class="rk-satir"><span>Kırmızı-yeşil</span><b id="rk-puan">0 / 6</b></div>
+      <p class="rk-yorum" id="rk-yorum"></p>
+    </div>
+    <div class="rk-kart">
+      <h3>Plakalar</h3>
+      <ul class="rk-liste" id="rk-liste"></ul>
+    </div>
+    <div class="rk-dugmeler">
+      <button class="rk-ikinci" id="rk-yinele" type="button">Yinele</button>
+      <a class="rk-ikinci dolu" href="/p/goz-testleri.html">Testlere dön</a>
+      <button class="rk-ikinci" id="rk-paylas" type="button">Sonucu paylaş</button>
+    </div>
+    <div class="rk-kart rk-vizus">
+      <div><b>Tam test ve öbür göz testleri Vizus'ta</b><span>Stilling ve şekil plakaları, D-15 renk dizme ve öbür göz testleri uygulamada.</span></div>
+      <a class="rk-magaza" href="https://apps.apple.com/app/id6839302205" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" height="20" viewBox="0 0 24 24" width="20"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.100-1.600-2.800-1.800-3.400-1.800-1.400-.1-2.800.9-3.500.9s-1.900-.8-3.100-.8c-1.600 0-3.100.9-3.900 2.400-1.700 2.900-.4 7.200 1.200 9.500.8 1.200 1.700 2.400 3 2.400 1.200 0 1.700-.8 3.100-.8s1.900.8 3.100.8c1.300 0 2.100-1.200 2.900-2.300.9-1.300 1.300-2.600 1.300-2.700 0 0-2.700-1-2.700-4.100zM14.100 5.900c.6-.8 1.100-1.900 1-3-.9 0-2.100.6-2.800 1.400-.6.7-1.100 1.800-1 2.900 1.100.1 2.100-.5 2.800-1.300z"></path></svg>App Store'da aç</a>
+    </div>
+    <p class="rk-kaynak" id="rk-paylas-not"></p>
+    <p class="rk-kaynak">Plakalar: Shinobu Ishihara (1917), kamu malı. 2, 3, 4, 5 ve 6. plaka fotoğrafları: Science Museum, Londra / Wellcome Collection, <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" rel="noopener license" target="_blank">CC BY 4.0</a>. Kaynak: Wikimedia Commons.</p>
+    <p class="rk-not">Tarama amaçlıdır; tanı koymaz. Ekran renkleri kalibre edilmediği için sonuçlar standart basılı testlerle birebir aynı değildir. Tıbbi cihaz değildir.</p>
+  </div>
+</div>
+
+<div class="rk-box rk-warn"><strong>Önemli sınır</strong><br />Bu sayfa bir tarama aracıdır, tıbbi tanı koymaz. Ekran, parlaklık ve renk ayarları sonucu etkiler. Kuşku duyuyorsanız veya sürücü belgesi, meslek seçimi gibi resmî bir gereklilik söz konusuysa, kesin değerlendirme için bir göz hekimine başvurun.</div>
+
+<h2>Renk körlüğü nedir?</h2>
+<p>Aslında "renk körlüğü" biraz yanıltıcı bir isim. Renk körü dediğimiz insanların büyük çoğunluğu dünyayı siyah-beyaz görmez; sadece bazı renkleri birbirinden ayırt etmekte zorlanır. Tıpta bunun adı <strong>renk görme bozukluğu</strong> ya da halk arasında <strong>daltonizm</strong>.</p>
+<p>Gözünüzü bir kameraya benzetelim. Retinada, yani gözün arka duvarındaki görüntü sensöründe, renkleri algılayan üç tip <strong>koni hücresi</strong> var: biri kırmızı dalga boylarına, biri yeşile, biri de maviye daha duyarlı. Beyin bu üç sensörden gelen sinyalleri harmanlayarak milyonlarca rengi oluşturur. Bu sensörlerden biri eksikse ya da "yanlış kalibre" çalışıyorsa, bazı renkler beyin için birbirine karışır. Ama kişi bunu fark etmez; çünkü doğduğundan beri dünyayı hep böyle görmüştür. Çoğu renk körü, durumunu ya okulda ya askerlikte ya da bir gözlükçüde yapılan testle öğrenir.</p>
+<p>Yaygınlığı sandığınızdan fazla: kalıtsal kırmızı-yeşil renk körlüğü <strong>yaklaşık her 12 erkekten birinde, her 200 kadından birinde</strong> görülür. Erkeklerde bu kadar sık olmasının nedeni, sorumlu genlerin X kromozomunda taşınması. Kadınlarda iki X kromozomu olduğu için biri bozuk olsa bile diğeri işi devralır; erkeklerde ise tek X var, yedek yok.</p>
+
+<h2>Renk körlüğü çeşitleri</h2>
+<p>Hangi koni hücresinin etkilendiğine göre renk körlüğü üçe ayrılır. En sık karşılaşılan tür, kırmızı-yeşil grubudur.</p>
+<table class="rk-table">
+  <tbody><tr><th>Tür</th><th>Hangi koni etkilenir?</th><th>Ne karışır?</th><th>Ne kadar yaygın?</th></tr>
+  <tr><td><strong>Deutan</strong> (döteranopi / döteranomali)</td><td>Yeşile duyarlı koni</td><td>Yeşil ile kırmızı, kahverengi ile yeşil, pembe ile gri</td><td>En yaygın tür; kırmızı-yeşil grubunun büyük kısmı</td></tr>
+  <tr><td><strong>Protan</strong> (protanopi / protanomali)</td><td>Kırmızıya duyarlı koni</td><td>Kırmızı ile koyu yeşil, kırmızı ile siyah; kırmızılar daha sönük görünür</td><td>Kırmızı-yeşil grubunun daha küçük kısmı</td></tr>
+  <tr><td><strong>Tritan</strong> (tritanopi / tritanomali)</td><td>Maviye duyarlı koni</td><td>Mavi ile yeşil, sarı ile mor-pembe</td><td>Nadir; çoğu zaman sonradan ortaya çıkar</td></tr>
+  <tr><td><strong>Akromatopsi</strong></td><td>Koni hücrelerinin tamamı</td><td>Tüm renkler; dünya gri tonlarında görülür, ışık hassasiyeti eşlik eder</td><td>Çok nadir</td></tr>
+</tbody></table>
+<p>Tür adlarının sonundaki ek önemli: "-opi" ile bitenlerde (örneğin döteranopi) ilgili koni hiç çalışmaz, "-omali" ile bitenlerde (döteranomali) koni vardır ama hassasiyeti kaymıştır. İkinci grup çok daha kalabalıktır ve çoğu zaman hafif düzeydedir; kişi günlük hayatta pek sorun yaşamaz, sadece belirli tonlarda tereddüt eder.</p>
+
+<h2>Bu renk körlüğü testi nasıl çalışır?</h2>
+<p>Testin mantığı 1917'de Japon göz hekimi Shinobu Ishihara'nın geliştirdiği yönteme dayanır. Her plaka, farklı büyüklük ve parlaklıkta noktalardan oluşur. Sayıyı oluşturan noktalar ile arka plandaki noktalar parlaklıkla değil, <strong>renk tonuyla</strong> ayrılır. Renk görüşü olağan olan göz ton farkından sayıyı hemen seçer. Renk görmesi zayıf olan göz bu tonları birbirine karıştırdığı için noktalar tekdüze bir yığın gibi görünür ve sayı kaybolur.</p>
+<p>Sayfadaki plakalar çizim değildir; Ishihara'nın özgün plakalarının fotoğraflarıdır ve Vizus uygulamasındaki Ishihara Testi ile aynıdır. İlk plaka hep aynıdır, öbür altısı her seferinde farklı sırayla gelir. Gördüğünüz sayıyı tuşlarla yazıp "Tamam" deyin; sayı göremiyorsanız "Bir şey göremiyorum" düğmesine dokunun.</p>
+<ul class="rk-list">
+  <li><strong>1 tanıtım plakası:</strong> Herkesin okuması beklenen bir sayı. Ekranınızın ve dikkatinizin yerinde olduğunu gösterir; puana girmez.</li>
+  <li><strong>5 sayı plakası:</strong> Yeşil, turuncu, pembe ve gri tonlarla hazırlanmıştır; kırmızı-yeşil (protan ve deutan) renk görme bozukluklarını tarar.</li>
+  <li><strong>1 gizli sayı plakası:</strong> Olağan renk görüşünde içinde sayı görülmez.</li>
+</ul>
+<p>Ishihara plakaları yalnızca kırmızı-yeşil ekseni sınar. Mavi-sarı (tritan) ekseni için <a href="/p/renk-siralama-testi.html">Renk Sıralama Testi</a>'ne bakabilirsiniz.</p>
+
+<h2>Sonuçlar ne anlama geliyor?</h2>
+<p>Test bittiğinde tanıtım plakası dışındaki altı plakadan kaçını okuduğunuzu ve her plakaya verdiğiniz yanıtı görürsünüz. Yorum şöyle yapılır:</p>
+<ul class="rk-list">
+  <li><strong>6 plakanın 5 ya da 6'sı okunduysa:</strong> Bu taramada kırmızı-yeşil renk görüşünde belirgin bir güçlük görülmedi.</li>
+  <li><strong>3 ya da 4'ü okunduysa:</strong> Kırmızı-yeşil renk ayrımında güçlük olabilir; ekran kaynaklı da olabilir. Testi iyi ışıkta yineleyin; göz hekiminde basılı plakalarla değerlendirme önerilir.</li>
+  <li><strong>2 ya da daha azı okunduysa:</strong> Kırmızı-yeşil renk ayrımında belirgin güçlük olabilir. Göz hekimi basılı Ishihara kitabı ve gerekirse ek testlerle türünü ve derecesini değerlendirir.</li>
+  <li><strong>Tanıtım plakası okunamadıysa:</strong> Sonuç yorumlanmaz. Ekran parlaklığını, renk filtrelerini ve mesafeyi kontrol edip testi yineleyin.</li>
+</ul>
+<div class="rk-box"><strong>Neden önemli?</strong><br />Renk görme bozukluğu kalıtsal olduğunda hayat boyu sabittir ve tehlikeli değildir. Ama <strong>sonradan başlayan</strong> renk görme değişiklikleri farklıdır: katarakt, glokom, sarı nokta hastalığı, diyabetin göze etkileri, optik sinir sorunları ve bazı ilaçlar renk algısını bozabilir. "Eskiden ayırt ediyordum, artık edemiyorum" diyorsanız bu, test sonucundan bağımsız olarak göz hekimine gitmek için yeterli bir nedendir.</div>
+
+<h2>Doğru sonuç için ipuçları</h2>
+<ul class="rk-list">
+  <li>Ekran parlaklığını yüksek tutun; gece modu, mavi ışık filtresi ve "göz koruma" modlarını kapatın.</li>
+  <li>Gün ışığı alan bir ortamda ve ekrana dik açıyla bakın. Yan açıdan bakmak renkleri soldurur.</li>
+  <li>Gözlük veya kontakt lens kullanıyorsanız takın. Renkli ya da fotokromik camlar sonucu etkileyebilir.</li>
+  <li>Her karta en fazla birkaç saniye bakın. Uzun süre bakınca göz ipuçları aramaya başlar; Ishihara testinde de süre sınırı vardır.</li>
+  <li>Sonuç beklediğiniz gibi değilse başka bir cihazda tekrarlayın. Telefon ekranları ile bilgisayar ekranları renkleri farklı gösterir.</li>
+</ul>
+
+<h2>Renk körlüğü tedavi edilebilir mi?</h2>
+<p>Kalıtsal renk körlüğünün bugün için bilinen bir tedavisi yok. Piyasadaki "renk körlüğü gözlükleri" özel filtrelerle kırmızı ve yeşil arasındaki kontrastı artırır; bazı kullanıcılar renkleri daha canlı algılar. Ama bu gözlükler eksik koniyi geri getirmez, yani renk körlüğünü <strong>düzeltmez</strong>, bazı durumlarda yaşamayı kolaylaştırır. Her türde ve her kişide de işe yaramaz; denemeden karar vermemek gerekir. Gen tedavisi üzerine umut verici hayvan çalışmaları var, fakat insanlarda rutin bir tedavi henüz yok.</p>
+<p>Sonradan oluşan renk görme bozukluklarında ise durum farklı: altta yatan neden (örneğin katarakt) tedavi edildiğinde renk algısı düzelebilir. Bu yüzden kalıtsal mı, sonradan mı ayrımı önemlidir.</p>
+
+<h2>Sürücü belgesi ve meslek seçimi</h2>
+<p>Türkiye'deki sürücü sağlık mevzuatına göre renk körlüğü, tek başına sürücü belgesi almaya engel değildir; trafik ışıklarının yeri ve parlaklığı zaten sabittir. Buna karşılık pilotluk, denizcilik, demiryolu, polislik, askerî okullar, elektrik-elektronik ve bazı laboratuvar meslekleri gibi alanlarda renk görme şartı aranır ve giriş muayenelerinde Ishihara benzeri testler uygulanır. Bu mesleklere yönelecek gençlerin renk görmesini erkenden öğrenmesi, ileride yaşanacak hayal kırıklığını önler. Çocuklarda okul öncesi dönemde yapılan göz muayenesi bunun için en iyi fırsattır.</p>
+
+<h2>Sık sorulan sorular</h2>
+<div class="rk-faq">
+  <details><summary>Online renk körlüğü testi güvenilir mi?</summary><p>Tarama amacıyla evet, tanı amacıyla hayır. Ekran renkleri cihazdan cihaza değiştiği için online testler klinik Ishihara kitabının yerini tutmaz. Testte zorlandıysanız bunu bir göz hekimine söylemek için yeterli bir nedendir.</p></details>
+  <details><summary>Renk körlüğü nasıl anlaşılır?</summary><p>Çoğu kişi günlük hayatta fark etmez. Kırmızı-yeşil tonlarını karıştırmak, kahverengi ile yeşili ayırt edememek, pişmemiş ve pişmiş eti renginden anlamakta zorlanmak, kıyafet renklerinde sık yanılmak ipucu olabilir. Kesin değerlendirme için noktalı kartlardan oluşan testler ve göz muayenesi gerekir.</p></details>
+  <details><summary>Renk körü ehliyet alabilir mi?</summary><p>Türkiye'de renk körlüğü sürücü belgesi almaya engel sayılmaz. Sağlık raporu sürecinde genel göz muayenesi yapılır; renk görme ayrıca bir koşul olarak aranmaz. Güncel durumu sağlık raporunu veren hekimden teyit edin.</p></details>
+  <details><summary>En sık görülen renk körlüğü türü hangisidir?</summary><p>Deutan tipi (yeşil konisinin etkilendiği) kırmızı-yeşil renk körlüğü en sık görülen türdür. Mavi-sarı (tritan) ve tam renk körlüğü çok daha nadirdir.</p></details>
+  <details><summary>Ishihara testi kaç karttan oluşur?</summary><p>Tam Ishihara kitabı 38 karttan oluşur; kısaltılmış 14 ve 24 kartlık sürümleri de vardır. Kitapta rakamlı kartların yanında, çocuklar ve okuma bilmeyenler için çizgi takip kartları da bulunur. Bu sayfadaki test, özgün plakalardan yedisiyle yapılan hızlı bir taramadır.</p></details>
+  <details><summary>Renk körlüğü gözlüğü işe yarıyor mu?</summary><p>Bazı kullanıcılarda kırmızı-yeşil kontrastını artırarak renkleri daha ayırt edilebilir yapar; ancak renk körlüğünü tedavi etmez ve herkeste aynı sonucu vermez. Satın almadan önce denemek en doğrusudur.</p></details>
+  <details><summary>Renk körlüğü sonradan oluşur mu?</summary><p>Evet. Katarakt, glokom, sarı nokta hastalığı, diyabet, optik sinir hastalıkları ve bazı ilaçlar renk görmeyi bozabilir. Sonradan başlayan renk algısı değişikliği mutlaka göz hekimine gösterilmelidir.</p></details>
+</div>
+
+<div class="rk-box"><strong>İlgili araç</strong><br />Gözlük reçetenizdeki rakamların ne anlama geldiğini merak ediyorsanız <a href="/p/gozluk-receteni-oku.html">Gözlük Reçeteni Oku</a> aracına da göz atın.</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Online renk körlüğü testi güvenilir mi?","acceptedAnswer":{"@type":"Answer","text":"Tarama amacıyla evet, tanı amacıyla hayır. Ekran renkleri cihazdan cihaza değiştiği için online testler klinik Ishihara kitabının yerini tutmaz. Testte zorlandıysanız bunu bir göz hekimine söylemek için yeterli bir nedendir."}},
+{"@type":"Question","name":"Renk körlüğü nasıl anlaşılır?","acceptedAnswer":{"@type":"Answer","text":"Kırmızı-yeşil tonlarını karıştırmak, kahverengi ile yeşili ayırt edememek, kıyafet renklerinde sık yanılmak ipucu olabilir. Kesin değerlendirme için noktalı kartlardan oluşan testler ve göz muayenesi gerekir."}},
+{"@type":"Question","name":"Renk körü ehliyet alabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Türkiye'de renk körlüğü sürücü belgesi almaya engel sayılmaz. Sağlık raporu sürecinde genel göz muayenesi yapılır; renk görme ayrıca bir koşul olarak aranmaz."}},
+{"@type":"Question","name":"En sık görülen renk körlüğü türü hangisidir?","acceptedAnswer":{"@type":"Answer","text":"Deutan tipi kırmızı-yeşil renk körlüğü en sık görülen türdür. Mavi-sarı (tritan) ve tam renk körlüğü çok daha nadirdir."}},
+{"@type":"Question","name":"Ishihara testi kaç karttan oluşur?","acceptedAnswer":{"@type":"Answer","text":"Tam Ishihara kitabı 38 karttan oluşur; 14 ve 24 kartlık kısaltılmış sürümleri de vardır. Bu sayfadaki test, özgün plakalardan yedisiyle yapılan hızlı bir taramadır."}},
+{"@type":"Question","name":"Renk körlüğü gözlüğü işe yarıyor mu?","acceptedAnswer":{"@type":"Answer","text":"Bazı kullanıcılarda kırmızı-yeşil kontrastını artırır; ancak renk körlüğünü tedavi etmez ve herkeste aynı sonucu vermez. Satın almadan önce denemek en doğrusudur."}},
+{"@type":"Question","name":"Renk körlüğü sonradan oluşur mu?","acceptedAnswer":{"@type":"Answer","text":"Evet. Katarakt, glokom, sarı nokta hastalığı, diyabet, optik sinir hastalıkları ve bazı ilaçlar renk görmeyi bozabilir. Sonradan başlayan değişiklik göz hekimine gösterilmelidir."}}
+]}
+</script>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  var IMG='https://cdn.jsdelivr.net/gh/cagataygulumser/vizus@b0324289a179f5ee9c029b9cb230481249846d43/img/kisisel/renk/';
+  /* Vizus uygulamasındaki Ishihara Testi ile aynı plakalar ve aynı değerlendirme. Son plaka gizli sayı plakasıdır. */
+  var SAYILAR=['12','6','97','74','42','2','\u2014'],YOK='\u2014';
+  var menu=$('rk-menu'),test=$('rk-test'),sonuc=$('rk-sonuc'),app=$('rk-app'),plaka=$('rk-plaka'),girilenEl=$('rk-girilen'),tuslar=$('rk-tuslar'),tamam;
+  var diz=[],sira=0,girilen='',yanit={},acik=false;
+  var OK='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#2bb673"/><path d="M5.6 10.4l3 3 5.8-6.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var NO='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#e5484d"/><path d="M6.6 6.6l6.8 6.8M13.4 6.6l-6.8 6.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>';
+  var SIL='<svg aria-hidden="true" width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h13a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 21 18H8l-6.5-8z"/><path d="M12 7l6 6M18 7l-6 6"/></svg>';
+  function goster(e){menu.style.display=e===menu?'':'none';test.style.display=e===test?'':'none';sonuc.style.display=e===sonuc?'':'none';acik=e===test;}
+  function ustPay(){
+    /* Sitenin sabit üst çubuğu varsa testin üstünü örtmesin. */
+    var e=document.elementFromPoint(window.innerWidth/2,4),pay=0;
+    while(e&&e!==document.body){var k=getComputedStyle(e).position;if(k==='fixed'||k==='sticky'){pay=e.getBoundingClientRect().bottom;break;}e=e.parentElement;}
+    return pay+10;
+  }
+  function kaydir(){var r=app.getBoundingClientRect(),pay=ustPay();if(r.top<pay-2||r.top>window.innerHeight*0.35){window.scrollTo({top:window.pageYOffset+r.top-pay,behavior:'smooth'});}}
+  function karistir(){
+    /* Tanıtım plakası başta kalır, öbürleri her testte karışır. */
+    var a=[1,2,3,4,5,6];
+    for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}
+    return [0].concat(a);
+  }
+  function yaz(){
+    girilenEl.textContent=girilen||'\u2013';
+    girilenEl.className='rk-girilen'+(girilen?'':' bos');
+    tamam.disabled=!girilen;
+  }
+  function soru(){
+    var no=diz[sira];
+    $('rk-cubuk').style.width=Math.round(sira/SAYILAR.length*100)+'%';
+    $('rk-sayac').textContent=(sira+1)+' / '+SAYILAR.length;
+    plaka.style.opacity='0';
+    var yeni=new Image();
+    yeni.onload=yeni.onerror=function(){plaka.src=yeni.src;plaka.style.opacity='1';};
+    yeni.src=IMG+'ishihara-'+(no+1)+'.webp';
+    girilen='';yaz();
+  }
+  function yanitla(y){
+    yanit[diz[sira]]=y;sira++;
+    if(sira<SAYILAR.length){soru();}else{bitir();}
+  }
+  function bas(t){
+    if(t==='Sil'){girilen=girilen.slice(0,-1);}
+    else if(t==='Tamam'){if(girilen){yanitla(girilen);return;}}
+    else if(girilen.length<2){girilen+=t;}
+    yaz();
+  }
+  function dogru(i){return yanit[i]===SAYILAR[i];}
+  function bitir(){
+    var toplam=SAYILAR.length-1,okunan=0,i;
+    for(i=1;i<SAYILAR.length;i++){if(dogru(i))okunan++;}
+    var oran=okunan/toplam,y;
+    if(!dogru(0)){y='Herkesin g\u00f6rmesi beklenen tan\u0131t\u0131m plakas\u0131 okunamad\u0131. Ekran parlakl\u0131\u011f\u0131n\u0131, renk filtrelerini ve mesafeyi kontrol edip testi yineleyin.';}
+    else if(oran>=0.8){y=toplam+' plakan\u0131n '+okunan+' tanesi okundu; bu taramada k\u0131rm\u0131z\u0131-ye\u015fil renk g\u00f6r\u00fc\u015f\u00fcnde belirgin bir g\u00fc\u00e7l\u00fck g\u00f6r\u00fclmedi.';}
+    else if(oran>=0.5){y=toplam+' plakan\u0131n '+okunan+' tanesi okundu; k\u0131rm\u0131z\u0131-ye\u015fil renk ayr\u0131m\u0131nda g\u00fc\u00e7l\u00fck olabilir. G\u00f6z hekiminde bas\u0131l\u0131 plakalarla de\u011ferlendirme \u00f6nerilir.';}
+    else{y=toplam+' plakan\u0131n '+okunan+' tanesi okundu; k\u0131rm\u0131z\u0131-ye\u015fil renk ayr\u0131m\u0131nda belirgin g\u00fc\u00e7l\u00fck olabilir. G\u00f6z hekiminde bas\u0131l\u0131 plakalarla de\u011ferlendirme \u00f6nerilir.';}
+    $('rk-puan').textContent=okunan+' / '+toplam;
+    $('rk-yorum').textContent=y;
+    var h='';
+    for(i=0;i<SAYILAR.length;i++){h+='<li>'+(dogru(i)?OK:NO)+'<span>'+(i+1)+'. '+(i===0?'Tan\u0131t\u0131m':'Plaka')+'</span><b>'+SAYILAR[i]+' \u2192 '+(yanit[i]||YOK)+'</b></li>';}
+    $('rk-liste').innerHTML=h;
+    $('rk-paylas-not').textContent='';
+    window.__rkShare='Renk k\u00f6rl\u00fc\u011f\u00fc testinde '+toplam+' Ishihara plakas\u0131n\u0131n '+okunan+' tanesini okudum. Sen de dene: https://www.cagataygulumser.com/p/renk-korlugu-testi.html';
+    goster(sonuc);kaydir();
+  }
+  function basla(){
+    diz=karistir();sira=0;yanit={};
+    for(var i=1;i<=SAYILAR.length;i++){(new Image()).src=IMG+'ishihara-'+i+'.webp';}
+    goster(test);soru();kaydir();
+  }
+  var D=['1','2','3','4','5','6','7','8','9','Sil','0','Tamam'];
+  for(var k=0;k<D.length;k++){(function(t){
+    var b=document.createElement('button');b.type='button';
+    b.className='rk-tus'+(t.length>1?' yazi':'')+(t==='Tamam'?' tamam':'');
+    if(t==='Sil'){b.innerHTML=SIL;b.setAttribute('aria-label','Sil');}else{b.textContent=t;}
+    b.onclick=function(){bas(t);};
+    if(t==='Tamam')tamam=b;
+    tuslar.appendChild(b);
+  })(D[k]);}
+  $('rk-yok').onclick=function(){yanitla(YOK);};
+  $('rk-basla').onclick=basla;
+  $('rk-yinele').onclick=basla;
+  $('rk-vazgec').onclick=function(){goster(menu);kaydir();};
+  document.addEventListener('keydown',function(e){
+    if(!acik||e.metaKey||e.ctrlKey||e.altKey)return;
+    var g=e.target&&e.target.tagName;if(g==='INPUT'||g==='TEXTAREA')return;
+    if(e.key>='0'&&e.key<='9'){bas(e.key);e.preventDefault();}
+    else if(e.key==='Backspace'){bas('Sil');e.preventDefault();}
+    else if(e.key==='Enter'&&girilen){bas('Tamam');e.preventDefault();}
+  });
+  $('rk-paylas').onclick=function(){
+    var t=window.__rkShare||'',not=$('rk-paylas-not');
+    if(navigator.share){navigator.share({text:t}).catch(function(){});}
+    else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){not.textContent='Sonu\u00e7 metni panoya kopyaland\u0131.';});}
+    else{not.textContent=t;}
+  };
+})();
+</script>
+</div>
+<style>
+.cgt{--b:#004aad;--b2:#2f86ff;--t:#243247;--m:#5b6b80;--l:#dce6f5;max-width:860px;margin:0 auto;background:#fff;color:var(--t);font:17px/1.7 Arial,Helvetica,sans-serif;padding:6px 4px;border-radius:14px}
+.cgt *{box-sizing:border-box}
+.cgt h2{font-family:'Exo 2',Arial,sans-serif;color:var(--b);font-size:1.35em;line-height:1.3;margin:30px 0 10px}
+.cgt h3{font-family:'Exo 2',Arial,sans-serif;color:#13325f;font-size:1.12em;line-height:1.35;margin:20px 0 8px}
+.cgt p{margin:0 0 14px}
+.cgt ul{margin:0 0 14px;padding-left:22px}
+.cgt .lead{font-size:1.08em;font-weight:600;border-left:5px solid var(--b);padding:14px 18px;background:#f3f7ff;border-radius:10px;margin:0 0 18px}
+.cgt .tool{background:#fff;border:1px solid var(--l);border-radius:18px;padding:22px;margin:24px 0;box-shadow:0 8px 28px rgba(0,74,173,.08)}
+.cgt .tool-h{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:0 0 14px;font-family:'Exo 2',Arial,sans-serif;font-weight:700;font-size:1.18em;color:var(--b)}
+.cgt .badge{display:inline-block;background:linear-gradient(135deg,#004aad,#2f86ff);color:#fff;border-radius:999px;padding:3px 12px;font:700 .72em Arial,sans-serif}
+.cgt .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#004aad,#2f86ff);color:#fff!important;border:0;border-radius:12px;padding:12px 20px;font:700 16px Arial,sans-serif;cursor:pointer;text-decoration:none!important;margin:4px 6px 4px 0;transition:transform .15s,box-shadow .15s;line-height:1.2}
+.cgt .btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,74,173,.25)}
+.cgt .btn.alt{background:#eef5ff;color:var(--b)!important;border:1px solid #c9dcff}
+.cgt .btn.sm{padding:9px 14px;font-size:15px}
+.cgt .btn:disabled{opacity:.45;cursor:default;transform:none;box-shadow:none}
+.cgt .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cgt .center{text-align:center}
+.cgt .stage{display:flex;justify-content:center;align-items:center;min-height:180px;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden}
+.cgt .q{padding:14px 0;border-bottom:1px solid #edf1f7}
+.cgt .q:last-child{border-bottom:0}
+.cgt .q b{display:block;margin-bottom:8px;line-height:1.45}
+.cgt .opts{display:flex;flex-wrap:wrap;gap:6px}
+.cgt .opts label{position:relative;flex:1 1 auto;min-width:92px;text-align:center;border:1px solid #c9dcff;border-radius:10px;padding:8px 10px;cursor:pointer;font-size:.92em;background:#f8fbff;user-select:none;line-height:1.35}
+.cgt .opts input{position:absolute;opacity:0;pointer-events:none}
+.cgt .opts label.on{background:var(--b);color:#fff;border-color:var(--b)}
+.cgt .res{display:none;margin-top:18px;padding:18px;border-radius:14px;background:#eef5ff;border:1px solid #c9dcff}
+.cgt .res.show{display:block}
+.cgt .res.ok{background:#ecfaf1;border-color:#a8e2bf}
+.cgt .res.mid{background:#fff8e8;border-color:#f1d28a}
+.cgt .res.hi{background:#fff0f0;border-color:#f3b3b3}
+.cgt .res h3{margin-top:0}
+.cgt .meter{height:12px;background:#e6edf7;border-radius:99px;overflow:hidden;margin:10px 0 14px}
+.cgt .meter i{display:block;height:100%;background:linear-gradient(90deg,#22b07d,#f2b33d,#e5484d);border-radius:99px;width:0;transition:width .7s}
+.cgt .box{padding:16px 18px;margin:22px 0;border-radius:12px;background:#eef5ff;border:1px solid #c9dcff}
+.cgt .warn{background:#fff8e8;border-color:#f1d28a}
+.cgt .steps{counter-reset:s;list-style:none;padding:0;margin:0 0 14px}
+.cgt .steps li{counter-increment:s;position:relative;padding:7px 0 7px 44px}
+.cgt .steps li:before{content:counter(s);position:absolute;left:0;top:6px;width:30px;height:30px;border-radius:50%;background:var(--b);color:#fff;font-weight:700;text-align:center;line-height:30px;font-size:.9em}
+.cgt .faq details{border:1px solid var(--l);border-radius:12px;padding:12px 16px;margin:8px 0;background:#fbfdff}
+.cgt .faq summary{cursor:pointer;font-weight:700;color:#13325f}
+.cgt .faq details p{margin:10px 0 0}
+.cgt .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px;margin:12px 0}
+.cgt .card{display:block;border:1px solid var(--l);border-radius:14px;padding:13px;background:#fff;text-decoration:none!important;color:var(--t)!important;transition:transform .15s,box-shadow .15s;font-weight:400}
+.cgt .card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,74,173,.12)}
+.cgt .card .ic{font-size:1.5em;line-height:1}
+.cgt .card b{display:block;margin:6px 0 2px;color:var(--b);font-family:'Exo 2',Arial,sans-serif;line-height:1.3}
+.cgt .card small{color:var(--m);font-size:.82em;line-height:1.4;display:block}
+.cgt a{color:var(--b);font-weight:700}
+.cgt .muted{color:var(--m);font-size:.9em}
+.cgt .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.cgt .pill{border:1px solid #c9dcff;border-radius:99px;padding:7px 15px;background:#f8fbff;font:700 .9em Arial,sans-serif;color:var(--b);cursor:pointer}
+.cgt .pill.on{background:var(--b);color:#fff;border-color:var(--b)}
+.cgt .prog{font:700 .85em Arial,sans-serif;color:var(--m);margin:0 0 6px}
+.cgt input[type=range]{width:100%;accent-color:#004aad}
+.cgt .hide{display:none!important}
+@media(max-width:600px){.cgt{font-size:16px}.cgt .tool{padding:15px}.cgt .lead,.cgt .box{padding:13px 14px}.cgt .btn{padding:11px 16px}}
+</style>
+<div class="cgt" style="margin-top: 8px;">
+<h2>Diğer göz testleri</h2><div class="grid"><a class="card" href="/p/astigmat-testi.html"><span class="ic">🕐</span><b>Astigmat Testi</b><small>Saat kadranındaki çizgiler</small></a><a class="card" href="/p/amsler-testi.html"><span class="ic">🔲</span><b>Amsler (Sarı Nokta) Testi</b><small>Izgaradaki çizgiler düz mü?</small></a><a class="card" href="/p/gorme-keskinligi-testi.html"><span class="ic">👁️</span><b>Görme Keskinliği Testi</b><small>Ekranda E harfi testi</small></a><a class="card" href="/p/yakin-okuma-testi.html"><span class="ic">📖</span><b>Yakın Okuma Testi</b><small>Kolunuz yetmiyor mu?</small></a><a class="card" href="/p/kontrast-duyarliligi-testi.html"><span class="ic">🌫️</span><b>Kontrast Duyarlılığı Testi</b><small>Soluklaşan harfleri seçin</small></a><a class="card" href="/p/kirmizi-yesil-testi.html"><span class="ic">🔴</span><b>Kırmızı-Yeşil Testi</b><small>Gözlüğünüz hâlâ uygun mu?</small></a><a class="card" href="/p/renk-siralama-testi.html"><span class="ic">🌈</span><b>Renk Sıralama Testi</b><small>Renk tonlarını sıralayın</small></a><a class="card" href="/p/kuru-goz-testi.html"><span class="ic">💧</span><b>Kuru Göz Testi</b><small>Belirti anketi</small></a><a class="card" href="/p/goz-yorgunlugu-testi.html"><span class="ic">💻</span><b>Dijital Göz Yorgunluğu Testi</b><small>Ekran alışkanlıklarınız</small></a><a class="card" href="/p/miyopi-risk-testi.html"><span class="ic">🧒</span><b>Çocuk Miyopi Risk Testi</b><small>Ebeveynler için</small></a><a class="card" href="/p/glokom-risk-testi.html"><span class="ic">🛡️</span><b>Glokom Risk Testi</b><small>Göz tansiyonu riski</small></a><a class="card" href="/p/goz-muayenesi-ne-zaman.html"><span class="ic">📅</span><b>Ne Zaman Muayene Olmalıyım?</b><small>Kişisel muayene aralığı</small></a><a class="card" href="/p/kor-nokta-testi.html"><span class="ic">⚫</span><b>Kör Nokta Testi</b><small>Noktanın kaybolduğunu görün</small></a><a class="card" href="/p/baskin-goz-testi.html"><span class="ic">🎯</span><b>Baskın Göz Testi</b><small>Hangi gözünüz lider?</small></a><a class="card" href="/p/ardil-goruntu-testi.html"><span class="ic">✨</span><b>Ardıl Görüntü Testi</b><small>Gözünüzü kandıran illüzyon</small></a><a class="card" href="/p/goz-sagligi-bilgi-yarismasi.html"><span class="ic">🧠</span><b>Göz Sağlığı Bilgi Yarışması</b><small>10 soruda kendinizi deneyin</small></a></div><p class="center"><a class="btn" href="/p/goz-testleri.html">Tüm göz testleri</a></p>
+</div>
