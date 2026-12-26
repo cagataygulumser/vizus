@@ -616,11 +616,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Seeing whether the letters look sharper on the red or the green background gives an idea of the balance of the prescription.",
+  "ne": "Seeing whether the rings look sharper on the red or the green background gives an idea of the balance of the prescription.",
   "ozellik": [
    [
     "Red-green background",
-    "Letters in two colours side by side."
+    "Rings on two colours side by side."
    ],
    [
     "One eye at a time",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "Wearing glasses, look at the screen from a few metres away.",
+   "Look at the screen from 1–2 metres away, with or without glasses.",
    "Cover one eye and choose which side looks sharper.",
    "Repeat with the other eye."
   ]

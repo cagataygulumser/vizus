@@ -616,11 +616,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Melihat apakah huruf lebih tajam di latar belakang merah atau hijau memberi gambaran keseimbangan preskripsi.",
+  "ne": "Melihat apakah cincin lebih tajam di latar belakang merah atau hijau memberi gambaran keseimbangan preskripsi.",
   "ozellik": [
    [
     "Latar belakang merah-hijau",
-    "Huruf pada dua warna bersebelahan."
+    "Cincin pada dua warna bersebelahan."
    ],
    [
     "Satu mata pada satu masa",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "Dengan cermin mata, lihat skrin dari beberapa meter.",
+   "Lihat skrin dari jarak 1–2 meter, dengan atau tanpa cermin mata.",
    "Tutup satu mata dan pilih sisi yang lebih tajam.",
    "Ulangi dengan mata lain."
   ]

@@ -616,11 +616,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Ob die Buchstaben auf rotem oder grünem Grund schärfer wirken, gibt einen Hinweis auf den Abgleich der Korrektion.",
+  "ne": "Ob die Ringe auf rotem oder grünem Grund schärfer wirken, gibt einen Hinweis auf den Abgleich der Korrektion.",
   "ozellik": [
    [
     "Rot-Grün-Hintergrund",
-    "Buchstaben in zwei Farben nebeneinander."
+    "Ringe auf zwei Farben nebeneinander."
    ],
    [
     "Ein Auge nach dem anderen",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "Schauen Sie mit Brille aus einigen Metern auf den Bildschirm.",
+   "Schauen Sie aus 1–2 Metern auf den Bildschirm, mit oder ohne Brille.",
    "Decken Sie ein Auge ab und wählen Sie die schärfere Seite.",
    "Wiederholen Sie es mit dem anderen Auge."
   ]

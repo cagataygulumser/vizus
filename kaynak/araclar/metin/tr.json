@@ -638,11 +638,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Kırmızı ve yeşil zemin üzerindeki harflerden hangisinin daha net göründüğüne bakılarak numara dengesi hakkında fikir edinilir.",
+  "ne": "Kırmızı ve yeşil zemin üzerindeki halkalardan hangisinin daha net göründüğüne bakılarak numara dengesi hakkında fikir edinilir.",
   "ozellik": [
    [
     "Kırmızı-yeşil zemin",
-    "Harfler iki renkte yan yana."
+    "Halkalar iki renkte yan yana."
    ],
    [
     "Her göz ayrı",
@@ -654,8 +654,8 @@
    ]
   ],
   "nasil": [
-   "Gözlükle, ekrana birkaç metre uzaktan bakın.",
-   "Bir gözü kapatıp hangi taraftaki harflerin daha net göründüğünü seçin.",
+   "Ekrana 1–2 metre uzaktan bakın; gözlükle ya da gözlüksüz yapılabilir.",
+   "Bir gözü kapatıp hangi taraftaki halkaların daha net göründüğünü seçin.",
    "Diğer gözle tekrarlayın."
   ]
  },

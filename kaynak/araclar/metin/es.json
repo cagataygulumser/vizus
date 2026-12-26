@@ -616,11 +616,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Ver si las letras se ven más nítidas sobre el fondo rojo o el verde da una idea del equilibrio de la graduación.",
+  "ne": "Ver si los anillos se ven más nítidos sobre el fondo rojo o el verde da una idea del equilibrio de la graduación.",
   "ozellik": [
    [
     "Fondo rojo-verde",
-    "Letras en dos colores lado a lado."
+    "Anillos sobre dos colores, lado a lado."
    ],
    [
     "Un ojo cada vez",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "Con las gafas puestas, mire la pantalla desde unos metros.",
+   "Mire la pantalla desde 1–2 metros, con o sin gafas.",
    "Tape un ojo y elija qué lado se ve más nítido.",
    "Repita con el otro ojo."
   ]

@@ -616,11 +616,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Hərflərin qırmızı və ya yaşıl fonda daha kəskin görünməsi reseptin tarazlığı haqqında fikir verir.",
+  "ne": "Halqaların qırmızı və ya yaşıl fonda daha kəskin görünməsi reseptin tarazlığı haqqında fikir verir.",
   "ozellik": [
    [
     "Qırmızı-yaşıl fon",
-    "İki rəngdə yan-yana hərflər."
+    "İki rəngdə yan-yana halqalar."
    ],
    [
     "Hər dəfə bir göz",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "Eynəklə ekrana bir neçə metrdən baxın.",
+   "Ekrana 1–2 metrdən baxın; eynəklə və ya eynəksiz.",
    "Bir gözü örtün və hansı tərəfin daha kəskin göründüyünü seçin.",
    "Digər gözlə təkrarlayın."
   ]
