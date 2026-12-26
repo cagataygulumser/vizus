@@ -1,0 +1,10 @@
+#c_as .at{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+#c_as .at button{font:600 15px/1 inherit;font-family:inherit;border:1px solid var(--c);background:#fff;color:var(--s);min-height:44px;padding:0 15px;border-radius:999px;cursor:pointer;white-space:nowrap}
+#c_as .at button span{font-weight:500;opacity:.75;margin-left:3px}
+#c_as .at button[aria-pressed=true]{background:var(--m);border-color:var(--m);color:#fff}
+#c_as .at button:disabled{opacity:.45;cursor:default}
+#c_as mark,#c_ls mark{background:#FFF0B3;color:inherit;border-radius:4px;padding:0 2px}
+#c_as .anot{color:var(--s);margin:0 0 16px}
+#c_as h2.ab{font-size:24px;margin:0 0 14px}
+#c_as .alt .dg{min-height:48px;padding:0 22px;border:0;border-radius:14px;font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
+@media(max-width:700px){#c_as .at{flex-wrap:nowrap;overflow-x:auto;margin-right:-20px;padding-right:20px;scrollbar-width:none}#c_as .at::-webkit-scrollbar{display:none}#c_as .at button{padding:0 13px;flex:none}}
