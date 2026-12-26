@@ -1,11 +1,11 @@
 // Canlı sayfayı alır, yamaları uygular, yeni sayfaları Hakkımda kalıbına oturtur; ekran görüntüsü ve ölçüm
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const DEPO='/tmp/claude-0/s/depo/kisisel-site/',CIK=process.argv[2]||'/tmp/claude-0/s/cikti/';fs.mkdirSync(CIK,{recursive:true});
-const X=fs.readFileSync('tema.xml','utf8'),E=fs.readFileSync(DEPO+'blogger/tema.xml','utf8');
+const X=fs.readFileSync('tema.xml','utf8'),E=fs.readFileSync('tema-onceki.xml','utf8');
 const skin=t=>t.slice(t.indexOf('<b:skin'),t.indexOf(']]></b:skin>')),ekcss=skin(X).slice(skin(E).length);
 const js=t=>{const a=t.lastIndexOf("(()=>{'use strict';");return t.slice(a,t.indexOf('//]]>',a))};
 const META=JSON.parse(fs.readFileSync('sayfalar/meta.json','utf8'));
-const gri=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/Z+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==','base64');
+const gri=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAABAAAAAJCAIAAAC0SDtlAAAAF0lEQVR4nGO89vQXAymAiSTVoxpopQEAtbUCx8GwRq4AAAAASUVORK5CYII=','base64');
 const SAYFA=[['ana','/'],['glokom','/p/glokom.html'],['gozluk','/p/gozluk.html'],['yakin','/p/yakin-gorme.html'],['hakkimda','/p/hakknda.html'],['yazi','/2026/12/blefarit-nedir-kirpik-diplerinde.html']];
 const EKRAN=[['iphone-dik',390,664,3,1],['iphone-kucuk',320,568,2,1],['iphone-yatay',844,390,3,1],['ipad-dik',820,1180,2,1],['ipad-yatay',1180,820,2,1],['android-dik',360,740,3,1],['android-tablet',800,1280,2,1],['genis',1440,900,1,0]];
 (async()=>{const b=await chromium.launch();const sec=process.argv[3]?process.argv[3].split(','):null;
