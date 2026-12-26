@@ -616,11 +616,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Ver se as letras ficam mais nítidas no fundo vermelho ou no verde dá uma ideia do equilíbrio da receita.",
+  "ne": "Ver se os anéis ficam mais nítidos no fundo vermelho ou no verde dá uma ideia do equilíbrio da receita.",
   "ozellik": [
    [
     "Fundo vermelho-verde",
-    "Letras em duas cores, lado a lado."
+    "Anéis em duas cores, lado a lado."
    ],
    [
     "Um olho de cada vez",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "De óculos, olhe para a tela a alguns metros.",
+   "Olhe para a tela a 1–2 metros, com ou sem óculos.",
    "Cubra um olho e escolha qual lado parece mais nítido.",
    "Repita com o outro olho."
   ]

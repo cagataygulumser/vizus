@@ -616,11 +616,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Vedere se le lettere sono più nitide sullo sfondo rosso o su quello verde dà un'idea dell'equilibrio della prescrizione.",
+  "ne": "Vedere se gli anelli sono più nitidi sullo sfondo rosso o su quello verde dà un'idea dell'equilibrio della prescrizione.",
   "ozellik": [
    [
     "Sfondo rosso-verde",
-    "Lettere su due colori affiancati."
+    "Anelli su due colori affiancati."
    ],
    [
     "Un occhio alla volta",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "Con gli occhiali, guarda lo schermo da qualche metro.",
+   "Guarda lo schermo da 1–2 metri, con o senza occhiali.",
    "Copri un occhio e scegli il lato più nitido.",
    "Ripeti con l'altro occhio."
   ]
