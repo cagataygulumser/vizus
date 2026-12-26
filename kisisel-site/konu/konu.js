@@ -1,0 +1,3 @@
+// konu rehberi sayfaları: liste sayfada hazır gelir, yeni yazılar dizinden eklenir
+const kn=$('kn');if(kn){const K=kn.dataset.k,ac={},ciz=()=>['r','v','h'].forEach(t=>{const e=$('kn-'+t);if(!e)return;const l=D.filter(x=>x[3]==t&&x[2].includes(K)),b=e.parentNode.querySelector('.knd');if(l.length<e.children.length)return;e.innerHTML=l.map(x=>sat(x,1)).join('');if(!ac[t])[...e.children].slice(12).forEach(a=>a.hidden=true);if(b)b.hidden=!!ac[t]||l.length<=12});
+kn.addEventListener('click',e=>{const b=e.target.closest('.knd');if(!b)return;ac[b.dataset.t]=1;b.hidden=true;$('kn-'+b.dataset.t).querySelectorAll('[hidden]').forEach(a=>a.hidden=false)});yukle().then(ciz).catch(()=>{})}

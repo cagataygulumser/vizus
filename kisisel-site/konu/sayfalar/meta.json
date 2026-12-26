@@ -1,0 +1,90 @@
+{
+ "gozluk": {
+  "ilk_baslik": "gozluk",
+  "baslik": "Gözlük rehberi: cam, çerçeve ve reçete",
+  "aciklama": "Gözlük camı, çerçeve, reçete ve gözlük bakımı üzerine rehber yazılar, videolu yazılar ve haberler. Optisyen Çağatay Gülümser anlatıyor.",
+  "konu": "Gözlük",
+  "yazi": 126,
+  "boyut": 96593
+ },
+ "kontakt-lens": {
+  "ilk_baslik": "kontakt lens",
+  "baslik": "Kontakt lens rehberi: kullanım, bakım ve sorular",
+  "aciklama": "Kontakt lens türleri, kullanım süresi, bakım ve sık yaşanan şikâyetler üzerine rehber yazılar, videolu yazılar ve haberler.",
+  "konu": "Kontakt lens",
+  "yazi": 32,
+  "boyut": 28534
+ },
+ "yakin-gorme": {
+  "ilk_baslik": "yakin gorme",
+  "baslik": "Yakın görme ve progresif cam rehberi",
+  "aciklama": "Presbiyopi, okuma gözlüğü ve progresif camlar üzerine rehber yazılar ve videolu yazılar. Progresif cama alışma ve sık yapılan hatalar.",
+  "konu": "Yakın görme",
+  "yazi": 21,
+  "boyut": 17350
+ },
+ "gunes-gozlugu": {
+  "ilk_baslik": "gunes gozlugu",
+  "baslik": "Güneş gözlüğü rehberi: UV, polarize ve seçim",
+  "aciklama": "Güneş gözlüğünde UV koruması, polarize cam ve filtre kategorileri üzerine rehber yazılar, videolu yazılar ve haberler.",
+  "konu": "Güneş gözlüğü",
+  "yazi": 20,
+  "boyut": 16899
+ },
+ "cocuk-goz-sagligi": {
+  "ilk_baslik": "cocuk goz sagligi",
+  "baslik": "Çocuklarda göz sağlığı ve miyopi rehberi",
+  "aciklama": "Çocuklarda göz muayenesi, miyopi, göz tembelliği ve gözlüğe alışma üzerine rehber yazılar, videolu yazılar ve haberler.",
+  "konu": "Çocuk",
+  "yazi": 38,
+  "boyut": 33261
+ },
+ "kuru-goz-ve-ekran": {
+  "ilk_baslik": "kuru goz ve ekran",
+  "baslik": "Kuru göz ve ekran yorgunluğu rehberi",
+  "aciklama": "Göz kuruluğu, ekran başında göz yorgunluğu ve mavi ışık üzerine rehber yazılar, videolu yazılar ve haberler.",
+  "konu": "Kuru göz ve ekran",
+  "yazi": 33,
+  "boyut": 29077
+ },
+ "glokom": {
+  "ilk_baslik": "glokom",
+  "baslik": "Glokom (göz tansiyonu) rehberi",
+  "aciklama": "Glokom (göz tansiyonu) nedir, muayenede neler ölçülür? Rehber yazılar, videolu yazılar ve güncel araştırma haberleri tek sayfada.",
+  "konu": "Glokom",
+  "yazi": 37,
+  "boyut": 33309
+ },
+ "katarakt": {
+  "ilk_baslik": "katarakt",
+  "baslik": "Katarakt rehberi: belirtiler, ameliyat ve mercekler",
+  "aciklama": "Katarakt belirtileri, ameliyat süreci ve göz içi mercek türleri üzerine rehber yazılar, videolu yazılar ve güncel araştırma haberleri.",
+  "konu": "Katarakt",
+  "yazi": 28,
+  "boyut": 26974
+ },
+ "retina": {
+  "ilk_baslik": "retina",
+  "baslik": "Retina ve sarı nokta rehberi",
+  "aciklama": "Retina, sarı nokta hastalığı ve diyabetin göze etkisi üzerine rehber yazılar ve güncel araştırma haberleri tek sayfada.",
+  "konu": "Retina",
+  "yazi": 60,
+  "boyut": 55758
+ },
+ "goz-teknolojisi": {
+  "ilk_baslik": "goz teknolojisi",
+  "baslik": "Akıllı gözlük ve göz teknolojisi yazıları",
+  "aciklama": "Akıllı gözlükler, yapay zekâ ve göz sağlığında yeni teknolojiler üzerine rehber yazılar, videolu yazılar ve haberler.",
+  "konu": "Teknoloji",
+  "yazi": 50,
+  "boyut": 45283
+ },
+ "goz-sagligi": {
+  "ilk_baslik": "goz sagligi",
+  "baslik": "Göz sağlığı rehberi: belirtiler ve muayene",
+  "aciklama": "Göz muayenesi, sık görülen belirtiler ve gündelik göz bakımı üzerine rehber yazılar, videolu yazılar ve haberler.",
+  "konu": "Göz sağlığı",
+  "yazi": 74,
+  "boyut": 61033
+ }
+}
