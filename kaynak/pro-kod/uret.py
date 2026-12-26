@@ -12,7 +12,7 @@ _s = importlib.util.spec_from_file_location('android_metin', os.path.join(R, 'ka
 P = 'https://cagataygulumser.github.io/vizus/'; E = 'vizus@cagataygulumser.com'
 oku = lambda a: open(os.path.join(K, a), encoding='utf-8').read()
 def h(x): return re.sub(r'(?<![\w@.])([Ee])-(posta|mail|poçt|mel)', '\\1\u2011\\2', escape(x))  # satır sonunda bölünmesin
-MES = ['Optisyen', 'Optik mağaza', 'Göz doktoru', 'Öğrenci']  # tabloya giden değerler her dilde aynı
+MES = ['Optisyen', 'Optik mağaza', 'Göz doktoru', 'Öğrenci', 'Akademisyen', 'Diğer']  # tabloya giden değerler her dilde aynı
 TIK = '<span class="tik2" aria-hidden="true"></span>'
 KOD = 'VIZUS7'; BAG = f'https://apps.apple.com/redeem?ctx=offercodes&id=6839302205&code={KOD}'
 posta = lambda s: h(s).replace(E, f'<a href="mailto:{E}" dir="ltr">{E}</a>')
@@ -59,6 +59,7 @@ def yaz(y, t): y = os.path.join(R, y); os.makedirs(os.path.dirname(y), exist_ok=
 if __name__ == '__main__':
     G = {}
     for d in M:
+        assert len(M[d]['meslekler']) == len(MES), d
         s = sayfa(d); k, t = eposta(d); G[d] = [k, t]; duz = json.dumps(M[d], ensure_ascii=False).lower() + t.lower()
         for y in ('optomet', 'yönlendir', 'gözlükten kurtul'): assert y not in duz, (d, y)
         if d != 'tr': assert not re.search(r'türkiye|turkey|\btl\b|kvkk|iys', re.sub(r'"(kvkk_bag|kisa_kvkk)"', '', duz)), d

@@ -54,3 +54,4 @@
 @media(max-width:820px){.pk .pk-ust{grid-template-columns:minmax(0,1fr);gap:26px}.pk .pk-cihaz{display:none}}
 @media(max-width:640px){.pk .pk-ust{padding-top:22px!important}.pk h1{font-size:min(38px,10vw)}.pk .pk-ust .buyuk-yazi{margin:12px 0 16px}
 .pk .pk-adim{grid-template-columns:minmax(0,1fr);gap:22px}.pk .pk-adim li{display:grid;grid-template-columns:46px 1fr;column-gap:16px;text-align:start;align-items:center}.pk .pk-adim em{margin:0;grid-row:span 2}.pk .pk-adim p{margin-top:2px}}
+@media(max-width:360px){.pk .pk-sec span{font-size:13.5px;padding:8px 4px}}

@@ -5,7 +5,7 @@
  "form_b": "Kodunuzu isteyin",
  "eposta": "E-posta adresiniz",
  "meslek": "Siz kimsiniz?",
- "meslekler": ["Optisyen", "Optik mağaza", "Göz doktoru", "Öğrenci"],
+ "meslekler": ["Optisyen", "Optik mağaza", "Göz doktoru", "Öğrenci", "Akademisyen", "Diğer"],
  "izin": "Vizus’un yenilik ve kampanya e-postalarını almak istiyorum",
  "izin_alt": "İsteğe bağlıdır. İşaretlemeseniz de kodunuz gelir; işaretlerseniz dilediğiniz an vazgeçebilirsiniz.",
  "ad": "Adınız ve soyadınız",
