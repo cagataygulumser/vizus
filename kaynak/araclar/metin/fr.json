@@ -616,11 +616,11 @@
   ]
  },
  "t-duokrom": {
-  "ne": "Voir si les lettres sont plus nettes sur le fond rouge ou sur le fond vert donne une idée de l'équilibre de la correction.",
+  "ne": "Voir si les anneaux sont plus nets sur le fond rouge ou sur le fond vert donne une idée de l'équilibre de la correction.",
   "ozellik": [
    [
     "Fond rouge-vert",
-    "Lettres sur deux couleurs côte à côte."
+    "Anneaux sur deux couleurs côte à côte."
    ],
    [
     "Un œil à la fois",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "Avec les lunettes, regardez l'écran à quelques mètres.",
+   "Regardez l'écran à 1–2 mètres, avec ou sans lunettes.",
    "Cachez un œil et choisissez le côté le plus net.",
    "Recommencez avec l'autre œil."
   ]

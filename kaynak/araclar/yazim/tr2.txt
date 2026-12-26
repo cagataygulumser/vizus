@@ -55,12 +55,12 @@ Ekran parlaklığını yükseltin, cihazı kol mesafesinde (yaklaşık 50 cm) g�
 Gördüğünüz harfi seçin.
 Seçemediğiniz seviyede testi bitirip sonucu okuyun.
 @t-duokrom
-Kırmızı ve yeşil zemin üzerindeki harflerden hangisinin daha net göründüğüne bakılarak numara dengesi hakkında fikir edinilir.
-Kırmızı-yeşil zemin: Harfler iki renkte yan yana.
+Kırmızı ve yeşil zemin üzerindeki halkalardan hangisinin daha net göründüğüne bakılarak numara dengesi hakkında fikir edinilir.
+Kırmızı-yeşil zemin: Halkalar iki renkte yan yana.
 Her göz ayrı: Bir göz kapatılarak sınanır.
 Açıklama: Hangi tarafın net görünmesinin ne anlama gelebileceği kısa notla.
-Gözlükle, ekrana birkaç metre uzaktan bakın.
-Bir gözü kapatıp hangi taraftaki harflerin daha net göründüğünü seçin.
+Ekrana 1–2 metre uzaktan bakın; gözlükle ya da gözlüksüz yapılabilir.
+Bir gözü kapatıp hangi taraftaki halkaların daha net göründüğünü seçin.
 Diğer gözle tekrarlayın.
 @t-kornokta
 Herkesin gözünde optik sinirin çıktığı yerde küçük bir kör nokta vardır. Bu deneme, bir gözü kapatıp ekrana yaklaşıp uzaklaşarak kendi kör noktanızı fark etmenizi sağlar.

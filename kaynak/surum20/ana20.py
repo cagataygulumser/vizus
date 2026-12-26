@@ -33,7 +33,7 @@ def site(d):
         k_b=ETK[d]['liste_b'], k_h=ETK[d]['tum'], k_t=ETK[d]['liste_alt'], v_b=m['vid'], v_t=m['ses'],
         p_t=al('pro-b', p('giris')), p_y=(y('Yıllık abonelik'), '', f[0]), p_o=(y('Ömür boyu PRO'), y('Tek ödeme, abonelik yok'), f[1]),
         p_n=re.split(r'(?<=[.。।])\s*', fc)[1], p_l=a['proarac'], t_u=a['ucretsiz'],
-        t=[(m['ucr'], 1, 1), (a['proarac'], a['gunde'], a['sinirsiz']), (y('Meslek oyunları'), bes, a['sinirsiz'])] + [(a[k], 0, 1) for k in ('defter', 'kumanda', 'marka', 'kaydet', 'reklamsiz')],
+        t=[(m['ucr'], 1, 1), (a['proarac'], a['gunde'], a['sinirsiz']), (y('Meslek oyunları'), bes, a['sinirsiz'])] + [(a[k], a['gunde'] if k == 'kumanda' else 0, 1) for k in ('defter', 'kumanda', 'marka', 'kaydet', 'reklamsiz')],
         b_b=y('Optisyenlik 101'), b_t=y('Optisyenlik 101 baştan sona yeniden tasarlandı. Konudan ilgili araca, araçtan ilgili konuya geçin.') if d == 'tr' else al('kitap-t', p('giris')), b_2=m['oku'],
         u=[(a['hesap'], m['hes'], a['hesap'], '/p/hesap.html' + q), (m['ok'][0], m['ok'][2], m['ok'][0], '/p/okullar.html' + q),
            (al('gizli', '<h2>(.*?)</h2>'), al('gizli', p('giris')), y('Gizlilik politikası'), '/p/gizlilik.html' if d == 'tr' else '/p/privacy.html' if d == 'en' else f'/p/privacy-{d}.html')],
