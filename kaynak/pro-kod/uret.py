@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """7 gün PRO formu, 15 dil. Türkçe metin-tr.json, öbür diller diller.py.
 Çıktı: blogger/gelisim/pro-kod/<dil>.html (gelisim.js ?lang= ile yükler), blogger/gelisim/sayfa-pro-kod.html (Blogger sayfasının gövdesi),
-blogger/gelisim/pro-kod.js, kaynak/pro-kod/eposta/<dil>.html ve google/kod-gonder.gs içindeki e-posta tablosu.
+blogger/gelisim/pro-kod.js. VIZUS_GIZLI klasörü verilirse eposta/<dil>.html ve google/kod-gonder.gs içindeki e-posta tablosu da oraya yazılır (gizli depo vizus-kaynak, site-gizli/pro-kod).
 ayar.json'da form adresi boşsa form veri göndermez. Ardından kaynak/gelisim/uret_gelisim.py çalıştırılır (sayfa başlıkları)."""
 import importlib.util, json, os, re, sys
 from html import escape
@@ -14,7 +14,8 @@ oku = lambda a: open(os.path.join(K, a), encoding='utf-8').read()
 def h(x): return re.sub(r'(?<![\w@.])([Ee])-(posta|mail|poçt|mel)', '\\1\u2011\\2', escape(x))  # satır sonunda bölünmesin
 MES = ['Optisyen', 'Optik mağaza', 'Göz doktoru', 'Öğrenci', 'Akademisyen', 'Diğer']  # tabloya giden değerler her dilde aynı
 TIK = '<span class="tik2" aria-hidden="true"></span>'
-KOD = 'VIZUS7'; BAG = f'https://apps.apple.com/redeem?ctx=offercodes&id=6839302205&code={KOD}'
+GIZLI = os.environ.get('VIZUS_GIZLI')  # kod ve e-postalar bu açık depoda durmaz
+KOD = open(os.path.join(GIZLI, 'kod.txt'), encoding='utf-8').read().strip() if GIZLI else 'KOD'; BAG = f'https://apps.apple.com/redeem?ctx=offercodes&id=6839302205&code={KOD}'
 posta = lambda s: h(s).replace(E, f'<a href="mailto:{E}" dir="ltr">{E}</a>')
 def metinler():
     tr = json.loads(oku('metin-tr.json')); o = {'tr': tr}
@@ -64,9 +65,11 @@ if __name__ == '__main__':
         for y in ('optomet', 'yönlendir', 'gözlükten kurtul'): assert y not in duz, (d, y)
         if d != 'tr': assert not re.search(r'türkiye|turkey|\btl\b|kvkk|iys', re.sub(r'"(kvkk_bag|kisa_kvkk)"', '', duz)), d
         assert '{' not in t and '[[' not in t, d
-        yaz(f'blogger/gelisim/pro-kod/{d}.html', s); yaz(f'kaynak/pro-kod/eposta/{d}.html', f'<!-- Konu: {k} -->\n{t}\n')
+        yaz(f'blogger/gelisim/pro-kod/{d}.html', s); GIZLI and yaz(os.path.join(os.path.abspath(GIZLI), f'eposta/{d}.html'), f'<!-- Konu: {k} -->\n{t}\n')
         if d == 'tr': yaz('blogger/gelisim/sayfa-pro-kod.html', f'<div id="vizus-gelisim"><div class="sayfa-govde">{s}</div></div>\n')
     yaz('blogger/gelisim/pro-kod.js', '/* kaynak: kaynak/pro-kod/uret.py */\nwindow.PK_AYAR=' + json.dumps(json.loads(oku('ayar.json')), separators=(',', ':')) + ';\n' + oku('pro-kod.js'))
-    gs = oku('google/kod-gonder.gs'); bas, son = '/*POSTA*/', '/*/POSTA*/'; i, j = gs.index(bas) + len(bas), gs.index(son)
-    yaz('kaynak/pro-kod/google/kod-gonder.gs', gs[:i] + json.dumps(G, ensure_ascii=False, indent=0) + gs[j:])
+    if GIZLI:
+        gy = os.path.join(os.path.abspath(GIZLI), 'google/kod-gonder.gs')
+        gs = oku(gy); bas, son = '/*POSTA*/', '/*/POSTA*/'; i, j = gs.index(bas) + len(bas), gs.index(son)
+        yaz(gy, gs[:i] + json.dumps(G, ensure_ascii=False, indent=0) + gs[j:])
     print('tamam', len(M), 'dil')
