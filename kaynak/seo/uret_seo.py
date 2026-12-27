@@ -7,7 +7,9 @@
 import json, os, html
 from xml.sax.saxutils import escape
 K = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(K))
-S = 'https://vizus.cagataygulumser.com'
+# VIZUS_ALAN + VIZUS_SEO_CIKTI ile başka adres için ayrı klasöre üretilir (kaynak/vizus-app).
+S = os.environ.get('VIZUS_ALAN', 'https://vizus.cagataygulumser.com')
+SEO = os.environ.get('VIZUS_SEO_CIKTI', 'blogger/seo')
 M = json.load(open(os.path.join(K, 'metin.json'), encoding='utf-8'))
 L = json.load(open(os.path.join(R, 'kaynak/araclar/liste.json'), encoding='utf-8'))
 D = list(M)  # tr en es de pt it ar az fr zh ja ko id ms hi
@@ -72,21 +74,21 @@ for l in D:
 site = {"@context": "https://schema.org", "@type": "WebSite", "name": "Vizus", "alternateName": ["Vizus App"], "url": S + "/"}
 b.append("<!-- vizus-site-adi --><meta content='Vizus' property='og:site_name'/>"
          f"<b:if cond='data:view.url.canonical == &quot;{S}/&quot;'><script type='application/ld+json'>{json.dumps(site, separators=(',', ':'))}</script></b:if>")
-os.makedirs(os.path.join(R, 'blogger/seo'), exist_ok=True)
-open(os.path.join(R, 'blogger/seo/tema-bas-seo.xml'), 'w', encoding='utf-8').write('\n'.join(b) + '\n')
+os.makedirs(os.path.join(R, SEO), exist_ok=True)
+open(os.path.join(R, SEO, 'tema-bas-seo.xml'), 'w', encoding='utf-8').write('\n'.join(b) + '\n')
 
 # paylaşım görseli: Türkçe sayfalarda tr, kalanında İngilizce kapak (canlı temadaki tek og:image satırının yerine).
 # DİKKAT: liste kısa tutulur; 50 adreslik "in [...]" listesi Blogger'da tüm siteye HTTP 500 verdirdi (22 Ara 2026).
 turkce = [S + '/'] + [p(x) for x in ('destek', 'kitap', 'yenilikler', 'gizlilik', 'kosullar', 'arac', 'yapay-zeka', 'hesap', 'okullar', 'kitap-oku', 'pro-kod', 'android')]
 og = lambda d: f"<meta content='https://cagataygulumser.github.io/vizus/img/paylasim-{d}.jpg' property='og:image'/>"
-open(os.path.join(R, 'blogger/seo/tema-og-gorsel.xml'), 'w', encoding='utf-8').write(
+open(os.path.join(R, SEO, 'tema-og-gorsel.xml'), 'w', encoding='utf-8').write(
     f"<b:if cond='{kosul(turkce)}'>{og('tr')}<b:else/>{og('en')}</b:if>\n")
 
 # ---------- 2) </body> öncesi JS ----------
 yalniz_tr = [i for i in L['tr']['arac'] if i not in L['en']['arac']]
 veri = {'d': D, 'm': {l: M[l]['arac'] for l in D}, 't': yalniz_tr}
 JS = r"""(function(){
- var V=%s,S='https://vizus.cagataygulumser.com',q=new URLSearchParams(location.search),yol=location.pathname;
+ var V=%s,S=%s,q=new URLSearchParams(location.search),yol=location.pathname;
  function meta(ad,ic,ozel){var s=ozel?'meta[property="'+ad+'"]':'meta[name="'+ad+'"]',m=document.head.querySelector(s);if(!m){m=document.createElement('meta');m.setAttribute(ozel?'property':'name',ad);document.head.appendChild(m);}m.setAttribute('content',ic);}
  function link(rel,href,hl){var m=document.createElement('link');m.rel=rel;m.href=href;if(hl)m.hreflang=hl;document.head.appendChild(m);return m;}
  function kanon(u){var c=document.head.querySelector('link[rel="canonical"]')||link('canonical',u);c.href=u;meta('og:url',u,1);}
@@ -108,8 +110,8 @@ JS = r"""(function(){
  }
 })();"""
 ek = ('<!-- vizus-seo (kaynak/seo/uret_seo.py) -->\n<script>//<![CDATA[\n'
-      + JS % json.dumps(veri, ensure_ascii=False, separators=(',', ':')) + '\n//]]></script>\n')
-open(os.path.join(R, 'blogger/seo/tema-ek-seo.html'), 'w', encoding='utf-8').write(ek)
+      + JS % (json.dumps(veri, ensure_ascii=False, separators=(',', ':')), "'%s'" % S) + '\n//]]></script>\n')
+open(os.path.join(R, SEO, 'tema-ek-seo.html'), 'w', encoding='utf-8').write(ek)
 
 # ---------- 3) site haritası ----------
 x = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -124,5 +126,5 @@ for i in L['tr']['arac']:
     h = {l: arac_url(l, i) for l in D if i in L[l]['arac']}
     ekle(h, h.get('en', h['tr']))
 x.append('</urlset>')
-open(os.path.join(R, 'blogger/seo/sitemap-vizus.xml'), 'w', encoding='utf-8').write('\n'.join(x) + '\n')
+open(os.path.join(R, SEO, 'sitemap-vizus.xml'), 'w', encoding='utf-8').write('\n'.join(x) + '\n')
 print('tamam:', len(x) - 3, 'URL')

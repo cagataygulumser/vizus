@@ -1,0 +1,6 @@
+<!-- vizus-gecis-dil: eski adreste seçilmiş dili alır, adresi temizler (kaynak/vizus-app). -->
+<script>//<![CDATA[
+(function(){var q=new URLSearchParams(location.search),d=q.get('gdil');if(!d)return;
+if(/^(tr|en|es|de|pt|it|ar|az|fr|zh|ja|ko|id|ms|hi)$/.test(d))try{localStorage.setItem('vizus-dil',d);}catch(e){}
+q.delete('gdil');q=q.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash);})();
+//]]></script>

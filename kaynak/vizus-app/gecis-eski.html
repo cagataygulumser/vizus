@@ -1,0 +1,7 @@
+<!-- vizus-gecis: eski adresten vizus.app'e (kaynak/vizus-app). Geri dönüş: bu parçayı silmek. -->
+<script>//<![CDATA[
+(function(){if(location.hostname!=='vizus.cagataygulumser.com'||/[?&]eski=1(&|$)/.test(location.search))return;
+var d='',s=location.search;try{d=localStorage.getItem('vizus-dil')||'';}catch(e){}
+if(/^[a-z]{2}$/.test(d)&&!/[?&]lang=/.test(s))s+=(s?'&':'?')+'gdil='+d;
+location.replace('https://www.vizus.app'+location.pathname+s+location.hash);})();
+//]]></script>

@@ -112,7 +112,7 @@
   var ad=v.sayfa[s];document.title=ad[0]+' \u00b7 Vizus';
   function meta(a,i,o){var m=$('meta['+(o?'property':'name')+'="'+a+'"]');if(!m){m=el('meta');m.setAttribute(o?'property':'name',a);document.head.appendChild(m);}m.content=i;}
   meta('description',ad[1]);meta('og:description',ad[1],1);meta('og:title',document.title,1);
-  var kn='https://vizus.cagataygulumser.com'+adres(s,l),c=$('link[rel=canonical]');if(!c){c=el('link');c.rel='canonical';document.head.appendChild(c);}c.href=kn;meta('og:url',kn,1);
+  var kn=(/(^|\.)vizus\.app$/.test(location.hostname)?'https://www.vizus.app':'https://vizus.cagataygulumser.com')+adres(s,l),c=$('link[rel=canonical]');if(!c){c=el('link');c.rel='canonical';document.head.appendChild(c);}c.href=kn;meta('og:url',kn,1);
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dil[data-dil]');if(a&&V[a.dataset.dil]){e.preventDefault();e.stopPropagation();location.href=adres(s,a.dataset.dil);}},true);
   var yolu='blogger/gelisim/'+s+'/'+l+'.html';
   function al(b){return fetch(b+yolu).then(function(c){if(!c.ok)throw 0;return c.text();});}

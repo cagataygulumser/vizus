@@ -1,0 +1,11 @@
+User-agent: Mediapartners-Google
+Disallow:
+
+User-agent: *
+Disallow: /search
+Disallow: /share-widget
+Allow: /
+
+Sitemap: https://www.vizus.app/sitemap.xml
+Sitemap: https://www.vizus.app/sitemap-pages.xml
+Sitemap: https://cagataygulumser.github.io/vizus/blogger/vizus-app/seo/sitemap-vizus.xml
