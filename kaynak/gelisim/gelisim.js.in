@@ -138,6 +138,13 @@
    var h=$('main'),k=el('div','sayfa-govde');k.innerHTML=t;h.replaceChildren(k);if(s==='hesap')hesap(l);if(s==='pro-kod'){var pk=el('script');pk.src=K+'blogger/gelisim/pro-kod.js';document.head.appendChild(pk);}if(s==='android'){var at=el('script');at.src=K+'blogger/gelisim/android-test.js';document.head.appendChild(at);}if(KL){var kj=el('script');kj.src=K+'blogger/gelisim/kilavuz.js';document.head.appendChild(kj);}magaza();});
  }
  function hepsi(l,v){if(s)document.title=v.sayfa[s][0]+' \u00b7 Vizus';if(yol==='/'||/^\/p\/[a-z]{2}\.html$/.test(yol))ana(l);else if(KITAP.indexOf(l)>=0&&/^\/p\/(kitap|book)\.html$/.test(yol))ana(l,'kitap');else document.documentElement.classList.remove('vz-bekle');kitap(l,v);destek(v);kilavuz(l);android(v);oklar();alt(l,v);sosyal(l);magaza();}
- function bas(){var l=dil(),v=V[l];if(s)sayfa(l,v);hepsi(l,v);markaIzle();var n=0,t=setInterval(function(){hepsi(l,v);if(++n>25)clearInterval(t);},300);}
+ /* iletişim adresi: Blogger'daki sayfa gövdelerinde ve temada kalan eski adres (Türkçede destek@, öbür dillerde support@) */
+ var ESKI='vizus@cagataygulumser.com';
+ function posta(k){if(!k||k.nodeType===3&&k.data.indexOf(ESKI)<0)return;var y=(dil()==='tr'?'destek':'support')+'@vizus.app',c=function(x){return x.split(ESKI).join(y);};
+  if(k.nodeType===3){if(!/^(SCRIPT|STYLE)$/.test(k.parentNode&&k.parentNode.nodeName))k.data=c(k.data);return;}if(k.nodeType!==1)return;
+  [k].concat($$('a[href*="'+ESKI+'"]',k)).forEach(function(a){var h=a.getAttribute('href');if(h&&h.indexOf(ESKI)>=0)a.setAttribute('href',c(h));});
+  var w=document.createTreeWalker(k,4),n,d=[];while(n=w.nextNode())if(n.data.indexOf(ESKI)>=0)d.push(n);d.forEach(function(n){var p=n.parentNode;if(p.nodeName==='STYLE'||p.nodeName==='SCRIPT'&&p.type!=='application/ld+json')return;n.data=c(n.data);});}
+ function postaIzle(){posta(document.body);if(window.MutationObserver)new MutationObserver(function(r){r.forEach(function(x){x.addedNodes.forEach(posta);});}).observe(document.body,{childList:true,subtree:true});}
+ function bas(){var l=dil(),v=V[l];postaIzle();if(s)sayfa(l,v);hepsi(l,v);markaIzle();var n=0,t=setInterval(function(){hepsi(l,v);if(++n>25)clearInterval(t);},300);}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bas);else bas();
 })();
