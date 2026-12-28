@@ -4,7 +4,7 @@
 .okr button{border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .okr :focus-visible{outline:3px solid #FFD60A;outline-offset:2px}
 .okr-u{flex:none;display:flex;align-items:center;gap:6px;height:60px;padding:0 12px;background:#fff;border-bottom:1px solid var(--cizgi,#CDDDF5)}
-.okr-u svg.okr-lg{width:32px;height:32px;flex:none;margin-inline:4px 6px}
+.okr-u svg.okr-lg{width:32px;height:32px;flex:none;margin-inline:4px 6px;border-radius:9px;background:linear-gradient(#3FA0FF,#0A5FD1)}
 .okr-ad{flex:1;min-width:0}.okr-ad b,.okr-ad span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .okr-ad b{font-weight:800;font-size:17px;line-height:1.2;letter-spacing:-.01em}.okr-ad span{color:var(--soluk,#4A5674);font-size:13.5px;line-height:1.3;margin-top:1px}
 .okr-u button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;border-radius:12px;font-weight:700;font-size:15px;flex:none}
