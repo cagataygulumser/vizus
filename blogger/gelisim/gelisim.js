@@ -50,7 +50,7 @@
   if(PLAY_URL){var a=bag('as-rozet buyuk yedek gl-play',PLAY_URL,'Google Play');n.parentNode.insertBefore(a,n);n.textContent=n.textContent+' · Android';}
   else{n.appendChild(document.createTextNode(' · '));n.appendChild(el('span','gl-android',v.and));}});}
  function oklar(){$$('main a.ok').forEach(function(a){if(/\s*[→←]\s*$/.test(a.textContent)&&!a.children.length)a.textContent=a.textContent.replace(/\s*[→←]\s*$/,'');});}
- function alt(l,v){$$('footer.alt .alt-bag').forEach(function(p){if($('.gl-bag',p))return;[['hesap',v.h[0]],['okullar',v.o[0]]].concat(KM[l]?[['kullanim-kilavuzu',KM[l][0]]]:[]).forEach(function(k){p.appendChild(document.createTextNode(' \u00b7 '));p.appendChild(bag('gl-bag',adres(k[0],l),k[1]));});});}
+ function alt(l,v){if(l!=='tr')$$('footer.alt a[href="mailto:destek@vizus.app"]').forEach(function(a){a.href='mailto:support@vizus.app';a.textContent='support@vizus.app';});/* Azerbaycanca Türkçe alt bilgiyi kullanır */$$('footer.alt .alt-bag').forEach(function(p){if($('.gl-bag',p))return;[['hesap',v.h[0]],['okullar',v.o[0]]].concat(KM[l]?[['kullanim-kilavuzu',KM[l][0]]]:[]).forEach(function(k){p.appendChild(document.createTextNode(' \u00b7 '));p.appendChild(bag('gl-bag',adres(k[0],l),k[1]));});});}
  /* Vizus'un sosyal hesapları, sayfa altında. Boş hesap konmaz; paylaşım başlayınca satır açılır:
     YouTube youtube.com/@vizus_app, TikTok tiktok.com/@vizus.app, X x.com/vizus_app (28 Aralık 2026'da boştu). İngilizce Facebook'un kısa adresi (vizus.en) alınınca numaralı adresin yerine yazılır. */
  function sosyal(l){var tr=l==='tr',H=[['Instagram','https://www.instagram.com/'+(tr?'vizus.app':'vizus.en')+'/','M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM17 7h.01',1]];
