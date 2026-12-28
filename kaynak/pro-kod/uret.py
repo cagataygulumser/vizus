@@ -49,13 +49,13 @@ def eposta(d):
     k, sel, kod, dug, yol, kos, onay, sorun = TRP if d == 'tr' else M[d]['posta']; ay, ku = ('Ayarlar', 'Kod kullan') if d == 'tr' else AYAR[d]; ok = '‹' if d == 'ar' else '›'
     F = "-apple-system,'Segoe UI',Roboto,Inter,Arial,sans-serif"; p = lambda t, ek='': f'<p style="margin:0 0 16px{ek}">{t}</p>'
     yol = h(yol).replace('{yol}', f'<b style="color:#132958">{h(ay)} {ok} Vizus PRO {ok} {h(ku)}</b>')
-    vaz = f'<a href="mailto:{E}?subject=Vizus%20onay%20iptali%20%2F%20unsubscribe" style="color:#0A5FD1">'
+    vaz = f'<a href="mailto:{"destek" if d == "tr" else "support"}@vizus.app?subject=Vizus%20onay%20iptali%20%2F%20unsubscribe" style="color:#0A5FD1">'
     onay = re.sub(r'\[\[(.*?)\]\]', lambda m: vaz + m[1] + '</a>', h(onay))
     return k + ' | Vizus', (f'<div dir="{"rtl" if d == "ar" else "ltr"}" lang="{d}" style="max-width:520px;margin:0 auto;font:16px/1.55 {F};color:#4A5674">{p(h(sel))}{p(h(kod))}'
       f'<p dir="ltr" style="margin:0 0 22px;padding:22px;border:1px solid #CDDDF5;border-radius:18px;background:#F0F6FF;text-align:center;font:800 32px/1 {F};letter-spacing:.06em;color:#132958">{KOD}</p>'
       f'<p style="margin:0 0 22px;text-align:center"><a href="{escape(BAG)}" style="display:inline-block;background:#0A5FD1;color:#fff;font-weight:700;text-decoration:none;border-radius:14px;padding:15px 28px">{h(dug)}</a></p>'
       f'{p(yol)}{p(h(kos))}<!--ONAY-->{p(onay, ";padding-top:16px;border-top:1px solid #CDDDF5")}<!--/ONAY-->{p(h(sorun))}'
-      f'<div style="margin-top:26px;padding-top:18px;border-top:1px solid #CDDDF5;font:14px/1.6 {F};color:#4A5674"><img src="{P}img/vizus-marka-eposta.png" width="128" height="40" alt="Vizus" style="display:block;margin-bottom:8px">{"Optisyen Çağatay Gülümser<br>" if d == "tr" else ""}<a href="https://vizus.cagataygulumser.com" style="color:#0A5FD1;text-decoration:none">vizus.cagataygulumser.com</a></div></div>')
+      f'<div style="margin-top:26px;padding-top:18px;border-top:1px solid #CDDDF5;font:14px/1.6 {F};color:#4A5674"><img src="{P}img/vizus-marka-eposta.png" width="128" height="40" alt="Vizus" style="display:block;margin-bottom:8px">{"Optisyen Çağatay Gülümser<br>" if d == "tr" else ""}<a href="https://www.vizus.app" style="color:#0A5FD1;text-decoration:none">www.vizus.app</a></div></div>')
 def yaz(y, t): y = os.path.join(R, y); os.makedirs(os.path.dirname(y), exist_ok=True); open(y, 'w', encoding='utf-8').write(t)
 if __name__ == '__main__':
     G = {}
