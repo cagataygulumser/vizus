@@ -21,3 +21,4 @@ Bir kayıt eklenmeden önce: spam değil mi, aynı firma zaten var mı, adres ve
 | 2026-12-23 | optik | Eklendi: Büşran Optik (İzmir/Bergama). Form başvurusu; ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
 | 2026-12-25 | optik | Eklendi: Optisyenler Optik – Meram (Konya/Meram). Çağatay (proje sohbeti); ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
 | 2026-12-27 | optik | Eklendi: Öz Meydan Optik (İstanbul/Bağcılar). form (Instagram @optikmeydan); ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
+| 2026-12-28 | optik | Eklendi: Vural Optik (Bursa/Osmangazi). form (Instagram vuraloptikbursa); ad, adres ve telefon Google Haritalar kaydıyla tutuyor (formdaki telefonda fazladan bir 5 var; haritadaki numara alındı) |
