@@ -79,7 +79,7 @@ open(os.path.join(R, SEO, 'tema-bas-seo.xml'), 'w', encoding='utf-8').write('\n'
 
 # paylaşım görseli: Türkçe sayfalarda tr, kalanında İngilizce kapak (canlı temadaki tek og:image satırının yerine).
 # DİKKAT: liste kısa tutulur; 50 adreslik "in [...]" listesi Blogger'da tüm siteye HTTP 500 verdirdi (22 Ara 2026).
-turkce = [S + '/'] + [p(x) for x in ('destek', 'kitap', 'yenilikler', 'gizlilik', 'kosullar', 'arac', 'yapay-zeka', 'hesap', 'okullar', 'kitap-oku', 'pro-kod', 'android')]
+turkce = [S + '/'] + [p(x) for x in ('destek', 'kitap', 'yenilikler', 'gizlilik', 'kosullar', 'arac', 'yapay-zeka', 'hesap', 'okullar', 'kitap-oku', 'pro-kod', 'android', 'kullanim-kilavuzu')]
 og = lambda d: f"<meta content='https://cagataygulumser.github.io/vizus/img/paylasim-{d}.jpg' property='og:image'/>"
 open(os.path.join(R, SEO, 'tema-og-gorsel.xml'), 'w', encoding='utf-8').write(
     f"<b:if cond='{kosul(turkce)}'>{og('tr')}<b:else/>{og('en')}</b:if>\n")
