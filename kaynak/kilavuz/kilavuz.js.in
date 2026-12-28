@@ -3,7 +3,7 @@
 (function(){
  if(window.vizusKilavuz)return;window.vizusKilavuz=1;
  var K='https://cagataygulumser.github.io/vizus/kilavuz/',RAW='https://raw.githubusercontent.com/cagataygulumser/vizus/vizus-site/kilavuz/',CSS=@@CSS@@,SRM=@@SRM@@;
- var B={k:{ad:'Kullanım Kılavuzu',pdf:'vizus-kullanim-kilavuzu.pdf',in:'Vizus-Kullanim-Kilavuzu.pdf',ana:'kilavuz'},h:{ad:'Hızlı başlangıç',pdf:'vizus-hizli-baslangic.pdf',in:'Vizus-Hizli-Baslangic.pdf',ana:'hizli-baslangic'}};
+ var B={k:{ad:'Kullanım Kılavuzu',pdf:'vizus-kullanim-kilavuzu.pdf',in:'Vizus-Kullanim-Kilavuzu.pdf',ana:'kilavuz',dg:'Kılavuzu indir',boy:'@@BOY_K@@'},h:{ad:'Hızlı başlangıç',pdf:'vizus-hizli-baslangic.pdf',in:'Vizus-Hizli-Baslangic.pdf',ana:'hizli-baslangic',dg:'İndir',boy:'@@BOY_H@@'}};
  var veri,yuk,kok,govde,liste,yan,nav,ara,cikti,not_,altad,btnIn,btnIc,belge,acik=false,icten=false,z=1,simdi=0,oran=2829/2000,sayfa=[],slug={},ters={},odak,notZ;
  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
  function ik(d){var s=document.createElementNS('http://www.w3.org/2000/svg','svg'),p=document.createElementNS('http://www.w3.org/2000/svg','path');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('class','i');s.setAttribute('aria-hidden','true');p.setAttribute('d',d);s.appendChild(p);return s;}
@@ -23,7 +23,7 @@
   a.appendChild(el('b'));altad=el('span');a.appendChild(altad);u.appendChild(a);
   btnIc=dug('okr-ic','M4 6h16M4 12h16M4 18h10','İçindekiler','İçindekiler',function(){yanAc(!yan.classList.contains('ac'));});btnIc.setAttribute('aria-expanded','false');u.appendChild(btnIc);
   u.appendChild(dug('okr-py','M10 14a4 4 0 0 0 5.700.300l3-3a4 4 0 0 0-5.700-5.700l-1.200 1.200M14 10a4 4 0 0 0-5.700-.300l-3 3a4 4 0 0 0 5.700 5.700l1.200-1.200','Bu sayfanın bağlantısını paylaş','Paylaş',paylas));
-  btnIn=dug('okr-in','M12 4v11M7 10.500l5 5 5-5M5 20h14','PDF olarak indir','İndir',function(){indir(belge,btnIn);});u.appendChild(btnIn);kok.appendChild(u);
+  btnIn=dug('okr-in','M12 4v11M7 10.500l5 5 5-5M5 20h14','PDF olarak indir','İndir',function(){indir(belge,btnIn);});btnIn.appendChild(el('small'));u.appendChild(btnIn);kok.appendChild(u);
   var o=el('div','okr-a');yan=el('div','okr-y');var lb=el('label');ara=el('input');ara.type='search';ara.placeholder='Araç ya da konu ara';ara.setAttribute('aria-label','Kılavuzda ara');ara.autocomplete='off';lb.appendChild(ara);nav=el('nav');nav.setAttribute('aria-label','İçindekiler');yan.appendChild(lb);yan.appendChild(nav);
   var pr=el('div','okr-kapat-y');pr.addEventListener('click',function(){yanAc(false);});ara.addEventListener('input',icindekiler);
   govde=el('div','okr-g');govde.tabIndex=-1;liste=el('div','okr-l');govde.appendChild(liste);
@@ -52,7 +52,7 @@
    s.b.forEach(function(k){var a=el('a');a.style.cssText='left:'+k[0]+'%;top:'+k[1]+'%;width:'+k[2]+'%;height:'+k[3]+'%';a.setAttribute('aria-label',k[5]);
     if(typeof k[4]==='number'){a.href='#sayfa-'+k[4];a.addEventListener('click',function(e){e.preventDefault();git(k[4]);});}else{a.href=k[4];if(/^http/.test(k[4])){a.target='_blank';a.rel='noopener';}}d.appendChild(a);});
    liste.appendChild(d);return {d:d,g:g,k:0};});
-  kok.querySelector('.okr-ad b').textContent=B[b].ad;kok.setAttribute('aria-label',B[b].ad);yan.hidden=btnIc.hidden=b==='h';yanAc(false);ara.value='';if(b==='k')icindekiler();olc();}
+  kok.querySelector('.okr-ad b').textContent=B[b].ad;kok.setAttribute('aria-label',B[b].ad);btnIn.querySelector('span').textContent=btnIn.title=B[b].dg;btnIn.querySelector('small').textContent=B[b].boy;btnIn.setAttribute('aria-label',B[b].dg+', PDF, '+B[b].boy);yan.hidden=btnIc.hidden=b==='h';yanAc(false);ara.value='';if(b==='k')icindekiler();olc();}
  function taban(){var w=govde.clientWidth;return Math.min(w-(w<=700?12:40),900);}
  function olc(){liste.style.width=Math.round(taban()*z)+'px';cikti.textContent='%'+Math.round(z*100);var b=kok.querySelectorAll('.okr-z button');b[0].disabled=z<=1.001;b[1].disabled=z>=3.999;}
  /* görünür kutudaki (cx,cy) noktasının hangi sayfanın neresinde olduğu */
@@ -92,13 +92,14 @@
  function paylas(){var a=location.href,t='Vizus '+B[belge].ad;function yaz(){return navigator.clipboard.writeText(a).then(function(){bildir('Bağlantı kopyalandı');});}
   if(navigator.share&&matchMedia('(pointer:coarse)').matches)navigator.share({title:t,url:a}).catch(function(e){if(e&&e.name!=='AbortError')yaz().catch(function(){});});else if(navigator.clipboard)yaz().catch(function(){bildir('Bağlantı kopyalanamadı');});}
  /* dosya sayfadan ayrılmadan iner */
- function indir(b,d){var y=d.querySelector('span')||d,eski=y.textContent;if(d.disabled)return;
+ function indir(b,d){var y=d.querySelector('b')||d.querySelector('span')||d,eski=y.textContent,on=eski.length>6?'İniyor %':'%';if(d.disabled)return;
   if(/Instagram|FBAN|FBAV|musical_ly|BytedanceWebview|TikTok/i.test(navigator.userAgent)){uyar('Bu uygulamanın içinde dosya inmiyor. Menüden sayfayı tarayıcıda açıp yeniden deneyin.');return;}
-  d.disabled=true;d.classList.add('yuk');y.textContent='%0';
-  getir(B[b].pdf,function(c){var top=+c.headers.get('content-length')||0;if(!c.body||!c.body.getReader||!top)return c.blob();var r=c.body.getReader(),p=[],al=0;return (function oku(){return r.read().then(function(s){if(s.done)return new Blob(p,{type:'application/pdf'});p.push(s.value);al+=s.value.length;y.textContent='%'+Math.min(99,Math.round(al/top*100));return oku();});})();})
-  .then(function(bl){var a=el('a'),u=URL.createObjectURL(new Blob([bl],{type:'application/pdf'}));a.href=u;a.download=B[b].in;a.style.display='none';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},60000);})
-  .catch(function(){uyar('Dosya indirilemedi. Bağlantınızı denetleyip yeniden deneyin.');}).then(function(){d.disabled=false;d.classList.remove('yuk');y.textContent=eski;});}
+  d.disabled=true;d.classList.add('yuk');d.style.minWidth=d.offsetWidth+'px';y.textContent=on+'0';
+  getir(B[b].pdf,function(c){var top=+c.headers.get('content-length')||0;if(!c.body||!c.body.getReader||!top)return c.blob();var r=c.body.getReader(),p=[],al=0;return (function oku(){return r.read().then(function(s){if(s.done)return new Blob(p,{type:'application/pdf'});p.push(s.value);al+=s.value.length;y.textContent=on+Math.min(99,Math.round(al/top*100));return oku();});})();})
+  .then(function(bl){var a=el('a'),u=URL.createObjectURL(new Blob([bl],{type:'application/pdf'}));a.href=u;a.download=B[b].in;a.style.display='none';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},60000);uyar(/iPhone|iPad/.test(navigator.userAgent)||navigator.maxTouchPoints>1&&/Mac/.test(navigator.userAgent)?'Sorulursa İndir\'e dokunun. Dosya, Dosyalar uygulamasında İndirilenler\'de.':'İndirildi. Dosya, İndirilenler klasöründe.');})
+  .catch(function(){uyar('Dosya indirilemedi. Bağlantınızı denetleyip yeniden deneyin.');}).then(function(){d.disabled=false;d.classList.remove('yuk');d.style.minWidth='';y.textContent=eski;});}
 
  document.addEventListener('click',function(e){var d=e.target.closest&&e.target.closest('[data-indir]');if(d)indir(d.dataset.indir,d);});
+ if(!document.querySelector('.kv-iki'))return;/* ana sayfada yalnız indirme düğmesi */
  window.addEventListener('hashchange',bak);if(location.hash.length>1)bak();else setTimeout(function(){yukle().catch(function(){});},1200);
 })();

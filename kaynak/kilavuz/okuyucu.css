@@ -10,7 +10,7 @@
 .okr-u button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;border-radius:12px;font-weight:700;font-size:15px;flex:none}
 .okr-u button:hover{background:var(--mavi-zemin,#E2EEFE)}
 .okr svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.okr-u .okr-in{background:var(--mavi,#0A5FD1);color:#fff;padding:0 16px;font-variant-numeric:tabular-nums}.okr-u .okr-in:hover{background:#084FB0}.okr-in[disabled]{opacity:.8;cursor:default}
+.okr-u .okr-in{background:var(--mavi,#0A5FD1);color:#fff;padding:0 16px;font-variant-numeric:tabular-nums}.okr-u .okr-in small{font-size:13px;font-weight:500}.okr-u .okr-in:hover{background:#084FB0}.okr-in[disabled]{opacity:.8;cursor:default}
 .okr-u .okr-ic,.okr-u .okr-py{padding:0 12px;color:var(--mavi,#0A5FD1)}
 .okr-a{flex:1;min-height:0;display:flex;position:relative}
 .okr-g{flex:1;min-width:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;outline:0!important;position:relative}
@@ -32,5 +32,5 @@
 .okr-kapat-y{display:none}
 @media(max-width:1023px){.okr-y{position:absolute;inset:0 auto 0 0;z-index:3;width:min(340px,86vw);box-shadow:0 0 60px rgba(19,41,88,.35)}.okr-y:not(.ac){display:none}.okr-y.ac+.okr-kapat-y{display:block;position:absolute;inset:0;z-index:2;background:rgba(19,41,88,.35)}}
 @media(min-width:1024px){.okr-u .okr-ic{display:none}}
-@media(max-width:700px){.okr-u{padding:0 6px;gap:2px;height:56px}.okr-u button span{display:none}.okr-u .okr-lg{display:none}.okr-u .okr-in{padding:0 11px}.okr-u .okr-in.yuk span{display:inline}.okr-u .okr-ic,.okr-u .okr-py{padding:0}.okr-l{padding-top:8px}.okr-s{border-radius:3px;margin-bottom:10px}}
+@media(max-width:700px){.okr-u{padding:0 6px;gap:2px;height:56px}.okr-u button :is(span,small){display:none}.okr-u .okr-lg{display:none}.okr-u .okr-in{padding:0 11px}.okr-u .okr-in.yuk span{display:inline}.okr-u .okr-ic,.okr-u .okr-py{padding:0}.okr-l{padding-top:8px}.okr-s{border-radius:3px;margin-bottom:10px}}
 @media(max-height:480px){.okr-u{height:50px}.okr-u button{height:42px}}
