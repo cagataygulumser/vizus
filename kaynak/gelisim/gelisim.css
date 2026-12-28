@@ -97,3 +97,9 @@ html[dir=rtl] .ok::after{content:" \2190"}
 .gl-yor blockquote{margin:0;font-size:18px;line-height:1.5}
 .gl-yor figcaption b{display:block}.gl-yor figcaption span{color:var(--soluk);font-size:15px}
 .gl-puan>.not{max-width:1080px;margin:14px auto 0}
+.destek-merkezi a.gl-klb{display:flex;align-items:center;gap:18px;padding:14px 20px 14px 14px;margin:28px 0 -18px;background:#fff;border:1px solid var(--cizgi);border-radius:16px;color:var(--murekkep);text-decoration:none!important}
+.destek-merkezi a.gl-klb:hover{border-color:var(--mavi)}
+.gl-klb img{flex:none;width:52px;height:auto;border-radius:6px;border:1px solid var(--cizgi)}
+.gl-klb>span{flex:1;min-width:0}.gl-klb b{display:block;font-size:17px}.gl-klb span span{display:block;color:var(--soluk);font-size:15px;line-height:1.4;margin-top:3px}
+.gl-klb::after,.gl-kls::after{content:"";flex:none;width:8px;height:8px;border:solid var(--mavi);border-width:2.4px 2.4px 0 0;transform:rotate(45deg)}
+.vd-bas a.gl-kls{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--mavi);font-weight:700;font-size:16px;text-decoration:none}.vd-bas a.gl-kls:hover{text-decoration:underline;text-underline-offset:4px}
