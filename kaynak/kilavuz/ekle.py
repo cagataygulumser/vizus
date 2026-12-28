@@ -1,9 +1,10 @@
 """Kullanım Kılavuzu sayfası (yalnız Türkçe): blogger/gelisim/kullanim-kilavuzu/tr.html, Blogger gövdesi ve Türkçe ana sayfadaki kart.
+Belgeler sayfanın içindeki okuyucuda açılır: blogger/gelisim/kilavuz.js (kilavuz.js.in + okuyucu.css; sayfa görselleri sayfalar.py).
 Tekrar çalıştırmak zararsızdır; ana20.py çalışırsa ardından yeniden çalıştırılır. PDF ve görseller kilavuz/ altında; PDF yenilenince ad değişmez.
 2.1 App Store'da yayımlanınca NOT metni kısaltılır. Destek, Araçlar ve alt bilgi bağlantıları kaynak/gelisim/gelisim.js.in içindedir."""
-import os, re
+import json, os, re
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-P = 'https://cagataygulumser.github.io/vizus/kilavuz/'; HAM = 'https://raw.githubusercontent.com/cagataygulumser/vizus/vizus-site/kilavuz/'
+P = 'https://cagataygulumser.github.io/vizus/kilavuz/'
 SAYFA = '/p/kullanim-kilavuzu.html'
 NOT = "Bazı ekranlar yakında gelecek Vizus 2.1 sürümündendir. Müşteri adları ve reçeteler örnektir."
 def boy(ad):
@@ -15,23 +16,23 @@ CSS = ('.v2 .kv-bas{padding-bottom:0!important}.v2 .kv-bas h1{font-size:clamp(38
  '.v2 .kv-k{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:clamp(18px,2.4vw,30px);align-items:center;padding:clamp(18px,2.4vw,30px)}'
  '.kv-kp{display:block;line-height:0;border-radius:12px;overflow:hidden;border:1px solid var(--cizgi);box-shadow:0 18px 34px -24px rgba(19,41,88,.55)}.kv-kp img{width:100%;height:auto;display:block}'
  '.v2 .kv-k h2{font-size:clamp(23px,2.5vw,30px)}.v2 .kv-k p{margin:8px 0 0;font-size:16px}.v2 .kv-k .kv-boy{color:var(--soluk);font-size:14px;margin-top:6px}'
- '.kv-d{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.v2 .kv-d a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:14px;background:#0A5FD1;color:#fff;font:700 16px/1 var(--govde);text-decoration:none}.v2 .kv-d a:hover{background:#084FB0}.v2 .kv-d a+a{background:var(--mavi-zemin);color:var(--mavi)}.v2 .kv-d a+a:hover{background:#cfe3fd}.v2 .kv-bas+section a:focus-visible,.v2 .kv-o a:focus-visible{outline:3px solid #FFD60A;outline-offset:2px}'
+ '.kv-d{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.v2 .kv-d :is(a,button){border:0;cursor:pointer;margin:0;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:14px;background:#0A5FD1;color:#fff;font:700 16px/1 var(--govde);text-decoration:none}.v2 .kv-d a:hover{background:#084FB0}.v2 .kv-d button{background:var(--mavi-zemin);color:var(--mavi)}.v2 .kv-d button:hover{background:#cfe3fd}.v2 .kv-bas+section a:focus-visible,.v2 .kv-o a:focus-visible{outline:3px solid #FFD60A;outline-offset:2px}'
  '.v2 .kv-not{margin:16px 0 0}.v2 .kv-o h2{font-size:clamp(24px,3vw,34px);margin-bottom:18px}'
  '.kv-s{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.v2 .kv-s a{color:var(--lacivert);font-weight:600;font-size:15px;line-height:1.35;text-decoration:none}.v2 .kv-s a:hover{color:var(--mavi)}.kv-s .kv-kp{margin-bottom:10px}'
- '@media(max-width:980px){.v2 .kv-k{grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start;align-content:space-between}.v2 .kv-k .kv-d{grid-column:1/-1;margin-top:0}.v2 .kv-k>div{display:contents}.kv-d a{flex:1}}'
+ '@media(max-width:980px){.v2 .kv-k{grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start;align-content:space-between}.v2 .kv-k .kv-d{grid-column:1/-1;margin-top:0}.v2 .kv-k>div{display:contents}.kv-d>*{flex:1}}'
  '@media(max-width:640px){.v2 .kv-iki{grid-template-columns:minmax(0,1fr);gap:14px}.v2 .kv-o{padding-inline:0!important}.v2 .kv-o h2{padding-inline:20px}.kv-s{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 20px 10px;scrollbar-width:none}.kv-s::-webkit-scrollbar{display:none}.kv-s a{flex:0 0 66%;scroll-snap-align:center}}')
-def kart(gor, ad, sayfa, metin, pdf):
-    return (f'<div class="kart kv-k"><a class="kv-kp" href="{P}{pdf}" tabindex="-1" aria-hidden="true">{img(gor, "", "")}</a><div><div class="kv-y"><h2>{ad}</h2><p class="kv-boy">{sayfa} sayfa, {boy(pdf)}, PDF</p><p>{metin}</p></div>'
-            f'<div class="kv-d"><a href="{P}{pdf}" target="_blank" rel="noopener" aria-label="{ad}: aç">Aç</a><a href="{HAM}{pdf}" aria-label="{ad}: indir" download>İndir</a></div></div></div>')
+def kart(gor, ad, sayfa, metin, pdf, k, adr):
+    return (f'<div class="kart kv-k"><a class="kv-kp" href="#{adr}" tabindex="-1" aria-hidden="true">{img(gor, "", "")}</a><div><div class="kv-y"><h2>{ad}</h2><p class="kv-boy">{sayfa} sayfa, {boy(pdf)}, PDF</p><p>{metin}</p></div>'
+            f'<div class="kv-d"><a href="#{adr}" aria-label="{ad}: aç">Aç</a><button type="button" data-indir="{k}" aria-label="{ad}: indir">İndir</button></div></div></div>')
 K, H = 'vizus-kullanim-kilavuzu.pdf', 'vizus-hizli-baslangic.pdf'
-ORNEK = [('icindekiler', 4, 'İçindekiler'), ('cam-gosterim-studyosu', 8, 'Cam Gösterim Stüdyosu'), ('gozluk-cami-simulatoru', 16, 'Gözlük Camı Simülatörü'), ('optik-hesaplayici', 29, 'Optik Hesaplayıcı')]
+ORNEK = [('icindekiler', 'icindekiler', 'İçindekiler'), ('cam-gosterim-studyosu', 'cam-gosterim-studyosu', 'Cam Gösterim Stüdyosu'), ('gozluk-cami-simulatoru', 'gozluk-cami-simulatoru', 'Gözlük Camı Simülatörü'), ('optik-hesaplayici', 'optik-hesaplayici', 'Optik Hesaplayıcı')]
 g = (f'<style>{CSS}</style><div class="v2"><section class="kv-bas"><h1>Kullanım Kılavuzu</h1><p class="buyuk-yazi">Optik mağazalar ve optisyenler için. Her araç, adım adım.</p></section>'
      '<section><div class="kv-iki">'
-     + kart('hizli-baslangic', 'Hızlı başlangıç', 2, 'Uygulamayı indirin, düzeninizi seçin, mağazanızı tanıtın.', H)
-     + kart('kapak', 'Kullanım Kılavuzu', 53, 'Her aracın ekranı, ne işe yaradığı ve adımları.', K)
+     + kart('hizli-baslangic', 'Hızlı başlangıç', 2, 'Uygulamayı indirin, düzeninizi seçin, mağazanızı tanıtın.', H, 'h', 'hizli-baslangic')
+     + kart('kapak', 'Kullanım Kılavuzu', 53, 'Her aracın ekranı, ne işe yaradığı ve adımları.', K, 'k', 'kilavuz')
      + f'</div><p class="kucuk kv-not">{NOT}</p></section>'
      '<section class="kv-o"><h2>Kılavuzdan sayfalar</h2><div class="kv-s">'
-     + ''.join(f'<a href="{P}{K}#page={n}" target="_blank" rel="noopener"><span class="kv-kp">{img(a)}</span>{t}</a>' for a, n, t in ORNEK)
+     + ''.join(f'<a href="#{n}"><span class="kv-kp">{img(a)}</span>{t}</a>' for a, n, t in ORNEK)
      + '</div></section></div>\n')
 def yaz(y, t):
     y = os.path.join(R, 'blogger/gelisim', y); os.makedirs(os.path.dirname(y), exist_ok=True); open(y, 'w', encoding='utf-8').write(t)
@@ -49,4 +50,11 @@ i = t.index('</section>', t.index('class="kart kim2"')) + len('</section>')
 span = lambda a: img(a)
 t = t[:i] + (f'{B}<style>{ACSS}</style><section class="kv-ana"><a class="kart kv-ak" href="{SAYFA}"><div><h2>Kullanım Kılavuzu</h2><p>Optisyenler için araçlar ekran ekran, adım adım. İki sayfalık hızlı başlangıç da burada.</p><span class="bagla">Kılavuza bakın</span></div>'
      f'<span class="kv-yg" aria-hidden="true">{span("kapak")}{span("cam-gosterim-studyosu")}</span></a></section>{S}') + t[i:]
-open(y, 'w', encoding='utf-8').write(t); print('tamam')
+# açılıştaki kısa bağlantı (telefonda ilk ekranda görünür)
+B2, S2 = '<!--kv-bag-->', '<!--/kv-bag-->'; t = re.sub(re.escape(B2) + '.*?' + re.escape(S2), '', t, flags=re.S)
+j = t.index('<!--/at-bag-->') + len('<!--/at-bag-->'); assert j < t.index('class="tut"')
+t = t[:j] + f'{B2}<style>.v2 a.kv-bag{{display:flex;align-items:center;min-height:44px;width:max-content;max-width:100%;color:var(--mavi);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px}}</style><a class="kv-bag" href="{SAYFA}">Kullanım Kılavuzu</a>{S2}' + t[j:]
+open(y, 'w', encoding='utf-8').write(t); css = re.sub(r'\s*\n\s*', '', open(os.path.join(R, 'kaynak/kilavuz/okuyucu.css'), encoding='utf-8').read())
+js = open(os.path.join(R, 'kaynak/kilavuz/kilavuz.js.in'), encoding='utf-8').read()
+srm = json.load(open(os.path.join(R, 'kilavuz/okur/icerik.json'), encoding='utf-8'))['s']
+yaz('kilavuz.js', js.replace('@@CSS@@', json.dumps(css, ensure_ascii=False)).replace('@@SRM@@', json.dumps(srm))); print('tamam')
