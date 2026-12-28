@@ -103,3 +103,8 @@ html[dir=rtl] .ok::after{content:" \2190"}
 .gl-klb>span{flex:1;min-width:0}.gl-klb b{display:block;font-size:17px}.gl-klb span span{display:block;color:var(--soluk);font-size:15px;line-height:1.4;margin-top:3px}
 .gl-klb::after,.gl-kls::after{content:"";flex:none;width:8px;height:8px;border:solid var(--mavi);border-width:2.4px 2.4px 0 0;transform:rotate(45deg)}
 .vd-bas a.gl-kls{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--mavi);font-weight:700;font-size:16px;text-decoration:none}.vd-bas a.gl-kls:hover{text-decoration:underline;text-underline-offset:4px}
+.gl-sos{display:flex;flex-wrap:wrap;gap:10px;margin:2px 0}footer.alt .alt-ic>.marka{justify-self:start}
+footer.alt .gl-sos a{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--mavi-zemin,#E2EEFE);color:var(--mavi,#0A5FD1)!important;border:0;text-decoration:none;transition:background .2s}
+footer.alt .gl-sos a:hover{background:#cfe3fd}footer.alt .gl-sos a:focus-visible{outline:3px solid #FFD60A;outline-offset:2px}
+.gl-sos svg{width:22px;height:22px;fill:currentColor}.gl-sos svg.ciz{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:700px){.gl-sos{grid-column:1;grid-row:1;justify-self:end;align-self:center;margin:0}footer.alt .alt-ic>.marka{grid-column:1;grid-row:1}}
