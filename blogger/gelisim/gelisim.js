@@ -63,6 +63,10 @@
 
  /* Kullanım Kılavuzu bağlantısı (Türkçe ve İngilizce): Destek ve Araçlar; sayfa: kaynak/kilavuz/ekle.py */
  var KM={tr:['Kullanım Kılavuzu','Her araç, adım adım. İki sayfalık hızlı başlangıç da burada.','kapak'],en:['User Guide','Every tool, step by step. With a two-page quick start.','en/gorsel/cover']};
+ /* öbür 13 dil: kılavuz İngilizce açılır; ziyaretçinin dili kılavuzdan sonra da korunur */
+ (function(a){for(var k in a)KM[k]=['User Guide (English)',a[k],'en/gorsel/cover'];})({de:'Jedes Werkzeug Schritt für Schritt, auf Englisch.',es:'Cada herramienta, paso a paso, en inglés.',fr:'Chaque outil, étape par étape, en anglais.',it:'Ogni strumento, passo dopo passo, in inglese.',pt:'Cada ferramenta, passo a passo, em inglês.',az:'Hər alət addım-addım, ingilis dilində.',ar:'كل أداة خطوة بخطوة، باللغة الإنجليزية.',ja:'すべてのツールを手順つきで説明（英語）。',ko:'모든 도구를 단계별로 설명합니다(영어).',zh:'每个工具的分步说明（英文）。',id:'Setiap alat, langkah demi langkah, dalam bahasa Inggris.',ms:'Setiap alat, langkah demi langkah, dalam bahasa Inggeris.',hi:'हर टूल, चरण दर चरण, अंग्रेज़ी में।'});
+ if(yol==='/p/user-guide.html')try{var kd=sessionStorage.getItem('vz-kd');if(kd)localStorage.setItem('vizus-dil',kd);}catch(e){}
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="/p/user-guide.html"]');if(!a||KL)return;try{var l=dil();if(l==='en'||l==='tr')sessionStorage.removeItem('vz-kd');else sessionStorage.setItem('vz-kd',l);}catch(x){}},true);
  function kilavuz(l){if(!KM[l]||KL||$('.gl-kl'))return;var h=adres('kullanim-kilavuzu',l),a,m,k=$('.destek-merkezi .yd-kartlar');
   if(k){a=bag('gl-kl gl-klb',h);var r=el('img');r.src=K+'kilavuz/'+(l==='tr'?'gorsel/':'')+KM[l][2]+'.webp';r.alt='';r.width=900;r.height=1273;m=el('span');m.appendChild(el('b','',KM[l][0]));m.appendChild(el('span','',KM[l][1]));a.appendChild(r);a.appendChild(m);k.parentNode.insertBefore(a,k);return;}
   k=/arac\.html$/.test(yol)&&$('.vd-bas>div');if(k)k.appendChild(bag('gl-kl gl-kls',h,KM[l][0]));}

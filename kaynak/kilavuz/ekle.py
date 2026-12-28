@@ -62,6 +62,11 @@ ACSS = ('.v2 section.kv-ana{padding-top:0!important}.v2 .kv-ak{position:relative
  '.kv-ak>div{padding:28px 0}.v2 .kv-ak h2{font-size:clamp(25px,3vw,36px)}.v2 .kv-ak p{margin:10px 0 16px}.v2 .kv-ak .bagla{color:var(--mavi);font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:7px;min-height:44px;text-decoration:none}.kv-ak .bagla::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:2.4px 2.4px 0 0;transform:rotate(45deg)}'
  '.kv-yg{display:flex;align-self:end;padding-top:26px;height:250px;box-sizing:border-box}.kv-yg img{width:190px;height:auto;align-self:flex-start;border-radius:10px 10px 0 0;border:1px solid var(--cizgi);box-shadow:0 14px 34px -18px rgba(19,41,88,.5);background:#fff}.kv-yg img+img{margin:26px 0 0 -56px}'
  '@media(max-width:760px){.v2 .kv-ak{grid-template-columns:minmax(0,1fr) 104px;gap:14px;padding:0 0 0 20px}.kv-ak>div{padding:20px 0}.v2 .kv-ak h2{font-size:22px}.v2 .kv-ak p{font-size:16px;margin:6px 0 14px}.v2 .kv-ak .kv-in{padding:8px 16px 8px 14px;gap:10px;font-size:16px}.kv-yg{height:100%;min-height:150px;padding-top:24px}.kv-yg img{width:150px;max-width:none;border-radius:10px 0 0 0}.kv-yg img+img{display:none}}')
+def kisa_bag(t, ad, sayfa, ek=''):
+    # açılıştaki kısa bağlantı (telefonda ilk ekranda görünür)
+    B2, S2 = '<!--kv-bag-->', '<!--/kv-bag-->'; t = re.sub(re.escape(B2) + '.*?' + re.escape(S2), '', t, flags=re.S)
+    j = t.index('<!--/at-bag-->') + len('<!--/at-bag-->'); assert j < t.index('class="tut"')
+    return t[:j] + f'{B2}<style>.v2 a.kv-bag{{display:flex;align-items:center;min-height:44px;width:max-content;max-width:100%;color:var(--mavi);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px}}</style><a class="kv-bag" href="{sayfa}"{ek}>{ad}</a>{S2}' + t[j:]
 def ana_yap(l):
     global T
     T = DILLER[l]; y = os.path.join(R, f'blogger/gelisim/ana/{l}.html'); t = open(y, encoding='utf-8').read()
@@ -69,12 +74,13 @@ def ana_yap(l):
     i = t.index('</section>', t.index('class="kart kim2"')) + len('</section>')
     t = t[:i] + (f'{B}<style>{ACSS}{DCSS}</style><section class="kv-ana"><div class="kart kv-ak"><div><h2>{T["ad"]}</h2><p>{T["ana"]}</p><div class="kv-ad">{indir("k", T["indir"], "PDF, " + boy(T["K"]))}<a class="bagla" href="{T["sayfa"]}">{T["bak"]}</a></div></div>'
          f'<span class="kv-yg" aria-hidden="true">{img(T["kapak"])}{img(T["stu"])}</span></div></section>{S}') + t[i:]
-    # açılıştaki kısa bağlantı (telefonda ilk ekranda görünür)
-    B2, S2 = '<!--kv-bag-->', '<!--/kv-bag-->'; t = re.sub(re.escape(B2) + '.*?' + re.escape(S2), '', t, flags=re.S)
-    j = t.index('<!--/at-bag-->') + len('<!--/at-bag-->'); assert j < t.index('class="tut"')
-    t = t[:j] + f'{B2}<style>.v2 a.kv-bag{{display:flex;align-items:center;min-height:44px;width:max-content;max-width:100%;color:var(--mavi);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px}}</style><a class="kv-bag" href="{T["sayfa"]}">{T["ad"]}</a>{S2}' + t[j:]
+    t = kisa_bag(t, T['ad'], T['sayfa'])
     open(y, 'w', encoding='utf-8').write(t)
 for l in DILLER: sayfa_yap(l); ana_yap(l)
+# öbür 13 dil: ana sayfada yalnız İngilizce kılavuza kısa bağlantı
+for l in 'de es fr it pt az ar ja ko zh id ms hi'.split():
+    y = os.path.join(R, f'blogger/gelisim/ana/{l}.html'); t = open(y, encoding='utf-8').read()
+    open(y, 'w', encoding='utf-8').write(kisa_bag(t, 'User Guide (English)', DILLER['en']['sayfa'], ' lang="en" hreflang="en" dir="ltr"'))
 
 css = re.sub(r'\s*\n\s*', '', open(os.path.join(R, 'kaynak/kilavuz/okuyucu.css'), encoding='utf-8').read())
 js = open(os.path.join(R, 'kaynak/kilavuz/kilavuz.js.in'), encoding='utf-8').read()
