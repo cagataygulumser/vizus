@@ -8,7 +8,7 @@ from html import escape
 K = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(K)); sys.path.insert(0, K)
 from diller import D, AYAR
 from kutusuz import cikar
-_s = importlib.util.spec_from_file_location('android_metin', os.path.join(R, 'kaynak/android-test/metin.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); AND = _m.M
+_s = importlib.util.spec_from_file_location('android_metin', os.path.join(R, 'kaynak/android-test/play.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); AND = _m.P  # Android sürümü: 15 dil
 P = 'https://cagataygulumser.github.io/vizus/'; E = 'vizus@cagataygulumser.com'
 oku = lambda a: open(os.path.join(K, a), encoding='utf-8').read()
 def h(x): return re.sub(r'(?<![\w@.])([Ee])-(posta|mail|poçt|mel)', '\\1\u2011\\2', escape(x))  # satır sonunda bölünmesin
@@ -21,7 +21,7 @@ def metinler():
     tr = json.loads(oku('metin-tr.json')); o = {'tr': tr}
     for l, m in D.items():
         if l == 'fr': m = json.loads(re.sub(r' ([?!:;»])', '\u00a0\\1', json.dumps(m, ensure_ascii=False)).replace('"\u00a0:', '":'))  # noktalama satır başına düşmesin
-        m = dict(m, h1=['Vizus PRO', m['h2']], ay_b=m['kvkk_bag'], android_bag=AND[l]['bag'], hata_ad='')
+        m = dict(m, h1=['Vizus PRO', m['h2']], ay_b=m['kvkk_bag'], android_bag=AND[l]['pb'], hata_ad='')
         m['meslekler'] = [x.replace('k-g', 'k\u00adg').replace('/ ', '/\u200b') for x in m['meslekler']]; o[l] = m
     return o
 IZIN = json.loads(oku('ayar.json'))['izin']  # tanıtım onayı kutusu açık mı
@@ -40,7 +40,7 @@ def sayfa(d):
       f'<button type="submit">{h(m["dugme"])}</button><p class="pk-kv">{h(m["kisa_kvkk"])} <a href="#aydinlatma" data-ay>{h(m["kvkk_bag"])}</a></p></form>'
       f'<div class="pk-tamam" tabindex="-1" hidden><i>{TIK}</i><h2>{h(m["tamam_b"])}</h2><p>{h(m["tamam"])}</p><b><bdi></bdi></b><p>{h(m["tamam_alt"])} <a href="mailto:{E}" dir="ltr">{E}</a></p></div></div></section>')
     o.append(f'<section><div class="baslik-orta"><h2>{h(m["adim_b"])}</h2></div><ol class="pk-adim">' + ''.join(f'<li><em>{i}</em><h3>{h(b)}</h3><p>{h(t)}</p></li>' for i, (b, t) in enumerate(m['adimlar'], 1)) + '</ol></section>')
-    bil = [f'<details><summary>{h(b)}</summary><p>{h(t)}' + (f' <a href="/p/android.html{"" if d == "tr" else "?lang=" + d}">{h(m["android_bag"])}</a>' if i == len(m['bil']) - 1 else '') + '</p></details>' for i, (b, t) in enumerate(m['bil'])]
+    bil = [f'<details><summary>{h(b)}</summary><p>{h(AND[d]["p"] if i == len(m["bil"]) - 1 else t)}' + (f' <a href="{h(_m.URL)}">{h(AND[d]["pb"])}</a>' if i == len(m['bil']) - 1 else '') + '</p></details>' for i, (b, t) in enumerate(m['bil'])]
     ay = f'<details class="pk-ay" id="aydinlatma"><summary>{h(m["ay_b"])}</summary>' + ''.join(f'<h3>{h(b)}</h3><p>{posta(t)}</p>' for b, t in m['ay']) + '</details>'
     o.append(f'<section class="pk-bil"><div class="baslik-orta"><h2>{h(m["bil_b"])}</h2></div><div class="kart">{"".join(bil)}{ay}</div><p class="pk-marka">{h(m["marka"])}</p></section></div>')
     return '\n'.join(o) + '\n'

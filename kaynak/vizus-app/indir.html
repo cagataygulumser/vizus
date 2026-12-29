@@ -1,0 +1,8 @@
+<!-- vizus-indir: vizus.app/indir karekodu. iPhone ve iPad'i App Store'a, Android'i Google Play'e geçirir; öbür cihazda iki rozetli sayfa açılır (kaynak/vizus-app/indir.html). ?k=ad ile kampanya ayrılır. BU ADRES BASILI İŞLERDEDİR, KALDIRILMAZ. -->
+<script>//<![CDATA[
+(function(){var y=location.pathname;if(!/^\/(indir|p\/indir\.html)\/?$/.test(y))return;var u=navigator.userAgent,p=new URLSearchParams(location.search),k=(p.get('k')||'').replace(/[^a-z0-9-]/gi,'').slice(0,20),c='karekod'+(k?'-'+k:'');
+if(p.get('lang'))return y==='/p/indir.html'?0:location.replace('/p/indir.html'+location.search);
+if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))location.replace('https://apps.apple.com/app/id6839302205?pt=129857310&ct='+c+'&mt=8');
+else if(/Android/i.test(u))location.replace('https://play.google.com/store/apps/details?id=com.gulumser.vizus&referrer='+encodeURIComponent('utm_source=karekod&utm_medium=qr&utm_campaign='+c));
+else if(y!=='/p/indir.html')location.replace('/p/indir.html'+location.search);})();
+//]]></script>

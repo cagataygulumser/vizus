@@ -63,7 +63,7 @@ for l, u in (('tr', p('kitap')), ('en', p('book'))):
 for l in D:
     ld = {"@context": "https://schema.org", "@type": "MobileApplication", "name": M[l]['ad'], "alternateName": "Vizus",
           "description": M[l]['ana'], "url": GRUP['ana'][l], "inLanguage": hl(l),
-          "operatingSystem": "iOS, iPadOS", "applicationCategory": "EducationalApplication",
+          "operatingSystem": "iOS, iPadOS, Android", "applicationCategory": "EducationalApplication",
           "downloadUrl": "https://apps.apple.com/app/id6839302205", "installUrl": "https://apps.apple.com/app/id6839302205",
           "image": "https://cagataygulumser.github.io/vizus/ikon-512.png",
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
