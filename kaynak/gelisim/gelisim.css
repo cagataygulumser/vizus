@@ -132,3 +132,5 @@ footer.alt .gl-sos a{display:grid;place-items:center;width:44px;height:44px;bord
 footer.alt .gl-sos a:hover{background:#cfe3fd}footer.alt .gl-sos a:focus-visible{outline:3px solid #FFD60A;outline-offset:2px}
 .gl-sos svg{width:22px;height:22px;fill:currentColor}.gl-sos svg.ciz{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(min-width:700px){.gl-sos{grid-column:1;grid-row:1;justify-self:end;align-self:center;margin:0}footer.alt .alt-ic>.marka{grid-column:1;grid-row:1}}
+/* dar telefonda sürüm tarihi oka binmesin */
+.sk .sk-bas small{white-space:normal!important}
