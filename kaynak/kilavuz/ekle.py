@@ -2,7 +2,7 @@
 İngilizce dosyalar kilavuz/en/ altında; okur/, gorsel/ ve PDF'ler SSD'deki vizus-gorsel/kullanim-kilavuzu/site-en/ klasöründen hazır gelir (sayfalar.py yalnız Türkçe içindir). Okuyucu metinleri: en.json.
 Belgeler sayfanın içindeki okuyucuda açılır: blogger/gelisim/kilavuz.js (kilavuz.js.in + okuyucu.css; sayfa görselleri sayfalar.py).
 Tekrar çalıştırmak zararsızdır; ana20.py çalışırsa ardından yeniden çalıştırılır. PDF ve görseller kilavuz/ altında; PDF yenilenince ad değişmez.
-2.1 App Store'da yayımlanınca NOT metni kısaltılır. Destek, Araçlar ve alt bilgi bağlantıları kaynak/gelisim/gelisim.js.in içindedir."""
+Destek, Araçlar ve alt bilgi bağlantıları kaynak/gelisim/gelisim.js.in içindedir."""
 import json, os, re
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TEMEL = 'https://cagataygulumser.github.io/vizus/kilavuz/'
@@ -10,13 +10,13 @@ DILLER = {
  'tr': dict(klasor='', sayfa='/p/kullanim-kilavuzu.html', govde='sayfa-kullanim-kilavuzu.html', K='vizus-kullanim-kilavuzu.pdf', H='vizus-hizli-baslangic.pdf', kn=53, hn=2, ka='kilavuz', ha='hizli-baslangic', kapak='kapak', hg='hizli-baslangic',
   ad='Kullanım Kılavuzu', alt='Optik mağazalar ve optisyenler için. Her araç, adım adım.', hizli='Hızlı başlangıç', kt='Her aracın ekranı, ne işe yaradığı ve adımları.', ht='Uygulamayı indirin, düzeninizi seçin, mağazanızı tanıtın.',
   indir='Kılavuzu indir', hindir='Hızlı başlangıcı indir', sy='sayfa', oku='Sitede okuyun', ornek='Kılavuzdan sayfalar', stu='cam-gosterim-studyosu',
-  no='Bazı ekranlar yakında gelecek Vizus 2.1 sürümündendir. Müşteri adları ve reçeteler örnektir.',
+  no='Müşteri adları ve reçeteler örnektir.',
   or_=[('icindekiler', 'İçindekiler'), ('cam-gosterim-studyosu', 'Cam Gösterim Stüdyosu'), ('gozluk-cami-simulatoru', 'Gözlük Camı Simülatörü'), ('optik-hesaplayici', 'Optik Hesaplayıcı')],
   ana='Optisyenler için araçlar ekran ekran, adım adım. İki sayfalık hızlı başlangıç da burada.', bak='Kılavuza bakın'),
  'en': dict(klasor='en/', sayfa='/p/user-guide.html', govde='sayfa-user-guide.html', K='vizus-user-guide.pdf', H='vizus-quick-start.pdf', kn=50, hn=2, ka='guide', ha='quick-start', kapak='cover', hg='quick-start',
   ad='User Guide', alt='For optical stores and opticians. Every tool, step by step.', hizli='Quick start', kt='Every tool with its screen, what it does and the steps.', ht='Download the app, choose your layout, introduce your store.',
   indir='Download the guide', hindir='Download the quick start', sy='pages', oku='Read online', ornek='Sample pages', stu='lens-demo-studio',
-  no='Some screens arrive with version 2.1, coming soon. Customer names and prescriptions are examples.',
+  no='Customer names and prescriptions are examples.',
   or_=[('contents', 'Contents'), ('lens-demo-studio', 'Lens Demo Studio'), ('spectacle-lens-simulator', 'Spectacle Lens Simulator'), ('optical-calculator', 'Optical Calculator')],
   ana='The tools for opticians, screen by screen and step by step. With a two-page quick start.', bak='See the guide')}
 def yaz(y, t):
