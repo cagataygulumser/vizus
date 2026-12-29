@@ -8,7 +8,7 @@ from html import escape
 K = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(K)); sys.path.insert(0, K)
 from diller import D, AYAR
 from kutusuz import cikar
-_s = importlib.util.spec_from_file_location('android_metin', os.path.join(R, 'kaynak/android-test/metin.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); AND = _m.M
+_s = importlib.util.spec_from_file_location('android_metin', os.path.join(R, 'kaynak/android-test/play.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); AND = _m.P  # Android sürümü: 15 dil
 P = 'https://cagataygulumser.github.io/vizus/'; E = 'vizus@cagataygulumser.com'
 oku = lambda a: open(os.path.join(K, a), encoding='utf-8').read()
 def h(x): return re.sub(r'(?<![\w@.])([Ee])-(posta|mail|poçt|mel)', '\\1\u2011\\2', escape(x))  # satır sonunda bölünmesin
@@ -21,7 +21,7 @@ def metinler():
     tr = json.loads(oku('metin-tr.json')); o = {'tr': tr}
     for l, m in D.items():
         if l == 'fr': m = json.loads(re.sub(r' ([?!:;»])', '\u00a0\\1', json.dumps(m, ensure_ascii=False)).replace('"\u00a0:', '":'))  # noktalama satır başına düşmesin
-        m = dict(m, h1=['Vizus PRO', m['h2']], ay_b=m['kvkk_bag'], android_bag=AND[l]['bag'], hata_ad='')
+        m = dict(m, h1=['Vizus PRO', m['h2']], ay_b=m['kvkk_bag'], android_bag=AND[l]['pb'], hata_ad='')
         m['meslekler'] = [x.replace('k-g', 'k\u00adg').replace('/ ', '/\u200b') for x in m['meslekler']]; o[l] = m
     return o
 IZIN = json.loads(oku('ayar.json'))['izin']  # tanıtım onayı kutusu açık mı
@@ -40,7 +40,7 @@ def sayfa(d):
       f'<button type="submit">{h(m["dugme"])}</button><p class="pk-kv">{h(m["kisa_kvkk"])} <a href="#aydinlatma" data-ay>{h(m["kvkk_bag"])}</a></p></form>'
       f'<div class="pk-tamam" tabindex="-1" hidden><i>{TIK}</i><h2>{h(m["tamam_b"])}</h2><p>{h(m["tamam"])}</p><b><bdi></bdi></b><p>{h(m["tamam_alt"])} <a href="mailto:{E}" dir="ltr">{E}</a></p></div></div></section>')
     o.append(f'<section><div class="baslik-orta"><h2>{h(m["adim_b"])}</h2></div><ol class="pk-adim">' + ''.join(f'<li><em>{i}</em><h3>{h(b)}</h3><p>{h(t)}</p></li>' for i, (b, t) in enumerate(m['adimlar'], 1)) + '</ol></section>')
-    bil = [f'<details><summary>{h(b)}</summary><p>{h(t)}' + (f' <a href="/p/android.html{"" if d == "tr" else "?lang=" + d}">{h(m["android_bag"])}</a>' if i == len(m['bil']) - 1 else '') + '</p></details>' for i, (b, t) in enumerate(m['bil'])]
+    bil = [f'<details><summary>{h(b)}</summary><p>{h(AND[d]["p"] if i == len(m["bil"]) - 1 else t)}' + (f' <a href="{h(_m.URL)}">{h(AND[d]["pb"])}</a>' if i == len(m['bil']) - 1 else '') + '</p></details>' for i, (b, t) in enumerate(m['bil'])]
     ay = f'<details class="pk-ay" id="aydinlatma"><summary>{h(m["ay_b"])}</summary>' + ''.join(f'<h3>{h(b)}</h3><p>{posta(t)}</p>' for b, t in m['ay']) + '</details>'
     o.append(f'<section class="pk-bil"><div class="baslik-orta"><h2>{h(m["bil_b"])}</h2></div><div class="kart">{"".join(bil)}{ay}</div><p class="pk-marka">{h(m["marka"])}</p></section></div>')
     return '\n'.join(o) + '\n'
@@ -49,13 +49,13 @@ def eposta(d):
     k, sel, kod, dug, yol, kos, onay, sorun = TRP if d == 'tr' else M[d]['posta']; ay, ku = ('Ayarlar', 'Kod kullan') if d == 'tr' else AYAR[d]; ok = '‹' if d == 'ar' else '›'
     F = "-apple-system,'Segoe UI',Roboto,Inter,Arial,sans-serif"; p = lambda t, ek='': f'<p style="margin:0 0 16px{ek}">{t}</p>'
     yol = h(yol).replace('{yol}', f'<b style="color:#132958">{h(ay)} {ok} Vizus PRO {ok} {h(ku)}</b>')
-    vaz = f'<a href="mailto:{E}?subject=Vizus%20onay%20iptali%20%2F%20unsubscribe" style="color:#0A5FD1">'
+    vaz = f'<a href="mailto:{"destek" if d == "tr" else "support"}@vizus.app?subject=Vizus%20onay%20iptali%20%2F%20unsubscribe" style="color:#0A5FD1">'
     onay = re.sub(r'\[\[(.*?)\]\]', lambda m: vaz + m[1] + '</a>', h(onay))
     return k + ' | Vizus', (f'<div dir="{"rtl" if d == "ar" else "ltr"}" lang="{d}" style="max-width:520px;margin:0 auto;font:16px/1.55 {F};color:#4A5674">{p(h(sel))}{p(h(kod))}'
       f'<p dir="ltr" style="margin:0 0 22px;padding:22px;border:1px solid #CDDDF5;border-radius:18px;background:#F0F6FF;text-align:center;font:800 32px/1 {F};letter-spacing:.06em;color:#132958">{KOD}</p>'
       f'<p style="margin:0 0 22px;text-align:center"><a href="{escape(BAG)}" style="display:inline-block;background:#0A5FD1;color:#fff;font-weight:700;text-decoration:none;border-radius:14px;padding:15px 28px">{h(dug)}</a></p>'
       f'{p(yol)}{p(h(kos))}<!--ONAY-->{p(onay, ";padding-top:16px;border-top:1px solid #CDDDF5")}<!--/ONAY-->{p(h(sorun))}'
-      f'<div style="margin-top:26px;padding-top:18px;border-top:1px solid #CDDDF5;font:14px/1.6 {F};color:#4A5674"><img src="{P}img/vizus-marka-eposta.png" width="128" height="40" alt="Vizus" style="display:block;margin-bottom:8px">{"Optisyen Çağatay Gülümser<br>" if d == "tr" else ""}<a href="https://vizus.cagataygulumser.com" style="color:#0A5FD1;text-decoration:none">vizus.cagataygulumser.com</a></div></div>')
+      f'<div style="margin-top:26px;padding-top:18px;border-top:1px solid #CDDDF5;font:14px/1.6 {F};color:#4A5674"><img src="{P}img/vizus-marka-eposta.png" width="128" height="40" alt="Vizus" style="display:block;margin-bottom:8px">{"Optisyen Çağatay Gülümser<br>" if d == "tr" else ""}<a href="https://www.vizus.app" style="color:#0A5FD1;text-decoration:none">www.vizus.app</a></div></div>')
 def yaz(y, t): y = os.path.join(R, y); os.makedirs(os.path.dirname(y), exist_ok=True); open(y, 'w', encoding='utf-8').write(t)
 if __name__ == '__main__':
     G = {}
