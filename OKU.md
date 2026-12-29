@@ -1,1 +1,1 @@
-Paylaşım görsellerinin Metricool'a aktarımı için geçici dal. Aktarım bitince boşaltılır.
+Geçici aktarım dalı; içi boşaltıldı.
