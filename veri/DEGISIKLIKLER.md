@@ -24,3 +24,4 @@ Bir kayıt eklenmeden önce: spam değil mi, aynı firma zaten var mı, adres ve
 | 2026-12-28 | optik | Eklendi: Vural Optik (Bursa/Osmangazi). form (Instagram vuraloptikbursa); ad, adres ve telefon Google Haritalar kaydıyla tutuyor (formdaki telefonda fazladan bir 5 var; haritadaki numara alındı) |
 | 2026-12-29 | optik | Eklendi: MD Optik (Mersin/Yenişehir). form (Instagram @mdoptik33); ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
 | 2026-12-31 | optik | Eklendi: Güneş Optik (Kastamonu/Tosya). form (Instagram gunesoptiktosya); ad, adres ve telefon Google Haritalar kaydıyla tutuyor |
+| 2026-12-31 | optik | Eklendi: Sunn Optik (Antalya/Manavgat). form; ad, mahalle, cadde, Z01 ve telefon Google Haritalar kaydıyla tutuyor (kapı no 5 yalnız formda) |
