@@ -268,7 +268,7 @@
   "ozellik": [
    [
     "Yüz şekilleri",
-    "Oval, yuvarlak, kare, kalp ve diğer şekiller için çerçeve önerileri."
+    "Oval, yuvarlak, kare, kalp ve diğer şekiller için çerçeve önerileri. Beş kısa soru, fotoğrafın sonucunu denetler."
    ],
    [
     "Görsel anlatım",
@@ -660,12 +660,9 @@
   ]
  },
  "t-kornokta": {
-  "ne": "Herkesin gözünde optik sinirin çıktığı yerde küçük bir kör nokta vardır. Bu deneme, bir gözü kapatıp ekrana yaklaşıp uzaklaşarak kendi kör noktanızı fark etmenizi sağlar.",
+  "yeni21": 1,
+  "ne": "Nokta yana kayar. Işığı görme sinirinin çıktığı yere düşünce kaybolur. Bu olağandır ve herkeste vardır.",
   "ozellik": [
-   [
-    "Basit deney",
-    "Artıya bakarken yandaki daire doğru mesafede bir anda kaybolur."
-   ],
    [
     "Eğitici",
     "Kör noktanın neden oluştuğu ve tamamen olağan olduğu anlatılır."
@@ -676,43 +673,27 @@
    ]
   ],
   "nasil": [
-   "Sol gözü kapatın, sağ gözle artıya bakın.",
-   "Bakışınızı ayırmadan ekrana yavaşça yaklaşıp uzaklaşın.",
-   "Dairenin kaybolduğu anı fark edin; diğer gözle tekrarlayın."
+   "Telefonu yan çevirin; test o zaman başlar.",
+   "Bakış artıda kalsın.",
+   "Nokta kaybolunca ekrana dokunun.",
+   "Geri gelince yine dokunun."
   ]
  },
  "t-baskin": {
-  "ne": "Hangi gözünüzün baskın olduğunu iki basit yöntemle bulun: ellerle üçgen yöntemi ve işaret parmağı yöntemi.",
-  "ozellik": [
-   [
-    "İki yöntem",
-    "3–5 metre uzaktaki küçük bir hedefle, adım adım çizimli anlatım."
-   ],
-   [
-    "Sonuç",
-    "Sağ ya da sol göz baskınlığı; doğrulamak için diğer yöntem de denenir."
-   ],
-   [
-    "Neden önemli",
-    "Baskın göz bilgisi fotoğraf, atıcılık ve monovizyon planlamasında kullanılır."
-   ]
-  ],
+  "yeni21": 1,
+  "ne": "Baskın göz bilgisi; fotoğraf, atıcılık ve monovizyon kontakt lens ya da göz içi mercek planlamasında kullanılır.",
   "nasil": [
-   "Uzakta küçük bir hedef seçin (priz, kapı kolu, saat).",
-   "İki göz açıkken hedefi elinizle ya da parmağınızla hizalayın, sonra gözleri sırayla kapatın.",
-   "Hedefin hangi göz açıkken yerinde kaldığını işaretleyin."
+   "Karttaki delikten uzaktaki feneri ortalayın.",
+   "Hangi göz açıkken hedef delikte kaldı?"
   ]
  },
  "t-ardil": {
-  "ne": "Karşıt renklerde ardıl görüntü deneyi: renkli bir resmin ortasındaki noktaya 25 saniye bakıp beyaz alana geçince karşıt renklerde bir görüntü belirir.",
+  "yeni21": 1,
+  "ne": "Yorulan renk hücreleri kısa süre karşıt rengi gösterir. Olağandır.",
   "ozellik": [
    [
     "Renk deneyi",
     "Gözün renk algısını eğlenceli biçimde gösterir."
-   ],
-   [
-    "Birkaç resim",
-    "Kalp, gökkuşağı ve diğer resimlerle tekrar edin."
    ],
    [
     "Eğitici",
@@ -720,9 +701,8 @@
    ]
   ],
   "nasil": [
-   "Ortadaki noktaya göz kırpmamaya çalışarak bakın.",
-   "Süre bitince beyaz alanda beliren görüntüye dikkat edin.",
-   "Açıklamayı okuyun, başka bir resimle tekrarlayın."
+   "20 saniye ortadaki noktaya bakın. Sonra resim siyah beyaza döner; yine de kısa süre renkli görünebilir.",
+   "Göz kırpabilirsiniz; bakış noktadan ayrılmasın."
   ]
  },
  "t-siralama": {
@@ -2115,7 +2095,7 @@
   "ozellik": [
    [
     "Klasik görünümler",
-    "On üç farklı fundus tablosu."
+    "Yirmi bir farklı fundus tablosu."
    ],
    [
     "Her tur farklı",
@@ -2554,5 +2534,8 @@
     "Zamanlama yalnız evreye göre belirlenmez; görme kaybının günlük yaşamı ne kadar etkilediği ve muayene bulguları birlikte değerlendirilir. Ameliyatta bulanık mercek alınır, yerine göz içi lens konur."
    ]
   ]
+ },
+ "buyukgoster": {
+  "ne": "Yazınızı tam ekran büyütün."
  }
 }

@@ -268,7 +268,7 @@
   "ozellik": [
    [
     "Forme del viso",
-    "Suggerimenti di montatura per viso ovale, rotondo, quadrato, a cuore e altri."
+    "Suggerimenti di montatura per viso ovale, rotondo, quadrato, a cuore e altri. Cinque brevi domande verificano il risultato della foto."
    ],
    [
     "Spiegazione visiva",
@@ -638,12 +638,9 @@
   ]
  },
  "t-kornokta": {
-  "ne": "Ogni occhio ha una piccola macchia cieca dove esce il nervo ottico. Questo esperimento ti fa notare la tua coprendo un occhio e avvicinandoti allo schermo.",
+  "yeni21": 1,
+  "ne": "Il punto si sposta di lato. Scompare quando la sua luce cade dove esce il nervo ottico. È normale e succede a tutti.",
   "ozellik": [
-   [
-    "Esperimento semplice",
-    "Guardando la croce, il cerchio accanto scompare alla distanza giusta."
-   ],
    [
     "Didattico",
     "Perché esiste la macchia cieca e perché è del tutto normale."
@@ -654,43 +651,27 @@
    ]
   ],
   "nasil": [
-   "Copri l'occhio sinistro e guarda la croce con il destro.",
-   "Senza distogliere lo sguardo, avvicinati e allontanati lentamente dallo schermo.",
-   "Nota il momento in cui il cerchio scompare; ripeti con l'altro occhio."
+   "Ruoti il telefono in orizzontale; il test inizia allora.",
+   "Tenga lo sguardo sulla croce.",
+   "Tocchi lo schermo quando il punto scompare.",
+   "Tocchi di nuovo quando ricompare."
   ]
  },
  "t-baskin": {
-  "ne": "Scopri qual è il tuo occhio dominante con due metodi semplici: il triangolo con le mani e il dito puntato.",
-  "ozellik": [
-   [
-    "Due metodi",
-    "Con un piccolo bersaglio a 3–5 metri, spiegati passo per passo con disegni."
-   ],
-   [
-    "Risultato",
-    "Dominanza dell'occhio destro o sinistro; prova l'altro metodo per conferma."
-   ],
-   [
-    "Perché conta",
-    "La dominanza oculare si usa in fotografia, nel tiro e nella pianificazione della monovisione."
-   ]
-  ],
+  "yeni21": 1,
+  "ne": "Conoscere l'occhio dominante serve in fotografia, nel tiro e nella pianificazione di lenti a contatto o lenti intraoculari in monovisione.",
   "nasil": [
-   "Scegli un piccolo bersaglio lontano (una presa, una maniglia o un orologio).",
-   "Con entrambi gli occhi aperti, allinea il bersaglio con le mani o il dito, poi chiudi un occhio alla volta.",
-   "Segna con quale occhio aperto il bersaglio resta al suo posto."
+   "Centri il faro lontano nel foro del cartoncino.",
+   "Con quale occhio aperto il bersaglio è rimasto nel foro?"
   ]
  },
  "t-ardil": {
-  "ne": "Un esperimento di immagine consecutiva a colori opposti: guarda per 25 secondi il punto al centro di un'immagine colorata; poi sull'area bianca appare un'immagine a colori opposti.",
+  "yeni21": 1,
+  "ne": "Le cellule del colore affaticate mostrano per poco il colore opposto. È normale.",
   "ozellik": [
    [
     "Esperimento sui colori",
     "Un modo divertente per mostrare come l'occhio percepisce i colori."
-   ],
-   [
-    "Più immagini",
-    "Ripeti con un cuore, un arcobaleno e altre immagini."
    ],
    [
     "Didattico",
@@ -698,9 +679,8 @@
    ]
   ],
   "nasil": [
-   "Guarda il punto centrale cercando di non battere le palpebre.",
-   "Allo scadere del tempo, osserva l'immagine che compare sull'area bianca.",
-   "Leggi la spiegazione e prova un'altra immagine."
+   "Guardi il punto al centro per 20 secondi. Poi l'immagine diventa in bianco e nero, ma per un attimo può sembrare a colori.",
+   "Può battere le palpebre; non stacchi lo sguardo dal punto."
   ]
  },
  "t-siralama": {
@@ -1983,7 +1963,7 @@
   "ozellik": [
    [
     "Aspetti classici",
-    "Tredici diversi quadri del fondo."
+    "Ventuno diversi quadri del fondo."
    ],
    [
     "Ogni turno diverso",
@@ -2419,5 +2399,8 @@
     "Il momento non dipende solo dalla fase; si valutano insieme quanto il calo visivo pesa sulla vita quotidiana e i risultati della visita. Nell'intervento il cristallino opaco viene rimosso e sostituito con una lente intraoculare."
    ]
   ]
+ },
+ "buyukgoster": {
+  "ne": "Il Suo testo a tutto schermo."
  }
 }

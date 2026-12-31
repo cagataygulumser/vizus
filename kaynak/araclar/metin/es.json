@@ -268,7 +268,7 @@
   "ozellik": [
    [
     "Formas de cara",
-    "Sugerencias de montura para cara ovalada, redonda, cuadrada, de corazón y otras."
+    "Sugerencias de montura para cara ovalada, redonda, cuadrada, de corazón y otras. Cinco preguntas breves comprueban el resultado de la foto."
    ],
    [
     "Explicación visual",
@@ -638,12 +638,9 @@
   ]
  },
  "t-kornokta": {
-  "ne": "Todo ojo tiene una pequeña mancha ciega donde sale el nervio óptico. Este experimento le permite notar la suya tapando un ojo y acercándose a la pantalla.",
+  "yeni21": 1,
+  "ne": "El punto se mueve hacia un lado. Desaparece cuando su luz cae donde sale el nervio óptico. Es normal y le ocurre a todo el mundo.",
   "ozellik": [
-   [
-    "Experimento sencillo",
-    "Mirando la cruz, el círculo de al lado desaparece a la distancia adecuada."
-   ],
    [
     "Educativo",
     "Por qué existe la mancha ciega y que es totalmente normal."
@@ -654,43 +651,27 @@
    ]
   ],
   "nasil": [
-   "Tape el ojo izquierdo y mire la cruz con el derecho.",
-   "Sin dejar de mirarla, acérquese y aléjese despacio de la pantalla.",
-   "Note cuándo desaparece el círculo; repita con el otro ojo."
+   "Gire el teléfono de lado; entonces empieza la prueba.",
+   "Mantenga la mirada en la cruz.",
+   "Toque la pantalla cuando desaparezca el punto.",
+   "Toque de nuevo cuando reaparezca."
   ]
  },
  "t-baskin": {
-  "ne": "Descubra cuál es su ojo dominante con dos métodos sencillos: el triángulo con las manos y el dedo índice.",
-  "ozellik": [
-   [
-    "Dos métodos",
-    "Con un objetivo pequeño a 3–5 metros, explicado paso a paso con dibujos."
-   ],
-   [
-    "Resultado",
-    "Dominancia del ojo derecho o izquierdo; pruebe el otro método para confirmar."
-   ],
-   [
-    "Por qué importa",
-    "Se usa en fotografía, tiro y planificación de monovisión."
-   ]
-  ],
+  "yeni21": 1,
+  "ne": "Conocer el ojo dominante sirve en fotografía, tiro y en la planificación de la monovisión con lentes de contacto o lentes intraoculares.",
   "nasil": [
-   "Elija un objetivo pequeño a lo lejos (un enchufe, un pomo, un reloj).",
-   "Con los dos ojos abiertos, alinee el objetivo con las manos o el dedo y cierre cada ojo por turnos.",
-   "Marque con qué ojo abierto el objetivo se queda en su sitio."
+   "Centre el faro lejano en el agujero de la tarjeta.",
+   "¿Con qué ojo abierto se quedó el objetivo en el agujero?"
   ]
  },
  "t-ardil": {
-  "ne": "Experimento de posimagen en colores opuestos: mire durante 25 segundos el punto central de una imagen de color y, al pasar a la zona blanca, aparecerá una imagen en colores opuestos.",
+  "yeni21": 1,
+  "ne": "Las células del color fatigadas muestran por un momento el color opuesto. Es normal.",
   "ozellik": [
    [
     "Experimento de color",
     "Una forma divertida de mostrar cómo percibe el ojo el color."
-   ],
-   [
-    "Varias imágenes",
-    "Repita con un corazón, un arcoíris y otras imágenes."
    ],
    [
     "Educativo",
@@ -698,9 +679,8 @@
    ]
   ],
   "nasil": [
-   "Mire el punto central intentando no parpadear.",
-   "Al acabar el tiempo, fíjese en la imagen que aparece en la zona blanca.",
-   "Lea la explicación y pruebe otra imagen."
+   "Mire el punto del centro durante 20 segundos. Después la imagen pasa a blanco y negro, pero puede verse en color por un momento.",
+   "Puede parpadear; no aparte la mirada del punto."
   ]
  },
  "t-siralama": {
@@ -1983,7 +1963,7 @@
   "ozellik": [
    [
     "Imágenes clásicas",
-    "Trece cuadros de fondo de ojo distintos."
+    "Veintiún cuadros de fondo de ojo distintos."
    ],
    [
     "Cada ronda distinta",
@@ -2419,5 +2399,8 @@
     "El momento no depende solo de la fase; se valoran juntos cuánto afecta la pérdida de visión a la vida diaria y los hallazgos de la revisión. En la cirugía se retira el cristalino turbio y se coloca una lente intraocular."
    ]
   ]
+ },
+ "buyukgoster": {
+  "ne": "Su texto a pantalla completa."
  }
 }

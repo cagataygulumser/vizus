@@ -97,7 +97,7 @@ P = {
  'Kode ini hanya berfungsi di iPhone dan iPad. Anda dapat mengunduh Vizus untuk Android secara gratis di Google Play.', 'Buka di Google Play',
  'Google Play dan logo Google Play adalah merek dagang Google LLC.'),
 'ms': _('ms', 'Dapatkan di Google Play', 'Muat turun percuma · iPhone, iPad dan Android',
- 'Vizus kini di Google Play', 'Alat pembelajaran dan kerja untuk pakar optik, doktor mata dan pelajar, pada telefon dan tablet Android anda.',
+ 'Vizus kini di Google Play', 'Alat pembelajaran dan kerja untuk juruoptik, doktor mata dan pelajar, pada telefon dan tablet Android anda.',
  ['Muat turun percuma', 'Susun atur berasingan untuk telefon dan tablet', 'Android 8.0 atau lebih baharu'],
  'Ya. Vizus ada di Google Play untuk telefon dan tablet Android dan boleh dimuat turun secara percuma. Android 8.0 atau lebih baharu diperlukan. Pembelian dan langganan yang dibuat pada Android diurus melalui akaun Google Play anda.',
  'Untuk telefon dan tablet Android, Vizus ada di {}.',

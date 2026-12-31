@@ -268,7 +268,7 @@
   "ozellik": [
    [
     "Formatos de rosto",
-    "Sugestões de armação para rosto oval, redondo, quadrado, coração e outros."
+    "Sugestões de armação para rosto oval, redondo, quadrado, coração e outros. Cinco perguntas curtas conferem o resultado da foto."
    ],
    [
     "Explicação visual",
@@ -638,12 +638,9 @@
   ]
  },
  "t-kornokta": {
-  "ne": "Todo olho tem um pequeno ponto cego onde sai o nervo óptico. Esta experiência permite perceber seu próprio ponto cego cobrindo um olho e aproximando-se da tela.",
+  "yeni21": 1,
+  "ne": "O ponto se move para o lado. Ele some quando sua luz cai onde o nervo óptico sai do olho. Isso é normal e acontece com todos.",
   "ozellik": [
-   [
-    "Experiência simples",
-    "Olhando para a cruz, o círculo ao lado desaparece na distância certa."
-   ],
    [
     "Educativo",
     "Por que o ponto cego existe e por que é totalmente normal."
@@ -654,43 +651,27 @@
    ]
   ],
   "nasil": [
-   "Cubra o olho esquerdo e olhe para a cruz com o olho direito.",
-   "Sem desviar o olhar, aproxime-se e afaste-se devagar da tela.",
-   "Note o momento em que o círculo desaparece; repita com o outro olho."
+   "Vire o telefone de lado; o teste começa então.",
+   "Mantenha o olhar na cruz.",
+   "Toque na tela quando o ponto sumir.",
+   "Toque de novo quando ele voltar."
   ]
  },
  "t-baskin": {
-  "ne": "Descubra qual é o seu olho dominante com dois métodos simples: o triângulo com as mãos e o dedo apontado.",
-  "ozellik": [
-   [
-    "Dois métodos",
-    "Com um alvo pequeno a 3–5 metros, explicados passo a passo com desenhos."
-   ],
-   [
-    "Resultado",
-    "Dominância do olho direito ou esquerdo; teste o outro método para confirmar."
-   ],
-   [
-    "Por que importa",
-    "A dominância ocular é usada em fotografia, tiro e no planejamento de monovisão."
-   ]
-  ],
+  "yeni21": 1,
+  "ne": "Saber o olho dominante é útil em fotografia, tiro e no planejamento de monovisão com lentes de contato ou lentes intraoculares.",
   "nasil": [
-   "Escolha um alvo pequeno à distância (uma tomada, maçaneta ou relógio).",
-   "Com os dois olhos abertos, alinhe o alvo com as mãos ou o dedo e feche um olho de cada vez.",
-   "Marque com qual olho aberto o alvo permanece no lugar."
+   "Centralize o farol distante no furo do cartão.",
+   "Com qual olho aberto o alvo ficou no furo?"
   ]
  },
  "t-ardil": {
-  "ne": "Uma experiência de pós-imagem em cores opostas: olhe 25 segundos para o ponto no centro de uma imagem colorida; depois, na área branca, surge uma imagem em cores opostas.",
+  "yeni21": 1,
+  "ne": "As células de cor cansadas mostram por um instante a cor oposta. É normal.",
   "ozellik": [
    [
     "Experiência de cores",
     "Uma forma divertida de mostrar como o olho percebe as cores."
-   ],
-   [
-    "Várias imagens",
-    "Repita com um coração, um arco-íris e outras imagens."
    ],
    [
     "Educativo",
@@ -698,9 +679,8 @@
    ]
   ],
   "nasil": [
-   "Olhe para o ponto central tentando não piscar.",
-   "Quando o tempo acabar, observe a imagem que surge na área branca.",
-   "Leia a explicação e experimente outra imagem."
+   "Olhe para o ponto no centro por 20 segundos. Depois a imagem fica em preto e branco, mas pode parecer colorida por um instante.",
+   "Você pode piscar; só não tire o olhar do ponto."
   ]
  },
  "t-siralama": {
@@ -1983,7 +1963,7 @@
   "ozellik": [
    [
     "Aparências clássicas",
-    "Treze imagens diferentes de fundo de olho."
+    "Vinte e uma imagens diferentes de fundo de olho."
    ],
    [
     "Cada rodada diferente",
@@ -2419,5 +2399,8 @@
     "O momento não depende só da fase; avalia-se em conjunto o quanto a perda de visão afeta a vida diária e os achados do exame. Na cirurgia, o cristalino turvo é retirado e uma lente intraocular é colocada no lugar."
    ]
   ]
+ },
+ "buyukgoster": {
+  "ne": "Seu texto em tela cheia."
  }
 }
