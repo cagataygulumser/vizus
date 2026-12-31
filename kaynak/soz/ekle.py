@@ -1,7 +1,7 @@
-"""Ana sayfadaki göz hekimi sözü (15 dil). python3 ekle.py → blogger/gelisim/ana/<dil>.html, img/site20/soz.webp
+"""Ana sayfadaki göz hekimi sözü (15 dil). python3 ekle.py → blogger/gelisim/ana/<dil>.html, img/site20/goz-dibi.webp
 Söz gerçek bir göz hekiminin yazılı mesajından, Türkçesi AYNEN alındı (31 Aralık 2026); değiştirilmez, kısaltılmaz. Hekim isimsizdir: adı, yeri ya da
 tanıtacak ayrıntı eklenmez. Çeviriler anlamı birebir taşır. Kaldırmak: python3 ekle.py sil
-Görsel: uygulamanın İndirekt Oftalmoskopi ekranından, sağlıklı göz dibi. Tekrar çalıştırmak zararsızdır; ana20.py çalışırsa ardından yeniden çalıştırılır."""
+Görsel: uygulamanın güncel sağlıklı göz dibi çizimi (bilgisayar çizimi, fotoğraf değil). Yenilemek: python3 ekle.py gorsel <1600 px PNG>. Tekrar çalıştırmak zararsızdır; ana20.py çalışırsa ardından yeniden çalıştırılır."""
 import os, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SOZ = {
@@ -25,21 +25,22 @@ CSS = ('.v2 .soz{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1f
  '.v2 .soz svg{display:block;width:clamp(38px,4.4vw,54px);height:auto;fill:var(--mavi);margin-bottom:clamp(16px,2vw,24px)}[dir=rtl] .v2 .soz svg{transform:scaleX(-1)}'
  '.v2 .soz blockquote{margin:0;padding:0;border:0;background:none;font:700 clamp(23px,2.9vw,36px)/1.32 var(--baslik);letter-spacing:-.018em;color:var(--lacivert);text-wrap:pretty}:is([lang=ar],[lang=hi],[dir=rtl]) .v2 .soz blockquote{letter-spacing:0;line-height:1.5}'
  '.v2 .soz figcaption{margin-top:clamp(18px,2.2vw,28px);display:flex;align-items:center;gap:12px;color:var(--soluk);font-weight:600;font-size:clamp(16px,1.5vw,18px)}.v2 .soz figcaption::before{content:"";width:28px;height:3px;border-radius:2px;background:var(--mavi)}'
- '.v2 .soz img{display:block;width:100%;max-width:330px;height:auto;margin:0 auto;border-radius:50%;box-shadow:0 34px 60px -34px rgba(19,41,88,.6)}'
- '@media(max-width:640px){.v2 .soz{grid-template-columns:minmax(0,1fr);gap:28px}.v2 .soz img{max-width:210px;order:-1;margin:0}}')
+ '.v2 .soz img{display:block;width:100%;max-width:360px;height:auto;margin:0 auto;border-radius:50%;filter:drop-shadow(0 22px 26px rgba(19,41,88,.2))}'
+ '@media(max-width:640px){.v2 .soz{grid-template-columns:minmax(0,1fr);gap:28px}.v2 .soz img{max-width:230px;order:-1;margin:0}}')
 B, S = '<!--soz-->', '<!--/soz-->'
-def gorsel():
-    from PIL import Image, ImageDraw
-    n = 4; im = Image.open(os.path.join(R, 'img/araclar/tr/indirekt-1.jpg')).convert('RGB').crop((516, 139, 1082, 705))
-    m = Image.new('L', (566 * n, 566 * n)); ImageDraw.Draw(m).ellipse((n, n, 565 * n, 565 * n), fill=255)
-    im.putalpha(m.resize(im.size, Image.LANCZOS)); im.save(os.path.join(R, 'img/site20/soz.webp'), quality=88, method=6)
+def gorsel(kaynak):
+    """1600 px saydam PNG'den: çerçevesiz, kenarı hafif yumuşak daire."""
+    from PIL import Image, ImageDraw, ImageFilter
+    im = Image.open(kaynak).convert('RGBA'); im = im.crop(im.getchannel('A').getbbox()).resize((900, 900), Image.LANCZOS)
+    m = Image.new('L', (900, 900)); ImageDraw.Draw(m).ellipse((9, 9, 890, 890), fill=255)
+    im.putalpha(m.filter(ImageFilter.GaussianBlur(3.5))); im.save(os.path.join(R, 'img/site20/goz-dibi.webp'), quality=84, method=6)
 def bolum(d):
     s, k = SOZ[d]
     return (f'{B}<style>{CSS}</style><section><figure class="kart soz"><div><svg viewBox="0 0 48 36" aria-hidden="true"><path d="M0 24C0 10 7 2 20 0l1.500 4.500C14 6.500 10.500 10 10 15h1a10.500 10.500 0 1 1-11 10.500zM26 24C26 10 33 2 46 0l1.500 4.500C40 6.500 36.500 10 36 15h1a10.500 10.500 0 1 1-11 10.500z"/></svg>'
-            f'<blockquote>{s}</blockquote><figcaption>{k}</figcaption></div><img src="https://cagataygulumser.github.io/vizus/img/site20/soz.webp" alt="" width="566" height="566" loading="lazy"></figure></section>{S}\n')
+            f'<blockquote>{s}</blockquote><figcaption>{k}</figcaption></div><img src="https://cagataygulumser.github.io/vizus/img/site20/goz-dibi.webp" alt="" width="900" height="900" loading="lazy"></figure></section>{S}\n')
 if __name__ == '__main__':
     sil = sys.argv[1:] == ['sil']
-    if not sil: gorsel()
+    if sys.argv[1:2] == ['gorsel']: gorsel(sys.argv[2])
     for d in SOZ:
         y = os.path.join(R, f'blogger/gelisim/ana/{d}.html'); t = open(y, encoding='utf-8').read()
         if B in t: i, j = t.index(B), t.index(S) + len(S) + 1; t = t[:i] + t[j:]
