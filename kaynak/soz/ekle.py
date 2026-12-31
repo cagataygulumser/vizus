@@ -1,25 +1,25 @@
 """Ana sayfadaki göz hekimi sözü (15 dil). python3 ekle.py → blogger/gelisim/ana/<dil>.html, img/site20/goz-dibi.webp
-Söz gerçek bir göz hekiminin yazılı mesajından, Türkçesi AYNEN alındı (31 Aralık 2026); değiştirilmez, kısaltılmaz. Hekim isimsizdir: adı, yeri ya da
-tanıtacak ayrıntı eklenmez. Çeviriler anlamı birebir taşır. Kaldırmak: python3 ekle.py sil
+Söz gerçek bir göz hekiminin yazılı mesajından, Türkçesi AYNEN alındı (31 Aralık 2026); değiştirilmez, kısaltılmaz. Hekim isimsizdir. İmzadaki şehri
+Çağatay Bey istedi (31 Aralık 2026); ad, kurum ya da başka ayrıntı eklenmez. Çeviriler anlamı birebir taşır. Kaldırmak: python3 ekle.py sil
 Görsel: uygulamanın güncel sağlıklı göz dibi çizimi (bilgisayar çizimi, fotoğraf değil). Yenilemek: python3 ekle.py gorsel <1600 px PNG>. Tekrar çalıştırmak zararsızdır; ana20.py çalışırsa ardından yeniden çalıştırılır."""
 import os, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SOZ = {
- 'tr': ('Bugüne kadar gördüğüm en başarılı oftalmoloji simülasyon uygulamalarından biri diyebilirim.', 'Göz hekimi'),
- 'en': ('I can say it is one of the most successful ophthalmology simulation apps I have seen so far.', 'Ophthalmologist'),
- 'es': ('Puedo decir que es una de las aplicaciones de simulación oftalmológica más logradas que he visto hasta ahora.', 'Especialista en oftalmología'),
- 'de': ('Ich kann sagen, dass es eine der gelungensten Simulations-Apps für die Augenheilkunde ist, die ich bisher gesehen habe.', 'Augenarzt/-ärztin'),
- 'pt': ('Posso dizer que é um dos aplicativos de simulação em oftalmologia mais bem-sucedidos que já vi até hoje.', 'Especialista em oftalmologia'),
- 'it': ('Posso dire che è una delle app di simulazione oftalmologica più riuscite che abbia visto finora.', 'Specialista in oftalmologia'),
- 'ar': ('أستطيع أن أقول إنه من أنجح تطبيقات المحاكاة في طب العيون التي رأيتها حتى اليوم.', 'طبيب عيون'),
- 'az': ('Bu günə qədər gördüyüm ən uğurlu oftalmologiya simulyasiya tətbiqlərindən biri deyə bilərəm.', 'Göz həkimi'),
- 'fr': ('Je peux dire que c’est l’une des applications de simulation en ophtalmologie les plus réussies que j’aie vues jusqu’à présent.', 'Ophtalmologiste'),
- 'zh': ('可以说，这是我迄今为止见过的最成功的眼科模拟应用之一。', '眼科医生'),
- 'ja': ('これまでに見た眼科シミュレーションアプリの中で、最もよくできたものの一つと言えます。', '眼科医'),
- 'ko': ('지금까지 본 안과 시뮬레이션 앱 가운데 가장 성공적인 앱 중 하나라고 말할 수 있습니다.', '안과 의사'),
- 'id': ('Bisa saya katakan, ini salah satu aplikasi simulasi oftalmologi paling berhasil yang pernah saya lihat sejauh ini.', 'Dokter mata'),
- 'ms': ('Boleh saya katakan, ini antara aplikasi simulasi oftalmologi paling berjaya yang pernah saya lihat setakat ini.', 'Doktor mata'),
- 'hi': ('कह सकते हैं कि यह अब तक मेरे देखे सबसे सफल नेत्र विज्ञान सिमुलेशन ऐप्स में से एक है।', 'नेत्र रोग विशेषज्ञ'),
+ 'tr': ('Bugüne kadar gördüğüm en başarılı oftalmoloji simülasyon uygulamalarından biri diyebilirim.', 'Bir göz hekimi, Tekirdağ'),
+ 'en': ('I can say it is one of the most successful ophthalmology simulation apps I have seen so far.', 'An ophthalmologist, Tekirdağ'),
+ 'es': ('Puedo decir que es una de las aplicaciones de simulación oftalmológica más logradas que he visto hasta ahora.', 'Especialista en oftalmología, Tekirdağ'),
+ 'de': ('Ich kann sagen, dass es eine der gelungensten Simulations-Apps für die Augenheilkunde ist, die ich bisher gesehen habe.', 'Augenarzt/-ärztin aus Tekirdağ'),
+ 'pt': ('Posso dizer que é um dos aplicativos de simulação em oftalmologia mais bem-sucedidos que já vi até hoje.', 'Especialista em oftalmologia, Tekirdağ'),
+ 'it': ('Posso dire che è una delle app di simulazione oftalmologica più riuscite che abbia visto finora.', 'Specialista in oftalmologia, Tekirdağ'),
+ 'ar': ('أستطيع أن أقول إنه من أنجح تطبيقات المحاكاة في طب العيون التي رأيتها حتى اليوم.', 'طبيب عيون من تكيرداغ'),
+ 'az': ('Bu günə qədər gördüyüm ən uğurlu oftalmologiya simulyasiya tətbiqlərindən biri deyə bilərəm.', 'Bir göz həkimi, Tekirdağ'),
+ 'fr': ('Je peux dire que c’est l’une des applications de simulation en ophtalmologie les plus réussies que j’aie vues jusqu’à présent.', 'Ophtalmologiste à Tekirdağ'),
+ 'zh': ('可以说，这是我迄今为止见过的最成功的眼科模拟应用之一。', '一位眼科医生，泰基尔达'),
+ 'ja': ('これまでに見た眼科シミュレーションアプリの中で、最もよくできたものの一つと言えます。', 'ある眼科医、テキルダー'),
+ 'ko': ('지금까지 본 안과 시뮬레이션 앱 가운데 가장 성공적인 앱 중 하나라고 말할 수 있습니다.', '테키르다의 한 안과 의사'),
+ 'id': ('Bisa saya katakan, ini salah satu aplikasi simulasi oftalmologi paling berhasil yang pernah saya lihat sejauh ini.', 'Seorang dokter mata, Tekirdağ'),
+ 'ms': ('Boleh saya katakan, ini antara aplikasi simulasi oftalmologi paling berjaya yang pernah saya lihat setakat ini.', 'Seorang doktor mata, Tekirdağ'),
+ 'hi': ('कह सकते हैं कि यह अब तक मेरे देखे सबसे सफल नेत्र विज्ञान सिमुलेशन ऐप्स में से एक है।', 'एक नेत्र रोग विशेषज्ञ, तेकिरदाग'),
 }
 CSS = ('.v2 .soz{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;margin:0;padding:clamp(34px,5.6vw,72px) clamp(26px,5.6vw,76px);background:linear-gradient(135deg,#fff 35%,#E6F1FF)}'
  '.v2 .soz svg{display:block;width:clamp(38px,4.4vw,54px);height:auto;fill:var(--mavi);margin-bottom:clamp(16px,2vw,24px)}[dir=rtl] .v2 .soz svg{transform:scaleX(-1)}'
