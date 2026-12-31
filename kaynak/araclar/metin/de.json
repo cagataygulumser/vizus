@@ -268,7 +268,7 @@
   "ozellik": [
    [
     "Gesichtsformen",
-    "Fassungsvorschläge für ovale, runde, eckige, herzförmige und weitere Formen."
+    "Fassungsvorschläge für ovale, runde, eckige, herzförmige und weitere Formen. Fünf kurze Fragen prüfen das Fotoergebnis."
    ],
    [
     "Visuelle Erklärung",
@@ -638,12 +638,9 @@
   ]
  },
  "t-kornokta": {
-  "ne": "Jedes Auge hat dort, wo der Sehnerv austritt, einen kleinen blinden Fleck. Mit diesem Versuch bemerken Sie Ihren eigenen, indem Sie ein Auge abdecken und sich dem Bildschirm nähern.",
+  "yeni21": 1,
+  "ne": "Der Punkt wandert zur Seite. Er verschwindet, wenn sein Licht auf die Austrittsstelle des Sehnervs fällt. Das ist normal und bei jedem Menschen so.",
   "ozellik": [
-   [
-    "Einfacher Versuch",
-    "Beim Blick auf das Kreuz verschwindet der Kreis daneben im richtigen Abstand."
-   ],
    [
     "Lehrreich",
     "Warum es den blinden Fleck gibt und dass er völlig normal ist."
@@ -654,43 +651,27 @@
    ]
   ],
   "nasil": [
-   "Decken Sie das linke Auge ab und schauen Sie mit dem rechten auf das Kreuz.",
-   "Nähern und entfernen Sie sich langsam, ohne wegzuschauen.",
-   "Achten Sie auf den Moment, in dem der Kreis verschwindet; wiederholen Sie es mit dem anderen Auge."
+   "Drehen Sie das Telefon quer; dann beginnt der Test.",
+   "Den Blick auf dem Kreuz halten.",
+   "Tippen, sobald der Punkt verschwindet.",
+   "Wieder tippen, sobald er zurückkommt."
   ]
  },
  "t-baskin": {
-  "ne": "Finden Sie Ihr dominantes Auge mit zwei einfachen Methoden: dem Hand-Dreieck und dem Zeigefinger.",
-  "ozellik": [
-   [
-    "Zwei Methoden",
-    "Mit einem kleinen Ziel in 3–5 Metern, Schritt für Schritt mit Zeichnungen erklärt."
-   ],
-   [
-    "Ergebnis",
-    "Rechts- oder Linksdominanz; zur Bestätigung die andere Methode probieren."
-   ],
-   [
-    "Warum wichtig",
-    "Genutzt in Fotografie, Schießsport und Monovision-Planung."
-   ]
-  ],
+  "yeni21": 1,
+  "ne": "Das dominante Auge zu kennen hilft beim Fotografieren, beim Schießen und bei der Planung von Monovision mit Kontaktlinsen oder Intraokularlinsen.",
   "nasil": [
-   "Wählen Sie ein kleines Ziel in der Ferne (Steckdose, Türgriff, Uhr).",
-   "Peilen Sie es mit beiden offenen Augen mit Händen oder Finger an und schließen Sie die Augen abwechselnd.",
-   "Markieren Sie, mit welchem offenen Auge das Ziel an seinem Platz bleibt."
+   "Den fernen Leuchtturm im Loch der Karte zentrieren.",
+   "Bei welchem offenen Auge blieb das Ziel im Loch?"
   ]
  },
  "t-ardil": {
-  "ne": "Ein Nachbild-Versuch in Gegenfarben: Schauen Sie 25 Sekunden auf den Punkt in der Mitte eines farbigen Bildes; auf der weißen Fläche erscheint dann ein Bild in Gegenfarben.",
+  "yeni21": 1,
+  "ne": "Ermüdete Farbsinneszellen zeigen kurz die Gegenfarbe. Das ist normal.",
   "ozellik": [
    [
     "Farbversuch",
     "Eine unterhaltsame Art zu zeigen, wie das Auge Farben wahrnimmt."
-   ],
-   [
-    "Mehrere Bilder",
-    "Wiederholen Sie es mit Herz, Regenbogen und weiteren Bildern."
    ],
    [
     "Lehrreich",
@@ -698,9 +679,8 @@
    ]
   ],
   "nasil": [
-   "Schauen Sie auf den Mittelpunkt und versuchen Sie, nicht zu blinzeln.",
-   "Achten Sie nach Ablauf der Zeit auf das Bild auf der weißen Fläche.",
-   "Lesen Sie die Erklärung und probieren Sie ein anderes Bild."
+   "Schauen Sie 20 Sekunden auf den Punkt in der Mitte. Danach wird das Bild schwarz-weiß, kann aber kurz farbig wirken.",
+   "Blinzeln ist erlaubt; der Blick bleibt auf dem Punkt."
   ]
  },
  "t-siralama": {
@@ -1983,7 +1963,7 @@
   "ozellik": [
    [
     "Klassische Bilder",
-    "Dreizehn verschiedene Fundusbilder."
+    "Einundzwanzig verschiedene Fundusbilder."
    ],
    [
     "Jede Runde anders",
@@ -2419,5 +2399,8 @@
     "Der Zeitpunkt hängt nicht nur vom Stadium ab; bewertet wird gemeinsam, wie sehr das schlechtere Sehen den Alltag stört und was die Untersuchung zeigt. Bei der Operation wird die trübe Linse entfernt und durch eine Intraokularlinse ersetzt."
    ]
   ]
+ },
+ "buyukgoster": {
+  "ne": "Ihr Text bildschirmfüllend."
  }
 }

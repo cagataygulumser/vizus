@@ -896,10 +896,10 @@
   "img": "ms",
   "indir": "Muat turun di App Store",
   "ucretsiz": "Muat turun percuma · iPhone dan iPad",
-  "baslik": "Vizus: alat untuk pakar optik dan doktor mata",
-  "ozet": "{n} alat untuk pakar optik dan doktor mata dalam satu aplikasi: demonstrasi kanta, pengukuran, pengiraan, ujian, alat klinikal dan buku Optik 101.",
+  "baslik": "Vizus: alat untuk juruoptik dan doktor mata",
+  "ozet": "{n} alat untuk juruoptik dan doktor mata dalam satu aplikasi: demonstrasi kanta, pengukuran, pengiraan, ujian, alat klinikal dan buku Optik 101.",
   "h_sabit": "Semua alat untuk kedai optik dan klinik, dalam satu aplikasi.",
-  "h_alt": "Vizus menghimpunkan demonstrasi kanta, pengukuran, pengiraan, ujian dan penerangan untuk pesakit, khas untuk pakar optik dan doktor mata. Tanpa akaun dan tanpa sambungan internet.",
+  "h_alt": "Vizus menghimpunkan demonstrasi kanta, pengukuran, pengiraan, ujian dan penerangan untuk pesakit, khas untuk juruoptik dan doktor mata. Tanpa akaun dan tanpa sambungan internet.",
   "vitrin": [
    "Demonstrasi kanta",
    "Ketebalan kanta",
@@ -917,7 +917,7 @@
   "kim_b": "Untuk siapa?",
   "kim": [
    [
-    "Pakar optik",
+    "Juruoptik",
     "Tunjuk, ukur dan kira di hadapan pelanggan."
    ],
    [
@@ -965,7 +965,7 @@
   "pro_f": "Langganan tahunan",
   "pro_n": "Pembayaran diuruskan oleh Apple dan App Store memaparkan harga dalam mata wang anda. Urus atau batalkan langganan daripada akaun Apple anda.",
   "y": " dan ",
-  "kitap_alt": "Panduan lapangan untuk pakar optik dan pelajar, di dalam aplikasi dan dalam bahasa Melayu.",
+  "kitap_alt": "Panduan lapangan untuk juruoptik dan pelajar, di dalam aplikasi dan dalam bahasa Melayu.",
   "kitap_git": "Lihat buku (bahasa Inggeris)",
   "giz_b": "Data anda kekal pada peranti anda",
   "giz_alt": "Vizus tidak memerlukan akaun dan tiada iklan atau penjejakan. Nilai yang anda masukkan, rekod anda dan imej kamera hanya diproses pada peranti anda.",

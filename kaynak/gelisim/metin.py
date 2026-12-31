@@ -142,7 +142,7 @@ M = {
  ok=("Sekolah dan syarikat", "Gunakan Vizus di sekolah atau syarikat anda", "Jika beberapa orang akan menggunakan Vizus di kelas, dalam pasukan kedai atau untuk latihan produk, tulis kepada kami dan kita tentukan bersama cara yang sesuai.",
   [("Sekolah optik dan pengajar", "Terangkan dengan model mata 3D, rajah sinar dan latihan; pelajar boleh mengulang kaji pada peranti sendiri."),
    ("Kedai optik dan rangkaian", "Seluruh pasukan menggunakan alat demonstrasi dan pengukuran yang sama, dengan logo anda pada skrin alat."),
-   ("Syarikat kanta dan bingkai", "Mari berbincang tentang apa yang boleh kita lakukan bersama untuk latihan pakar optik dan penerangan produk.")],
+   ("Syarikat kanta dan bingkai", "Mari berbincang tentang apa yang boleh kita lakukan bersama untuk latihan juruoptik dan penerangan produk.")],
   "Tulis e-mel", "Kerjasama dengan Vizus", "Cukup nyatakan nama organisasi anda, bilangan orang dan cara anda ingin menggunakan Vizus.")),
 'hi': dict(y15="1.5 में नया", and_="Android जल्द आ रहा है", vid="14 सेकंड में Vizus को जानें।", ses="AI से डब की गई आवाज़", ucr="निःशुल्क टूल",
  hes="प्रिस्क्रिप्शन के मान डालें और परिणाम तुरंत देखें। निःशुल्क, सीधे ब्राउज़र में।", hnot="शिक्षा और काम के लिए। ऑर्डर देने से पहले परिणाम जाँच लें।",

@@ -268,7 +268,7 @@
   "ozellik": [
    [
     "Formes de visage",
-    "Suggestions de montures pour visage ovale, rond, carré, en cœur et autres."
+    "Suggestions de montures pour visage ovale, rond, carré, en cœur et autres. Cinq courtes questions vérifient le résultat de la photo."
    ],
    [
     "Explication visuelle",
@@ -638,12 +638,9 @@
   ]
  },
  "t-kornokta": {
-  "ne": "Chaque œil a une petite tache aveugle à l'endroit où sort le nerf optique. Cette expérience vous fait remarquer la vôtre en cachant un œil et en vous approchant de l'écran.",
+  "yeni21": 1,
+  "ne": "Le point glisse sur le côté. Il disparaît quand sa lumière tombe à l'endroit où sort le nerf optique. C'est normal et présent chez tout le monde.",
   "ozellik": [
-   [
-    "Expérience simple",
-    "En regardant la croix, le cercle voisin disparaît à la bonne distance."
-   ],
    [
     "Pédagogique",
     "Pourquoi la tache aveugle existe et pourquoi c'est tout à fait normal."
@@ -654,43 +651,27 @@
    ]
   ],
   "nasil": [
-   "Cachez l'œil gauche et regardez la croix avec l'œil droit.",
-   "Sans détourner le regard, approchez-vous puis éloignez-vous lentement de l'écran.",
-   "Repérez le moment où le cercle disparaît ; recommencez avec l'autre œil."
+   "Tournez le téléphone à l'horizontale ; le test commence alors.",
+   "Gardez le regard sur la croix.",
+   "Touchez l'écran quand le point disparaît.",
+   "Touchez à nouveau quand il réapparaît."
   ]
  },
  "t-baskin": {
-  "ne": "Trouvez votre œil directeur avec deux méthodes simples : le triangle avec les mains et le doigt pointé.",
-  "ozellik": [
-   [
-    "Deux méthodes",
-    "Avec une petite cible à 3–5 mètres, expliquées pas à pas avec des dessins."
-   ],
-   [
-    "Résultat",
-    "Œil directeur droit ou gauche ; essayez l'autre méthode pour confirmer."
-   ],
-   [
-    "Pourquoi c'est utile",
-    "L'œil directeur compte en photographie, au tir et pour planifier la monovision."
-   ]
-  ],
+  "yeni21": 1,
+  "ne": "Connaître l'œil directeur sert en photographie, au tir et pour planifier une monovision en lentilles de contact ou en implants intraoculaires.",
   "nasil": [
-   "Choisissez une petite cible au loin (une prise, une poignée ou une horloge).",
-   "Les deux yeux ouverts, alignez la cible avec les mains ou le doigt, puis fermez un œil après l'autre.",
-   "Indiquez avec quel œil ouvert la cible reste en place."
+   "Centrez le phare lointain dans le trou de la carte.",
+   "Avec quel œil ouvert la cible est-elle restée dans le trou ?"
   ]
  },
  "t-ardil": {
-  "ne": "Une expérience d'image consécutive en couleurs opposées : regardez 25 secondes le point au centre d'une image colorée, puis une image aux couleurs opposées apparaît sur la zone blanche.",
+  "yeni21": 1,
+  "ne": "Les cellules de la couleur fatiguées montrent brièvement la couleur opposée. C'est normal.",
   "ozellik": [
    [
     "Expérience sur les couleurs",
     "Une façon ludique de montrer comment l'œil perçoit les couleurs."
-   ],
-   [
-    "Plusieurs images",
-    "Recommencez avec un cœur, un arc-en-ciel et d'autres images."
    ],
    [
     "Pédagogique",
@@ -698,9 +679,8 @@
    ]
   ],
   "nasil": [
-   "Regardez le point central en essayant de ne pas cligner.",
-   "Quand le temps est écoulé, observez l'image sur la zone blanche.",
-   "Lisez l'explication et essayez une autre image."
+   "Fixez le point au centre pendant 20 secondes. L'image passe ensuite en noir et blanc, mais peut sembler colorée un court instant.",
+   "Vous pouvez cligner des yeux ; gardez le regard sur le point."
   ]
  },
  "t-siralama": {
@@ -1983,7 +1963,7 @@
   "ozellik": [
    [
     "Aspects classiques",
-    "Treize images de fond d'œil différentes."
+    "Vingt et une images de fond d'œil différentes."
    ],
    [
     "Chaque manche différente",
@@ -2419,5 +2399,8 @@
     "Le moment ne dépend pas du seul stade ; on évalue ensemble la gêne dans la vie quotidienne et les résultats de l'examen. Pendant l'opération, le cristallin trouble est retiré et remplacé par une lentille intraoculaire."
    ]
   ]
+ },
+ "buyukgoster": {
+  "ne": "Votre texte en plein écran."
  }
 }

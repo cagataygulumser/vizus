@@ -268,7 +268,7 @@
   "ozellik": [
    [
     "Face shapes",
-    "Frame suggestions for oval, round, square, heart and other shapes."
+    "Frame suggestions for oval, round, square, heart and other shapes. Five short questions check the photo result."
    ],
    [
     "Visual explanation",
@@ -638,12 +638,9 @@
   ]
  },
  "t-kornokta": {
-  "ne": "Every eye has a small blind spot where the optic nerve leaves it. This experiment lets you notice your own blind spot by covering one eye and moving closer to the screen.",
+  "yeni21": 1,
+  "ne": "The dot moves sideways. It disappears when its light falls where the optic nerve leaves the eye. This is normal and everyone has it.",
   "ozellik": [
-   [
-    "Simple experiment",
-    "While looking at the cross, the circle beside it disappears at the right distance."
-   ],
    [
     "Educational",
     "Why the blind spot exists and that it is completely normal."
@@ -654,43 +651,27 @@
    ]
   ],
   "nasil": [
-   "Cover the left eye and look at the cross with the right eye.",
-   "Without looking away, slowly move closer to and away from the screen.",
-   "Notice the moment the circle disappears; repeat with the other eye."
+   "Turn the phone sideways to start the test.",
+   "Keep looking at the cross.",
+   "Tap the screen when the dot disappears.",
+   "Tap again when it comes back."
   ]
  },
  "t-baskin": {
-  "ne": "Find which of your eyes is dominant with two simple methods: the hand triangle and the pointing finger.",
-  "ozellik": [
-   [
-    "Two methods",
-    "With a small target 3–5 metres away, explained step by step with drawings."
-   ],
-   [
-    "Result",
-    "Right or left eye dominance; try the other method to confirm."
-   ],
-   [
-    "Why it matters",
-    "Eye dominance is used in photography, shooting and monovision planning."
-   ]
-  ],
+  "yeni21": 1,
+  "ne": "Knowing the dominant eye is used in photography, shooting, and planning monovision contact lenses or intraocular lenses.",
   "nasil": [
-   "Choose a small target in the distance (a socket, door handle or clock).",
-   "With both eyes open, line up the target with your hands or finger, then close each eye in turn.",
-   "Mark with which eye open the target stays in place."
+   "Centre the distant lighthouse in the hole in the card.",
+   "With which eye open did the target stay in the hole?"
   ]
  },
  "t-ardil": {
-  "ne": "An afterimage experiment in opposite colours: look at the dot in the middle of a coloured picture for 25 seconds, then on the white area an image appears in opposite colours.",
+  "yeni21": 1,
+  "ne": "Tired colour cells briefly show the opposite colour. This is normal.",
   "ozellik": [
    [
     "Colour experiment",
     "A fun way to show how the eye perceives colour."
-   ],
-   [
-    "Several pictures",
-    "Repeat with a heart, a rainbow and other pictures."
    ],
    [
     "Educational",
@@ -698,9 +679,8 @@
    ]
   ],
   "nasil": [
-   "Look at the central dot, trying not to blink.",
-   "When the time is up, notice the image that appears on the white area.",
-   "Read the explanation and try another picture."
+   "Look at the dot in the middle for 20 seconds. The picture then turns black and white, yet it may look coloured for a moment.",
+   "You may blink; just keep looking at the dot."
   ]
  },
  "t-siralama": {
@@ -1983,7 +1963,7 @@
   "ozellik": [
    [
     "Classic appearances",
-    "Thirteen different fundus pictures."
+    "Twenty-one different fundus pictures."
    ],
    [
     "Every round different",
@@ -2419,5 +2399,8 @@
     "Timing is not set by stage alone; how much the vision loss affects daily life and the examination findings are considered together. In surgery the cloudy lens is removed and an intraocular lens is placed instead."
    ]
   ]
+ },
+ "buyukgoster": {
+  "ne": "Your text in full-screen size."
  }
 }

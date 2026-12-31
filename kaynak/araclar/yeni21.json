@@ -1,0 +1,1607 @@
+{
+ "tr": {
+  "b": "2.1 ile gelenler",
+  "n": {
+   "defter": [
+    [
+     "Kapsamlı Defterim",
+     "Aynı nota yazı, fotoğraf, yapılacaklar ve çizim ekleyin; sesle yazın, fotoğraftaki yazıyı alın, hatırlatma kurun. PRO ile kullanılır."
+    ],
+    [
+     "Notları sesle yazın",
+     "Müşteri, reçete, randevu ve muayene notlarında “Sesle yaz”a dokunup konuşun. Sayıları kaydetmeden önce denetleyin."
+    ]
+   ],
+   "sunum": [
+    [
+     "Televizyonda gösterin",
+     "Müşteriye Özel Sunum'u, Cam Gösterim Stüdyosu'nu ve hasta anlatımlarını televizyona yansıtın, telefondan yönetin. PRO olmadan günde 2 kez denenebilir."
+    ]
+   ],
+   "studyo": [
+    [
+     "Stüdyo'da yeni sahneler",
+     "Ev, araç, merdiven, yürüyüş ve ofis sahneleri 3B çizildi; dik tutuşta tam ekran düzeni yenilendi."
+    ],
+    [
+     "Eski ve yeni numara yan yana",
+     "Cam Gösterim Stüdyosu'nda Kalınlık ve Kırma Kusurları iki numarayı yan yana gösterir. Müşterinin önceki reçetesi varsa hazır gelir."
+    ],
+    [
+     "Televizyonda gösterin",
+     "Müşteriye Özel Sunum'u, Cam Gösterim Stüdyosu'nu ve hasta anlatımlarını televizyona yansıtın, telefondan yönetin. PRO olmadan günde 2 kez denenebilir."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Alınmayan gözlükler",
+     "Müşteri ve Sipariş Defteri, hazır olup alınmayan gözlüğün kaç gündür beklediğini gösterir. PRO ile kullanılır."
+    ],
+    [
+     "Araçlar birbirine bağlandı",
+     "Müşteri kartından açtığınız araca numara hazır gelir; ölçtüğünüz PD karta, seçtiğiniz cam siparişe yazılır. Bütün araçlar tek başına da çalışır."
+    ],
+    [
+     "Notları sesle yazın",
+     "Müşteri, reçete, randevu ve muayene notlarında “Sesle yaz”a dokunup konuşun. Sayıları kaydetmeden önce denetleyin."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Notları sesle yazın",
+     "Müşteri, reçete, randevu ve muayene notlarında “Sesle yaz”a dokunup konuşun. Sayıları kaydetmeden önce denetleyin."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Yeni Güneş Gözlüğü Rehberi",
+     "Camı 3B sahnelerle seçin ve müşteriye gösterin."
+    ]
+   ],
+   "formuller": [
+    [
+     "Hesap sonucunu anlayın",
+     "Optik Hesaplayıcı, sonucu girdiğiniz numaraya göre açıklar ve hesabı adım adım gösterir."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "PD Ölçer daha dikkatli",
+     "Müşteri kameraya bakmıyorsa uyarır; ışık ya da baş duruşu uygun değilse sayı vermez, nedenini yazar."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Yeni 3B Göz Modeli",
+     "Gözü döndürün; katmanları, uyumu, kasları ve hastalıkları yakından inceleyin."
+    ]
+   ],
+   "gorus": [
+    [
+     "Böyle Görüyor'da yedi yeni durum",
+     "Retina dekolmanı, migren aurası, göz kuruluğu, gece haleleri, makula zarı, kornea ödemi ve optik nörit."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Şikâyet Çözücü'de canlandırmalar",
+     "Şikâyetin nedenini ve ayarını 3B sahnede adım adım izleyin. Araç artık PRO'da; PRO olmadan günde 2 kez kullanılabilir."
+    ],
+    [
+     "Müşterinin sözüyle arama",
+     "Müşterinin söylediğini aramaya yazın; verilecek yanıt ve ilgili araç çıksın."
+    ]
+   ],
+   "gunler": [
+    [
+     "Önemli Günler'de takvim",
+     "Güne not ekleyin, hatırlatma alın. PRO ile kullanılır."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Prizmalı Reçete Atölyesi",
+     "Reçeteden teslime altı adımda prizma çalışın. Alıştırma ve sınav PRO'da; PRO olmadan günde 2 kez denenebilir."
+    ]
+   ]
+  }
+ },
+ "en": {
+  "b": "New in 2.1",
+  "n": {
+   "defter": [
+    [
+     "A fuller My Notebook",
+     "Add text, photos, to-dos and drawings to the same note; dictate, pick up the text in a photo and set reminders. Requires PRO."
+    ],
+    [
+     "Dictate your notes",
+     "In customer, prescription, appointment and exam notes, tap “Dictate” and speak. Check the numbers before you save."
+    ]
+   ],
+   "sunum": [
+    [
+     "Show it on a TV",
+     "Mirror the Personal Lens Presentation, the Lens Demo Studio and patient explanations to a TV and control them from your phone. Without PRO you can try it 2 times a day."
+    ]
+   ],
+   "studyo": [
+    [
+     "New scenes in the Studio",
+     "The home, car, stairs, walking and office scenes are now drawn in 3D, and the full-screen layout in portrait has been redesigned."
+    ],
+    [
+     "Old and new power side by side",
+     "In the Lens Demo Studio, Thickness and Refractive Errors show both powers side by side. If the customer has a previous prescription, it is filled in for you."
+    ],
+    [
+     "Show it on a TV",
+     "Mirror the Personal Lens Presentation, the Lens Demo Studio and patient explanations to a TV and control them from your phone. Without PRO you can try it 2 times a day."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Uncollected glasses",
+     "The Customer and Order Book shows how many days finished glasses have been waiting. Requires PRO."
+    ],
+    [
+     "Tools now work together",
+     "Open a tool from a customer card and the prescription is already filled in; the PD you measure goes to the card and the lens you choose goes to the order. Every tool still works on its own."
+    ],
+    [
+     "Dictate your notes",
+     "In customer, prescription, appointment and exam notes, tap “Dictate” and speak. Check the numbers before you save."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Dictate your notes",
+     "In customer, prescription, appointment and exam notes, tap “Dictate” and speak. Check the numbers before you save."
+    ]
+   ],
+   "guneskat": [
+    [
+     "New Sunglasses Guide",
+     "Choose the lens with 3D scenes and show it to your customer."
+    ]
+   ],
+   "formuller": [
+    [
+     "Understand the result",
+     "The Optical Calculator explains the result for the power you entered and shows the calculation step by step."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "A more careful PD meter",
+     "It warns you if the customer is not looking at the camera. If the light or head position is unsuitable, it gives the reason instead of a number."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "New 3D Eye Model",
+     "Rotate the eye and take a close look at its layers, accommodation, muscles and diseases."
+    ]
+   ],
+   "gorus": [
+    [
+     "Seven new conditions in How They See",
+     "Retinal detachment, migraine aura, dry eye, night halos, macular membrane, corneal oedema and optic neuritis."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Animations in Complaint Solver",
+     "Follow the cause of a complaint and its adjustment step by step in a 3D scene. The tool is now part of PRO; without PRO it opens twice a day."
+    ],
+    [
+     "Search by what the customer says",
+     "Type the customer's words into search to see a reply and the right tool."
+    ]
+   ],
+   "gunler": [
+    [
+     "A calendar in Awareness Days",
+     "Add notes to a day and get reminders. Requires PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Prism Prescription Workshop",
+     "Work through prism in six steps, from prescription to dispensing. Practice and quiz are part of PRO; without PRO you can try them twice a day."
+    ]
+   ]
+  }
+ },
+ "es": {
+  "b": "Novedades de la 2.1",
+  "n": {
+   "defter": [
+    [
+     "Mi cuaderno, más completo",
+     "Añada texto, fotos, tareas y dibujos a la misma nota; dicte, extraiga el texto de una foto y programe recordatorios. Requiere PRO."
+    ],
+    [
+     "Dicte sus notas",
+     "En las notas de clientes, recetas, citas y exámenes, toque «Dictar» y hable. Revise los números antes de guardar."
+    ]
+   ],
+   "sunum": [
+    [
+     "Muéstrelo en el televisor",
+     "Proyecte en un televisor la Presentación personalizada, el Estudio de demostración de lentes y las explicaciones para pacientes, y contrólelos desde el teléfono. Sin PRO puede probarlo 2 veces al día."
+    ]
+   ],
+   "studyo": [
+    [
+     "Nuevas escenas en el Estudio",
+     "Las escenas de casa, coche, escaleras, paseo y oficina se han dibujado en 3D; la pantalla completa en vertical tiene un nuevo diseño."
+    ],
+    [
+     "Graduación anterior y nueva, lado a lado",
+     "En el Estudio de demostración de lentes, Espesor y Defectos refractivos muestran las dos graduaciones lado a lado. Si el cliente tiene una receta anterior, ya aparece rellenada."
+    ],
+    [
+     "Muéstrelo en el televisor",
+     "Proyecte en un televisor la Presentación personalizada, el Estudio de demostración de lentes y las explicaciones para pacientes, y contrólelos desde el teléfono. Sin PRO puede probarlo 2 veces al día."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Gafas sin recoger",
+     "El Libro de clientes y pedidos muestra cuántos días llevan esperando las gafas listas. Requiere PRO."
+    ],
+    [
+     "Las herramientas, conectadas",
+     "Al abrir una herramienta desde la ficha del cliente, la graduación ya aparece; la DP que mida pasa a la ficha y la lente que elija, al pedido. Todas las herramientas siguen funcionando por separado."
+    ],
+    [
+     "Dicte sus notas",
+     "En las notas de clientes, recetas, citas y exámenes, toque «Dictar» y hable. Revise los números antes de guardar."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Dicte sus notas",
+     "En las notas de clientes, recetas, citas y exámenes, toque «Dictar» y hable. Revise los números antes de guardar."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Nueva Guía de gafas de sol",
+     "Elija la lente con escenas 3D y enséñesela al cliente."
+    ]
+   ],
+   "formuller": [
+    [
+     "Entienda el resultado",
+     "La Calculadora óptica explica el resultado según la graduación introducida y muestra el cálculo paso a paso."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "Un medidor de DP más cuidadoso",
+     "Avisa si el cliente no mira a la cámara. Si la luz o la posición de la cabeza no son adecuadas, indica el motivo en lugar de dar un número."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Nuevo Modelo 3D del ojo",
+     "Gire el ojo y observe de cerca las capas, la acomodación, los músculos y las enfermedades."
+    ]
+   ],
+   "gorus": [
+    [
+     "Siete condiciones nuevas en Así lo ve",
+     "Desprendimiento de retina, aura migrañosa, ojo seco, halos nocturnos, membrana macular, edema corneal y neuritis óptica."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Animaciones en el Solucionador de Quejas",
+     "Siga paso a paso, en una escena 3D, la causa de la queja y su ajuste. La herramienta ahora es PRO; sin PRO se puede usar 2 veces al día."
+    ],
+    [
+     "Buscar por lo que dice el cliente",
+     "Escriba en la búsqueda las palabras del cliente y verá una respuesta y la herramienta adecuada."
+    ]
+   ],
+   "gunler": [
+    [
+     "Calendario en Días de concienciación",
+     "Añada notas a un día y reciba recordatorios. Requiere PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Taller de recetas con prisma",
+     "Trabaje el prisma en seis pasos, de la receta a la entrega. La práctica y el examen son PRO; sin PRO se pueden probar 2 veces al día."
+    ]
+   ]
+  }
+ },
+ "de": {
+  "b": "Neu in 2.1",
+  "n": {
+   "defter": [
+    [
+     "Mein Heft mit mehr Funktionen",
+     "Fügen Sie einer Notiz Text, Fotos, Aufgaben und Zeichnungen hinzu; diktieren Sie, übernehmen Sie Text aus einem Foto und stellen Sie Erinnerungen ein. Nur mit PRO."
+    ],
+    [
+     "Notizen diktieren",
+     "Tippen Sie in Kunden-, Verordnungs-, Termin- und Untersuchungsnotizen auf „Diktieren“ und sprechen Sie. Prüfen Sie die Zahlen vor dem Speichern."
+    ]
+   ],
+   "sunum": [
+    [
+     "Auf dem Fernseher zeigen",
+     "Übertragen Sie die Persönliche Präsentation, das Brillenglas-Studio und Patientenerklärungen auf den Fernseher und steuern Sie sie vom Telefon. Ohne PRO 2-mal am Tag testbar."
+    ]
+   ],
+   "studyo": [
+    [
+     "Neue Szenen im Studio",
+     "Die Szenen Zuhause, Auto, Treppe, Spaziergang und Büro sind jetzt in 3D gezeichnet; die Vollbildansicht im Hochformat wurde neu gestaltet."
+    ],
+    [
+     "Alte und neue Stärke nebeneinander",
+     "Im Brillenglas-Studio zeigen Dicke und Fehlsichtigkeiten beide Stärken nebeneinander. Liegt eine frühere Verordnung des Kunden vor, ist sie bereits eingetragen."
+    ],
+    [
+     "Auf dem Fernseher zeigen",
+     "Übertragen Sie die Persönliche Präsentation, das Brillenglas-Studio und Patientenerklärungen auf den Fernseher und steuern Sie sie vom Telefon. Ohne PRO 2-mal am Tag testbar."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Nicht abgeholte Brillen",
+     "Das Kunden- und Auftragsbuch zeigt, seit wie vielen Tagen eine fertige Brille wartet. Nur mit PRO."
+    ],
+    [
+     "Tools arbeiten zusammen",
+     "Öffnen Sie ein Tool aus der Kundenkarte, sind die Werte schon eingetragen; die gemessene PD kommt in die Karte, das gewählte Glas in den Auftrag. Alle Tools funktionieren weiterhin auch einzeln."
+    ],
+    [
+     "Notizen diktieren",
+     "Tippen Sie in Kunden-, Verordnungs-, Termin- und Untersuchungsnotizen auf „Diktieren“ und sprechen Sie. Prüfen Sie die Zahlen vor dem Speichern."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Notizen diktieren",
+     "Tippen Sie in Kunden-, Verordnungs-, Termin- und Untersuchungsnotizen auf „Diktieren“ und sprechen Sie. Prüfen Sie die Zahlen vor dem Speichern."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Neuer Sonnenbrillen-Ratgeber",
+     "Wählen Sie das Glas anhand von 3D-Szenen und zeigen Sie es dem Kunden."
+    ]
+   ],
+   "formuller": [
+    [
+     "Das Ergebnis verstehen",
+     "Der Optik-Rechner erklärt das Ergebnis passend zur eingegebenen Stärke und zeigt den Rechenweg Schritt für Schritt."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "PD-Messer prüft genauer",
+     "Er warnt, wenn der Kunde nicht in die Kamera schaut. Passen Licht oder Kopfhaltung nicht, nennt er den Grund statt einer Zahl."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Neues 3D-Augenmodell",
+     "Drehen Sie das Auge und betrachten Sie Schichten, Akkommodation, Muskeln und Erkrankungen aus der Nähe."
+    ]
+   ],
+   "gorus": [
+    [
+     "Sieben neue Zustände in „So sehen sie“",
+     "Netzhautablösung, Migräneaura, trockenes Auge, Halos bei Nacht, Makulamembran, Hornhautödem und Sehnerventzündung."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Animationen im Beschwerde-Löser",
+     "Verfolgen Sie Ursache und Anpassung Schritt für Schritt in einer 3D-Szene. Das Tool gehört jetzt zu PRO; ohne PRO ist es zweimal täglich nutzbar."
+    ],
+    [
+     "Suche mit den Worten des Kunden",
+     "Geben Sie ein, was der Kunde sagt; Sie sehen eine Antwort und das passende Werkzeug."
+    ]
+   ],
+   "gunler": [
+    [
+     "Kalender in Wichtige Tage",
+     "Fügen Sie einem Tag Notizen hinzu und lassen Sie sich erinnern. Nur mit PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Prismenverordnung-Werkstatt",
+     "Üben Sie Prismen in sechs Schritten, von der Verordnung bis zur Abgabe. Üben und Quiz gehören zu PRO; ohne PRO 2-mal am Tag testbar."
+    ]
+   ]
+  }
+ },
+ "pt": {
+  "b": "Novidades da 2.1",
+  "n": {
+   "defter": [
+    [
+     "Meu caderno mais completo",
+     "Adicione texto, fotos, tarefas e desenhos à mesma nota; dite, extraia o texto de uma foto e crie lembretes. Requer PRO."
+    ],
+    [
+     "Dite suas notas",
+     "Nas notas de clientes, receitas, agendamentos e exames, toque em “Ditar” e fale. Confira os números antes de salvar."
+    ]
+   ],
+   "sunum": [
+    [
+     "Mostre na TV",
+     "Espelhe na TV a Apresentação personalizada, o Estúdio de demonstração de lentes e as explicações para pacientes e controle pelo celular. Sem PRO, dá para testar 2 vezes por dia."
+    ]
+   ],
+   "studyo": [
+    [
+     "Novas cenas no Estúdio",
+     "As cenas de casa, carro, escada, caminhada e escritório foram desenhadas em 3D; a tela cheia na vertical ganhou novo layout."
+    ],
+    [
+     "Grau antigo e novo lado a lado",
+     "No Estúdio de demonstração de lentes, Espessura e Erros refrativos mostram os dois graus lado a lado. Se o cliente tiver uma receita anterior, ela já vem preenchida."
+    ],
+    [
+     "Mostre na TV",
+     "Espelhe na TV a Apresentação personalizada, o Estúdio de demonstração de lentes e as explicações para pacientes e controle pelo celular. Sem PRO, dá para testar 2 vezes por dia."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Óculos não retirados",
+     "O Livro de clientes e pedidos mostra há quantos dias os óculos prontos estão esperando. Requer PRO."
+    ],
+    [
+     "Ferramentas conectadas",
+     "Ao abrir uma ferramenta pela ficha do cliente, o grau já vem preenchido; a DP medida vai para a ficha e a lente escolhida, para o pedido. Todas as ferramentas continuam funcionando sozinhas."
+    ],
+    [
+     "Dite suas notas",
+     "Nas notas de clientes, receitas, agendamentos e exames, toque em “Ditar” e fale. Confira os números antes de salvar."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Dite suas notas",
+     "Nas notas de clientes, receitas, agendamentos e exames, toque em “Ditar” e fale. Confira os números antes de salvar."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Novo Guia de óculos de sol",
+     "Escolha a lente com cenas 3D e mostre ao cliente."
+    ]
+   ],
+   "formuller": [
+    [
+     "Entenda o resultado",
+     "A Calculadora óptica explica o resultado de acordo com o grau digitado e mostra o cálculo passo a passo."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "Medidor de DP mais cuidadoso",
+     "Avisa se o cliente não está olhando para a câmera. Se a luz ou a posição da cabeça não for adequada, informa o motivo em vez de dar um número."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Novo Modelo 3D do olho",
+     "Gire o olho e veja de perto as camadas, a acomodação, os músculos e as doenças."
+    ]
+   ],
+   "gorus": [
+    [
+     "Sete novas condições em Como eles enxergam",
+     "Descolamento de retina, aura de enxaqueca, olho seco, halos noturnos, membrana macular, edema de córnea e neurite óptica."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Animações no Solucionador de Queixas",
+     "Acompanhe passo a passo, em uma cena 3D, a causa da queixa e o ajuste. A ferramenta agora é PRO; sem o PRO, pode ser usada 2 vezes por dia."
+    ],
+    [
+     "Busca pelo que o cliente diz",
+     "Digite na busca as palavras do cliente e veja uma resposta e a ferramenta certa."
+    ]
+   ],
+   "gunler": [
+    [
+     "Calendário em Datas importantes",
+     "Adicione notas a um dia e receba lembretes. Requer PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Oficina de receitas com prisma",
+     "Trabalhe o prisma em seis etapas, da receita à entrega. A prática e a prova são PRO; sem PRO, dá para testar 2 vezes por dia."
+    ]
+   ]
+  }
+ },
+ "it": {
+  "b": "Novità della 2.1",
+  "n": {
+   "defter": [
+    [
+     "Il mio quaderno, più completo",
+     "Aggiunga testo, foto, attività e disegni alla stessa nota; detti, ricavi il testo da una foto e imposti promemoria. Richiede PRO."
+    ],
+    [
+     "Detti le Sue note",
+     "Nelle note di clienti, ricette, appuntamenti e visite tocchi “Detta” e parli. Controlli i numeri prima di salvare."
+    ]
+   ],
+   "sunum": [
+    [
+     "Lo mostri in TV",
+     "Trasmetta alla TV la Presentazione personalizzata, lo Studio dimostrazione lenti e le spiegazioni per i pazienti, e li controlli dal telefono. Senza PRO può provarlo 2 volte al giorno."
+    ]
+   ],
+   "studyo": [
+    [
+     "Nuove scene nello Studio",
+     "Le scene di casa, auto, scale, passeggiata e ufficio sono ora disegnate in 3D; rinnovato lo schermo intero in verticale."
+    ],
+    [
+     "Potere precedente e nuovo affiancati",
+     "Nello Studio dimostrazione lenti, Spessore e Difetti refrattivi mostrano i due poteri affiancati. Se il cliente ha una ricetta precedente, è già compilata."
+    ],
+    [
+     "Lo mostri in TV",
+     "Trasmetta alla TV la Presentazione personalizzata, lo Studio dimostrazione lenti e le spiegazioni per i pazienti, e li controlli dal telefono. Senza PRO può provarlo 2 volte al giorno."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Occhiali non ritirati",
+     "Il Registro clienti e ordini mostra da quanti giorni gli occhiali pronti sono in attesa. Richiede PRO."
+    ],
+    [
+     "Strumenti collegati tra loro",
+     "Aprendo uno strumento dalla scheda cliente, la gradazione è già inserita; la DI misurata passa alla scheda e la lente scelta all'ordine. Tutti gli strumenti funzionano anche da soli."
+    ],
+    [
+     "Detti le Sue note",
+     "Nelle note di clienti, ricette, appuntamenti e visite tocchi “Detta” e parli. Controlli i numeri prima di salvare."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Detti le Sue note",
+     "Nelle note di clienti, ricette, appuntamenti e visite tocchi “Detta” e parli. Controlli i numeri prima di salvare."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Nuova Guida agli occhiali da sole",
+     "Scelga la lente con scene 3D e la mostri al cliente."
+    ]
+   ],
+   "formuller": [
+    [
+     "Capire il risultato",
+     "La Calcolatrice ottica spiega il risultato in base alla gradazione inserita e mostra il calcolo passo per passo."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "Misuratore di DI più attento",
+     "Avvisa se il cliente non guarda la fotocamera. Se la luce o la posizione della testa non è adatta, indica il motivo invece di un numero."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Nuovo Modello 3D dell'occhio",
+     "Ruoti l'occhio e osservi da vicino strati, accomodazione, muscoli e malattie."
+    ]
+   ],
+   "gorus": [
+    [
+     "Sette nuove condizioni in Come vedono",
+     "Distacco di retina, aura emicranica, occhio secco, aloni notturni, membrana maculare, edema corneale e neurite ottica."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Animazioni nel Risolutore di Reclami",
+     "Segua passo dopo passo, in una scena 3D, la causa del reclamo e la regolazione. Lo strumento ora fa parte di PRO; senza PRO si può usare 2 volte al giorno."
+    ],
+    [
+     "Ricerca con le parole del cliente",
+     "Scriva nella ricerca ciò che dice il cliente: vedrà una risposta e lo strumento adatto."
+    ]
+   ],
+   "gunler": [
+    [
+     "Calendario in Giornate importanti",
+     "Aggiunga note a un giorno e riceva promemoria. Richiede PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Laboratorio prescrizioni con prisma",
+     "Lavori sul prisma in sei passaggi, dalla ricetta alla consegna. Pratica e quiz fanno parte di PRO; senza PRO si possono provare 2 volte al giorno."
+    ]
+   ]
+  }
+ },
+ "ar": {
+  "b": "الجديد في الإصدار 2.1",
+  "n": {
+   "defter": [
+    [
+     "دفتري بإمكانات أوسع",
+     "أضف إلى الملاحظة نفسها نصًا وصورًا ومهامّ ورسومًا؛ أملِ بصوتك، واستخرج النص من صورة، واضبط تذكيرًا. يتطلب PRO."
+    ],
+    [
+     "أملِ ملاحظاتك بصوتك",
+     "في ملاحظات العملاء والوصفات والمواعيد والفحوص، المس «إملاء» وتحدّث. راجع الأرقام قبل الحفظ."
+    ]
+   ],
+   "sunum": [
+    [
+     "اعرض على التلفاز",
+     "اعرض «عرض مخصص للعميل» و«استوديو عرض العدسات» وشروح المرضى على التلفاز وتحكّم بها من هاتفك. يمكن تجربتها 2 مرات يوميًا من دون PRO."
+    ]
+   ],
+   "studyo": [
+    [
+     "مشاهد جديدة في الاستوديو",
+     "رُسمت مشاهد المنزل والسيارة والدرج والمشي والمكتب بأبعاد ثلاثية، وتجدّد تصميم ملء الشاشة في الوضع العمودي."
+    ],
+    [
+     "القوة القديمة والجديدة جنبًا إلى جنب",
+     "في استوديو عرض العدسات، يعرض قسما السماكة وعيوب الانكسار القوتين جنبًا إلى جنب. وإذا كانت للعميل وصفة سابقة تظهر جاهزة."
+    ],
+    [
+     "اعرض على التلفاز",
+     "اعرض «عرض مخصص للعميل» و«استوديو عرض العدسات» وشروح المرضى على التلفاز وتحكّم بها من هاتفك. يمكن تجربتها 2 مرات يوميًا من دون PRO."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "نظارات لم تُستلم",
+     "يعرض «دفتر العملاء والطلبات» منذ كم يوم تنتظر النظارة الجاهزة. يتطلب PRO."
+    ],
+    [
+     "الأدوات مترابطة",
+     "عند فتح أداة من بطاقة العميل تصل القياسات جاهزة؛ وتُكتب المسافة الحدقية التي تقيسها في البطاقة، والعدسة التي تختارها في الطلب. وتعمل كل الأدوات منفردةً أيضًا."
+    ],
+    [
+     "أملِ ملاحظاتك بصوتك",
+     "في ملاحظات العملاء والوصفات والمواعيد والفحوص، المس «إملاء» وتحدّث. راجع الأرقام قبل الحفظ."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "أملِ ملاحظاتك بصوتك",
+     "في ملاحظات العملاء والوصفات والمواعيد والفحوص، المس «إملاء» وتحدّث. راجع الأرقام قبل الحفظ."
+    ]
+   ],
+   "guneskat": [
+    [
+     "«دليل النظارات الشمسية» الجديد",
+     "اختر العدسة بمشاهد ثلاثية الأبعاد واعرضها على العميل."
+    ]
+   ],
+   "formuller": [
+    [
+     "افهم نتيجة الحساب",
+     "تشرح «الحاسبة البصرية» النتيجة وفق الدرجة التي أدخلتها وتعرض الحساب خطوة بخطوة."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "مقياس PD أكثر دقة في المراجعة",
+     "ينبّهك إذا لم يكن العميل ينظر إلى الكاميرا. وإذا كانت الإضاءة أو وضعية الرأس غير مناسبة، يذكر السبب بدل إعطاء رقم."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "نموذج جديد للعين ثلاثي الأبعاد",
+     "أدر العين وتأمّل عن قرب الطبقات والتكيّف والعضلات والأمراض."
+    ]
+   ],
+   "gorus": [
+    [
+     "سبع حالات جديدة في «هكذا يرى»",
+     "انفصال الشبكية، وهالة الشقيقة، وجفاف العين، والهالات الليلية، وغشاء البقعة، ووذمة القرنية، والتهاب العصب البصري."
+    ]
+   ],
+   "sikayet": [
+    [
+     "رسوم متحركة في «حلّال الشكاوى»",
+     "تابع سبب الشكوى وطريقة ضبطها خطوة بخطوة في مشهد ثلاثي الأبعاد. أصبحت الأداة ضمن PRO، ومن دون PRO يمكن استخدامها مرتين يوميًا."
+    ],
+    [
+     "البحث بكلام العميل",
+     "اكتب في البحث ما قاله العميل ليظهر لك ردّ مناسب والأداة المناسبة."
+    ]
+   ],
+   "gunler": [
+    [
+     "تقويم في «الأيام المهمة»",
+     "أضف ملاحظات إلى اليوم واحصل على تذكير. يتطلب PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "ورشة وصفات المنشور",
+     "تدرّب على المنشور في ست خطوات، من الوصفة إلى التسليم. التدريب والاختبار ضمن PRO، ويمكن تجربتهما مرتين يوميًا من دون PRO."
+    ]
+   ]
+  }
+ },
+ "az": {
+  "b": "2.1 ilə gələnlər",
+  "n": {
+   "defter": [
+    [
+     "Daha geniş Dəftərim",
+     "Eyni qeydə mətn, foto, tapşırıqlar və çəkim əlavə edin; səslə yazın, fotodakı yazını götürün, xatırlatma qurun. PRO ilə istifadə olunur."
+    ],
+    [
+     "Qeydləri səslə yazın",
+     "Müştəri, resept, görüş və müayinə qeydlərində “Səslə yaz”a toxunub danışın. Rəqəmləri saxlamazdan əvvəl yoxlayın."
+    ]
+   ],
+   "sunum": [
+    [
+     "Televizorda göstərin",
+     "Müştəriyə Özəl Təqdimatı, Linza Nümayiş Studiyasını və xəstə izahlarını televizora ötürün, telefondan idarə edin. PRO olmadan gündə 2 dəfə sınamaq olar."
+    ]
+   ],
+   "studyo": [
+    [
+     "Studiyada yeni səhnələr",
+     "Ev, avtomobil, pilləkən, gəzinti və ofis səhnələri 3D çəkildi; şaquli tutuşda tam ekran düzümü yeniləndi."
+    ],
+    [
+     "Köhnə və yeni dərəcə yan-yana",
+     "Linza Nümayiş Studiyasında Qalınlıq və Refraksiya Qüsurları iki dərəcəni yan-yana göstərir. Müştərinin əvvəlki resepti varsa, hazır gəlir."
+    ],
+    [
+     "Televizorda göstərin",
+     "Müştəriyə Özəl Təqdimatı, Linza Nümayiş Studiyasını və xəstə izahlarını televizora ötürün, telefondan idarə edin. PRO olmadan gündə 2 dəfə sınamaq olar."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Götürülməyən eynəklər",
+     "Müştəri və Sifariş Dəftəri hazır olub götürülməyən eynəyin neçə gündür gözlədiyini göstərir. PRO ilə istifadə olunur."
+    ],
+    [
+     "Alətlər bir-birinə bağlandı",
+     "Müştəri kartından açdığınız alətə resept hazır gəlir; ölçdüyünüz PD karta, seçdiyiniz linza sifarişə yazılır. Bütün alətlər ayrılıqda da işləyir."
+    ],
+    [
+     "Qeydləri səslə yazın",
+     "Müştəri, resept, görüş və müayinə qeydlərində “Səslə yaz”a toxunub danışın. Rəqəmləri saxlamazdan əvvəl yoxlayın."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Qeydləri səslə yazın",
+     "Müştəri, resept, görüş və müayinə qeydlərində “Səslə yaz”a toxunub danışın. Rəqəmləri saxlamazdan əvvəl yoxlayın."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Yeni Günəş Eynəyi Bələdçisi",
+     "Linzanı 3D səhnələrlə seçin və müştəriyə göstərin."
+    ]
+   ],
+   "formuller": [
+    [
+     "Hesabın nəticəsini anlayın",
+     "Optik Kalkulyator nəticəni daxil etdiyiniz nömrəyə görə izah edir və hesabı addım-addım göstərir."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "PD Ölçən daha diqqətli",
+     "Müştəri kameraya baxmırsa, xəbərdarlıq edir; işıq və ya başın duruşu uyğun deyilsə, rəqəm vermir, səbəbini yazır."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Yeni 3D Göz Modeli",
+     "Gözü fırladın; qatları, akkomodasiyanı, əzələləri və xəstəlikləri yaxından nəzərdən keçirin."
+    ]
+   ],
+   "gorus": [
+    [
+     "Belə Görür-də yeddi yeni hal",
+     "Tor qişanın qopması, miqren aurası, göz quruluğu, gecə haloları, makula zarı, buynuz qişa ödemi və optik nevrit."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Şikayət Həlledicidə canlandırmalar",
+     "Şikayətin səbəbini və tənzimləməsini 3D səhnədə addım-addım izləyin. Alət artıq PRO-dadır; PRO olmadan gündə 2 dəfə istifadə etmək olar."
+    ],
+    [
+     "Müştərinin sözü ilə axtarış",
+     "Müştərinin dediyini axtarışa yazın; veriləcək cavab və uyğun alət çıxsın."
+    ]
+   ],
+   "gunler": [
+    [
+     "Mühüm Günlərdə təqvim",
+     "Günə qeyd əlavə edin, xatırlatma alın. PRO ilə istifadə olunur."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Prizmalı Resept Emalatxanası",
+     "Reseptdən təhvilə qədər altı addımda prizma üzərində işləyin. Məşq və imtahan PRO-dadır; PRO olmadan gündə 2 dəfə sınamaq olar."
+    ]
+   ]
+  }
+ },
+ "fr": {
+  "b": "Nouveautés de la 2.1",
+  "n": {
+   "defter": [
+    [
+     "Mon carnet, plus complet",
+     "Ajoutez texte, photos, tâches et dessins à une même note ; dictez, récupérez le texte d'une photo et programmez des rappels. Nécessite PRO."
+    ],
+    [
+     "Dictez vos notes",
+     "Dans les notes des clients, ordonnances, rendez-vous et examens, touchez « Dicter » et parlez. Vérifiez les chiffres avant d'enregistrer."
+    ]
+   ],
+   "sunum": [
+    [
+     "Affichez sur la télévision",
+     "Projetez la Présentation personnalisée, le Studio de démonstration des verres et les explications aux patients sur un téléviseur, et pilotez-les depuis le téléphone. Sans PRO, 2 essais par jour."
+    ]
+   ],
+   "studyo": [
+    [
+     "Nouvelles scènes dans le Studio",
+     "Les scènes maison, voiture, escalier, promenade et bureau sont dessinées en 3D ; le plein écran en portrait a été repensé."
+    ],
+    [
+     "Ancienne et nouvelle puissance côte à côte",
+     "Dans le Studio de démonstration des verres, Épaisseur et Défauts de réfraction montrent les deux puissances côte à côte. Si le client a une ordonnance précédente, elle est déjà remplie."
+    ],
+    [
+     "Affichez sur la télévision",
+     "Projetez la Présentation personnalisée, le Studio de démonstration des verres et les explications aux patients sur un téléviseur, et pilotez-les depuis le téléphone. Sans PRO, 2 essais par jour."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Lunettes non retirées",
+     "Le Carnet clients et commandes indique depuis combien de jours des lunettes prêtes attendent. Nécessite PRO."
+    ],
+    [
+     "Des outils reliés entre eux",
+     "Ouvrez un outil depuis la fiche client : la correction est déjà saisie ; l'EP mesuré va dans la fiche et le verre choisi dans la commande. Chaque outil fonctionne aussi seul."
+    ],
+    [
+     "Dictez vos notes",
+     "Dans les notes des clients, ordonnances, rendez-vous et examens, touchez « Dicter » et parlez. Vérifiez les chiffres avant d'enregistrer."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Dictez vos notes",
+     "Dans les notes des clients, ordonnances, rendez-vous et examens, touchez « Dicter » et parlez. Vérifiez les chiffres avant d'enregistrer."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Nouveau Guide des lunettes de soleil",
+     "Choisissez le verre avec des scènes 3D et montrez-le au client."
+    ]
+   ],
+   "formuller": [
+    [
+     "Comprendre le résultat",
+     "La Calculatrice optique explique le résultat selon la correction saisie et montre le calcul étape par étape."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "Une mesure de l'EP plus attentive",
+     "Elle vous avertit si le client ne regarde pas l'appareil photo. Si la lumière ou la position de la tête ne convient pas, elle indique la raison au lieu d'un chiffre."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Nouveau Modèle 3D de l'œil",
+     "Faites tourner l'œil et observez de près les couches, l'accommodation, les muscles et les maladies."
+    ]
+   ],
+   "gorus": [
+    [
+     "Sept nouveaux états dans Ce qu'ils voient",
+     "Décollement de la rétine, aura migraineuse, œil sec, halos nocturnes, membrane maculaire, œdème cornéen et névrite optique."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Animations dans le Solveur de Plaintes",
+     "Suivez pas à pas, dans une scène 3D, la cause de la plainte et le réglage. L'outil fait désormais partie de PRO ; sans PRO, il s'ouvre 2 fois par jour."
+    ],
+    [
+     "Recherche avec les mots du client",
+     "Saisissez ce que dit le client : une réponse et l'outil adapté s'affichent."
+    ]
+   ],
+   "gunler": [
+    [
+     "Un calendrier dans Journées importantes",
+     "Ajoutez des notes à un jour et recevez des rappels. Nécessite PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Atelier ordonnance prismatique",
+     "Travaillez le prisme en six étapes, de l'ordonnance à la remise. La pratique et le quiz font partie de PRO ; sans PRO, 2 essais par jour."
+    ]
+   ]
+  }
+ },
+ "zh": {
+  "b": "2.1 新内容",
+  "n": {
+   "defter": [
+    [
+     "功能更全的“我的笔记”",
+     "在同一条笔记中添加文字、照片、待办事项和绘图；可以听写、提取照片中的文字并设置提醒。需要 PRO。"
+    ],
+    [
+     "语音记录笔记",
+     "在顾客、处方、预约和检查备注中点按“听写”并说话。保存前请核对数字。"
+    ]
+   ],
+   "sunum": [
+    [
+     "在电视上展示",
+     "将顾客专属演示、镜片演示工作室和患者讲解投到电视上，用手机控制。没有 PRO 时每天可试用 2 次。"
+    ]
+   ],
+   "studyo": [
+    [
+     "工作室的新场景",
+     "居家、驾车、楼梯、步行和办公室场景改为 3D 绘制；竖屏全屏布局也已更新。"
+    ],
+    [
+     "新旧度数并排显示",
+     "在镜片演示工作室中，“厚度”和“屈光不正”会并排显示两个度数。如果顾客有以前的处方，会自动填入。"
+    ],
+    [
+     "在电视上展示",
+     "将顾客专属演示、镜片演示工作室和患者讲解投到电视上，用手机控制。没有 PRO 时每天可试用 2 次。"
+    ]
+   ],
+   "musteridosya": [
+    [
+     "未取的眼镜",
+     "“顾客与订单”会显示已配好的眼镜等待取走的天数。需要 PRO。"
+    ],
+    [
+     "工具之间互相连通",
+     "从顾客卡片打开工具时，度数已自动填好；测得的瞳距写入卡片，选好的镜片写入订单。所有工具仍可单独使用。"
+    ],
+    [
+     "语音记录笔记",
+     "在顾客、处方、预约和检查备注中点按“听写”并说话。保存前请核对数字。"
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "语音记录笔记",
+     "在顾客、处方、预约和检查备注中点按“听写”并说话。保存前请核对数字。"
+    ]
+   ],
+   "guneskat": [
+    [
+     "全新太阳镜指南",
+     "借助 3D 场景选择镜片，并展示给顾客。"
+    ]
+   ],
+   "formuller": [
+    [
+     "看懂计算结果",
+     "光学计算器会根据您输入的度数解释结果，并逐步显示计算过程。"
+    ]
+   ],
+   "pdolcer": [
+    [
+     "瞳距测量更严谨",
+     "顾客没有看镜头时会提醒；光线或头部姿势不合适时不给出数值，而是说明原因。"
+    ]
+   ],
+   "atlas3b": [
+    [
+     "全新 3D 眼球模型",
+     "转动眼球，近距离查看各层结构、调节、眼肌和疾病。"
+    ]
+   ],
+   "gorus": [
+    [
+     "“他们这样看”新增七种情况",
+     "视网膜脱离、偏头痛先兆、干眼、夜间光晕、黄斑前膜、角膜水肿和视神经炎。"
+    ]
+   ],
+   "sikayet": [
+    [
+     "投诉解决器中的动画",
+     "在 3D 场景中一步步查看问题的原因和调整方法。该工具现已归入 PRO；没有 PRO 时每天可使用 2 次。"
+    ],
+    [
+     "按顾客的话搜索",
+     "在搜索中输入顾客说的话，即可看到回答和对应的工具。"
+    ]
+   ],
+   "gunler": [
+    [
+     "重要日子中的日历",
+     "为某一天添加备注并接收提醒。需要 PRO。"
+    ]
+   ],
+   "prizmali": [
+    [
+     "棱镜处方工坊",
+     "从处方到交付，分六步练习棱镜。练习和测验属于 PRO；没有 PRO 时每天可试用 2 次。"
+    ]
+   ]
+  }
+ },
+ "ja": {
+  "b": "2.1 の新機能",
+  "n": {
+   "defter": [
+    [
+     "マイノートがさらに充実",
+     "同じノートに文字、写真、やること、手書きを追加できます。音声入力、写真内の文字の取り込み、リマインダーにも対応しました。PROが必要です。"
+    ],
+    [
+     "メモを音声で入力",
+     "お客様、処方、予約、検査のメモで「音声入力」をタップして話してください。保存する前に数値をご確認ください。"
+    ]
+   ],
+   "sunum": [
+    [
+     "テレビに表示",
+     "お客様専用プレゼン、レンズデモスタジオ、患者さん向けの説明をテレビに映し、スマートフォンで操作できます。PROがなくても1日2回まで試せます。"
+    ]
+   ],
+   "studyo": [
+    [
+     "スタジオの新しいシーン",
+     "自宅、車、階段、歩行、オフィスのシーンを3Dで描き直しました。縦向きの全画面レイアウトも新しくなりました。"
+    ],
+    [
+     "以前の度数と新しい度数を並べて表示",
+     "レンズデモスタジオの「厚さ」と「屈折異常」で、2つの度数を並べて表示します。お客様の以前の処方があれば、自動で入力されます。"
+    ],
+    [
+     "テレビに表示",
+     "お客様専用プレゼン、レンズデモスタジオ、患者さん向けの説明をテレビに映し、スマートフォンで操作できます。PROがなくても1日2回まで試せます。"
+    ]
+   ],
+   "musteridosya": [
+    [
+     "受け取り待ちの眼鏡",
+     "顧客・注文ノートに、仕上がった眼鏡が何日受け取りを待っているかが表示されます。PROが必要です。"
+    ],
+    [
+     "ツールどうしがつながりました",
+     "お客様カードからツールを開くと度数が入力済みです。測定したPDはカードに、選んだレンズは注文に記入されます。どのツールも単独で使えます。"
+    ],
+    [
+     "メモを音声で入力",
+     "お客様、処方、予約、検査のメモで「音声入力」をタップして話してください。保存する前に数値をご確認ください。"
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "メモを音声で入力",
+     "お客様、処方、予約、検査のメモで「音声入力」をタップして話してください。保存する前に数値をご確認ください。"
+    ]
+   ],
+   "guneskat": [
+    [
+     "新しいサングラスガイド",
+     "3Dの場面でレンズを選び、お客様に見せられます。"
+    ]
+   ],
+   "formuller": [
+    [
+     "計算結果がわかる",
+     "光学計算機が、入力した度数に合わせて結果を説明し、計算を順に表示します。"
+    ]
+   ],
+   "pdolcer": [
+    [
+     "PD測定がより慎重に",
+     "お客様がカメラを見ていないとお知らせします。明るさや頭の向きが適切でないときは、数値を出さずに理由を表示します。"
+    ]
+   ],
+   "atlas3b": [
+    [
+     "新しい3D眼球モデル",
+     "眼球を回して、各層、調節、眼筋、病気を間近で観察できます。"
+    ]
+   ],
+   "gorus": [
+    [
+     "「見え方体験」に7つの状態を追加",
+     "網膜剥離、片頭痛の前兆、ドライアイ、夜間のハロー、黄斑前膜、角膜浮腫、視神経炎。"
+    ]
+   ],
+   "sikayet": [
+    [
+     "「訴えの解決ガイド」にアニメーション",
+     "訴えの原因と調整方法を3Dシーンで順を追って確認できます。このツールはPROに入りました。PROがなくても1日2回まで使えます。"
+    ],
+    [
+     "お客様の言葉で検索",
+     "お客様の言葉を検索に入力すると、答え方と合うツールが表示されます。"
+    ]
+   ],
+   "gunler": [
+    [
+     "「記念日」にカレンダー",
+     "日付にメモを追加し、リマインダーを受け取れます。PROが必要です。"
+    ]
+   ],
+   "prizmali": [
+    [
+     "プリズム処方ワークショップ",
+     "処方からお渡しまで、プリズムを6つのステップで練習できます。練習とテストはPROの機能で、PROがなくても1日2回まで試せます。"
+    ]
+   ]
+  }
+ },
+ "ko": {
+  "b": "2.1의 새로운 기능",
+  "n": {
+   "defter": [
+    [
+     "더 풍부해진 내 노트",
+     "한 노트에 글, 사진, 할 일, 그림을 함께 넣으세요. 받아쓰기, 사진 속 글자 가져오기, 알림 설정도 됩니다. PRO가 필요합니다."
+    ],
+    [
+     "메모를 말로 입력",
+     "고객, 처방, 예약, 검사 메모에서 ‘받아쓰기’를 누르고 말하세요. 저장하기 전에 숫자를 확인하세요."
+    ]
+   ],
+   "sunum": [
+    [
+     "TV로 보여주기",
+     "고객 맞춤 프레젠테이션, 렌즈 데모 스튜디오, 환자 설명을 TV에 띄우고 휴대전화로 조작하세요. PRO 없이도 하루 2번 체험할 수 있습니다."
+    ]
+   ],
+   "studyo": [
+    [
+     "스튜디오의 새 장면",
+     "집, 자동차, 계단, 걷기, 사무실 장면을 3D로 그렸고, 세로 전체 화면 구성을 새로 다듬었습니다."
+    ],
+    [
+     "이전 도수와 새 도수를 나란히",
+     "렌즈 데모 스튜디오의 두께와 굴절 이상에서 두 도수를 나란히 보여 줍니다. 고객의 이전 처방이 있으면 미리 채워집니다."
+    ],
+    [
+     "TV로 보여주기",
+     "고객 맞춤 프레젠테이션, 렌즈 데모 스튜디오, 환자 설명을 TV에 띄우고 휴대전화로 조작하세요. PRO 없이도 하루 2번 체험할 수 있습니다."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "찾아가지 않은 안경",
+     "고객과 주문에서 완성된 안경이 며칠째 기다리고 있는지 보여 줍니다. PRO가 필요합니다."
+    ],
+    [
+     "서로 연결된 도구",
+     "고객 카드에서 도구를 열면 도수가 미리 입력됩니다. 측정한 PD는 카드에, 고른 렌즈는 주문에 기록됩니다. 모든 도구는 따로도 쓸 수 있습니다."
+    ],
+    [
+     "메모를 말로 입력",
+     "고객, 처방, 예약, 검사 메모에서 ‘받아쓰기’를 누르고 말하세요. 저장하기 전에 숫자를 확인하세요."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "메모를 말로 입력",
+     "고객, 처방, 예약, 검사 메모에서 ‘받아쓰기’를 누르고 말하세요. 저장하기 전에 숫자를 확인하세요."
+    ]
+   ],
+   "guneskat": [
+    [
+     "새로운 선글라스 가이드",
+     "3D 장면으로 렌즈를 고르고 고객에게 보여 주세요."
+    ]
+   ],
+   "formuller": [
+    [
+     "계산 결과 이해하기",
+     "광학 계산기가 입력한 도수에 맞춰 결과를 설명하고 계산을 단계별로 보여 줍니다."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "더 꼼꼼해진 PD 측정",
+     "고객이 카메라를 보지 않으면 알려 줍니다. 조명이나 머리 자세가 맞지 않으면 숫자 대신 이유를 표시합니다."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "새로운 3D 눈 모델",
+     "눈을 돌려 가며 층, 조절, 근육, 질환을 가까이에서 살펴보세요."
+    ]
+   ],
+   "gorus": [
+    [
+     "‘이렇게 보여요’에 추가된 일곱 가지 상태",
+     "망막박리, 편두통 전조, 안구건조, 야간 빛무리, 황반 막, 각막부종, 시신경염."
+    ]
+   ],
+   "sikayet": [
+    [
+     "불편 해결 도우미의 애니메이션",
+     "불편의 원인과 조정 방법을 3D 장면에서 단계별로 확인하세요. 이 도구는 이제 PRO에 포함되며, PRO가 없어도 하루 2번까지 쓸 수 있습니다."
+    ],
+    [
+     "고객의 말로 검색",
+     "고객이 한 말을 검색에 입력하면 답변과 알맞은 도구가 나옵니다."
+    ]
+   ],
+   "gunler": [
+    [
+     "기념일의 달력",
+     "날짜에 메모를 추가하고 알림을 받으세요. PRO가 필요합니다."
+    ]
+   ],
+   "prizmali": [
+    [
+     "프리즘 처방 작업실",
+     "처방부터 전달까지 여섯 단계로 프리즘을 익히세요. 연습과 시험은 PRO 기능이며, PRO가 없어도 하루 2번 체험할 수 있습니다."
+    ]
+   ]
+  }
+ },
+ "id": {
+  "b": "Yang baru di 2.1",
+  "n": {
+   "defter": [
+    [
+     "Catatan Saya lebih lengkap",
+     "Tambahkan teks, foto, daftar tugas, dan gambar ke satu catatan; dikte, ambil teks dari foto, dan pasang pengingat. Memerlukan PRO."
+    ],
+    [
+     "Tulis catatan dengan suara",
+     "Pada catatan pelanggan, resep, janji temu, dan pemeriksaan, ketuk “Dikte” lalu bicara. Periksa angkanya sebelum menyimpan."
+    ]
+   ],
+   "sunum": [
+    [
+     "Tampilkan di TV",
+     "Tampilkan Presentasi Khusus Pelanggan, Studio Demonstrasi Lensa, dan penjelasan pasien di TV, lalu kendalikan dari ponsel. Tanpa PRO dapat dicoba 2 kali sehari."
+    ]
+   ],
+   "studyo": [
+    [
+     "Adegan baru di Studio",
+     "Adegan rumah, mobil, tangga, berjalan, dan kantor digambar dalam 3D; tata letak layar penuh posisi tegak diperbarui."
+    ],
+    [
+     "Kekuatan lama dan baru berdampingan",
+     "Di Studio Demonstrasi Lensa, Ketebalan dan Kelainan Refraksi menampilkan kedua kekuatan berdampingan. Jika pelanggan punya resep sebelumnya, resep itu sudah terisi."
+    ],
+    [
+     "Tampilkan di TV",
+     "Tampilkan Presentasi Khusus Pelanggan, Studio Demonstrasi Lensa, dan penjelasan pasien di TV, lalu kendalikan dari ponsel. Tanpa PRO dapat dicoba 2 kali sehari."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Kacamata yang belum diambil",
+     "Pelanggan dan Pesanan menampilkan sudah berapa hari kacamata yang siap menunggu diambil. Memerlukan PRO."
+    ],
+    [
+     "Alat saling terhubung",
+     "Alat yang dibuka dari kartu pelanggan sudah terisi ukuran resepnya; PD yang diukur masuk ke kartu dan lensa yang dipilih masuk ke pesanan. Semua alat tetap bisa dipakai sendiri."
+    ],
+    [
+     "Tulis catatan dengan suara",
+     "Pada catatan pelanggan, resep, janji temu, dan pemeriksaan, ketuk “Dikte” lalu bicara. Periksa angkanya sebelum menyimpan."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Tulis catatan dengan suara",
+     "Pada catatan pelanggan, resep, janji temu, dan pemeriksaan, ketuk “Dikte” lalu bicara. Periksa angkanya sebelum menyimpan."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Panduan Kacamata Hitam baru",
+     "Pilih lensa dengan adegan 3D dan tunjukkan kepada pelanggan."
+    ]
+   ],
+   "formuller": [
+    [
+     "Pahami hasil hitungan",
+     "Kalkulator Optik menjelaskan hasil sesuai ukuran yang Anda masukkan dan menampilkan perhitungannya langkah demi langkah."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "Pengukur PD lebih teliti",
+     "Memberi peringatan jika pelanggan tidak melihat kamera. Jika cahaya atau posisi kepala tidak sesuai, alasannya ditampilkan, bukan angka."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Model Mata 3D baru",
+     "Putar mata dan amati dari dekat lapisan, akomodasi, otot, dan penyakitnya."
+    ]
+   ],
+   "gorus": [
+    [
+     "Tujuh kondisi baru di Begini Mereka Melihat",
+     "Ablasi retina, aura migrain, mata kering, halo malam hari, membran makula, edema kornea, dan neuritis optik."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Animasi di Pemecah Keluhan",
+     "Ikuti penyebab keluhan dan penyetelannya langkah demi langkah dalam adegan 3D. Alat ini kini bagian dari PRO; tanpa PRO dapat dipakai 2 kali sehari."
+    ],
+    [
+     "Cari dengan kata-kata pelanggan",
+     "Ketik ucapan pelanggan di pencarian untuk melihat jawaban dan alat yang sesuai."
+    ]
+   ],
+   "gunler": [
+    [
+     "Kalender di Hari Penting",
+     "Tambahkan catatan pada tanggal dan dapatkan pengingat. Memerlukan PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Bengkel Resep Prisma",
+     "Pelajari prisma dalam enam langkah, dari resep hingga penyerahan. Latihan dan kuis termasuk PRO; tanpa PRO dapat dicoba 2 kali sehari."
+    ]
+   ]
+  }
+ },
+ "ms": {
+  "b": "Yang baharu dalam 2.1",
+  "n": {
+   "defter": [
+    [
+     "Nota Saya lebih lengkap",
+     "Tambah teks, foto, senarai tugas dan lukisan pada nota yang sama; imlakan, ambil teks daripada foto dan tetapkan peringatan. Memerlukan PRO."
+    ],
+    [
+     "Tulis nota dengan suara",
+     "Dalam nota pelanggan, preskripsi, janji temu dan pemeriksaan, ketik “Imla” dan bercakap. Semak nombor sebelum menyimpan."
+    ]
+   ],
+   "sunum": [
+    [
+     "Paparkan pada TV",
+     "Paparkan Persembahan Khas Pelanggan, Studio Demonstrasi Kanta dan penerangan pesakit pada TV, dan kawal dari telefon. Tanpa PRO boleh dicuba 2 kali sehari."
+    ]
+   ],
+   "studyo": [
+    [
+     "Adegan baharu dalam Studio",
+     "Adegan rumah, kereta, tangga, berjalan dan pejabat dilukis dalam 3D; susun atur skrin penuh menegak diperbaharui."
+    ],
+    [
+     "Kuasa lama dan baharu bersebelahan",
+     "Dalam Studio Demonstrasi Kanta, Ketebalan dan Kelainan Refraksi memaparkan kedua-dua kuasa bersebelahan. Jika pelanggan ada preskripsi terdahulu, ia sudah diisi."
+    ],
+    [
+     "Paparkan pada TV",
+     "Paparkan Persembahan Khas Pelanggan, Studio Demonstrasi Kanta dan penerangan pesakit pada TV, dan kawal dari telefon. Tanpa PRO boleh dicuba 2 kali sehari."
+    ]
+   ],
+   "musteridosya": [
+    [
+     "Cermin mata belum diambil",
+     "Pelanggan dan Pesanan menunjukkan sudah berapa hari cermin mata yang siap menunggu diambil. Memerlukan PRO."
+    ],
+    [
+     "Alat saling berhubung",
+     "Alat yang dibuka dari kad pelanggan sudah diisi dengan preskripsinya; PD yang diukur masuk ke kad dan kanta yang dipilih masuk ke pesanan. Semua alat masih boleh digunakan secara berasingan."
+    ],
+    [
+     "Tulis nota dengan suara",
+     "Dalam nota pelanggan, preskripsi, janji temu dan pemeriksaan, ketik “Imla” dan bercakap. Semak nombor sebelum menyimpan."
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "Tulis nota dengan suara",
+     "Dalam nota pelanggan, preskripsi, janji temu dan pemeriksaan, ketik “Imla” dan bercakap. Semak nombor sebelum menyimpan."
+    ]
+   ],
+   "guneskat": [
+    [
+     "Panduan Cermin Mata Hitam baharu",
+     "Pilih kanta dengan adegan 3D dan tunjukkan kepada pelanggan."
+    ]
+   ],
+   "formuller": [
+    [
+     "Fahami hasil kiraan",
+     "Kalkulator Optik menerangkan hasil mengikut kuasa yang anda masukkan dan menunjukkan kiraan langkah demi langkah."
+    ]
+   ],
+   "pdolcer": [
+    [
+     "Pengukur PD lebih teliti",
+     "Memberi amaran jika pelanggan tidak memandang kamera. Jika cahaya atau kedudukan kepala tidak sesuai, sebabnya dipaparkan, bukan nombor."
+    ]
+   ],
+   "atlas3b": [
+    [
+     "Model Mata 3D baharu",
+     "Putar mata dan lihat dari dekat lapisan, akomodasi, otot dan penyakitnya."
+    ]
+   ],
+   "gorus": [
+    [
+     "Tujuh keadaan baharu dalam Begini Mereka Melihat",
+     "Lekang retina, aura migrain, mata kering, halo waktu malam, membran makula, edema kornea dan neuritis optik."
+    ]
+   ],
+   "sikayet": [
+    [
+     "Animasi dalam Penyelesai Aduan",
+     "Ikuti punca aduan dan pelarasannya langkah demi langkah dalam adegan 3D. Alat ini kini sebahagian daripada PRO; tanpa PRO ia boleh digunakan 2 kali sehari."
+    ],
+    [
+     "Cari dengan kata-kata pelanggan",
+     "Taip kata-kata pelanggan dalam carian untuk melihat jawapan dan alat yang sesuai."
+    ]
+   ],
+   "gunler": [
+    [
+     "Kalendar dalam Hari Penting",
+     "Tambah nota pada sesuatu hari dan terima peringatan. Memerlukan PRO."
+    ]
+   ],
+   "prizmali": [
+    [
+     "Bengkel Preskripsi Prisma",
+     "Pelajari prisma dalam enam langkah, daripada preskripsi hingga serahan. Latihan dan kuiz termasuk dalam PRO; tanpa PRO boleh dicuba 2 kali sehari."
+    ]
+   ]
+  }
+ },
+ "hi": {
+  "b": "2.1 में नया",
+  "n": {
+   "defter": [
+    [
+     "और बेहतर मेरी नोटबुक",
+     "एक ही नोट में टेक्स्ट, फ़ोटो, काम की सूची और चित्र जोड़ें; बोलकर लिखें, फ़ोटो से टेक्स्ट लें और रिमाइंडर लगाएँ। PRO ज़रूरी है।"
+    ],
+    [
+     "नोट बोलकर लिखें",
+     "ग्राहक, प्रिस्क्रिप्शन, अपॉइंटमेंट और जाँच के नोट में “बोलकर लिखें” पर टैप करके बोलें। सहेजने से पहले संख्याएँ जाँच लें।"
+    ]
+   ],
+   "sunum": [
+    [
+     "टीवी पर दिखाएँ",
+     "ग्राहक के लिए खास प्रस्तुति, लेंस प्रदर्शन स्टूडियो और मरीज़ों को समझाने वाली सामग्री टीवी पर दिखाएँ और फ़ोन से चलाएँ। PRO के बिना दिन में 2 बार आज़मा सकते हैं।"
+    ]
+   ],
+   "studyo": [
+    [
+     "स्टूडियो में नए दृश्य",
+     "घर, कार, सीढ़ी, पैदल चलने और दफ़्तर के दृश्य 3D में बनाए गए हैं; खड़ी स्क्रीन पर फ़ुल स्क्रीन लेआउट भी नया है।"
+    ],
+    [
+     "पुरानी और नई पावर साथ-साथ",
+     "लेंस प्रदर्शन स्टूडियो में मोटाई और अपवर्तक दोष दोनों पावर साथ-साथ दिखाते हैं। ग्राहक का पिछला प्रिस्क्रिप्शन हो तो वह पहले से भरा मिलता है।"
+    ],
+    [
+     "टीवी पर दिखाएँ",
+     "ग्राहक के लिए खास प्रस्तुति, लेंस प्रदर्शन स्टूडियो और मरीज़ों को समझाने वाली सामग्री टीवी पर दिखाएँ और फ़ोन से चलाएँ। PRO के बिना दिन में 2 बार आज़मा सकते हैं।"
+    ]
+   ],
+   "musteridosya": [
+    [
+     "जो चश्मे नहीं लिए गए",
+     "“ग्राहक और ऑर्डर” दिखाता है कि तैयार चश्मा कितने दिनों से इंतज़ार में है। PRO ज़रूरी है।"
+    ],
+    [
+     "टूल आपस में जुड़े",
+     "ग्राहक कार्ड से टूल खोलने पर नंबर पहले से भरा मिलता है; मापा गया PD कार्ड में और चुना गया लेंस ऑर्डर में लिख जाता है। हर टूल अकेले भी काम करता है।"
+    ],
+    [
+     "नोट बोलकर लिखें",
+     "ग्राहक, प्रिस्क्रिप्शन, अपॉइंटमेंट और जाँच के नोट में “बोलकर लिखें” पर टैप करके बोलें। सहेजने से पहले संख्याएँ जाँच लें।"
+    ]
+   ],
+   "muayenenotu": [
+    [
+     "नोट बोलकर लिखें",
+     "ग्राहक, प्रिस्क्रिप्शन, अपॉइंटमेंट और जाँच के नोट में “बोलकर लिखें” पर टैप करके बोलें। सहेजने से पहले संख्याएँ जाँच लें।"
+    ]
+   ],
+   "guneskat": [
+    [
+     "नई धूप के चश्मे की गाइड",
+     "3D दृश्यों से लेंस चुनें और ग्राहक को दिखाएँ।"
+    ]
+   ],
+   "formuller": [
+    [
+     "गणना का नतीजा समझें",
+     "प्रकाशिकी कैलकुलेटर आपके दर्ज किए नंबर के अनुसार नतीजा समझाता है और गणना चरण-दर-चरण दिखाता है।"
+    ]
+   ],
+   "pdolcer": [
+    [
+     "ज़्यादा सावधान PD मीटर",
+     "ग्राहक कैमरे की ओर न देखे तो चेतावनी देता है; रोशनी या सिर की स्थिति ठीक न हो तो संख्या की जगह कारण बताता है।"
+    ]
+   ],
+   "atlas3b": [
+    [
+     "नया 3D नेत्र मॉडल",
+     "आँख को घुमाएँ और परतों, समायोजन, मांसपेशियों और रोगों को करीब से देखें।"
+    ]
+   ],
+   "gorus": [
+    [
+     "“वे ऐसे देखते हैं” में सात नई स्थितियाँ",
+     "रेटिना का अलग होना, माइग्रेन ऑरा, सूखी आँख, रात के प्रभामंडल, मैक्युला की झिल्ली, कॉर्निया की सूजन और ऑप्टिक न्यूराइटिस।"
+    ]
+   ],
+   "sikayet": [
+    [
+     "शिकायत समाधान में एनिमेशन",
+     "शिकायत का कारण और उसका समायोजन 3D दृश्य में कदम-दर-कदम देखें। यह टूल अब PRO में है; PRO के बिना इसे दिन में 2 बार उपयोग किया जा सकता है।"
+    ],
+    [
+     "ग्राहक के शब्दों से खोज",
+     "ग्राहक की कही बात खोज में लिखें; जवाब और सही टूल दिखेगा।"
+    ]
+   ],
+   "gunler": [
+    [
+     "महत्वपूर्ण दिन में कैलेंडर",
+     "किसी दिन पर नोट जोड़ें और रिमाइंडर पाएँ। PRO ज़रूरी है।"
+    ]
+   ],
+   "prizmali": [
+    [
+     "प्रिज़्म प्रिस्क्रिप्शन वर्कशॉप",
+     "प्रिस्क्रिप्शन से डिलीवरी तक छह चरणों में प्रिज़्म सीखें। अभ्यास और परीक्षा PRO में हैं; PRO के बिना दिन में 2 बार आज़मा सकते हैं।"
+    ]
+   ]
+  }
+ }
+}
