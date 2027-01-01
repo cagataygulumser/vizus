@@ -48,7 +48,7 @@
   "ozellik": [
    [
     "Nota pelanggan dan preskripsi",
-    "Nama, kontak, preskripsi, ukuran, dan detail opsional dalam satu fail."
+    "Nama, kontak, preskripsi, ukuran, dan detail pilihan dalam satu fail."
    ],
    [
     "Penjejakan tempahan",
@@ -70,7 +70,7 @@
   ]
  },
  "kalinlikkarsi": {
-  "ne": "Tunjukkan bersebelahan seberapa tebal dan berat preskripsi yang sama pada indeks 1.50, 1.60, 1.67, dan 1.74. Pelanggan melihat perbedaannya sendiri.",
+  "ne": "Tunjukkan bersebelahan seberapa tebal dan berat preskripsi yang sama pada indeks 1.50, 1.60, 1.67, dan 1.74. Pelanggan melihat perbezaannya sendiri.",
   "ozellik": [
    [
     "Indeks bersebelahan",
@@ -110,7 +110,7 @@
   "nasil": [
    "Laraskan bingkai di wajah pelanggan dan pegang telefon tegak pada paras mata.",
    "Pelanggan melihat kamera; foto diambil automatik semasa sudah sejajar.",
-   "Semak tanda, pembetulan jika perlu, dan simpan hasilnya."
+   "Semak tanda, betulkan jika perlu, dan simpan hasilnya."
   ]
  },
  "tarayici": {
@@ -152,7 +152,7 @@
    ],
    [
     "Cuba bingkai anda sendiri",
-    "Dalam Cuba cermin mata Maya, tambah foto bingkai dari kedai anda, cuba pada foto pelanggan dan bandingkan sebelah-menyebelah. Tersedia dengan PRO."
+    "Dalam Cuba Cermin Mata Maya, tambah foto bingkai dari kedai anda, cuba pada foto pelanggan dan bandingkan sebelah-menyebelah. Tersedia dengan PRO."
    ]
   ],
   "nasil": [
@@ -184,7 +184,7 @@
   ]
  },
  "miyopikontrol": {
-  "ne": "Semua tentang kanta pemeriksaan susulan miopia di satu tempat: jelaskan teknologinya kepada ibu bapa, cek singkat tabiat kanak-kanak, ikuti pemasangan langkah demi langkah, dan simpan fail pemantauan.",
+  "ne": "Semua tentang kanta kawalan miopia di satu tempat: jelaskan teknologinya kepada ibu bapa, cek singkat tabiat kanak-kanak, ikuti pemasangan langkah demi langkah, dan simpan fail pemantauan.",
   "ozellik": [
    [
     "Perkenalkan kanta",
@@ -228,7 +228,7 @@
   ]
  },
  "mavi": {
-  "ne": "Kanta penapis cahaya biru mengalihkan cahaya putih sejuk dari skrin ke nuansa sedikit lebih suam. Sebahagian pengguna merasa lebih selesa semasa lama bekerja di hadapan skrin; kesannya berbeza pada setiap orang.",
+  "ne": "Kanta penapis cahaya biru mengalihkan cahaya putih sejuk dari skrin ke nuansa sedikit lebih suam. Sebahagian pengguna berasa lebih selesa semasa lama bekerja di hadapan skrin; kesannya berbeza pada setiap orang.",
   "nasil": [
    "Gerakkan kanta dengan jari anda: di dalam kanta ialah pandangan dengan kanta penapis cahaya biru, di luarnya dengan kanta biasa.",
    "Gambar-gambar ini ilustrasi; warna dan pantulan kanta berbeza menurut pengeluar."
@@ -242,7 +242,7 @@
   ]
  },
  "polarize": {
-  "ne": "Tunjukkan dalam hitungan semasa dengan skrin apakah cermin mata hitam benar-benar terpolarisasi. Skrin yang menggelap semasa cermin mata diputar 90 derajat di depannya adalah ciri penapis polarisasi.",
+  "ne": "Tunjukkan dalam beberapa saat dengan skrin sama ada cermin mata hitam benar-benar terpolarisasi. Skrin yang menggelap semasa cermin mata diputar 90 darjah di depannya adalah ciri penapis polarisasi.",
   "ozellik": [
    [
     "Ujian pantas",
@@ -250,7 +250,7 @@
    ],
    [
     "Jelaskan hasil",
-    "Nota singkat arti menggelap, perubahan warna, atau tidak ada perubahan."
+    "Nota singkat maksud menggelap, perubahan warna, atau tidak ada perubahan."
    ],
    [
     "Perbandingan",
@@ -259,7 +259,7 @@
   ],
   "nasil": [
    "Buka skrin uji putih.",
-   "Pegang cermin mata di depan skrin dan putar perlahan-lahan 90 derajat.",
+   "Pegang cermin mata di depan skrin dan putar perlahan-lahan 90 darjah.",
    "Lihat apakah skrin menggelap; ulangi di skrin lain untuk memastikan."
   ]
  },
@@ -268,7 +268,7 @@
   "ozellik": [
    [
     "Bentuk wajah",
-    "Saran bingkai untuk wajah oval, bulat, segi empat sama, hati, dan lainnya. Lima soalan ringkas menyemak keputusan foto."
+    "Saran bingkai untuk wajah oval, bulat, segi empat sama, hati, dan lain-lain. Lima soalan ringkas menyemak keputusan foto."
    ],
    [
     "Penjelasan visual",
@@ -348,11 +348,11 @@
   "nasil": [
    "Buka grid di skrin kedua atau cetak.",
    "Ukur dulu tanpa cermin mata, lalu bawa kanta ke tengah antara telefon dan grid.",
-   "Lihat hasil semasa pembacaan stabil; ukur lagi untuk kanta lainnya."
+   "Lihat hasil semasa pembacaan stabil; ukur lagi untuk kanta lain."
   ]
  },
  "cerceve": {
-  "ne": "Jelaskan dengan gambar arti nombor seperti 52□18-140 pada kaki atau jambatan bingkai.",
+  "ne": "Jelaskan dengan gambar maksud nombor seperti 52□18-140 pada kaki atau jambatan bingkai.",
   "ozellik": [
    [
     "Sistem boxing",
@@ -374,11 +374,11 @@
   ]
  },
  "receteoku": {
-  "ne": "Pelajari arti SPH, CYL, AXIS, ADD, dan prisma pada preskripsi, lalu berlatih menulis preskripsi.",
+  "ne": "Pelajari maksud SPH, CYL, AXIS, ADD, dan prisma pada preskripsi, lalu berlatih menulis preskripsi.",
   "ozellik": [
    [
     "Nilai per nilai",
-    "Arti setiap kolom dengan kata-kata ringkas."
+    "Maksud setiap kolom dengan kata-kata ringkas."
    ],
    [
     "Latihan",
@@ -396,7 +396,7 @@
   ]
  },
  "lenskutu": {
-  "ne": "Jelaskan arti BC, DIA, PWR, CYL, dan AX pada kotak kanta sentuh, pada kotak 3D tanpa merek yang boleh diputar.",
+  "ne": "Jelaskan maksud BC, DIA, PWR, CYL, dan AX pada kotak kanta lekap, pada kotak 3D tanpa merek yang boleh diputar.",
   "ozellik": [
    [
     "Kotak 3D",
@@ -404,7 +404,7 @@
    ],
    [
     "Penjelasan ringkas",
-    "Arti setiap nilai, singkat dan jelas."
+    "Maksud setiap nilai, singkat dan jelas."
    ],
    [
     "Tanpa merek",
@@ -440,19 +440,19 @@
   ]
  },
  "anizo": {
-  "ne": "Apabila kedua mata memiliki preskripsi berbeza, kira perbezaan ukuran bayangan yang dihasilkan kanta cermin mata dan prisma vertikal semasa melihat ke bawah.",
+  "ne": "Apabila kedua mata memiliki preskripsi berbeza, kira perbezaan ukuran bayangan yang dihasilkan kanta cermin mata dan prisma menegak semasa melihat ke bawah.",
   "ozellik": [
    [
     "Perbezaan ukuran bayangan",
     "Peratusan anggaran dengan jarak verteks dan data kanta."
    ],
    [
-    "Prisma vertikal",
+    "Prisma menegak",
     "Perbezaan semasa membaca di bawah pusat optik."
    ],
    [
     "Gambar",
-    "Gambar diperbesar agar perbedaannya mudah dilihat."
+    "Gambar diperbesar agar perbezaannya mudah dilihat."
    ]
   ],
   "nasil": [
@@ -491,7 +491,7 @@
     "Setiap mata diuji dengan mata lain ditutup."
    ],
    [
-    "Arah jam",
+    "Kedudukan jam",
     "Tandai di antara jam berapa garisan tergelap berada."
    ],
    [
@@ -500,7 +500,7 @@
    ]
   ],
   "nasil": [
-   "Lihat skrin dari jarak kira-kira 1–1,5 meter dengan pencahayaan yang baik.",
+   "Lihat skrin dari jarak kira-kira 1–1.5 meter dengan pencahayaan yang baik.",
    "Tutup satu mata dan lihat tengah jam, lalu ulangi dengan mata lain.",
    "Tandai garisan yang kelihatan berbeza dan baca hasilnya."
   ]
@@ -628,7 +628,7 @@
    ],
    [
     "Penjelasan",
-    "Nota singkat arti sisi yang lebih tajam."
+    "Nota singkat maksud sisi yang lebih tajam."
    ]
   ],
   "nasil": [
@@ -659,7 +659,7 @@
  },
  "t-baskin": {
   "yeni21": 1,
-  "ne": "Mengetahui mata dominan berguna dalam fotografi, menembak, dan perancangan kanta sentuh atau kanta intraokular monovisi.",
+  "ne": "Mengetahui mata dominan berguna dalam fotografi, menembak, dan perancangan kanta lekap atau kanta intraokular monovisi.",
   "nasil": [
    "Letakkan rumah api yang jauh di tengah lubang kad.",
    "Dengan mata mana yang terbuka sasaran kekal dalam lubang?"
@@ -706,7 +706,7 @@
   ]
  },
  "t-yarisma": {
-  "ne": "Kuiz kesehatan mata: mitos, anatomi, cermin mata, dan kanta, dari bank 40 soalan.",
+  "ne": "Kuiz kesihatan mata: mitos, anatomi, cermin mata, dan kanta, dari bank 40 soalan.",
   "ozellik": [
    [
     "Menyeronokkan",
@@ -750,7 +750,7 @@
   ]
  },
  "t-yorgunluk": {
-  "ne": "Soalan selidik kelelahan mata digital yang memberi skor berdasarkan penggunaan skrin dan gejala.",
+  "ne": "Soalan selidik keletihan mata digital yang memberi skor berdasarkan penggunaan skrin dan gejala.",
   "ozellik": [
    [
     "Gejala dan tabiat",
@@ -758,7 +758,7 @@
    ],
    [
     "Skor",
-    "Gambaran tahap kelelahan."
+    "Gambaran tahap keletihan."
    ],
    [
     "Petua",
@@ -772,7 +772,7 @@
   ]
  },
  "t-miyopi": {
-  "ne": "Memberi gambaran tahap risiko miopia kanak-kanak berdasarkan umur, riwayat keluarga, dan tabiat sehari-hari.",
+  "ne": "Memberi gambaran tahap risiko miopia kanak-kanak berdasarkan umur, sejarah keluarga, dan tabiat harian.",
   "ozellik": [
    [
     "Untuk ibu bapa",
@@ -798,7 +798,7 @@
   "ozellik": [
    [
     "Faktor risiko",
-    "Usia, riwayat keluarga, dan faktor lain."
+    "Umur, sejarah keluarga, dan faktor lain."
    ],
    [
     "Hasil ringkas",
@@ -838,7 +838,7 @@
   ]
  },
  "t-alerji": {
-  "ne": "Soalan selidik alergi mata yang merangkumi gatal, berair, dan aduan musiman.",
+  "ne": "Soalan selidik alahan mata yang merangkumi gatal, berair, dan aduan musiman.",
   "ozellik": [
    [
     "Gejala",
@@ -860,7 +860,7 @@
   ]
  },
  "t-lens": {
-  "ne": "Menyemak kebersihan kanta sentuh dan tabiat yang meningkatkan risiko infeksi.",
+  "ne": "Menyemak kebersihan kanta lekap dan tabiat yang meningkatkan risiko infeksi.",
   "ozellik": [
    [
     "Tabiat",
@@ -908,7 +908,7 @@
   "ozellik": [
    [
     "Pemantauan",
-    "Tanggal pemeriksaan mata terakhir dan tempoh menghidap diabetes."
+    "Tarikh pemeriksaan mata terakhir dan tempoh menghidap diabetes."
    ],
    [
     "Peringatan",
@@ -966,7 +966,7 @@
   "nasil": [
    "Semak senarai di tempat kerja anda.",
    "Lihat skor anda.",
-   "Ubah susun laraskan sesuai petua."
+   "Ubah susun atur mengikut petua."
   ]
  },
  "t-muayene": {
@@ -978,7 +978,7 @@
    ],
    [
     "Risiko",
-    "Diabetes, riwayat keluarga, dan faktor lain."
+    "Diabetes, sejarah keluarga, dan faktor lain."
    ],
    [
     "Hasil ringkas",
@@ -1022,7 +1022,7 @@
   "ozellik": [
    [
     "Pelbagai gerakan",
-    "Pegun, horizontal, vertikal, melingkar, angka lapan, dan melompat."
+    "Pegun, mendatar, menegak, melingkar, angka lapan, dan melompat."
    ],
    [
     "Refleks dekat",
@@ -1096,21 +1096,21 @@
    ],
    [
     "Latihan",
-    "Nilai paparan, pilih derajat, dan semak jawapan."
+    "Nilai paparan, pilih gred, dan semak jawapan."
    ]
   ],
   "nasil": [
    "Lihat paparan gonioskopi.",
    "Lakukan indentasi jika perlu.",
-   "Pilih derajat dan semak jawapan; potongan akan terbuka."
+   "Pilih gred dan semak jawapan; potongan akan terbuka."
   ]
  },
  "damar": {
   "ne": "Pengolahan gambar yang menonjolkan pembuluh darah permukaan pada gambar kamera. Untuk tujuan pendidikan; tidak digunakan untuk diagnosis atau tindakan.",
   "ozellik": [
    [
-    "Kanal dan kontras",
-    "Laraskan kanal warna, kontras, dan ketebalan garisan."
+    "Saluran dan kontras",
+    "Laraskan saluran warna, kontras, dan ketebalan garisan."
    ],
    [
     "Cahaya dan bekukan",
@@ -1124,7 +1124,7 @@
   "nasil": [
    "Buka kamera belakang.",
    "Pegang kamera tegak lurus kulit pada jarak 10–20 cm.",
-   "Laraskan kanal dan kontras hingga gambar paling jelas."
+   "Laraskan saluran dan kontras hingga gambar paling jelas."
   ]
  },
  "nistagmus": {
@@ -1194,7 +1194,7 @@
   ]
  },
  "worth": {
-  "ne": "Ujian 4 titik Worth di skrin. Pesakit memakai cermin mata merah-hijau dan menyebutkan berapa titik yang kelihatan; arti setiap jawapan dijelaskan.",
+  "ne": "Ujian 4 titik Worth di skrin. Pesakit memakai cermin mata merah-hijau dan menyebutkan berapa titik yang kelihatan; maksud setiap jawapan dijelaskan.",
   "ozellik": [
    [
     "Sasaran di skrin",
@@ -1216,7 +1216,7 @@
   ]
  },
  "parks": {
-  "ne": "Bantuan ujian tiga langkah Parks-Bielschowsky untuk menemukan otot paretik pada deviasi vertikal akibat kelumpuhan satu otot.",
+  "ne": "Bantuan ujian tiga langkah Parks-Bielschowsky untuk menemukan otot paretik pada deviasi menegak akibat kelumpuhan satu otot.",
   "ozellik": [
    [
     "Tiga langkah",
@@ -1224,7 +1224,7 @@
    ],
    [
     "Penyingkiran visual",
-    "Delapan otot siklovertikal memudar pada skema."
+    "Lapan otot siklovertikal memudar pada skema."
    ],
    [
     "Nota",
@@ -1260,7 +1260,7 @@
   ]
  },
  "desat": {
-  "ne": "Ujian desaturasi merah: bandingkan ketepuan warna merah antara kedua mata atau antara dua bagian lapang pandang.",
+  "ne": "Ujian desaturasi merah: bandingkan ketepuan warna merah antara kedua mata atau antara dua bahagian lapang pandang.",
   "ozellik": [
    [
     "Tiga cara",
@@ -1282,7 +1282,7 @@
   ]
  },
  "iol": {
-  "ne": "Tunjukkan kepada pesakit bagaimana berbagai kanta intraokular memengaruhi penglihatan: monofokal, EDOF, trifokal, dan lainnya.",
+  "ne": "Tunjukkan kepada pesakit bagaimana berbagai kanta intraokular memengaruhi penglihatan: monofokal, EDOF, trifokal, dan lain-lain.",
   "ozellik": [
    [
     "Per jarak",
@@ -1300,7 +1300,7 @@
   "nasil": [
    "Pilih jenis kanta.",
    "Ubah jarak untuk menunjukkan tampilannya.",
-   "Diskusikan pilihan sesuai harapan pesakit."
+   "Bincangkan pilihan sesuai harapan pesakit."
   ]
  },
  "defokus": {
@@ -1326,14 +1326,14 @@
   ]
  },
  "reksis": {
-  "ne": "Latihan keterampilan tangan untuk kapsuloreksis. Gambar bulatan tertutup yang terpusat dengan diameter sasaran; diameter, kebulatan, dan desentrasi dinilai.",
+  "ne": "Latihan keterampilan tangan untuk kapsuloreksis. Lukis bulatan tertutup yang terpusat dengan diameter sasaran; diameter, kebulatan, dan desentrasi dinilai.",
   "ozellik": [
    [
     "Skor",
     "Dari 100, untuk diameter, kebulatan, dan desentrasi."
    ],
    [
-    "Umpan balik",
+    "Maklum balas",
     "Risiko reksis yang kecil atau melebar ke tepi."
    ],
    [
@@ -1343,12 +1343,12 @@
   ],
   "nasil": [
    "Pilih diameter sasaran.",
-   "Gambar bulatan dengan jari atau pen.",
-   "Baca skor dan umpan baliknya."
+   "Lukis bulatan dengan jari atau pen.",
+   "Baca skor dan maklum balasnya."
   ]
  },
  "indirekt": {
-  "ne": "Belajar membaca bayangan terbalik oftalmoskopi indirek. Condongkan telefon untuk meneroka bagian tepi.",
+  "ne": "Belajar membaca bayangan terbalik oftalmoskopi indirek. Condongkan telefon untuk meneroka bahagian tepi.",
   "ozellik": [
    [
     "Bayangan terbalik",
@@ -1365,8 +1365,8 @@
   ],
   "nasil": [
    "Buka alat dan pilih kawasan.",
-   "Condongkan telefon untuk meneroka bagian tepi.",
-   "Temukan kedudukan sebenarnya dari struktur yang kelihatan."
+   "Condongkan telefon untuk meneroka bahagian tepi.",
+   "Cari kedudukan sebenarnya dari struktur yang kelihatan."
   ]
  },
  "kamera": {
@@ -1382,7 +1382,7 @@
    ],
    [
     "Privasi",
-    "Foto dihapus semasa keluar dari alat; kongsi untuk menyimpannya."
+    "Foto dipadam semasa keluar dari alat; kongsi untuk menyimpannya."
    ]
   ],
   "nasil": [
@@ -1392,10 +1392,10 @@
   ]
  },
  "cizim": {
-  "ne": "Gambar temuan dengan jari pada skema kornea atau fundus. Kedudukan jam serta tanda nasal–temporal memudahkan penentuan lokasi.",
+  "ne": "Lukis temuan dengan jari pada skema kornea atau fundus. Kedudukan jam serta tanda nasal–temporal memudahkan penentuan lokasi.",
   "ozellik": [
    [
-    "Kode warna",
+    "Kod warna",
     "Warna gambar yang lazim sudah tersedia."
    ],
    [
@@ -1409,7 +1409,7 @@
   ],
   "nasil": [
    "Pilih skema.",
-   "Pilih warna dan ketebalan, lalu gambar temuannya.",
+   "Pilih warna dan ketebalan, lalu lukis temuannya.",
    "Kongsi gambar; jangan tambahkan nama pesakit."
   ]
  },
@@ -1436,15 +1436,15 @@
   ]
  },
  "icd": {
-  "ne": "Cari kode diagnosis ICD-10 untuk penyakit mata. Ketik kode untuk menyalinnya.",
+  "ne": "Cari kod diagnosis ICD-10 untuk penyakit mata. Ketik kod untuk menyalinnya.",
   "ozellik": [
    [
     "Pencarian",
-    "Berdasarkan diagnosis atau kode."
+    "Berdasarkan diagnosis atau kod."
    ],
    [
     "Bab",
-    "Kode disusun per bab."
+    "Kod disusun per bab."
    ],
    [
     "Salin pantas",
@@ -1452,13 +1452,13 @@
    ]
   ],
   "nasil": [
-   "Ketik diagnosis atau karakter awal kode.",
-   "Temukan kode di senarai.",
+   "Ketik diagnosis atau aksara awal kod.",
+   "Cari kod di senarai.",
    "Ketik untuk menyalin."
   ]
  },
  "kitap": {
-  "ne": "Panduan lapangan bagi optisien dan pelajar di dalam aplikasi: 18 bab dan lampiran, soalan akhir bab, senarai semak, dan alat baca.",
+  "ne": "Panduan lapangan bagi juruoptik dan pelajar dalam aplikasi: 18 bab dan lampiran, soalan akhir bab, senarai semak, dan alat baca.",
   "ozellik": [
    [
     "Pembaca",
@@ -1480,29 +1480,29 @@
   ]
  },
  "anatomi": {
-  "ne": "Pelajari anatomi mata dengan menempatkan bagian-bagiannya di tempat yang benar.",
+  "ne": "Pelajari anatomi mata dengan meletakkan bahagian-bahagiannya di tempat yang betul.",
   "ozellik": [
    [
     "Seret dan lepas",
-    "Pindahkan bagian ke tempat yang benar pada skema."
+    "Pindahkan bahagian ke tempat yang benar pada skema."
    ],
    [
     "Dengan penjelasan",
-    "Nama dan fungsi setiap bagian."
+    "Nama dan fungsi setiap bahagian."
    ],
    [
     "Cuba lagi",
-    "Ulangi bagian yang salah tempat."
+    "Ulangi bahagian yang salah tempat."
    ]
   ],
   "nasil": [
    "Mulakan teka-teki.",
-   "Seret bagian ke tempatnya.",
+   "Seret bahagian ke tempatnya.",
    "Semak hasil dan penjelasannya."
   ]
  },
  "torik": {
-  "ne": "Lihat langkah demi langkah bagaimana kanta sentuh torik berputar dan bagaimana aksis dikompensasi. Latih peraturan LARS.",
+  "ne": "Lihat langkah demi langkah bagaimana kanta lekap torik berputar dan bagaimana aksis dikompensasi. Latih peraturan LARS.",
   "ozellik": [
    [
     "Kanta boleh diputar",
@@ -1514,7 +1514,7 @@
    ],
    [
     "Untuk latihan",
-    "Pemasangan dan peresepan kanta sentuh adalah tugas doktor mata."
+    "Pemadanan dan preskripsi kanta lekap hanya dilakukan oleh pengamal yang dibenarkan undang-undang."
    ]
   ],
   "nasil": [
@@ -1546,29 +1546,29 @@
   ]
  },
  "atolye": {
-  "ne": "Latih pengiraan sebelum pemasangan kanta: dari bingkai dan ukuran, temukan seberapa jauh dan ke arah mana pusat optik digeser serta diameter blank yang dibutuhkan.",
+  "ne": "Latih pengiraan sebelum pemasangan kanta: dari bingkai dan ukuran, cari seberapa jauh dan ke arah mana pusat optik digeser serta diameter blank yang dibutuhkan.",
   "ozellik": [
    [
     "Desentrasi",
-    "Horizontal dan vertikal, dengan sistem boxing."
+    "Mendatar dan menegak, dengan sistem boxing."
    ],
    [
     "Diameter blank",
     "Dari diameter efektif dan desentrasi."
    ],
    [
-    "Solusi langkah demi langkah",
+    "Penyelesaian langkah demi langkah",
     "Pengiraan setiap soalan dijelaskan."
    ]
   ],
   "nasil": [
    "Baca soalan.",
    "Kira desentrasi dan diameter.",
-   "Semak solusi langkah demi langkah."
+   "Semak penyelesaian langkah demi langkah."
   ]
  },
  "foko": {
-  "ne": "Latihan membaca lensmeter. Fokuskan garisan tipis dan tebal, lalu temukan preskripsi kanta dari dua pembacaan dan roda aksis.",
+  "ne": "Latihan membaca lensmeter. Fokuskan garisan tipis dan tebal, lalu cari preskripsi kanta dari dua pembacaan dan roda aksis.",
   "ozellik": [
    [
     "Sasaran realistik",
@@ -1580,7 +1580,7 @@
    ],
    [
     "Penjelasan",
-    "Solusi setiap soalan."
+    "Penyelesaian setiap soalan."
    ]
   ],
   "nasil": [
@@ -1624,7 +1624,7 @@
    ],
    [
     "Dengan penjelasan",
-    "Arti dan satuan setiap formula."
+    "Maksud dan satuan setiap formula."
    ]
   ],
   "nasil": [
@@ -1634,11 +1634,11 @@
   ]
  },
  "sinav": {
-  "ne": "Ujian pilihan ganda dan pelajaran singkat dari subjek pendidikan optik. 20 soalan per tahap; kad laporan anda diisi seiring masa.",
+  "ne": "Ujian aneka pilihan dan pelajaran ringkas daripada subjek pendidikan optik. 20 soalan per tahap; kad laporan anda diisi seiring masa.",
   "ozellik": [
    [
     "Subjek",
-    "Lebih daripada 1.600 soalan."
+    "1,520 soalan dalam 12 subjek."
    ],
    [
     "Dengan penjelasan",
@@ -1656,7 +1656,7 @@
   ]
  },
  "defter": {
-  "ne": "Nota, soalan tersimpan, formula, artikel, dan istilah anda di satu tempat. Tulis, gambar, ulangi, dan eksport sebagai PDF.",
+  "ne": "Nota, soalan tersimpan, formula, artikel, dan istilah anda di satu tempat. Tulis, lukis, ulangi, dan eksport sebagai PDF.",
   "ozellik": [
    [
     "Buku nota",
@@ -1678,7 +1678,7 @@
   ]
  },
  "sozluk": {
-  "ne": "Istilah optik dan kesehatan mata dengan penjelasan ringkas.",
+  "ne": "Istilah optik dan kesihatan mata dengan penjelasan ringkas.",
   "ozellik": [
    [
     "Pencarian",
@@ -1700,7 +1700,7 @@
   ]
  },
  "atlas3b": {
-  "ne": "Putar mata dalam 3D, buka potongan, dan pisahkan lapisannya; ketik bagian untuk melihat nama dan fungsinya.",
+  "ne": "Putar mata dalam 3D, buka potongan, dan pisahkan lapisannya; ketik bahagian untuk melihat nama dan fungsinya.",
   "ozellik": [
    [
     "Lapisan",
@@ -1708,7 +1708,7 @@
    ],
    [
     "Potongan",
-    "Lihat bagian dalam mata."
+    "Lihat bahagian dalam mata."
    ],
    [
     "Sumber",
@@ -1718,11 +1718,11 @@
   "nasil": [
    "Putar model dengan jari dan cubit untuk memperbesar.",
    "Pisahkan lapisan atau buka potongan.",
-   "Ketik bagian dan baca nama serta fungsinya."
+   "Ketik bahagian dan baca nama serta fungsinya."
   ]
  },
  "tarih": {
-  "ne": "Sejarah optik, cermin mata, kanta sentuh, dan oftalmologi pada garisan masa, dari papirus Mesir purba hingga kini.",
+  "ne": "Sejarah optik, cermin mata, kanta lekap, dan oftalmologi pada garisan masa, dari papirus Mesir purba hingga kini.",
   "ozellik": [
    [
     "Garis masa",
@@ -1744,11 +1744,11 @@
   ]
  },
  "gunler": {
-  "ne": "Kalendar hari dan minggu kesadaran kesehatan mata, dengan pemberitahuan peringatan opsional.",
+  "ne": "Kalendar hari dan minggu kesedaran kesihatan mata, dengan pemberitahuan peringatan pilihan.",
   "ozellik": [
    [
     "Kalendar",
-    "Hari kesadaran bulan demi bulan."
+    "Hari kesedaran bulan demi bulan."
    ],
    [
     "Info singkat",
@@ -1766,7 +1766,7 @@
   ]
  },
  "bilgikarti": {
-  "ne": "Kad informasi yang boleh dicetak tentang katarak, glaukoma, mata kering, dan lainnya, untuk ditunjukkan kepada pelanggan atau pesakit.",
+  "ne": "Kad informasi yang boleh dicetak tentang katarak, glaukoma, mata kering, dan lain-lain, untuk ditunjukkan kepada pelanggan atau pesakit.",
   "ozellik": [
    [
     "Kad siap pakai",
@@ -1827,10 +1827,10 @@
   ]
  },
  "gunvaka": {
-  "ne": "Kasus baharu setiap hari. Selesaikan dan pertahankan rentetan anda.",
+  "ne": "Kes baharu setiap hari. Selesaikan dan kekalkan rentetan anda.",
   "ozellik": [
    [
-    "Kasus harian",
+    "Kes harian",
     "Satu soalan per hari."
    ],
    [
@@ -1843,13 +1843,13 @@
    ]
   ],
   "nasil": [
-   "Buka kasus hari ini.",
+   "Buka kes hari ini.",
    "Pilih jawapan anda.",
-   "Baca penjelasannya; besok ada kasus baharu."
+   "Baca penjelasannya; esok ada kes baharu."
   ]
  },
  "hatabul": {
-  "ne": "Pemeriksaan akhir sebelum penyerahan: bandingkan preskripsi dengan pembacaan lensmeter dan temukan kesalahannya.",
+  "ne": "Pemeriksaan akhir sebelum penyerahan: bandingkan preskripsi dengan pembacaan lensmeter dan cari kesalahannya.",
   "ozellik": [
    [
     "Skenario realistik",
@@ -1893,7 +1893,7 @@
   ]
  },
  "transpoze": {
-  "ne": "Transposisikan preskripsi ke bentuk silinder lainnya sebelum lawan anda.",
+  "ne": "Transposisikan preskripsi ke bentuk silinder lain sebelum lawan anda.",
   "ozellik": [
    [
     "Berdua atau sendiri",
@@ -1919,7 +1919,7 @@
   "ozellik": [
    [
     "Komunikasi",
-    "Kalimat pelanggan yang realistik."
+    "Ayat pelanggan yang realistik."
    ],
    [
     "Meteran kepercayaan",
@@ -1948,7 +1948,7 @@
     "Setiap pilihan dijelaskan."
    ],
    [
-    "Kasus realistik",
+    "Kes realistik",
     "Preskripsi dan keinginan yang berbeza."
    ]
   ],
@@ -2003,7 +2003,7 @@
   ]
  },
  "sasidedektif": {
-  "ne": "Temukan deviasi dan sisinya dari refleks cahaya kornea dan ujian tutup.",
+  "ne": "Cari deviasi dan sisinya dari refleks cahaya kornea dan ujian tutup.",
   "ozellik": [
    [
     "Refleks cahaya",
@@ -2015,7 +2015,7 @@
    ],
    [
     "Penjelasan",
-    "Setiap kasus dijelaskan, termasuk pseudostrabismus."
+    "Setiap kes dijelaskan, termasuk pseudostrabismus."
    ]
   ],
   "nasil": [
@@ -2025,14 +2025,14 @@
   ]
  },
  "pupilvaka": {
-  "ne": "Baca temuan pupil dalam cahaya terang, gelap, dan dengan lampu suluh, lalu temukan diagnosisnya.",
+  "ne": "Baca temuan pupil dalam cahaya terang, gelap, dan dengan lampu suluh, lalu cari diagnosisnya.",
   "ozellik": [
    [
     "Tiga kondisi",
     "Terang, gelap, dan tindak balas cahaya."
    ],
    [
-    "Kasus",
+    "Kes",
     "Gambaran pupil klasik."
    ],
    [
@@ -2055,7 +2055,7 @@
    ],
    [
     "Defek klasik",
-    "Hemianopia, kuadrantanopia, dan lainnya."
+    "Hemianopia, kuadrantanopia, dan lain-lain."
    ],
    [
     "Untuk latihan",
@@ -2069,11 +2069,11 @@
   ]
  },
  "icdkod": {
-  "ne": "Lihat diagnosis, temukan kodenya; lihat kode, temukan diagnosisnya. Pelajari kode mata umum sambil bermain.",
+  "ne": "Lihat diagnosis, cari kodnya; lihat kod, cari diagnosisnya. Pelajari kod mata umum sambil bermain.",
   "ozellik": [
    [
     "Dua arah",
-    "Dari diagnosis ke kode dan dari kode ke diagnosis."
+    "Dari diagnosis ke kod dan dari kod ke diagnosis."
    ],
    [
     "Pusingan pantas",
@@ -2086,7 +2086,7 @@
   ],
   "nasil": [
    "Mulakan pusingan.",
-   "Pilih kode atau diagnosis.",
+   "Pilih kod atau diagnosis.",
    "Lihat skor anda."
   ]
  },
@@ -2117,7 +2117,7 @@
   "ozellik": [
    [
     "Memburu perkataan",
-    "Temukan istilah dari huruf-huruf."
+    "Cari istilah dari huruf-huruf."
    ],
    [
     "Tabu istilah",
@@ -2185,11 +2185,11 @@
   ]
  },
  "okuyucular": {
-  "ne": "Apakah maksud tulisan pada preskripsi, cetakan alat, bingkai, kanta dan kotak kanta sentuh?",
+  "ne": "Apakah maksud tulisan pada preskripsi, cetakan alat, bingkai, kanta dan kotak kanta lekap?",
   "ozellik": [
    [
     "Preskripsi",
-    "Singkatan pada preskripsi cermin mata dan kanta sentuh."
+    "Singkatan pada preskripsi cermin mata dan kanta lekap."
    ],
    [
     "Cetakan autorefraktometer",

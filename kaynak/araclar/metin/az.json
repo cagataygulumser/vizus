@@ -8,7 +8,7 @@
    ],
    [
     "Antirefleks",
-    "Antirefleks örtük linza səthindəki əks olunmanı azaldır. Görüntü daha aydın olur, gecə işıqlarının yanındakı kabus görüntülər azalır, qarşıdan baxanda gözlər daha rahat seçilir. Səthdə yüngül yaşılımtıl qalıq əks görünə bilər."
+    "Antirefleks örtük linza səthindəki əks olunmanı azaldır. Görüntü daha aydın olur, gecə işıqlarının yanındakı ikiləşən görüntülər azalır, qarşıdan baxanda gözlər daha rahat seçilir. Səthdə yüngül yaşılımtıl qalıq əks görünə bilər."
    ],
    [
     "Fotoxrom",
@@ -70,7 +70,7 @@
   ]
  },
  "kalinlikkarsi": {
-  "ne": "Eyni reseptin 1.50, 1.60, 1.67 və 1.74 indeksdə nə qədər qalın və ağır olacağını yan-yana göstərin. Müştəri fərqi öz gözü ilə görür.",
+  "ne": "Eyni reseptin 1.50, 1.60, 1.67 və 1.74 indeksdə qalınlığını və çəkisini yan-yana göstərin. Müştəri fərqi öz gözü ilə görür.",
   "ozellik": [
    [
     "İndekslər yan-yana",
@@ -152,7 +152,7 @@
    ],
    [
     "Öz çərçivələrinizi sınayın",
-    "Virtual Eynək Sınağı'nda mağazanızdakı çərçivənin fotosunu əlavə edin, müştərinizin fotosunda sınayın və yan-yana müqayisə edin. PRO ilə istifadə olunur."
+    "Virtual Eynək Sınağında mağazanızdakı çərçivənin fotosunu əlavə edin, müştərinizin fotosunda sınayın və yan-yana müqayisə edin. PRO ilə istifadə olunur."
    ]
   ],
   "nasil": [
@@ -491,7 +491,7 @@
     "Hər göz digəri örtülü halda yoxlanılır."
    ],
    [
-    "Saat istiqaməti",
+    "Saat mövqeyi",
     "Ən tünd xətlərin hansı saatlar arasında olduğunu işarələyin."
    ],
    [
@@ -1514,7 +1514,7 @@
    ],
    [
     "Təlim üçün",
-    "Kontakt linza seçimi və təyini göz həkiminin işidir."
+    "Kontakt linzanı ölkənizin qaydalarına görə səlahiyyəti olan mütəxəssis seçir və uyğunlaşdırır."
    ]
   ],
   "nasil": [
@@ -1638,7 +1638,7 @@
   "ozellik": [
    [
     "Fənlər",
-    "1.600-dən çox sual."
+    "12 fənn üzrə 1.520 sual."
    ],
    [
     "İzahlı",
@@ -2185,7 +2185,7 @@
   ]
  },
  "okuyucular": {
-  "ne": "Resept, cihaz çapı, çərçivə, linza və kontakt linza qutusundakı yazılar nə deməkdir?",
+  "ne": "Resept, cihaz çıxarışı, çərçivə, linza və kontakt linza qutusundakı yazılar nə deməkdir?",
   "ozellik": [
    [
     "Resept",
@@ -2196,7 +2196,7 @@
     "Göz ölçmə cihazından çıxan kağızdakı qiymətlər."
    ],
    [
-    "Tonometr çapı",
+    "Tonometr çıxarışı",
     "Gözdaxili təzyiqi ölçən cihazın çapı."
    ],
    [
@@ -2353,11 +2353,11 @@
    ]
   ],
   "nasil": [
-   "Qırmızı şüşə sağ gözün qarşısında olsun; uzaq və ya yaxın korreksiyası taxılı qalsın. Xəstədən xaçın halqalara görə harada durduğunu soruşun, sonra cavabı Xəstənin gördüyü bölməsində qeyd edin."
+   "Qırmızı şüşə sağ gözün qarşısında olsun; uzaq və ya yaxın korreksiyası taxılı qalsın. Pasiyentdən xaçın halqalara görə harada durduğunu soruşun, sonra cavabı Pasiyentin gördüyü bölməsində qeyd edin."
   ]
  },
  "derinlik": {
-  "ne": "Qırmızı-yaşıl eynək taxılı ikən dörd kvadratdan biri önə çıxmış görünür. Xəstə həmin kvadrata toxunur; fərq hər pillədə kiçilir.",
+  "ne": "Qırmızı-yaşıl eynək taxılı ikən dörd kvadratdan biri önə çıxmış görünür. Pasiyent həmin kvadrata toxunur; fərq hər pillədə kiçilir.",
   "nasil": [
    "Qırmızı şüşə sağ gözdə, yaxın eynəyi varsa taxılı olsun. Telefonu üzə düz tutun və seçilən məsafəni saxlayın. Hər pillədə üç düzgün cavab növbəti pilləyə keçirir, iki səhv cavab sınağı bitirir.",
    "Fərq ekranın piksel ölçüsündən hesablanan təxmini qiymətdir. Ekran rəngləri eynək şüşəsindən sıza bilər. Təsdiqlənmiş stereo testi əvəz etmir; nəticə təkbaşına qiymətləndirmə üçün istifadə olunmur."
@@ -2396,7 +2396,7 @@
    ],
    [
     "Əməliyyat nə vaxt müzakirə olunur?",
-    "Vaxt yalnız mərhələyə görə təyin edilmir; görmə itkisinin gündəlik həyata təsiri və müayinə nəticələri birlikdə qiymətləndirilir. Əməliyyatda bulanıq büllur çıxarılır, yerinə göz içi linza qoyulur."
+    "Vaxt yalnız mərhələyə görə təyin edilmir; görmə itkisinin gündəlik həyata təsiri və müayinə nəticələri birlikdə qiymətləndirilir. Əməliyyatda bulanıq büllur çıxarılır, yerinə göz daxili linza qoyulur."
    ]
   ]
  },

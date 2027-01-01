@@ -70,7 +70,7 @@
   ]
  },
  "kalinlikkarsi": {
-  "ne": "Montrez côte à côte l'épaisseur et le poids d'une même ordonnance en indice 1.50, 1.60, 1.67 et 1.74. Le client voit la différence de ses propres yeux.",
+  "ne": "Montrez côte à côte l'épaisseur et le poids d'une même ordonnance en indice 1,50, 1,60, 1,67 et 1,74. Le client voit la différence de ses propres yeux.",
   "ozellik": [
    [
     "Indices côte à côte",
@@ -491,7 +491,7 @@
     "Chaque œil est testé, l'autre étant caché."
    ],
    [
-    "Direction horaire",
+    "Position horaire",
     "Indiquez entre quelles heures se trouvent les lignes les plus sombres."
    ],
    [
@@ -675,7 +675,7 @@
    ],
    [
     "Pédagogique",
-    "Une courte explication de l'apparition de l'image consécutive."
+    "Une courte explication de l'apparition de l'image rémanente."
    ]
   ],
   "nasil": [
@@ -1514,7 +1514,7 @@
    ],
    [
     "Pour s'entraîner",
-    "L'adaptation et la prescription des lentilles relèvent de l'ophtalmologiste."
+    "L'adaptation et la prescription des lentilles suivent les règles de votre pays."
    ]
   ],
   "nasil": [
@@ -1638,7 +1638,7 @@
   "ozellik": [
    [
     "Matières",
-    "Plus de 1 600 questions."
+    "1 520 questions sur 12 matières."
    ],
    [
     "Avec explications",
@@ -2166,15 +2166,15 @@
     "Les écarts marqués peuvent expliquer la plainte ; vérifiez-les d'abord."
    ],
    [
-    "Quand consulter un ophtalmologue ?",
-    "Si l'un de ces signes est présent, ne perdez pas de temps à mesurer les lunettes ; recommandez un examen chez un ophtalmologue aujourd'hui même."
+    "Quand consulter un ophtalmologiste ?",
+    "Si l'un de ces signes est présent, ne perdez pas de temps à mesurer les lunettes ; recommandez un examen chez un ophtalmologiste aujourd'hui même."
    ]
   ],
   "nasil": [
    "Choisissez la phrase du client.",
    "Ajustez par petites touches ; contrôlez les lunettes sur le visage après chaque étape.",
    "Une plainte qui dure plus de deux semaines n'est pas de l'adaptation ; revoyez les mesures.",
-   "Énumère les causes possibles, ne pose pas de diagnostic. Seul l'ophtalmologue modifie l'ordonnance."
+   "Énumère les causes possibles, ne pose pas de diagnostic. L'outil ne modifie pas l'ordonnance ; toute adaptation suit les règles de votre pays."
   ]
  },
  "camkatalog": {

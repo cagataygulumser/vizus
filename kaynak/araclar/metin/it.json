@@ -1,6 +1,6 @@
 {
  "studyo": {
-  "ne": "Sposti la lente con il dito nelle scene quotidiane, confronti due lenti affiancate e separi uno a uno gli strati antiriflesso.",
+  "ne": "Sposta la lente con il dito nelle scene quotidiane, confronta due lenti affiancate e separa uno a uno gli strati antiriflesso.",
   "ozellik": [
    [
     "Multifocali",
@@ -22,7 +22,7 @@
   ]
  },
  "simulator": {
-  "ne": "Inserisci la prescrizione e la montatura per vedere su un'unica schermata la posizione della lente nella montatura, DP e altezza di montaggio, il prisma dovuto al decentramento e lo spessore del bordo.",
+  "ne": "Inserisci la prescrizione e la montatura per vedere su un'unica schermata la posizione della lente nella montatura, DI e altezza di montaggio, il prisma dovuto al decentramento e lo spessore del bordo.",
   "ozellik": [
    [
     "Effetto prismatico",
@@ -38,7 +38,7 @@
    ]
   ],
   "nasil": [
-   "Inserisci prescrizione, DP e misura della montatura.",
+   "Inserisci prescrizione, DI e misura della montatura.",
    "Sposta la lente nella montatura; prisma e spessore si aggiornano subito.",
    "Salva il risultato o aggiungilo alla scheda del cliente."
   ]
@@ -60,7 +60,7 @@
    ],
    [
     "Appuntamenti e codici a barre",
-    "Fissi appuntamenti dalla scheda cliente e riceva promemoria. Legga l'etichetta dell'ordine o il codice a barre del prodotto per trovare il cliente. Disponibile con PRO."
+    "Fissi appuntamenti dalla scheda cliente e riceva promemoria. Leggi l'etichetta dell'ordine o il codice a barre del prodotto per trovare il cliente. Disponibile con PRO."
    ]
   ],
   "nasil": [
@@ -70,7 +70,7 @@
   ]
  },
  "kalinlikkarsi": {
-  "ne": "Mostra affiancati spessore e peso della stessa prescrizione con indici 1.50, 1.60, 1.67 e 1.74. Il cliente vede la differenza con i propri occhi.",
+  "ne": "Mostra affiancati spessore e peso della stessa prescrizione con indici 1,50, 1,60, 1,67 e 1,74. Il cliente vede la differenza con i propri occhi.",
   "ozellik": [
    [
     "Indici affiancati",
@@ -82,25 +82,25 @@
    ],
    [
     "In base alla montatura",
-    "Inserisci misura della montatura e DP per calcolare anche decentramento e diametro minimo della lente."
+    "Inserisci misura della montatura e DI per calcolare anche decentramento e diametro minimo della lente."
    ]
   ],
   "nasil": [
-   "Inserisci la prescrizione; se vuoi aggiungi misura della montatura e DP.",
+   "Inserisci la prescrizione; se vuoi aggiungi misura della montatura e DI.",
    "Confronta gli indici affiancati.",
    "Gira lo schermo verso il cliente e scegliete insieme."
   ]
  },
  "pdolcer": {
-  "ne": "Misura DP, altezza di montaggio e angoli di calzata della montatura con la fotocamera mentre il cliente indossa gli occhiali. La guida vocale aiuta a portare la fotocamera all'altezza degli occhi.",
+  "ne": "Misura DI, altezza di montaggio e angoli di calzata della montatura con la fotocamera mentre il cliente indossa gli occhiali. La guida vocale aiuta a portare la fotocamera all'altezza degli occhi.",
   "ozellik": [
    [
-    "DP e altezza di montaggio",
+    "DI e altezza di montaggio",
     "I segni di pupilla, ponte e bordo inferiore della lente si possono correggere dopo lo scatto."
    ],
    [
     "Angoli di calzata",
-    "Aiuto per angolo pantoscopico, curvatura della montatura e distanza apice-cornea."
+    "Aiuto per angolo pantoscopico, curvatura della montatura e distanza apice corneale."
    ],
    [
     "Scala",
@@ -151,8 +151,8 @@
     "L'immagine non lascia il dispositivo; viene salvata solo se scatti e condividi una foto."
    ],
    [
-    "Provi le Sue montature",
-    "In Prova virtuale occhiali aggiunga la foto di una montatura del Suo negozio, la provi sulla foto del cliente e confronti fianco a fianco. Disponibile con PRO."
+    "Prova le tue montature",
+    "In Prova virtuale occhiali aggiungi la foto di una montatura del tuo negozio, provala sulla foto del cliente e confronta fianco a fianco. Disponibile con PRO."
    ]
   ],
   "nasil": [
@@ -235,7 +235,7 @@
   ]
  },
  "surucu": {
-  "ne": "Mostrate l'abbagliamento dei fari di notte, le lenti e da dove nasce l'abbagliamento.",
+  "ne": "Mostra l'abbagliamento dei fari di notte, le lenti e da dove nasce l'abbagliamento.",
   "nasil": [
    "Sposta la lente con il dito: dentro c'è la visione con lenti da guida, fuori quella con lenti non trattate.",
    "Le immagini sono illustrazioni; la tinta e il riflesso della lente variano a seconda del produttore."
@@ -280,9 +280,9 @@
    ]
   ],
   "nasil": [
-   "Individuate insieme la forma del viso del cliente.",
-   "Guardate le forme di montatura suggerite.",
-   "Passate insieme ai modelli adatti in negozio."
+   "Individua insieme la forma del viso del cliente.",
+   "Guarda le forme di montatura suggerite.",
+   "Passa insieme ai modelli adatti in negozio."
   ]
  },
  "guneskat": {
@@ -308,7 +308,7 @@
   ]
  },
  "formuller": {
-  "ne": "Inserisci la prescrizione una volta; trasposizione, distanza apice-cornea, equivalente sferico, decentramento, spessore e prisma compaiono subito sotto.",
+  "ne": "Inserisci la prescrizione una volta; trasposizione, distanza apice corneale, equivalente sferico, decentramento, spessore e prisma compaiono subito sotto.",
   "ozellik": [
    [
     "Una schermata",
@@ -320,12 +320,12 @@
    ],
    [
     "Con la montatura",
-    "Inserisci DP e misura della montatura per calcolare decentramento e spessore."
+    "Inserisci DI e misura della montatura per calcolare decentramento e spessore."
    ]
   ],
   "nasil": [
    "Inserisci la prescrizione.",
-   "Aggiungi DP e misura della montatura se serve.",
+   "Aggiungi DI e misura della montatura se serve.",
    "Tocca un risultato per vedere formula e spiegazione."
   ]
  },
@@ -444,7 +444,7 @@
   "ozellik": [
    [
     "Differenza di immagine",
-    "Una percentuale approssimativa, con distanza apice-cornea e dati della lente."
+    "Una percentuale approssimativa, con distanza apice corneale e dati della lente."
    ],
    [
     "Prisma verticale",
@@ -457,7 +457,7 @@
   ],
   "nasil": [
    "Inserisci la prescrizione di entrambi gli occhi.",
-   "Cambia distanza apice-cornea e punto di lettura se serve.",
+   "Cambia distanza apice corneale e punto di lettura se serve.",
    "Esamina il risultato e la spiegazione."
   ]
  },
@@ -491,7 +491,7 @@
     "Ogni occhio è testato con l'altro coperto."
    ],
    [
-    "Direzione oraria",
+    "Posizione oraria",
     "Segna tra quali ore si trovano le linee più scure."
    ],
    [
@@ -652,16 +652,16 @@
   ],
   "nasil": [
    "Ruoti il telefono in orizzontale; il test inizia allora.",
-   "Tenga lo sguardo sulla croce.",
-   "Tocchi lo schermo quando il punto scompare.",
-   "Tocchi di nuovo quando ricompare."
+   "Tieni lo sguardo sulla croce.",
+   "Tocca lo schermo quando il punto scompare.",
+   "Tocca di nuovo quando ricompare."
   ]
  },
  "t-baskin": {
   "yeni21": 1,
   "ne": "Conoscere l'occhio dominante serve in fotografia, nel tiro e nella pianificazione di lenti a contatto o lenti intraoculari in monovisione.",
   "nasil": [
-   "Centri il faro lontano nel foro del cartoncino.",
+   "Centra il faro lontano nel foro del cartoncino.",
    "Con quale occhio aperto il bersaglio è rimasto nel foro?"
   ]
  },
@@ -675,16 +675,16 @@
    ],
    [
     "Didattico",
-    "Una breve spiegazione del perché compare l'immagine consecutiva."
+    "Una breve spiegazione del perché compare l'immagine postuma."
    ]
   ],
   "nasil": [
-   "Guardi il punto al centro per 20 secondi. Poi l'immagine diventa in bianco e nero, ma per un attimo può sembrare a colori.",
+   "Guarda il punto al centro per 20 secondi. Poi l'immagine diventa in bianco e nero, ma per un attimo può sembrare a colori.",
    "Può battere le palpebre; non stacchi lo sguardo dal punto."
   ]
  },
  "t-siralama": {
-  "ne": "Ordina le pastiglie colorate per tonalità. Punteggio nello schema D-15 usato negli studi clinici.",
+  "ne": "Ordina le pastiglie colorate per tonalità. Punteggio nello schema D-15 usato negli ambulatori.",
   "ozellik": [
    [
     "Gioco di ordinamento",
@@ -788,7 +788,7 @@
    ]
   ],
   "nasil": [
-   "Rispondete alle domande insieme al genitore.",
+   "Rispondi alle domande insieme al genitore.",
    "Guarda il livello di rischio.",
    "Condividi la nota sul risultato con il genitore."
   ]
@@ -1008,7 +1008,7 @@
    ],
    [
     "Ottotipo sul grande schermo",
-    "Mostri l'ottotipo su TV o computer e lo controlli dal telefono. Disponibile con PRO; senza PRO può provarlo 2 volte al giorno."
+    "Mostra l'ottotipo su TV o computer e controllalo dal telefono. Disponibile con PRO; senza PRO può provarlo 2 volte al giorno."
    ]
   ],
   "nasil": [
@@ -1040,7 +1040,7 @@
   ]
  },
  "pupil": {
-  "ne": "Luce d'esame e pupillometro. Inserisci il diametro delle due pupille con luce intensa e con luce attenuata e vedi in quale luce l'anisocoria aumenta.",
+  "ne": "Luce d'esame e regolo pupillare. Inserisci il diametro delle due pupille con luce intensa e con luce attenuata e vedi in quale luce l'anisocoria aumenta.",
   "ozellik": [
    [
     "Pupillometro",
@@ -1514,7 +1514,7 @@
    ],
    [
     "Didattico",
-    "Applicazione e prescrizione delle lenti a contatto spettano all'oculista."
+    "Le lenti a contatto sono applicate da un professionista abilitato, secondo le regole del tuo Paese."
    ]
   ],
   "nasil": [
@@ -1594,7 +1594,7 @@
   "ozellik": [
    [
     "Argomenti",
-    "Rifrazione, lenti, modello di occhio, astigmatismo, distanza apice-cornea e telescopi."
+    "Rifrazione, lenti, modello di occhio, astigmatismo, distanza apice corneale e telescopi."
    ],
    [
     "Regolabile",
@@ -1638,7 +1638,7 @@
   "ozellik": [
    [
     "Materie",
-    "Oltre 1.600 domande."
+    "1.520 domande su 12 materie."
    ],
    [
     "Con spiegazioni",
@@ -1788,7 +1788,7 @@
   ]
  },
  "gozlukyap": {
-  "ne": "In negozio arrivano due clienti. Interpreti la ricetta, provi la montatura sul viso, misuri la DP, centri la lente e la tagli alla mola, la monti e consegni gli occhiali.",
+  "ne": "In negozio arrivano due clienti. Interpreta la ricetta, prova la montatura sul viso, misura la DI, centra la lente e tagliala alla mola, montala e consegna gli occhiali.",
   "ozellik": [
    [
     "2 clienti, 8 fasi",
@@ -1796,7 +1796,7 @@
    ],
    [
     "Lavori con il dito",
-    "Trascini le linee, centri la lente, tenga premuto per tagliare alla mola."
+    "Trascina le linee, centra la lente, tieni premuto per tagliare alla mola."
    ],
    [
     "I millimetri decidono le stelle",
@@ -1857,7 +1857,7 @@
    ],
    [
     "Tipi di errore",
-    "Sfera, cilindro, asse e DP."
+    "Sfera, cilindro, asse e DI."
    ],
    [
     "Spiegazione",
@@ -2135,10 +2135,10 @@
   ]
  },
  "sunum": {
-  "ne": "Inserisca la prescrizione e qualche risposta; Vizus prepara una presentazione delle lenti ordinata per quella persona. Disponibile con PRO.",
+  "ne": "Inserisci la prescrizione e qualche risposta; Vizus prepara una presentazione delle lenti ordinata per quella persona. Disponibile con PRO.",
   "ozellik": [
    [
-    "Visione da lontano con la sua prescrizione",
+    "Visione da lontano con la tua prescrizione",
     "A sinistra lontano senza occhiali, a destra con gli occhiali. La prescrizione giusta rende nitido il lontano; design e trattamento definiscono il comfort."
    ],
    [
@@ -2155,7 +2155,7 @@
   ]
  },
  "sikayet": {
-  "ne": "Veda le possibili cause e i primi passi per i disturbi con occhiali nuovi. Prima della consegna confronti i valori misurati con la prescrizione.",
+  "ne": "Vedi le possibili cause e i primi passi per i disturbi con occhiali nuovi. Prima della consegna confronta i valori misurati con la prescrizione.",
   "ozellik": [
    [
     "Domande per il cliente",
@@ -2163,18 +2163,18 @@
    ],
    [
     "Confronta occhiali vecchi e nuovi",
-    "Le differenze segnate possono spiegare il disturbo; controllatele per prime."
+    "Le differenze segnate possono spiegare il disturbo; controllale per prime."
    ],
    [
     "Quando andare dall'oculista?",
-    "Se è presente uno di questi segni, non perdete tempo a misurare gli occhiali; consigliate una visita da un oculista oggi stesso."
+    "Se è presente uno di questi segni, non perdere tempo a misurare gli occhiali; consiglia una visita da un oculista oggi stesso."
    ]
   ],
   "nasil": [
-   "Scegliete la frase del cliente.",
-   "Regolate a piccoli passi; controllate l'occhiale sul viso dopo ogni passaggio.",
-   "Un disturbo che dura più di due settimane non è adattamento; ricontrollate le misure.",
-   "Elenca le cause possibili; non fa diagnosi. Solo l'oculista modifica la prescrizione."
+   "Scegli la frase del cliente.",
+   "Regola a piccoli passi; controlla l'occhiale sul viso dopo ogni passaggio.",
+   "Un disturbo che dura più di due settimane non è adattamento; ricontrolla le misure.",
+   "Elenca le cause possibili; non fa diagnosi. Lo strumento non modifica la prescrizione; la decisione spetta a chi l'ha redatta."
   ]
  },
  "camkatalog": {
@@ -2234,7 +2234,7 @@
   ]
  },
  "illuzyon": {
-  "ne": "Ciò che vediamo è creato non solo dall'occhio ma anche dal cervello. Risponda prima alla domanda, poi apra la risposta.",
+  "ne": "Ciò che vediamo è creato non solo dall'occhio ma anche dal cervello. Rispondi prima alla domanda, poi apri la risposta.",
   "ozellik": [
    [
     "Linee con frecce",
@@ -2251,7 +2251,7 @@
   ]
  },
  "transpozekosu": {
-  "ne": "Trasponga la ricetta a mente. Ci sono cinquanta domande; a ognuna il tempo si accorcia un po'. Un cane la insegue: con tre errori la raggiunge.",
+  "ne": "Trasponi la ricetta a mente. Ci sono cinquanta domande; a ognuna il tempo si accorcia un po'. Un cane la insegue: con tre errori la raggiunge.",
   "ozellik": [
    [
     "Tre passi",
@@ -2268,7 +2268,7 @@
   ]
  },
  "isikodak": {
-  "ne": "La luce entra nell'occhio da sinistra. Inserisca le lenti di prova: quando la loro somma è uguale al difetto refrattivo dell'occhio, il fuoco cade sulla retina e la lettera diventa nitida.",
+  "ne": "La luce entra nell'occhio da sinistra. Inserisci le lenti di prova: quando la loro somma è uguale al difetto refrattivo dell'occhio, il fuoco cade sulla retina e la lettera diventa nitida.",
   "ozellik": [
    [
     "Otto occhi",
@@ -2280,7 +2280,7 @@
    ],
    [
     "Meno lenti, più stelle",
-    "Raggiunga lo stesso potere con il minor numero di lenti e di tentativi."
+    "Raggiungi lo stesso potere con il minor numero di lenti e di tentativi."
    ]
   ]
  },
@@ -2325,13 +2325,13 @@
   ]
  },
  "hidroksi": {
-  "ne": "Scelga la durata d’uso del farmaco e i fattori di rischio; veda sulla linea del tempo quando inizia il controllo oculare.",
+  "ne": "Scegli la durata d’uso del farmaco e i fattori di rischio; vedi sulla linea del tempo quando inizia il controllo oculare.",
   "nasil": [
-   "Questa schermata non calcola la dose. Il medico prescrittore decide la dose e la prosecuzione; il farmaco non si sospende senza consultarlo. La linea guida del suo Paese può essere diversa."
+   "Questa schermata non calcola la dose. Il medico prescrittore decide la dose e la prosecuzione; il farmaco non si sospende senza consultarlo. La linea guida del tuo Paese può essere diversa."
   ]
  },
  "lensilk": {
-  "ne": "Calcoli la prima lente di prova dalla prescrizione degli occhiali e dalle misure corneali. L'oculista sceglie la lente osservandola sull'occhio.",
+  "ne": "Calcola la prima lente di prova dalla prescrizione degli occhiali e dalle misure corneali. L'oculista sceglie la lente osservandola sull'occhio.",
   "nasil": [
    "È un valore di partenza per la lente di prova, non una prescrizione. Centratura e movimento si valutano alla lampada a fessura, poi si esegue la sovrarefrazione; decide l'oculista."
   ]
@@ -2345,11 +2345,11 @@
    ],
    [
     "Solo la croce",
-    "Si vede solo la croce: l’occhio sinistro potrebbe essere soppresso. Controlli prima gli occhiali e la vista dell’occhio sinistro."
+    "Si vede solo la croce: l’occhio sinistro potrebbe essere soppresso. Controlla prima gli occhiali e la vista dell’occhio sinistro."
    ],
    [
     "Solo gli anelli",
-    "Si vedono solo gli anelli: l’occhio destro potrebbe essere soppresso. Controlli prima gli occhiali e la vista dell’occhio destro."
+    "Si vedono solo gli anelli: l’occhio destro potrebbe essere soppresso. Controlla prima gli occhiali e la vista dell’occhio destro."
    ]
   ],
   "nasil": [
@@ -2359,12 +2359,12 @@
  "derinlik": {
   "ne": "Con gli occhiali rosso-verde, uno dei quattro quadrati sembra sporgere. Il paziente lo tocca; la differenza si riduce a ogni livello.",
   "nasil": [
-   "Lente rossa sull’occhio destro e occhiali da vicino, se usati. Tenga il telefono dritto davanti al viso e mantenga la distanza scelta. Tre risposte giuste passano al livello successivo, due errate chiudono la prova.",
+   "Lente rossa sull’occhio destro e occhiali da vicino, se usati. Tieni il telefono dritto davanti al viso e mantieni la distanza scelta. Tre risposte giuste passano al livello successivo, due errate chiudono la prova.",
    "La differenza è un valore approssimativo calcolato dalla dimensione del pixel. I colori possono filtrare attraverso le lenti. Non sostituisce un test stereo validato; il risultato da solo non serve per una valutazione."
   ]
  },
  "yakinsama": {
-  "ne": "Inserisca il punto prossimo di convergenza, l'ampiezza accomodativa e la misura con la bacchetta di Maddox; li veda accanto ai valori attesi.",
+  "ne": "Inserisci il punto prossimo di convergenza, l'ampiezza accomodativa e la misura con la bacchetta di Maddox; vedili accanto ai valori attesi.",
   "ozellik": [
    [
     "Punto di rottura",
@@ -2384,7 +2384,7 @@
   ]
  },
  "evre": {
-  "ne": "Mostrate fase per fase come la malattia progredisce nell'occhio e nella vista. È una spiegazione illustrativa; non mostra i referti della persona. Stadiazione e terapia si basano sulla visita dell'oculista.",
+  "ne": "Mostra fase per fase come la malattia progredisce nell'occhio e nella vista. È una spiegazione illustrativa; non mostra i reperti della persona. Stadiazione e terapia si basano sulla visita dell'oculista.",
   "ozellik": [
    [
     "Glaucoma",
@@ -2401,6 +2401,6 @@
   ]
  },
  "buyukgoster": {
-  "ne": "Il Suo testo a tutto schermo."
+  "ne": "Il tuo testo a tutto schermo."
  }
 }
