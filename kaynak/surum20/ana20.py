@@ -13,7 +13,7 @@ APP, SIM = O('kaynak/gelisim/app.json'), O('kaynak/simulasyon/metin.json'); ETK 
 SON = {'tr': 'Vizus’u ücretsiz indirin', 'en': 'Download Vizus for free', 'es': 'Descarga Vizus gratis', 'de': 'Vizus kostenlos laden', 'pt': 'Baixe o Vizus grátis', 'it': 'Scarica Vizus gratis',
        'ar': 'نزّل Vizus مجانًا', 'az': 'Vizus-u pulsuz yükləyin', 'fr': 'Téléchargez Vizus gratuitement', 'zh': '免费下载 Vizus', 'ja': 'Vizusを無料でダウンロード', 'ko': 'Vizus 무료 다운로드',
        'id': 'Unduh Vizus gratis', 'ms': 'Muat turun Vizus secara percuma', 'hi': 'Vizus मुफ़्त डाउनलोड करें'}
-FIYAT = {'tr': ('₺449', '₺4.449,99'), 'en': ('US $19.99', 'US $199.99')}  # öbür dillerde mağaza gösterir
+FIYAT = {'tr': ('₺599', '₺5.999,99'), 'en': ('US $19.99', 'US $199.99')}  # öbür dillerde mağaza gösterir
 SIMK = [('studyo-1', 'studyo', 0, None), ('studyo-3', 'studyo', 3, None), ('gorus-1', 'gorus', 1, 'Ben Garratt'), ('simulator-2', 'simulator', 7, '')]
 EKRAN = {'01': 'studyo', '02': 'studyo', '03': 'pdolcer', '04': 'atlas3b', '05': 'studyo', '06': 'esel', '07': 'kitap', '08': 'gozlukyap', '09': 'okuyucular', '10': 'studyo'}  # 2.0 mağaza görselleri, img/site20/ekran/<dil>/NN.webp
 def site(d):
