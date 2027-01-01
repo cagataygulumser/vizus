@@ -1,0 +1,66 @@
+{
+ "kapak": {
+  "03-diyoptri": 13
+ },
+ "yazilar": [
+  {
+   "no": 1,
+   "sira": 1,
+   "tarih": "2027-01-01",
+   "arac": "receteoku",
+   "anim": "03-diyoptri",
+   "tr": {
+    "adres": "/2027/01/gozluk-recetesi-nasil-okunur.html",
+    "tur": "Reçete ve hesap",
+    "ozet": "Satır satır okuma, çözülmüş örnek ve siparişten önce yedi maddelik kontrol.",
+    "anim_once": "Silindir ve aks birlikte okunur",
+    "arac_ad": "Reçete: Oku ve Alıştır",
+    "arac_bas": "Reçeteyi değer değer okuyun",
+    "arac_metin": "<b>Reçete: Oku ve Alıştır</b>, hekimin yazdığı SPH, CYL, AX ve ADD değerlerinin her birini açıklar. Alıştırma bölümünde örnek reçeteleri siz okursunuz.",
+    "arac_bag": "Reçete: Oku ve Alıştır’ı tanıyın",
+    "degis": [
+     [
+      "SPH camın küresel gücünü",
+      "SPH camın sferik (küresel) gücünü"
+     ],
+     [
+      "Küresel güç. Eksi miyopi",
+      "Sferik güç. Eksi miyopi"
+     ],
+     [
+      "yazıyorsa küresel güç yoktur",
+      "yazıyorsa sferik güç yoktur"
+     ],
+     [
+      "170 derecede yalnız küresel güç vardır",
+      "170 derecede yalnız sferik güç vardır"
+     ],
+     [
+      "ADD küresel güce eklenir",
+      "ADD sferik güce eklenir"
+     ],
+     [
+      "Küresel güç ne kadar değişti?",
+      "Sferik güç ne kadar değişti?"
+     ]
+    ]
+   },
+   "en": {
+    "adres": "/2027/01/how-to-read-glasses-prescription-en.html",
+    "tur": "Prescription",
+    "ozet": "A line-by-line reading, a worked example and a seven-point check before ordering.",
+    "anim_once": "Cylinder and axis belong together",
+    "arac_ad": "Prescription: Read and Practice",
+    "arac_bas": "Read a prescription value by value",
+    "arac_metin": "<b>Prescription: Read and Practice</b> explains each SPH, CYL, AXIS and ADD value the prescriber wrote. In the exercise section you read sample prescriptions yourself.",
+    "arac_bag": "See Prescription: Read and Practice",
+    "degis": [
+     [
+      "Take the steeper meridian of the near prescription.",
+      "Take the meridian at right angles to the axis in the near prescription."
+     ]
+    ]
+   }
+  }
+ ]
+}
