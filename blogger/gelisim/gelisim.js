@@ -57,7 +57,7 @@
   if(/destek|support|soporte|hilfe|suporte|assistenza|daam/.test(yol))return 'site-destek';return 'site-diger';}
  function magaza(){if(!APPLE_PT)return;$$('a[href*="apps.apple.com"]').forEach(function(a){if(a.href.indexOf('id6839302205')<0||/[?&]pt=/.test(a.href))return;var u=new URL(a.href);u.searchParams.set('pt',APPLE_PT);u.searchParams.set('ct',yer());u.searchParams.set('mt','8');a.href=u.href;});}
  function android(v){play(v);$$('.v-indir,.son').forEach(function(k){var n=$('.not',k);if(n&&n.textContent!==v.pl.y)n.textContent=v.pl.y;});
-  $$('.kucuk-yazi').forEach(function(p){if(p.dataset.gl||!/Apple Inc/.test(p.textContent))return;p.dataset.gl='1';p.appendChild(document.createTextNode(' '+v.pl.tm));});}
+  $$('.kucuk-yazi').forEach(function(p){if(p.dataset.gl||!/Apple Inc/.test(p.textContent))return;p.dataset.gl='1';if(p.textContent.indexOf('Google LLC')<0)p.appendChild(document.createTextNode(' '+v.pl.tm));});}
  function oklar(){$$('main a.ok').forEach(function(a){if(/\s*[→←]\s*$/.test(a.textContent)&&!a.children.length)a.textContent=a.textContent.replace(/\s*[→←]\s*$/,'');});}
  function alt(l,v){if(l!=='tr')$$('footer.alt a[href="mailto:destek@vizus.app"]').forEach(function(a){a.href='mailto:support@vizus.app';a.textContent='support@vizus.app';});/* Azerbaycanca Türkçe alt bilgiyi kullanır */$$('footer.alt .alt-bag').forEach(function(p){if($('.gl-bag',p))return;[['hesap',v.h[0]],['okullar',v.o[0]]].concat(KM[l]?[['kullanim-kilavuzu',KM[l][0]]]:[]).forEach(function(k){p.appendChild(document.createTextNode(' \u00b7 '));p.appendChild(bag('gl-bag',adres(k[0],l),k[1]));});});}
  /* Vizus'un sosyal hesapları, sayfa altında. Boş hesap konmaz; paylaşım başlayınca satır açılır:
@@ -83,7 +83,7 @@
  /* destek: reklam ve veri yanıtı (gizlilik metniyle aynı) */
  /* destek: Android yanıtları (Blogger'daki gövdeler kapalı test dönemini anlatır) */
  function destekAndroid(v){var a=$('.destek-merkezi details#android');if(!a||a.dataset.gl)return;var p=$('p',a);if(!p)return;a.dataset.gl='1';p.textContent=v.pl.s;
-  var c=v.pl.c.split('{}'),d=a.previousElementSibling;d=d&&d.nodeName==='DETAILS'&&$('a[href*="apps.apple.com"]',d)&&$('p',d);function gp(){return bag('',playAdres(),'Google Play');}
+  var c=v.pl.c.split('{}'),d=a.previousElementSibling;d=d&&d.nodeName==='DETAILS'&&$('a[href*="apps.apple.com"]',d)&&!$('a[href*="play.google.com"]',d)/* gövdede yazılıysa yinelenmez */&&$('p',d);function gp(){return bag('',playAdres(),'Google Play');}
   if(d){d.appendChild(document.createTextNode((/^(ja|zh)$/.test(dil())?'':' ')+c[0]));d.appendChild(gp());d.appendChild(document.createTextNode(c[1]));}
   $$('script[type="application/ld+json"]').forEach(function(j){try{var x=JSON.parse(j.textContent),m=x.mainEntity;if(x['@type']!=='FAQPage')return;m.forEach(function(k,i){if(!/Android|安卓/.test(k.name))return;k.acceptedAnswer.text=v.pl.s;if(i&&d)m[i-1].acceptedAnswer.text+=' '+c.join('Google Play');});j.textContent=JSON.stringify(x);}catch(e){}});}
  function destek(v){var k=$('.destek-merkezi'),b=k&&$$('.yd-bolum',k).pop(),s=b&&$$('details',b).pop();if(!s||$('#reklam',k))return;
