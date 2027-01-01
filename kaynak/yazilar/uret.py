@@ -80,7 +80,7 @@ def video(ad, d):
             f'<figcaption>{t["video"].format(sure(os.path.join(hd, f"{ad}-{d}-yatay.mp4")))}</figcaption></figure>')
 
 
-STIL = ('<style>.yz-tablo.duz td:last-child{font-weight:400}.yz-tablo.duz td:first-child{font-weight:700}'
+STIL = ('<style>.yz-kapak{margin:20px 0 24px}.yz-kapak img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:22px;background:#e3edfb}.yz-tablo.duz td:last-child{font-weight:400}.yz-tablo.duz td:first-child{font-weight:700}'
         '.yz-video{margin:24px 0 0}.yz-video video{display:block;width:100%;aspect-ratio:16/9;height:auto;border:1px solid #cdddf5;border-radius:18px;background:#eaf3ff}'
         '@media(max-width:520px) and (orientation:portrait){.yz-video video.oynadi{aspect-ratio:9/16}}'
         '.yz-soru{background:#fff;border:1px solid #cdddf5;border-radius:18px;margin-top:10px}.yz-soru summary{cursor:pointer;font-weight:700;padding:15px 18px}'
@@ -119,14 +119,15 @@ def yazi(no, d, ham, a):
     k = ', '.join(re.findall(r'<a .*?</a>', pandoc(kay), flags=re.S))
     o = a['en' if d == 'tr' else 'tr']
     gors = f'{GH}img/araclar/{d}/{a["arac"]}-1.jpg'
-    url = 'https://www.vizus.app'
+    url = 'https://www.vizus.app'; kap = f'{GH}img/yazilar/kapak/{kapak(a.get("kapak_ad"))}'
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': bas, 'description': kisa, 'inLanguage': d, 'datePublished': a['tarih'],
-          'image': gors, 'mainEntityOfPage': url + m['adres'], 'author': {'@type': 'Organization', 'name': 'Vizus', 'url': url + '/'}, 'publisher': {'@type': 'Organization', 'name': 'Vizus', 'url': url + '/'}}
+          'image': kap + '.jpg', 'mainEntityOfPage': url + m['adres'], 'author': {'@type': 'Organization', 'name': 'Vizus', 'url': url + '/'}, 'publisher': {'@type': 'Organization', 'name': 'Vizus', 'url': url + '/'}}
     arac = '/p/arac.html?' + ('' if d == 'tr' else 'lang=en&') + 'id=' + a['arac']
     hl = json.dumps({x: url + a[x]['adres'] for x in ('tr', 'en')})
     c = f'''{STIL}<article class="yz" lang="{d}">
 <p class="yz-ust"><a class="dl" href="{o['adres']}" hreflang="{'en' if d == 'tr' else 'tr'}" lang="{'en' if d == 'tr' else 'tr'}">{t['oteki']}</a><a href="{t['liste']}">{t['yazilar']}</a> · {m['tur']}</p>
 <h1>{html.escape(bas, False)}</h1>
+<figure class="yz-kapak"><img src="{kap}.webp" srcset="{kap}-k.webp 640w, {kap}.webp 1280w" sizes="(max-width:760px) 92vw, 680px" width="1280" height="720" alt="{m['kapak_alt']}" fetchpriority="high"></figure>
 <p class="yz-giris">{giris}</p>
 {h.strip()}
 <h2>{t['soru']}</h2>
@@ -144,22 +145,40 @@ def yazi(no, d, ham, a):
     return bas, kisa, c
 
 
-def liste(d, kart):
-    eski = open(os.path.join(K, 'liste-eski-tr.html'), encoding='utf-8').read() if d == 'tr' else ''
-    bas, alt = (('Yazılar', 'Reçete, ölçü ve muayene konularında kısa, örnekli anlatımlar. Her yazının sonunda konunun Vizus’taki aracı var.') if d == 'tr' else
-                ('Articles', 'Short explanations of prescriptions, measurements and lenses, with worked examples. Each article ends with the Vizus tool for the topic.'))
+def kapak(ad):
+    """Kapak adı; sahnesi çizilmemişse yedek kapak."""
+    if ad and os.path.exists(os.path.join(R, 'img', 'yazilar', 'kapak', ad + '.webp')): return ad
+    print('UYARI kapak yok, yedek kondu:', ad); return 'genel'
+
+
+def kart(d, adres, tur, bas, ozet, kap, dk):
+    u = f'{GH}img/yazilar/kapak/{kapak(kap)}'
+    return (f'<a class="k" href="{adres}" data-t="{tur}"><span class="g"><img src="{u}-k.webp" srcset="{u}-k.webp 640w, {u}.webp 1280w" sizes="(max-width:639px) 92vw, 340px" width="640" height="360" alt="" loading="lazy" decoding="async"></span>'
+            f'<span class="m"><small>{tur}</small><b>{html.escape(bas, False)}</b><span class="o">{ozet}</span><i>{dk} {"dk okuma" if d == "tr" else "min read"}</i></span></a>')
+
+
+def liste(d, yaz):
+    bas, alt, hep, sz = (('Yazılar', 'Reçete, ölçü ve muayene konularında kısa, örnekli anlatımlar. Her yazının sonunda konunun Vizus’taki aracı var.', 'Tümü', 'Konuya göre süz') if d == 'tr' else
+                         ('Articles', 'Short explanations of prescriptions, measurements and lenses, with worked examples. Each article ends with the Vizus tool for the topic.', 'All', 'Filter by topic'))
     st = open(os.path.join(K, 'liste.css'), encoding='utf-8').read().strip()
-    return f'<style>{st}</style>\n<article class="yzl" lang="{d}"><h1>{bas}</h1><p>{alt}</p>\n' + '\n'.join(kart) + ('\n' + eski.strip() if eski else '') + '\n</article>\n'
+    tur = list(dict.fromkeys(y[1] for y in yaz))
+    suz = '' if len(tur) < 2 else f'<div class="sz" role="group" aria-label="{sz}"><button type="button" aria-pressed="true" data-t="">{hep}</button>' + ''.join(f'<button type="button" aria-pressed="false" data-t="{t}">{t}</button>' for t in tur) + '</div>\n'
+    k = [kart(d, *y) for y in yaz]
+    k[0] = k[0].replace('class="k"', 'class="k b"').replace(' loading="lazy"', ' fetchpriority="high"').replace('340px"', '(max-width:899px) 92vw, 640px"')
+    js = open(os.path.join(K, 'liste.js'), encoding='utf-8').read().strip() if suz else ''
+    return f'<style>{st}</style>\n<article class="yzl" lang="{d}"><h1>{bas}</h1><p class="a">{alt}</p>\n{suz}<div class="kl">\n' + '\n'.join(k) + '\n</div>\n</article>\n' + (f'<script>{js}</script>\n' if js else '')
 
 
 if __name__ == '__main__':
-    b = bolumler(); kart = {'tr': [], 'en': []}
+    b = bolumler(); yaz = {'tr': [], 'en': []}
     os.makedirs(CIK, exist_ok=True)
     for a in sorted(AD['yazilar'], key=lambda a: a['sira'], reverse=True):      # yeni yazı üstte
         for d in ('tr', 'en'):
             bas, kisa, c = yazi(a['no'], d, b[(a['no'], d)], a)
             open(os.path.join(CIK, f'{a["no"]:02d}-{d}.html'), 'w', encoding='utf-8').write(c)
-            kart[d].append(f'<a class="k" href="{a[d]["adres"]}"><small>{a[d]["tur"]}</small><b>{html.escape(bas, False)}</b><span>{a[d]["ozet"]}</span></a>')
+            kel = len(re.sub(r'<(script|style).*?</\1>|<[^>]+>', ' ', c, flags=re.S).split())
+            yaz[d].append((a[d]['adres'], a[d]['tur'], bas, a[d]['ozet'], a.get('kapak_ad'), max(2, round(kel / 180))))
             print(a['no'], d, bas, '|', a[d]['adres'])
+    yaz['tr'] += [(e['adres'], e['tur'], e['bas'], e['ozet'], e['kapak_ad'], e['dk']) for e in AD['eski_tr']]
     for d, f in (('tr', 'yazilar'), ('en', 'articles')):
-        open(os.path.join(CIK, f + '.html'), 'w', encoding='utf-8').write(liste(d, kart[d]))
+        open(os.path.join(CIK, f + '.html'), 'w', encoding='utf-8').write(liste(d, yaz[d]))
