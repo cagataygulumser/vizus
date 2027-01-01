@@ -11,6 +11,9 @@ function yaziTema(t,DIL,NAV){
   // Yazı stilleri yalnız yazı sayfasında basılır; gizleme kuralı her sayfada basılan ana stile konur.
   tek('html[lang=ko] main{word-break:keep-all}','html:not([lang=en]) .yazi-en{display:none!important}html[lang=ko] main{word-break:keep-all}');
  }
+ // Paylaşım görseli: yazının ilk görseli (kapak .jpg). Yalnız Blogger tema düzenleyicisindeki kaynakta bulunur.
+ var g="<b:else/><meta content='https://cagataygulumser.github.io/vizus/img/paylasim-en.jpg' property='og:image'/></b:if>";
+ if(t.indexOf('vizus-yazi-kapak')<0&&t.indexOf(g)>=0)tek(g,"<b:elseif cond='data:view.isPost and data:blog.postImageUrl'/><!-- vizus-yazi-kapak --><meta expr:content='data:blog.postImageUrl' property='og:image'/>"+g);
  return t;
 }
 if(typeof module!=='undefined')module.exports=yaziTema;

@@ -127,7 +127,7 @@ def yazi(no, d, ham, a):
     c = f'''{STIL}<article class="yz" lang="{d}">
 <p class="yz-ust"><a class="dl" href="{o['adres']}" hreflang="{'en' if d == 'tr' else 'tr'}" lang="{'en' if d == 'tr' else 'tr'}">{t['oteki']}</a><a href="{t['liste']}">{t['yazilar']}</a> · {m['tur']}</p>
 <h1>{html.escape(bas, False)}</h1>
-<figure class="yz-kapak"><img src="{kap}.webp" srcset="{kap}-k.webp 640w, {kap}.webp 1280w" sizes="(max-width:760px) 92vw, 680px" width="1280" height="720" alt="{m['kapak_alt']}" fetchpriority="high"></figure>
+<figure class="yz-kapak"><img src="{kap}.jpg" srcset="{kap}-k.webp 640w, {kap}.webp 1280w" sizes="(max-width:760px) 92vw, 680px" width="1280" height="720" alt="{m['kapak_alt']}" fetchpriority="high"></figure>
 <p class="yz-giris">{giris}</p>
 {h.strip()}
 <h2>{t['soru']}</h2>
