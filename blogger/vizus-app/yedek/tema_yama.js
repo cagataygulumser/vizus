@@ -5,7 +5,7 @@ window.vizusYama=function(t,govde,tm){
  bir('aciklama',/<meta content='Optisyenler ve göz hekimleri için 108 araç[^>]*?' name='description'\/>/,function(){return "<meta content='"+og[1]+"' name='description'/>";});
  bir('govde',/(<b:if cond='data:view\.isHomepage'>\s*)<section class=.vitrin(?:(?!<\/b:if>)[\s\S])*(<\/b:if>)/,function(x,a,b){return a+govde.trim()+'\n'+b;});
  var A='https://apps.apple.com/app/id6839302205',P='https://play.google.com/store/apps/details?id=com.gulumser.vizus',n=0;
- t=t.replace(/"(downloadUrl|installUrl)":\s*"https:\/\/apps\.apple\.com\/app\/id6839302205"/g,function(x,k){n++;return '"'+k+'":["'+A+'","'+P+'"]';});s.adres=n;if(!n)throw Error('adres');
+ t=t.replace(/("|&quot;)(downloadUrl|installUrl)\1:\s*\1https:\/\/apps\.apple\.com\/app\/id6839302205\1/g,function(x,q,k){n++;return q+k+q+':['+q+A+q+','+q+P+q+']';});s.adres=n;if(!n)throw Error('adres');
  bir('altTr',/Apple Inc\. şirketinin ticari markalarıdır\.<\/p>/,function(x){return x.replace('</p>',' '+tm.tr+'</p>');});
  bir('altEn',/Apple Inc\. trademarks\.<\/p>/,function(x){return x.replace('</p>',' '+tm.en+'</p>');});
  bir('haber',/if\(t==='news'\)\{article\.append\(tag\('h2','1\.4'\)\);p\(words\[13\],'giris'\);p\(words\[14\]\);article\.append\(tag\('h2',words\[15\]\)\);p\(words\[16\]\);bar\(\);\}/,function(){return "if(t==='news'){bar();}";});
