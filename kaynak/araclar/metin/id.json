@@ -70,7 +70,7 @@
   ]
  },
  "kalinlikkarsi": {
-  "ne": "Tunjukkan berdampingan seberapa tebal dan berat resep yang sama pada indeks 1.50, 1.60, 1.67, dan 1.74. Pelanggan melihat perbedaannya sendiri.",
+  "ne": "Tunjukkan berdampingan seberapa tebal dan berat resep yang sama pada indeks 1,50, 1,60, 1,67, dan 1,74. Pelanggan melihat perbedaannya sendiri.",
   "ozellik": [
    [
     "Indeks berdampingan",
@@ -491,7 +491,7 @@
     "Setiap mata diuji dengan mata lain ditutup."
    ],
    [
-    "Arah jam",
+    "Posisi jam",
     "Tandai di antara jam berapa garis tergelap berada."
    ],
    [
@@ -643,7 +643,7 @@
   "ozellik": [
    [
     "Edukatif",
-    "Mengapa titik buta ada dan bahwa itu sepenuhnya normal."
+    "Mengapa bintik buta ada dan bahwa itu sepenuhnya normal."
    ],
    [
     "Satu mata bergantian",
@@ -1514,7 +1514,7 @@
    ],
    [
     "Untuk latihan",
-    "Pemasangan dan peresepan lensa kontak adalah tugas dokter mata."
+    "Fitting lensa kontak dilakukan oleh tenaga yang berwenang menurut peraturan setempat."
    ]
   ],
   "nasil": [
@@ -1638,7 +1638,7 @@
   "ozellik": [
    [
     "Mata kuliah",
-    "Lebih dari 1.600 soal."
+    "1.520 soal dalam 12 mata kuliah."
    ],
    [
     "Dengan penjelasan",
@@ -2333,7 +2333,7 @@
  "lensilk": {
   "ne": "Hitung lensa uji pertama dari resep kacamata dan ukuran kornea. Dokter mata memilih lensa setelah melihatnya di mata.",
   "nasil": [
-   "Ini nilai awal lensa uji, bukan resep. Posisi tengah dan gerakan dinilai dengan lampu celah, lalu refraksi tambahan; keputusan ada pada dokter mata."
+   "Ini nilai awal lensa uji, bukan resep. Posisi tengah dan gerakan dinilai dengan slit lamp, lalu refraksi tambahan; keputusan ada pada dokter mata."
   ]
  },
  "schober": {

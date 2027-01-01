@@ -22,7 +22,7 @@
   ]
  },
  "simulator": {
-  "ne": "Geben Sie Refraktionswerte und Fassung ein und sehen Sie auf einem Bildschirm die Lage des Glases in der Fassung, PD und Einschleifhöhe, das Prisma durch Dezentrierung und die Randdicke.",
+  "ne": "Geben Sie Refraktionswerte und Fassung ein und sehen Sie auf einem Bildschirm die Lage des Glases in der Fassung, PD und Einschleifhöhe, das Prisma durch Dezentration und die Randdicke.",
   "ozellik": [
    [
     "Prismatische Wirkung",
@@ -82,7 +82,7 @@
    ],
    [
     "Nach Fassung",
-    "Mit Fassungsmaß und PD werden auch Dezentrierung und minimaler Rohglasdurchmesser berechnet."
+    "Mit Fassungsmaß und PD werden auch Dezentration und minimaler Rohglasdurchmesser berechnet."
    ]
   ],
   "nasil": [
@@ -308,7 +308,7 @@
   ]
  },
  "formuller": {
-  "ne": "Geben Sie die Werte einmal ein; Transposition, Scheitelabstand, sphärisches Äquivalent, Dezentrierung, Dicke und Prisma erscheinen sofort darunter.",
+  "ne": "Geben Sie die Werte einmal ein; Transposition, Scheitelabstand, sphärisches Äquivalent, Dezentration, Dicke und Prisma erscheinen sofort darunter.",
   "ozellik": [
    [
     "Ein Bildschirm",
@@ -320,7 +320,7 @@
    ],
    [
     "Mit Fassung",
-    "Mit PD und Fassungsmaß werden Dezentrierung und Dicke berechnet."
+    "Mit PD und Fassungsmaß werden Dezentration und Dicke berechnet."
    ]
   ],
   "nasil": [
@@ -491,7 +491,7 @@
     "Jedes Auge wird mit abgedecktem Partnerauge geprüft."
    ],
    [
-    "Uhrzeitrichtung",
+    "Uhrzeitposition",
     "Markieren Sie, zwischen welchen Uhrzeiten die dunkelsten Linien liegen."
    ],
    [
@@ -1326,11 +1326,11 @@
   ]
  },
  "reksis": {
-  "ne": "Geschicklichkeitstraining für die Kapsulorhexis. Zeichnen Sie einen zentrierten, geschlossenen Kreis mit Zieldurchmesser; Durchmesser, Rundheit und Dezentrierung werden bewertet.",
+  "ne": "Geschicklichkeitstraining für die Kapsulorhexis. Zeichnen Sie einen zentrierten, geschlossenen Kreis mit Zieldurchmesser; Durchmesser, Rundheit und Dezentration werden bewertet.",
   "ozellik": [
    [
     "Punkte",
-    "Von 100 für Durchmesser, Rundheit und Dezentrierung."
+    "Von 100 für Durchmesser, Rundheit und Dezentration."
    ],
    [
     "Rückmeldung",
@@ -1514,7 +1514,7 @@
    ],
    [
     "Zur Ausbildung",
-    "Anpassung und Verordnung von Kontaktlinsen sind Aufgabe des Augenarztes."
+    "Kontaktlinsen passt eine dafür qualifizierte Fachperson an; maßgeblich sind die Regeln Ihres Landes."
    ]
   ],
   "nasil": [
@@ -1524,11 +1524,11 @@
   ]
  },
  "prentice": {
-  "ne": "Üben Sie die Berechnung von Prisma und Basislage bei Dezentrierung des optischen Mittelpunkts. Prentice-Regel: Prisma = Dezentrierung (cm) × Scheitelbrechwert (dpt).",
+  "ne": "Üben Sie die Berechnung von Prisma und Basislage bei Dezentration des optischen Mittelpunkts. Prentice-Regel: Prisma = Dezentration (cm) × Scheitelbrechwert (dpt).",
   "ozellik": [
    [
     "Aufgabengenerator",
-    "In jeder Runde neue Werte und Dezentrierung."
+    "In jeder Runde neue Werte und Dezentration."
    ],
    [
     "Mit Zylinder",
@@ -1536,11 +1536,11 @@
    ],
    [
     "Zeichnung",
-    "Schema von Glas und Dezentrierung."
+    "Schema von Glas und Dezentration."
    ]
   ],
   "nasil": [
-   "Lesen Sie Werte und Dezentrierung.",
+   "Lesen Sie Werte und Dezentration.",
    "Berechnen Sie Prisma und Basislage.",
    "Prüfen Sie Ihre Antwort und lesen Sie die Erklärung."
   ]
@@ -1549,12 +1549,12 @@
   "ne": "Üben Sie die Berechnung vor dem Einschleifen: Finden Sie aus Fassung und Maßen, wie weit und in welche Richtung der optische Mittelpunkt dezentriert wird und welcher Rohglasdurchmesser nötig ist.",
   "ozellik": [
    [
-    "Dezentrierung",
+    "Dezentration",
     "Horizontal und vertikal, nach dem Kastensystem."
    ],
    [
     "Rohglasdurchmesser",
-    "Aus wirksamem Durchmesser und Dezentrierung."
+    "Aus wirksamem Durchmesser und Dezentration."
    ],
    [
     "Lösung Schritt für Schritt",
@@ -1563,7 +1563,7 @@
   ],
   "nasil": [
    "Lesen Sie die Aufgabe.",
-   "Berechnen Sie Dezentrierung und Durchmesser.",
+   "Berechnen Sie Dezentration und Durchmesser.",
    "Prüfen Sie die Lösung Schritt für Schritt."
   ]
  },
@@ -1638,7 +1638,7 @@
   "ozellik": [
    [
     "Fächer",
-    "Mehr als 1.600 Fragen."
+    "1.520 Fragen in 12 Fächern."
    ],
    [
     "Mit Erklärungen",
@@ -1796,7 +1796,7 @@
    ],
    [
     "Arbeiten Sie mit dem Finger",
-    "Linien ziehen, Glas zentrieren, an der Scheibe gedrückt halten und schleifen."
+    "Linien ziehen, Glas zentrieren, an der Schleifscheibe gedrückt halten und schleifen."
    ],
    [
     "Millimeter entscheiden über die Sterne",
@@ -2174,7 +2174,7 @@
    "Satz des Kunden wählen.",
    "In kleinen Schritten anpassen; nach jedem Schritt die Brille am Gesicht prüfen.",
    "Eine Beschwerde, die länger als zwei Wochen anhält, ist keine Eingewöhnung; prüfen Sie die Messwerte erneut.",
-   "Listet mögliche Ursachen auf, stellt keine Diagnose. Die Verordnung ändert nur der Augenarzt."
+   "Listet mögliche Ursachen auf, stellt keine Diagnose. Das Werkzeug ändert keine Werte; darüber entscheidet, wer die Refraktion bestimmt hat."
   ]
  },
  "camkatalog": {
@@ -2204,7 +2204,7 @@
     "Die Zahlen auf der Innenseite des Bügels."
    ],
    [
-    "Laserzeichen im Gleitsichtglas",
+    "Gravuren im Gleitsichtglas",
     "Kleine, schwer sichtbare Zeichen auf dem Glas."
    ],
    [
@@ -2268,7 +2268,7 @@
   ]
  },
  "isikodak": {
-  "ne": "Das Licht fällt von links ins Auge. Setzen Sie Messgläser ein: Entspricht ihre Summe der Fehlsichtigkeit des Auges, liegt der Brennpunkt auf der Netzhaut und der Buchstabe wird scharf.",
+  "ne": "Das Licht fällt von links ins Auge. Setzen Sie Messgläser ein: Gleicht ihre Summe die Fehlsichtigkeit des Auges aus, liegt der Brennpunkt auf der Netzhaut und der Buchstabe wird scharf.",
   "ozellik": [
    [
     "Acht Augen",

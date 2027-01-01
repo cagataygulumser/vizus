@@ -83,7 +83,7 @@ def uret(d):
     ek = [g for g in EKRAN if os.path.exists(f'{K}/img/site20/ekran/{d}/{g}.webp')]
     if ek: o.append(f'<section><div class="baslik-orta"><h2>{s["e_b"]}</h2></div><div class="ekran-sira" tabindex="0" role="group" aria-label="{s["e_b"]}">' + ''.join(f'<figure><img src="{P}img/site20/ekran/{d}/{g}.webp" alt="{h(A[EKRAN[g]]["ad"])}" width="600" height="1304" loading="lazy"></figure>' for g in ek) + '</div></section>')
     pu = json.load(open(os.path.join(K, 'kaynak/gelisim/puan.json'), encoding='utf-8')).get(d)
-    pk = f'<div class="puan"><b>{pu["puan"]}</b><p>{pu["baslik"]}<br>{pu["say"].replace("{n}", str(pu["adet"]))}</p></div>' if pu else ''
+    pk = f'<div class="puan"><b>{pu["puan"]}</b><p>{pu["baslik"]}</p></div>' if pu else ''
     o.append(f'<section><div class="kart vid"><div><h2>{s["v_b"]}</h2><p class="buyuk-yazi" style="margin-top:14px">{s["v_t"]}</p>{pk}</div><button class="oynat" type="button" aria-label="{s["v_b"]}" data-video="{P}img/tanitim/tanitim-{d}.mp4"><img src="{P}img/tanitim/tanitim-{d}.jpg" alt="" width="720" height="1280" loading="lazy"><i></i></button></div></section>')
     ilk = lambda g: next(j for j in var if A[j]['grup'] == g and os.path.exists(f'{K}/img/ikon/{j}.webp'))
     ad_o = Y('%lld+ araç · %lld oyun · Optisyenlik 101 kitabı', d).split(' · ')[1]

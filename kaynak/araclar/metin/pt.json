@@ -100,7 +100,7 @@
    ],
    [
     "Ângulos de uso",
-    "Ajuda com ângulo pantoscópico, curvatura da armação e distância ao vértice."
+    "Ajuda com ângulo pantoscópico, curvatura da armação e distância vértice."
    ],
    [
     "Escala",
@@ -166,7 +166,7 @@
   "ozellik": [
    [
     "Condição por condição",
-    "Como surge o borrão ou a perda de visão, com explicação simples para cada condição."
+    "Como surge o embaçamento ou a perda de visão, com explicação simples para cada condição."
    ],
    [
     "Lado a lado",
@@ -242,7 +242,7 @@
   ]
  },
  "polarize": {
-  "ne": "Mostre em segundos, usando a tela, se um óculos de sol é realmente polarizado. Uma tela que escurece quando os óculos giram 90 graus à frente dela é típica de um filtro polarizador.",
+  "ne": "Mostre em segundos, usando a tela, se os óculos de sol são realmente polarizados. Uma tela que escurece quando os óculos giram 90 graus à frente dela é típica de um filtro polarizador.",
   "ozellik": [
    [
     "Teste rápido",
@@ -286,7 +286,7 @@
   ]
  },
  "guneskat": {
-  "ne": "Escolha o óculos de sol certo para cada uso: direção, praia, neve, cidade, esporte ou crianças. Categoria 0–4, cores e tratamentos, teste de polarização e opções com grau, tudo junto.",
+  "ne": "Escolha os óculos de sol certos para cada uso: direção, praia, neve, cidade, esporte ou crianças. Categoria 0–4, cores e tratamentos, teste de polarização e opções com grau, tudo junto.",
   "ozellik": [
    [
     "Escolha por uso",
@@ -444,7 +444,7 @@
   "ozellik": [
    [
     "Diferença de tamanho de imagem",
-    "Uma porcentagem aproximada, usando distância ao vértice e dados da lente."
+    "Uma porcentagem aproximada, usando distância vértice e dados da lente."
    ],
    [
     "Prisma vertical",
@@ -457,7 +457,7 @@
   ],
   "nasil": [
    "Informe a receita dos dois olhos.",
-   "Mude a distância ao vértice e o ponto de leitura se necessário.",
+   "Mude a distância vértice e o ponto de leitura se necessário.",
    "Analise o resultado e a explicação."
   ]
  },
@@ -491,7 +491,7 @@
     "Cada olho é testado com o outro coberto."
    ],
    [
-    "Direção do relógio",
+    "Hora do relógio",
     "Marque entre quais horas estão as linhas mais escuras."
    ],
    [
@@ -1062,7 +1062,7 @@
   ]
  },
  "alan": {
-  "ne": "Triagem supralimiar do campo visual no tablet. O paciente olha para a marca central e toca ao ver uma luz na periferia.",
+  "ne": "Triagem supraliminar do campo visual no tablet. O paciente olha para a marca central e toca ao ver uma luz na periferia.",
   "ozellik": [
    [
     "Estímulo definido",
@@ -1594,7 +1594,7 @@
   "ozellik": [
    [
     "Temas",
-    "Refração, lentes, modelo de olho, astigmatismo, distância ao vértice e telescópios."
+    "Refração, lentes, modelo de olho, astigmatismo, distância vértice e telescópios."
    ],
    [
     "Ajustável",
@@ -1638,7 +1638,7 @@
   "ozellik": [
    [
     "Disciplinas",
-    "Mais de 1.600 perguntas."
+    "1.520 perguntas em 12 matérias."
    ],
    [
     "Com explicações",
@@ -2147,7 +2147,7 @@
    ],
    [
     "Três opções para você",
-    "As sugestões são gerais. A decisão final vem após armação, medidas e teste."
+    "As sugestões são gerais. A decisão final vem depois de escolher a armação, tirar as medidas e testar."
    ]
   ],
   "nasil": [

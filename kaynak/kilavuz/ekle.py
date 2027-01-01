@@ -78,9 +78,10 @@ def ana_yap(l):
     open(y, 'w', encoding='utf-8').write(t)
 for l in DILLER: sayfa_yap(l); ana_yap(l)
 # öbür 13 dil: ana sayfada yalnız İngilizce kılavuza kısa bağlantı
-for l in 'de es fr it pt az ar ja ko zh id ms hi'.split():
+UG = {'es': 'Guía de uso (en inglés)', 'de': 'Anleitung (auf Englisch)', 'pt': 'Guia do usuário (em inglês)', 'it': "Guida all'uso (in inglese)", 'ar': 'دليل الاستخدام (بالإنجليزية)', 'az': 'İstifadə bələdçisi (ingiliscə)', 'fr': "Guide d'utilisation (en anglais)", 'zh': '使用指南（英文）', 'ja': '使い方ガイド（英語）', 'ko': '사용 설명서(영어)', 'id': 'Panduan pengguna (bahasa Inggris)', 'ms': 'Panduan pengguna (bahasa Inggeris)', 'hi': 'उपयोगकर्ता गाइड (अंग्रेज़ी)'}
+for l in UG:
     y = os.path.join(R, f'blogger/gelisim/ana/{l}.html'); t = open(y, encoding='utf-8').read()
-    open(y, 'w', encoding='utf-8').write(kisa_bag(t, 'User Guide (English)', DILLER['en']['sayfa'], ' lang="en" hreflang="en" dir="ltr"'))
+    open(y, 'w', encoding='utf-8').write(kisa_bag(t, UG[l], DILLER['en']['sayfa'], ' lang="en" hreflang="en" dir="ltr"'))
 
 css = re.sub(r'\s*\n\s*', '', open(os.path.join(R, 'kaynak/kilavuz/okuyucu.css'), encoding='utf-8').read())
 js = open(os.path.join(R, 'kaynak/kilavuz/kilavuz.js.in'), encoding='utf-8').read()

@@ -1,0 +1,93 @@
+{
+ "es": {
+  "metin": "Vizus marca los archivos de clientes, exámenes y seguimiento de miopía para que iOS los excluya de sus copias de seguridad. En Android, estos archivos se cifran con una clave del dispositivo y quedan fuera de la copia en la nube del sistema y de la transferencia directa entre dispositivos. Las copias ya creadas y los archivos exportados no cambian. Otros datos de la app pueden incluirse en las copias del sistema. Antes de cambiar de dispositivo o desinstalar Vizus, crea una copia de Vizus protegida con contraseña. Guarda la contraseña por separado. Puedes borrar los registros en la app. Los archivos Excel exportados no están protegidos con contraseña. Protege las copias que compartas.",
+  "tarih": [
+   "31 de diciembre de 2026",
+   "1 de enero de 2027"
+  ]
+ },
+ "de": {
+  "metin": "Vizus kennzeichnet Kunden-, Untersuchungs- und Myopie-Verlaufsdateien so, dass iOS sie von seinen Backups ausschließt. Unter Android werden diese Dateien mit einem Geräteschlüssel verschlüsselt und von der Cloud-Sicherung des Systems und der direkten Geräteübertragung ausgeschlossen. Bereits vorhandene Sicherungen und exportierte Kopien bleiben unverändert. Andere App-Daten können in Systemsicherungen enthalten sein. Erstellen Sie vor einem Gerätewechsel oder dem Deinstallieren von Vizus eine passwortgeschützte Vizus-Sicherung. Bewahren Sie das Passwort getrennt auf. Sie können Einträge in der App löschen. Excel-Exporte sind nicht passwortgeschützt. Schützen Sie Kopien, die Sie weitergeben.",
+  "tarih": [
+   "31. Dezember 2026",
+   "1. Januar 2027"
+  ]
+ },
+ "pt": {
+  "metin": "O Vizus marca os arquivos de clientes, exames e acompanhamento de miopia para que o iOS os exclua dos backups. No Android, esses arquivos são criptografados com uma chave do aparelho e ficam fora do backup do sistema na nuvem e da transferência direta entre aparelhos. Backups já existentes e cópias exportadas não mudam. Outros dados do app podem entrar nos backups do sistema. Antes de trocar de aparelho ou desinstalar o Vizus, crie um backup do Vizus protegido por senha. Guarde a senha separadamente. Você pode apagar os registros no app. Os arquivos exportados para Excel não são protegidos por senha. Proteja as cópias que compartilhar.",
+  "tarih": [
+   "31 de dezembro de 2026",
+   "1º de janeiro de 2027"
+  ]
+ },
+ "it": {
+  "metin": "Vizus contrassegna i file di clienti, visite e controllo della miopia perché iOS li escluda dai backup. Su Android questi file sono cifrati con una chiave del dispositivo ed esclusi dal backup del sistema nel cloud e dal trasferimento diretto tra dispositivi. I backup già esistenti e le copie esportate restano invariati. Altri dati dell'app possono essere inclusi nei backup del sistema. Prima di cambiare dispositivo o disinstallare Vizus, crea un backup di Vizus protetto da password. Conserva la password separatamente. Puoi eliminare i registri nell'app. I file Excel esportati non sono protetti da password. Proteggi le copie che condividi.",
+  "tarih": [
+   "31 dicembre 2026",
+   "1 gennaio 2027"
+  ]
+ },
+ "ar": {
+  "metin": "يضع Vizus على ملفات العملاء والفحوص ومتابعة قصر النظر علامة تجعل iOS يستثنيها من النسخ الاحتياطي. على Android تُشفَّر هذه الملفات بمفتاح خاص بالجهاز، وتُستثنى من النسخ الاحتياطي السحابي للنظام ومن النقل المباشر بين الأجهزة. لا يسري ذلك على النسخ الاحتياطية الموجودة ولا على النسخ المصدَّرة. قد تدخل بيانات التطبيق الأخرى في النسخ الاحتياطي للنظام. قبل تغيير الجهاز أو إزالة Vizus، أنشئ نسخة احتياطية من Vizus محمية بكلمة مرور. احتفظ بكلمة المرور في مكان منفصل. يمكنك حذف السجلات من التطبيق. ملفات Excel المصدَّرة غير محمية بكلمة مرور. احمِ النسخ التي تشاركها.",
+  "tarih": [
+   "31 ديسمبر 2026",
+   "1 يناير 2027"
+  ]
+ },
+ "az": {
+  "metin": "Vizus müştəri, müayinə və miopiya izləmə fayllarını iOS ehtiyat nüsxəsindən kənarda qalmaları üçün işarələyir. Android-də bu fayllar cihaz açarı ilə şifrələnir, sistemin bulud ehtiyat nüsxəsinə və cihazdan cihaza birbaşa köçürməyə daxil edilmir. Mövcud ehtiyat nüsxələr və ixrac edilmiş surətlər dəyişmir. Tətbiqin digər məlumatları sistem ehtiyat nüsxələrinə düşə bilər. Cihazı dəyişməzdən və ya Vizus-u silməzdən əvvəl parolla qorunan Vizus ehtiyat nüsxəsi yaradın. Parolu ayrıca saxlayın. Qeydləri tətbiqdən silə bilərsiniz. Excel-ə ixrac edilən fayllar parolla qorunmur. Paylaşdığınız surətləri qoruyun.",
+  "tarih": [
+   "31 dekabr 2026",
+   "1 yanvar 2027"
+  ]
+ },
+ "fr": {
+  "metin": "Vizus marque les fichiers de clients, d’examens et de suivi de la myopie pour qu’iOS les exclue de ses sauvegardes. Sur Android, ces fichiers sont chiffrés avec une clé de l’appareil et exclus de la sauvegarde du système dans le cloud et du transfert direct entre appareils. Les sauvegardes déjà existantes et les copies exportées ne changent pas. D’autres données de l’app peuvent être incluses dans les sauvegardes du système. Avant de changer d’appareil ou de désinstaller Vizus, créez une sauvegarde Vizus protégée par mot de passe. Conservez le mot de passe séparément. Vous pouvez supprimer les fiches dans l’app. Les fichiers Excel exportés ne sont pas protégés par mot de passe. Protégez les copies que vous partagez.",
+  "tarih": [
+   "31 décembre 2026",
+   "1er janvier 2027"
+  ]
+ },
+ "zh": {
+  "metin": "Vizus 会为顾客、检查和近视随访文件设置 iOS 的备份排除标记。在 Android 上，这些文件使用设备密钥加密，并且不会进入系统云备份和设备间直接传输。已有的备份和已导出的副本不受影响。其他应用数据可能会包含在系统备份中。更换设备或卸载 Vizus 之前，请创建受密码保护的 Vizus 备份，并将密码另行保管。您可以在应用中删除记录。导出的 Excel 文件不受密码保护，请妥善保管您分享的副本。",
+  "tarih": [
+   "2026 年 12 月 31 日",
+   "2027 年 1 月 1 日"
+  ]
+ },
+ "ja": {
+  "metin": "Vizusは、顧客・検査・近視の経過記録のファイルに、iOSのバックアップから除外する設定をしています。Androidでは、これらのファイルは端末の鍵で暗号化され、システムのクラウドバックアップと端末間の直接転送の対象外になります。既存のバックアップと書き出し済みのコピーには影響しません。その他のアプリデータは、システムのバックアップに含まれることがあります。端末を変更する前やVizusを削除する前に、パスワードで保護したVizusのバックアップを作成してください。パスワードは別の場所に保管してください。記録はアプリ内で削除できます。書き出したExcelファイルはパスワードで保護されません。共有するコピーは安全に管理してください。",
+  "tarih": [
+   "2026年12月31日",
+   "2027年1月1日"
+  ]
+ },
+ "ko": {
+  "metin": "Vizus는 고객, 검사, 근시 경과 파일을 iOS 백업에서 제외하도록 설정합니다. Android에서는 이 파일들이 기기 키로 암호화되며, 시스템의 클라우드 백업과 기기 간 직접 전송에서 제외됩니다. 이미 만들어진 백업과 내보낸 사본에는 영향을 주지 않습니다. 그 밖의 앱 데이터는 시스템 백업에 포함될 수 있습니다. 기기를 바꾸거나 Vizus를 삭제하기 전에 비밀번호로 보호된 Vizus 백업을 만드세요. 비밀번호는 따로 보관하세요. 기록은 앱에서 삭제할 수 있습니다. 내보낸 Excel 파일은 비밀번호로 보호되지 않습니다. 공유하는 사본은 안전하게 관리하세요.",
+  "tarih": [
+   "2026년 12월 31일",
+   "2027년 1월 1일"
+  ]
+ },
+ "id": {
+  "metin": "Vizus menandai file pelanggan, pemeriksaan, dan pemantauan miopia agar tidak disertakan dalam cadangan iOS. Di Android, file ini dienkripsi dengan kunci perangkat dan tidak disertakan dalam cadangan cloud sistem maupun transfer langsung antarperangkat. Cadangan yang sudah ada dan salinan yang sudah diekspor tidak berubah. Data aplikasi lainnya dapat disertakan dalam cadangan sistem. Sebelum mengganti perangkat atau menghapus Vizus, buat cadangan Vizus yang dilindungi kata sandi. Simpan kata sandi secara terpisah. Anda dapat menghapus catatan di aplikasi. File Excel yang diekspor tidak dilindungi kata sandi. Amankan salinan yang Anda bagikan.",
+  "tarih": [
+   "31 Desember 2026",
+   "1 Januari 2027"
+  ]
+ },
+ "ms": {
+  "metin": "Vizus menandakan fail pelanggan, pemeriksaan dan susulan miopia supaya dikecualikan daripada sandaran iOS. Pada Android, fail ini disulitkan dengan kunci peranti dan dikecualikan daripada sandaran awan sistem serta pemindahan terus antara peranti. Sandaran sedia ada dan salinan yang telah dieksport tidak berubah. Data aplikasi yang lain mungkin dimasukkan dalam sandaran sistem. Sebelum menukar peranti atau menyahpasang Vizus, buat sandaran Vizus yang dilindungi kata laluan. Simpan kata laluan secara berasingan. Anda boleh memadam rekod dalam aplikasi. Fail Excel yang dieksport tidak dilindungi kata laluan. Lindungi salinan yang anda kongsi.",
+  "tarih": [
+   "31 Disember 2026",
+   "1 Januari 2027"
+  ]
+ },
+ "hi": {
+  "metin": "Vizus ग्राहक, जाँच और मायोपिया फ़ॉलो-अप फ़ाइलों पर ऐसा चिह्न लगाता है जिससे iOS उन्हें अपने बैकअप से बाहर रखे। Android पर ये फ़ाइलें डिवाइस की कुंजी से एन्क्रिप्ट होती हैं और सिस्टम के क्लाउड बैकअप तथा एक डिवाइस से दूसरे में सीधे ट्रांसफ़र में शामिल नहीं होतीं। पहले से मौजूद बैकअप और निर्यात की गई प्रतियाँ नहीं बदलतीं। ऐप का अन्य डेटा सिस्टम बैकअप में शामिल हो सकता है। डिवाइस बदलने या Vizus को अनइंस्टॉल करने से पहले पासवर्ड से सुरक्षित Vizus बैकअप बनाएँ। पासवर्ड अलग रखें। आप ऐप में रिकॉर्ड हटा सकते हैं। निर्यात की गई Excel फ़ाइलें पासवर्ड से सुरक्षित नहीं होतीं। जो प्रतियाँ आप साझा करें, उन्हें सुरक्षित रखें।",
+  "tarih": [
+   "31 दिसंबर 2026",
+   "1 जनवरी 2027"
+  ]
+ }
+}

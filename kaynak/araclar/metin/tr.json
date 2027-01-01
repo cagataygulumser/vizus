@@ -1,10 +1,10 @@
 {
  "studyo": {
-  "ne": "Camı günlük hayat sahnelerinde parmağınızla gezdirin, iki camı yan yana karşılaştırın, Antirefle katmanlarını tek tek ayırın.",
+  "ne": "Camı günlük hayat sahnelerinde parmağınızla gezdirin, iki camı yan yana karşılaştırın, antirefle katmanlarını tek tek ayırın.",
   "ozellik": [
    [
     "Çok Odaklı",
-    "Aynı tasarım, eski ve yeni ilaveyle yan yana gelir. İlave arttıkça koridor daralır, yanlardaki bozulma artar."
+    "Aynı tasarım, eski ve yeni adisyonla yan yana gelir. Adisyon arttıkça koridor daralır, yanlardaki bozulma artar."
    ],
    [
     "Antirefle",
@@ -70,7 +70,7 @@
   ]
  },
  "kalinlikkarsi": {
-  "ne": "Aynı numaranın 1.50, 1.60, 1.67 ve 1.74 indekste ne kadar kalın ve ağır olacağını yan yana gösterin. Müşteri indeks farkını kendi gözüyle görür.",
+  "ne": "Aynı numaranın 1,50, 1,60, 1,67 ve 1,74 indekste ne kadar kalın ve ağır olacağını yan yana gösterin. Müşteri indeks farkını kendi gözüyle görür.",
   "ozellik": [
    [
     "İndeksler yan yana",
@@ -308,7 +308,7 @@
   ]
  },
  "formuller": {
-  "ne": "Reçeteyi bir kez girin; transpozisyon, verteks, sferik eşdeğer, desantrasyon, kalınlık ve prizma sonuçları aşağıda anında görünür.",
+  "ne": "Reçeteyi bir kez girin; transpoze, verteks, sferik eşdeğer, desantrasyon, kalınlık ve prizma sonuçları aşağıda anında görünür.",
   "ozellik": [
    [
     "Tek ekran",
@@ -385,7 +385,7 @@
     "Reçeteyi okuyup doğru biçimde yazma soruları."
    ],
    [
-    "Transpozisyon",
+    "Transpoze",
     "Artı ve eksi silindirli yazımlar arasında geçiş."
    ]
   ],
@@ -513,7 +513,7 @@
     "Bir göz kapatılarak sırayla sınanır."
    ],
    [
-    "Saat yönü",
+    "Saat konumu",
     "En koyu görünen çizgilerin hangi saatler arasında olduğu işaretlenir."
    ],
    [
@@ -1370,7 +1370,7 @@
   ]
  },
  "indirekt": {
-  "ne": "İndirekt oftalmoskopide ters ve yan dönmüş görüntüyü okumayı öğrenin. Telefonu eğerek periferi tarayın.",
+  "ne": "İndirekt oftalmoskopide ters ve yan dönmüş görüntüyü okumayı öğrenin. Telefonu eğerek periferiyi tarayın.",
   "ozellik": [
    [
     "Ters görüntü",
@@ -1387,7 +1387,7 @@
   ],
   "nasil": [
    "Aracı açın, bölgeyi seçin.",
-   "Telefonu eğerek periferi tarayın.",
+   "Telefonu eğerek periferiyi tarayın.",
    "Görülen yapının gerçek yerini bulun."
   ]
  },
@@ -2037,7 +2037,7 @@
    ],
    [
     "Açıklama",
-    "Transpozisyonun adımları."
+    "Transpozenin adımları."
    ]
   ],
   "nasil": [
@@ -2116,7 +2116,7 @@
   "ne": "Retinoskopi refleksini izleyin, nötralize edin.",
   "ozellik": [
    [
-    "Refle hareketi",
+    "Refleks hareketi",
     "Bantla aynı ya da ters yöne gidiş."
    ],
    [
@@ -2130,7 +2130,7 @@
   ],
   "nasil": [
    "Bandı pupilladan geçirin.",
-   "Refleye göre cam ekleyin.",
+   "Reflekse göre cam ekleyin.",
    "Nötr noktada reçeteyi hesaplayın."
   ]
  },
@@ -2139,7 +2139,7 @@
   "ozellik": [
    [
     "Işık refleksi",
-    "Reflenin pupilla üzerindeki yeri."
+    "Refleksin pupilla üzerindeki yeri."
    ],
    [
     "Örtme testi",
@@ -2151,7 +2151,7 @@
    ]
   ],
   "nasil": [
-   "Reflelere bakın.",
+   "Reflekslere bakın.",
    "Örtme testini yapın.",
    "Kaymayı ve tarafı seçin."
   ]

@@ -26,7 +26,7 @@
   "ozellik": [
    [
     "Prismatic effect",
-    "As the optical centre moves, prism is calculated with Prentice's rule, taking cylinder and axis into account."
+    "As the optical center moves, prism is calculated with Prentice's rule, taking cylinder and axis into account."
    ],
    [
     "Edge thickness",
@@ -74,7 +74,7 @@
   "ozellik": [
    [
     "Indices side by side",
-    "Edge and centre thickness and the approximate weight difference at a glance."
+    "Edge and center thickness and the approximate weight difference at a glance."
    ],
    [
     "Spherical and aspheric",
@@ -122,7 +122,7 @@
    ],
    [
     "Thickness map",
-    "The edge thickness at every point shown in colour."
+    "The edge thickness at every point shown in color."
    ],
    [
     "3D preview",
@@ -130,13 +130,13 @@
    ]
   ],
   "nasil": [
-   "Place the frame on a flat, single-colour background that contrasts with it and photograph it straight on.",
+   "Place the frame on a flat, single-color background that contrasts with it and photograph it straight on.",
    "Tap the lens opening and enter the size and prescription.",
    "Review the thickness and the 3D view with the customer."
   ]
  },
  "deneme": {
-  "ne": "Choose a model, colour and size; the frame sits on your face in the front camera at close to real size. Turn your head to check how the temples sit.",
+  "ne": "Choose a model, color and size; the frame sits on your face in the front camera at close to real size. Turn your head to check how the temples sit.",
   "ozellik": [
    [
     "Close to real size",
@@ -156,7 +156,7 @@
    ]
   ],
   "nasil": [
-   "Open the tool and choose the frame model, colour and size.",
+   "Open the tool and choose the frame model, color and size.",
    "Hold the phone at face level, about an arm's length away.",
    "Turn your head left and right and take a photo of the look you like."
   ]
@@ -242,7 +242,7 @@
   ]
  },
  "polarize": {
-  "ne": "Show in seconds whether a pair of sunglasses is really polarised, using the screen. A screen that darkens when the glasses are turned 90 degrees in front of it is typical of a polarising filter.",
+  "ne": "Show in seconds whether a pair of sunglasses is really polarized, using the screen. A screen that darkens when the glasses are turned 90 degrees in front of it is typical of a polarizing filter.",
   "ozellik": [
    [
     "Quick test",
@@ -250,11 +250,11 @@
    ],
    [
     "Explain the result",
-    "Short notes on what darkening, a colour change or no change mean."
+    "Short notes on what darkening, a color change or no change mean."
    ],
    [
     "Comparison",
-    "Show a normal and a polarised lens side by side."
+    "Show a normal and a polarized lens side by side."
    ]
   ],
   "nasil": [
@@ -286,7 +286,7 @@
   ]
  },
  "guneskat": {
-  "ne": "Choose the right sunglasses for each use: driving, sea, snow, city, sport or children. Category 0–4, tints and coatings, a polarisation test and prescription options together.",
+  "ne": "Choose the right sunglasses for each use: driving, sea, snow, city, sport or children. Category 0–4, tints and coatings, a polarization test and prescription options together.",
   "ozellik": [
    [
     "Choice by use",
@@ -294,7 +294,7 @@
    ],
    [
     "Tints and coatings",
-    "See the same landscape through grey, brown, green, polarised and mirrored lenses."
+    "See the same landscape through gray, brown, green, polarized and mirrored lenses."
    ],
    [
     "Checklist",
@@ -304,7 +304,7 @@
   "nasil": [
    "Choose the customer's use.",
    "Compare the suggested categories and tints.",
-   "Run the polarisation test if needed and complete the checklist."
+   "Run the polarization test if needed and complete the checklist."
   ]
  },
  "formuller": {
@@ -347,7 +347,7 @@
   ],
   "nasil": [
    "Open the grid on a second screen or print it.",
-   "Measure without glasses first, then bring the lens to the centre between phone and grid.",
+   "Measure without glasses first, then bring the lens to the center between phone and grid.",
    "See the result when the reading is steady; measure again for the other lens."
   ]
  },
@@ -374,7 +374,7 @@
   ]
  },
  "receteoku": {
-  "ne": "Learn what SPH, CYL, AXIS, ADD and prism mean on a prescription and practise writing prescriptions.",
+  "ne": "Learn what SPH, CYL, AXIS, ADD and prism mean on a prescription and practice writing prescriptions.",
   "ozellik": [
    [
     "Value by value",
@@ -448,7 +448,7 @@
    ],
    [
     "Vertical prism",
-    "The difference when reading below the optical centres."
+    "The difference when reading below the optical centers."
    ],
    [
     "Drawing",
@@ -462,7 +462,7 @@
   ]
  },
  "t-renk": {
-  "ne": "Colour vision screening tests together: red-green screening with genuine Ishihara plates, number reading with Stilling plates, shapes for children and D-15 colour arrangement.",
+  "ne": "Color vision screening tests together: red-green screening with genuine Ishihara plates, number reading with Stilling plates, shapes for children and D-15 color arrangement.",
   "ozellik": [
    [
     "Genuine plates",
@@ -491,7 +491,7 @@
     "Each eye is tested with the other covered."
    ],
    [
-    "Clock direction",
+    "Clock position",
     "Mark between which hours the darkest lines are."
    ],
    [
@@ -500,8 +500,8 @@
    ]
   ],
   "nasil": [
-   "Look at the screen from about 1–1.5 metres in good light.",
-   "Cover one eye and look at the centre of the dial, then repeat with the other eye.",
+   "Look at the screen from about 1–1.5 meters in good light.",
+   "Cover one eye and look at the center of the dial, then repeat with the other eye.",
    "Mark the lines that look different and read the result."
   ]
  },
@@ -544,7 +544,7 @@
    ]
   ],
   "nasil": [
-   "Fix the device at eye level and step back about 1–2 metres.",
+   "Fix the device at eye level and step back about 1–2 meters.",
    "Cover one eye and mark the direction of the E.",
    "Repeat with the other eye and read the result."
   ]
@@ -620,7 +620,7 @@
   "ozellik": [
    [
     "Red-green background",
-    "Rings on two colours side by side."
+    "Rings on two colors side by side."
    ],
    [
     "One eye at a time",
@@ -632,7 +632,7 @@
    ]
   ],
   "nasil": [
-   "Look at the screen from 1–2 metres away, with or without glasses.",
+   "Look at the screen from 1–2 meters away, with or without glasses.",
    "Cover one eye and choose which side looks sharper.",
    "Repeat with the other eye."
   ]
@@ -661,17 +661,17 @@
   "yeni21": 1,
   "ne": "Knowing the dominant eye is used in photography, shooting, and planning monovision contact lenses or intraocular lenses.",
   "nasil": [
-   "Centre the distant lighthouse in the hole in the card.",
+   "Center the distant lighthouse in the hole in the card.",
    "With which eye open did the target stay in the hole?"
   ]
  },
  "t-ardil": {
   "yeni21": 1,
-  "ne": "Tired colour cells briefly show the opposite colour. This is normal.",
+  "ne": "Tired color cells briefly show the opposite color. This is normal.",
   "ozellik": [
    [
-    "Colour experiment",
-    "A fun way to show how the eye perceives colour."
+    "Color experiment",
+    "A fun way to show how the eye perceives color."
    ],
    [
     "Educational",
@@ -679,12 +679,12 @@
    ]
   ],
   "nasil": [
-   "Look at the dot in the middle for 20 seconds. The picture then turns black and white, yet it may look coloured for a moment.",
+   "Look at the dot in the middle for 20 seconds. The picture then turns black and white, yet it may look colored for a moment.",
    "You may blink; just keep looking at the dot."
   ]
  },
  "t-siralama": {
-  "ne": "Arrange the colour caps by hue. Scored in the D-15 layout used in clinics.",
+  "ne": "Arrange the color caps by hue. Scored in the D-15 layout used in clinics.",
   "ozellik": [
    [
     "Arrangement game",
@@ -1110,7 +1110,7 @@
   "ozellik": [
    [
     "Channel and contrast",
-    "Adjust the colour channel, contrast and line thickness."
+    "Adjust the color channel, contrast and line thickness."
    ],
    [
     "Torch and freeze",
@@ -1211,7 +1211,7 @@
   ],
   "nasil": [
    "Put the red-green glasses on the patient (red lens over the right eye).",
-   "Ask how many dots they see and in which colours.",
+   "Ask how many dots they see and in which colors.",
    "Choose the answer and read the explanation."
   ]
  },
@@ -1272,7 +1272,7 @@
    ],
    [
     "Subjective comparison",
-    "Screen colour is not standardised; the result is supportive."
+    "Screen color is not standardized; the result is supportive."
    ]
   ],
   "nasil": [
@@ -1326,7 +1326,7 @@
   ]
  },
  "reksis": {
-  "ne": "Capsulorhexis dexterity practice. Draw a centred, closed circle of the target diameter; diameter, roundness and decentration are scored.",
+  "ne": "Capsulorhexis dexterity practice. Draw a centered, closed circle of the target diameter; diameter, roundness and decentration are scored.",
   "ozellik": [
    [
     "Score",
@@ -1338,7 +1338,7 @@
    ],
    [
     "Repeat",
-    "Practise with different target diameters."
+    "Practice with different target diameters."
    ]
   ],
   "nasil": [
@@ -1370,15 +1370,15 @@
   ]
  },
  "kamera": {
-  "ne": "Hold your phone to the slit lamp eyepiece to take anterior segment photos. Alignment ring, zoom, torch and photos labelled with eye and date.",
+  "ne": "Hold your phone to the slit lamp eyepiece to take anterior segment photos. Alignment ring, zoom, torch and photos labeled with eye and date.",
   "ozellik": [
    [
     "Alignment",
-    "A ring to centre exactly on the eyepiece."
+    "A ring to center exactly on the eyepiece."
    ],
    [
     "Capture",
-    "Photos labelled with the eye and date."
+    "Photos labeled with the eye and date."
    ],
    [
     "Privacy",
@@ -1387,7 +1387,7 @@
   ],
   "nasil": [
    "Focus the slit lamp with your own eye first.",
-   "Bring the phone camera to the centre of the eyepiece, about 1–2 cm away.",
+   "Bring the phone camera to the center of the eyepiece, about 1–2 cm away.",
    "Take the photo and share it to keep it."
   ]
  },
@@ -1395,8 +1395,8 @@
   "ne": "Draw findings with your finger on a cornea or fundus diagram. Clock positions and nasal–temporal labels make locations easy to describe.",
   "ozellik": [
    [
-    "Colour codes",
-    "Commonly used drawing colours ready to use."
+    "Color codes",
+    "Commonly used drawing colors ready to use."
    ],
    [
     "Diagrams",
@@ -1409,7 +1409,7 @@
   ],
   "nasil": [
    "Choose the diagram.",
-   "Choose colour and thickness and draw the finding.",
+   "Choose color and thickness and draw the finding.",
    "Share the drawing; do not add the patient's name."
   ]
  },
@@ -1444,7 +1444,7 @@
    ],
    [
     "Chapters",
-    "Codes organised chapter by chapter."
+    "Codes organized chapter by chapter."
    ],
    [
     "Quick copy",
@@ -1502,7 +1502,7 @@
   ]
  },
  "torik": {
-  "ne": "See step by step how a toric contact lens rotates and how the axis is compensated. Practise the LARS rule.",
+  "ne": "See step by step how a toric contact lens rotates and how the axis is compensated. Practice the LARS rule.",
   "ozellik": [
    [
     "Rotatable lens",
@@ -1514,7 +1514,7 @@
    ],
    [
     "For training",
-    "Contact lens fitting and prescribing are the eye doctor's job."
+    "Contact lenses are fitted by a practitioner qualified to do so in your country."
    ]
   ],
   "nasil": [
@@ -1524,7 +1524,7 @@
   ]
  },
  "prentice": {
-  "ne": "Practise calculating the prism and base direction created when the optical centre is decentred. Prentice's rule: prism = decentration (cm) × lens power (D).",
+  "ne": "Practice calculating the prism and base direction created when the optical center is decentered. Prentice's rule: prism = decentration (cm) × lens power (D).",
   "ozellik": [
    [
     "Question generator",
@@ -1546,7 +1546,7 @@
   ]
  },
  "atolye": {
-  "ne": "Practise the pre-glazing calculation: from the frame and measurements, find how far and in which direction to decentre the optical centre and the blank size needed.",
+  "ne": "Practice the pre-glazing calculation: from the frame and measurements, find how far and in which direction to decenter the optical center and the blank size needed.",
   "ozellik": [
    [
     "Decentration",
@@ -1638,7 +1638,7 @@
   "ozellik": [
    [
     "Courses",
-    "More than 1,600 questions."
+    "1,520 questions across 12 subjects."
    ],
    [
     "With explanations",
@@ -1788,19 +1788,19 @@
   ]
  },
  "gozlukyap": {
-  "ne": "Two customers come to the store. Read the prescription, try the frame on the face, measure the PD yourself, centre the lens and cut it on the wheel, mount it and deliver the glasses.",
+  "ne": "Two customers come to the store. Read the prescription, try the frame on the face, measure the PD yourself, center the lens and cut it on the wheel, mount it and deliver the glasses.",
   "ozellik": [
    [
     "2 customers, 8 stages",
-    "Prescription, frame, measurement, order, centring, cutting, mounting and delivery."
+    "Prescription, frame, measurement, order, centering, cutting, mounting and delivery."
    ],
    [
     "Work with your finger",
-    "Drag the lines, centre the lens, press and hold to cut on the wheel."
+    "Drag the lines, center the lens, press and hold to cut on the wheel."
    ],
    [
-    "Millimetres decide the stars",
-    "The more accurate the measurement and centring, the higher the score."
+    "Millimeters decide the stars",
+    "The more accurate the measurement and centering, the higher the score."
    ]
   ]
  },
@@ -1981,14 +1981,14 @@
   ]
  },
  "retino": {
-  "ne": "Watch the retinoscopy reflex and neutralise it.",
+  "ne": "Watch the retinoscopy reflex and neutralize it.",
   "ozellik": [
    [
     "Reflex movement",
     "With or against the streak."
    ],
    [
-    "Neutralisation",
+    "Neutralization",
     "Add lenses to reach the neutral point."
    ],
    [
@@ -2241,8 +2241,8 @@
     "Which horizontal line is longer?"
    ],
    [
-    "Grey strip",
-    "Are the two ends of the middle strip the same colour?"
+    "Gray strip",
+    "Are the two ends of the middle strip the same color?"
    ],
    [
     "Invisible triangle",
@@ -2341,7 +2341,7 @@
   "ozellik": [
    [
     "Cross and rings",
-    "Cross in the centre: no clear deviation is described at this distance."
+    "Cross in the center: no clear deviation is described at this distance."
    ],
    [
     "Cross only",
@@ -2360,7 +2360,7 @@
   "ne": "With red-green glasses on, one of four squares appears to stand out. The patient taps that square; the difference gets smaller at each step.",
   "nasil": [
    "Red lens over the right eye, with near glasses on if used. Hold the phone square to the face and keep the chosen distance. Three correct answers move to the next step; two wrong answers end the trial.",
-   "The difference is an approximate value calculated from the pixel size. Screen colours may leak through the lenses. It does not replace a validated stereo test; the result is not used on its own for assessment."
+   "The difference is an approximate value calculated from the pixel size. Screen colors may leak through the lenses. It does not replace a validated stereo test; the result is not used on its own for assessment."
   ]
  },
  "yakinsama": {
@@ -2392,7 +2392,7 @@
    ],
    [
     "Cataract",
-    "The haze increases, colours fade and reading needs more light. Even with new glasses, vision may not become as clear as before."
+    "The haze increases, colors fade and reading needs more light. Even with new glasses, vision may not become as clear as before."
    ],
    [
     "When is surgery discussed?",
