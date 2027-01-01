@@ -8,7 +8,8 @@ function yaziTema(t,DIL,NAV){
   if(i<0||j<0||j>k)throw Error('İngilizce menü bulunamadı');t=t.slice(0,j)+NAV+t.slice(j);
   i=t.indexOf("<footer class='alt kabuk-en'>");j=t.indexOf("<a href='/p/whats-new.html'>",i);
   if(i<0||j<0||j-i>3000)throw Error('İngilizce alt bilgi bulunamadı');t=t.slice(0,j)+"<span class='yazi-en'><a href='/p/articles.html'>Articles</a> &#183; </span>"+t.slice(j);
-  tek('/* vizus-yazilar */','/* vizus-yazilar */html:not([lang=en]) .yazi-en{display:none!important}');
+  // Yazı stilleri yalnız yazı sayfasında basılır; gizleme kuralı her sayfada basılan ana stile konur.
+  tek('html[lang=ko] main{word-break:keep-all}','html:not([lang=en]) .yazi-en{display:none!important}html[lang=ko] main{word-break:keep-all}');
  }
  return t;
 }
