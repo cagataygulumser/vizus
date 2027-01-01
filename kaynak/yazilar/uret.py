@@ -152,7 +152,8 @@ def kapak(ad):
 
 
 def kart(d, adres, tur, bas, ozet, kap, dk):
-    u = f'{GH}img/yazilar/kapak/{kapak(kap)}'
+    # https'siz adres: tema, liste sayfalarında https://…github.io/vizus/ adresini eski bir jsDelivr sürümüne çevirir, yeni görseller orada yok
+    u = f'{GH[6:]}img/yazilar/kapak/{kapak(kap)}'
     return (f'<a class="k" href="{adres}" data-t="{tur}"><span class="g"><img src="{u}-k.webp" srcset="{u}-k.webp 640w, {u}.webp 1280w" sizes="(max-width:639px) 92vw, 340px" width="640" height="360" alt="" loading="lazy" decoding="async"></span>'
             f'<span class="m"><small>{tur}</small><b>{html.escape(bas, False)}</b><span class="o">{ozet}</span><i>{dk} {"dk okuma" if d == "tr" else "min read"}</i></span></a>')
 

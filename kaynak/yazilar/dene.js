@@ -12,6 +12,7 @@ const tur={svg:'image/svg+xml',js:'text/javascript',vtt:'text/vtt',jpg:'image/jp
 (async()=>{const b=await chromium.launch();let hata=0;
 await Promise.all(Object.entries(Yer).map(async([y,[w,h]])=>{const c=await b.newContext({viewport:{width:w,height:h},locale:'tr-TR'});
  await c.route('**/*',r=>{const u=new URL(r.request().url()),m=u.pathname.match(/^\/(?:gh\/cagataygulumser\/)?vizus(?:@[0-9a-f]+)?\/(.*)/);
+  if(m&&/jsdelivr/.test(u.host)&&/^img\/yazilar/.test(m[1]))return r.fulfill({status:404,body:''});   // canlıda eski sürüm: yeni görsel yok
   if(m&&/github\.io|jsdelivr/.test(u.host))try{return r.fulfill({body:fs.readFileSync(decodeURI(m[1])),headers:{'access-control-allow-origin':'*'},contentType:tur[m[1].split('.').pop()]||'text/html'})}catch(e){return r.fulfill({status:404,body:''})}
   if(u.origin===Y){if(u.pathname.startsWith('/feeds'))return r.fulfill({body:feed,contentType:'application/json'});return r.fulfill({body:tema,contentType:'text/html'})}
   return r.abort()});
