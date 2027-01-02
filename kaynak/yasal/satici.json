@@ -1,0 +1,377 @@
+{
+ "tr": {
+  "baslik": "Satıcı ve satış bilgileri",
+  "satici": "Satıcı",
+  "eposta": "E-posta",
+  "adres": "Adres",
+  "telefon": "Telefon",
+  "p": [
+   [
+    "Satış ve ödeme",
+    "Vizus PRO ve Optisyenlik 101 kitabı yalnızca App Store ve Google Play üzerinden satılır. Fiyat, vergiler dahil toplam tutar olarak satın alma ekranında gösterilir. Ödemeyi mağaza alır; kart bilgileriniz bize ulaşmaz. İptal ve iade taleplerini satın aldığınız mağazaya yaparsınız, mağazanın kendi koşulları da geçerlidir. Çözülmeyen bir konu olursa bize yazabilirsiniz."
+   ],
+   [
+    "Cayma hakkı",
+    "Satın aldığınız içerik ödemeden hemen sonra açılır. Mesafeli Sözleşmeler Yönetmeliği’nin 15. maddesinin birinci fıkrasının (ğ) bendine göre, elektronik ortamda anında ifa edilen hizmetlerde ve anında teslim edilen gayrimaddi mallarda, taraflar başka türlü anlaşmadıkça cayma hakkı kullanılamaz. Yıllık aboneliği dilediğiniz an iptal edebilirsiniz; iptal, bir sonraki dönemin yenilenmesini durdurur. Mağazanın tanıdığı iade imkânları ile ayıplı hizmete ilişkin haklarınız saklıdır."
+   ],
+   [
+    "Şikâyet ve başvuru",
+    "Önce {e} adresine yazabilirsiniz. Türkiye’de tüketici olarak, yasadaki parasal sınırlara göre yaşadığınız yerdeki tüketici hakem heyetine ya da tüketici mahkemesine başvurabilirsiniz."
+   ],
+   [
+    "Yurt dışındaki kullanıcılar",
+    "Yaşadığınız ülkenin tüketiciyi koruyan zorunlu kuralları size ek haklar tanıyorsa bu haklar saklıdır."
+   ]
+  ]
+ },
+ "en": {
+  "baslik": "Seller and sales information",
+  "satici": "Seller",
+  "eposta": "Email",
+  "adres": "Address",
+  "telefon": "Phone",
+  "p": [
+   [
+    "Sales and payment",
+    "Vizus PRO and the Opticianry 101 book are sold only through the App Store and Google Play. The price is shown on the purchase screen before you pay. The store takes the payment; your card details do not reach us. Cancellation and refund requests are made to the store where you bought, and the store’s own terms also apply. If something is not resolved, you can write to us."
+   ],
+   [
+    "Your rights in your country",
+    "If the mandatory consumer protection rules of the country where you live give you additional rights, those rights are reserved."
+   ],
+   [
+    "Right of withdrawal",
+    "What you buy is unlocked right after payment. Whether you can withdraw from a purchase of digital content that is supplied immediately depends on the law of the country where you live. You can cancel the yearly subscription at any time; canceling stops the renewal for the next period. The refund options offered by the store and your rights regarding faulty services are reserved."
+   ],
+   [
+    "Complaints",
+    "You can first write to {e}. As a consumer, you can also apply to the competent consumer authority or court in the country where you live."
+   ]
+  ]
+ },
+ "es": {
+  "baslik": "Vendedor e información de venta",
+  "satici": "Vendedor",
+  "eposta": "Correo electrónico",
+  "adres": "Dirección",
+  "telefon": "Teléfono",
+  "p": [
+   [
+    "Venta y pago",
+    "Vizus PRO y el libro Óptica 101 se venden únicamente a través de App Store y Google Play. El precio se muestra en la pantalla de compra antes de pagar. El cobro lo realiza la tienda; los datos de tu tarjeta no nos llegan. Las solicitudes de cancelación y reembolso se hacen a la tienda donde compraste, y también se aplican las condiciones de la tienda. Si algo queda sin resolver, puedes escribirnos."
+   ],
+   [
+    "Tus derechos en tu país",
+    "Si las normas imperativas de protección al consumidor del país donde vives te conceden derechos adicionales, esos derechos se mantienen."
+   ],
+   [
+    "Derecho de desistimiento",
+    "Lo que compras se desbloquea justo después del pago. Que puedas desistir de la compra de un contenido digital suministrado de inmediato depende de la ley del país donde vives. Puedes cancelar la suscripción anual en cualquier momento; la cancelación detiene la renovación del siguiente período. Se mantienen las opciones de reembolso de la tienda y tus derechos en caso de servicio defectuoso."
+   ],
+   [
+    "Reclamaciones",
+    "Primero puedes escribir a {e}. Como consumidor, también puedes acudir a la autoridad de consumo o al tribunal competente del país donde vives."
+   ]
+  ]
+ },
+ "de": {
+  "baslik": "Verkäufer und Verkaufsinformationen",
+  "satici": "Verkäufer",
+  "eposta": "E-Mail",
+  "adres": "Anschrift",
+  "telefon": "Telefon",
+  "p": [
+   [
+    "Verkauf und Zahlung",
+    "Vizus PRO und das Buch Augenoptik 101 werden nur über den App Store und Google Play verkauft. Der Preis wird vor der Zahlung auf dem Kaufbildschirm angezeigt. Die Zahlung nimmt der Store entgegen; Ihre Kartendaten erreichen uns nicht. Kündigungen und Erstattungsanträge richten Sie an den Store, in dem Sie gekauft haben; es gelten auch dessen Bedingungen. Bleibt etwas ungeklärt, können Sie uns schreiben."
+   ],
+   [
+    "Ihre Rechte in Ihrem Land",
+    "Geben Ihnen die zwingenden Verbraucherschutzvorschriften des Landes, in dem Sie leben, weitere Rechte, bleiben diese unberührt."
+   ],
+   [
+    "Widerrufsrecht",
+    "Gekaufte Inhalte werden direkt nach der Zahlung freigeschaltet. Ob Sie den Kauf sofort bereitgestellter digitaler Inhalte widerrufen können, richtet sich nach dem Recht des Landes, in dem Sie leben. Das Jahresabo können Sie jederzeit kündigen; die Kündigung beendet die Verlängerung für den nächsten Zeitraum. Die Erstattungsmöglichkeiten des Stores und Ihre Rechte bei mangelhafter Leistung bleiben unberührt."
+   ],
+   [
+    "Beschwerden",
+    "Schreiben Sie zunächst an {e}. Als Verbraucher können Sie sich auch an die zuständige Verbraucherstelle oder das zuständige Gericht des Landes wenden, in dem Sie leben."
+   ]
+  ]
+ },
+ "pt": {
+  "baslik": "Vendedor e informações de venda",
+  "satici": "Vendedor",
+  "eposta": "E-mail",
+  "adres": "Endereço",
+  "telefon": "Telefone",
+  "p": [
+   [
+    "Venda e pagamento",
+    "O Vizus PRO e o livro Óptica 101 são vendidos somente pela App Store e pelo Google Play. O preço aparece na tela de compra antes do pagamento. Quem recebe o pagamento é a loja; os dados do seu cartão não chegam a nós. Pedidos de cancelamento e reembolso são feitos à loja em que você comprou, e as condições da própria loja também valem. Se algo não for resolvido, você pode nos escrever."
+   ],
+   [
+    "Seus direitos no seu país",
+    "Se as normas obrigatórias de proteção ao consumidor do país onde você mora derem direitos adicionais, esses direitos ficam preservados."
+   ],
+   [
+    "Direito de arrependimento",
+    "O que você compra é liberado logo após o pagamento. A possibilidade de desistir da compra de conteúdo digital fornecido de imediato depende da lei do país onde você mora. Você pode cancelar a assinatura anual a qualquer momento; o cancelamento interrompe a renovação do período seguinte. Ficam preservadas as opções de reembolso da loja e os seus direitos em caso de serviço defeituoso."
+   ],
+   [
+    "Reclamações",
+    "Primeiro você pode escrever para {e}. Como consumidor, também pode recorrer ao órgão de defesa do consumidor ou ao tribunal competente do país onde mora."
+   ]
+  ]
+ },
+ "it": {
+  "baslik": "Venditore e informazioni di vendita",
+  "satici": "Venditore",
+  "eposta": "E-mail",
+  "adres": "Indirizzo",
+  "telefon": "Telefono",
+  "p": [
+   [
+    "Vendita e pagamento",
+    "Vizus PRO e il libro Ottica 101 sono venduti solo tramite App Store e Google Play. Il prezzo è mostrato nella schermata di acquisto prima del pagamento. Il pagamento è incassato dallo store; i dati della tua carta non arrivano a noi. Le richieste di annullamento e di rimborso vanno rivolte allo store in cui hai acquistato; valgono anche le condizioni dello store. Se qualcosa resta irrisolto, puoi scriverci."
+   ],
+   [
+    "I tuoi diritti nel tuo Paese",
+    "Se le norme inderogabili a tutela dei consumatori del Paese in cui vivi ti riconoscono altri diritti, questi restano salvi."
+   ],
+   [
+    "Diritto di recesso",
+    "Ciò che acquisti si sblocca subito dopo il pagamento. La possibilità di recedere dall’acquisto di un contenuto digitale fornito immediatamente dipende dalla legge del Paese in cui vivi. Puoi annullare l’abbonamento annuale in qualsiasi momento; l’annullamento interrompe il rinnovo per il periodo successivo. Restano salve le possibilità di rimborso dello store e i tuoi diritti in caso di servizio difettoso."
+   ],
+   [
+    "Reclami",
+    "Puoi prima scrivere a {e}. Come consumatore puoi anche rivolgerti all’autorità per i consumatori o al tribunale competente del Paese in cui vivi."
+   ]
+  ]
+ },
+ "ar": {
+  "baslik": "البائع ومعلومات البيع",
+  "satici": "البائع",
+  "eposta": "البريد الإلكتروني",
+  "adres": "العنوان",
+  "telefon": "الهاتف",
+  "p": [
+   [
+    "البيع والدفع",
+    "يُباع Vizus PRO وكتاب «البصريات 101» عبر App Store وGoogle Play فقط. يظهر السعر في شاشة الشراء قبل الدفع. المتجر هو من يستلم الدفعة، ولا تصل إلينا بيانات بطاقتك. تُقدَّم طلبات الإلغاء واسترداد المبلغ إلى المتجر الذي اشتريت منه، وتسري شروط المتجر أيضًا. إذا بقيت مسألة دون حل، يمكنك مراسلتنا."
+   ],
+   [
+    "حقوقك في بلدك",
+    "إذا منحتك القواعد الملزمة لحماية المستهلك في البلد الذي تعيش فيه حقوقًا إضافية، فتبقى هذه الحقوق محفوظة."
+   ],
+   [
+    "حق العدول عن الشراء",
+    "يُفتح المحتوى الذي تشتريه بعد الدفع مباشرة. إمكانية العدول عن شراء محتوى رقمي يُقدَّم فورًا تتوقف على قانون البلد الذي تعيش فيه. يمكنك إلغاء الاشتراك السنوي في أي وقت؛ ويوقف الإلغاء تجديد الفترة التالية. تبقى خيارات الاسترداد التي يتيحها المتجر وحقوقك في حال وجود عيب في الخدمة محفوظة."
+   ],
+   [
+    "الشكاوى",
+    "يمكنك أولًا الكتابة إلى {e}. وبصفتك مستهلكًا يمكنك أيضًا اللجوء إلى جهة حماية المستهلك أو المحكمة المختصة في البلد الذي تعيش فيه."
+   ]
+  ]
+ },
+ "az": {
+  "baslik": "Satıcı və satış məlumatları",
+  "satici": "Satıcı",
+  "eposta": "E-poçt",
+  "adres": "Ünvan",
+  "telefon": "Telefon",
+  "p": [
+   [
+    "Satış və ödəniş",
+    "Vizus PRO və Optika 101 kitabı yalnız App Store və Google Play vasitəsilə satılır. Qiymət ödənişdən əvvəl alış ekranında göstərilir. Ödənişi mağaza alır; kart məlumatlarınız bizə çatmır. Ləğv və geri ödəmə müraciətləri alış etdiyiniz mağazaya edilir, mağazanın öz şərtləri də keçərlidir. Həll olunmayan məsələ qalarsa, bizə yaza bilərsiniz."
+   ],
+   [
+    "Ölkənizdəki hüquqlarınız",
+    "Yaşadığınız ölkənin istehlakçını qoruyan məcburi qaydaları sizə əlavə hüquqlar verirsə, bu hüquqlar qorunur."
+   ],
+   [
+    "Alışdan imtina hüququ",
+    "Aldığınız məzmun ödənişdən dərhal sonra açılır. Dərhal təqdim olunan rəqəmsal məzmunun alışından imtina edə bilməyiniz yaşadığınız ölkənin qanunundan asılıdır. İllik abunəliyi istədiyiniz vaxt ləğv edə bilərsiniz; ləğv növbəti dövrün yenilənməsini dayandırır. Mağazanın verdiyi geri ödəmə imkanları və qüsurlu xidmətlə bağlı hüquqlarınız qorunur."
+   ],
+   [
+    "Şikayət və müraciət",
+    "Əvvəlcə {e} ünvanına yaza bilərsiniz. İstehlakçı kimi yaşadığınız ölkədəki səlahiyyətli istehlakçı qurumuna və ya məhkəməyə də müraciət edə bilərsiniz."
+   ]
+  ]
+ },
+ "fr": {
+  "baslik": "Vendeur et informations de vente",
+  "satici": "Vendeur",
+  "eposta": "E-mail",
+  "adres": "Adresse",
+  "telefon": "Téléphone",
+  "p": [
+   [
+    "Vente et paiement",
+    "Vizus PRO et le livre Optique 101 sont vendus uniquement par l’intermédiaire de l’App Store et de Google Play. Le prix est affiché sur l’écran d’achat avant le paiement. C’est la boutique qui encaisse le paiement ; les données de votre carte ne nous parviennent pas. Les demandes de résiliation et de remboursement sont adressées à la boutique où vous avez acheté, dont les conditions s’appliquent également. Si un point reste sans solution, vous pouvez nous écrire."
+   ],
+   [
+    "Vos droits dans votre pays",
+    "Si les règles impératives de protection des consommateurs du pays où vous vivez vous accordent des droits supplémentaires, ceux-ci sont préservés."
+   ],
+   [
+    "Droit de rétractation",
+    "Ce que vous achetez est débloqué juste après le paiement. La possibilité de se rétracter de l’achat d’un contenu numérique fourni immédiatement dépend du droit du pays où vous vivez. Vous pouvez résilier l’abonnement annuel à tout moment ; la résiliation arrête le renouvellement pour la période suivante. Les possibilités de remboursement de la boutique et vos droits en cas de service défectueux sont préservés."
+   ],
+   [
+    "Réclamations",
+    "Vous pouvez d’abord écrire à {e}. En tant que consommateur, vous pouvez aussi saisir l’autorité de protection des consommateurs ou le tribunal compétent du pays où vous vivez."
+   ]
+  ]
+ },
+ "zh": {
+  "baslik": "销售者与销售信息",
+  "satici": "销售者",
+  "eposta": "电子邮箱",
+  "adres": "地址",
+  "telefon": "电话",
+  "p": [
+   [
+    "销售与付款",
+    "Vizus PRO 和《配镜学 101》一书仅通过 App Store 和 Google Play 销售。付款前，价格会显示在购买页面上。款项由商店收取，您的银行卡信息不会传给我们。取消和退款申请请向购买时的商店提出，商店自身的条款同样适用。如有未解决的问题，可以写信给我们。"
+   ],
+   [
+    "您在所在国家或地区的权利",
+    "如果您居住地保护消费者的强制性规定赋予您更多权利，这些权利不受影响。"
+   ],
+   [
+    "撤回购买的权利",
+    "您购买的内容在付款后立即解锁。对于立即提供的数字内容能否撤回购买，取决于您居住地的法律。您可以随时取消年度订阅；取消后，下一周期不再续订。商店提供的退款途径以及服务存在缺陷时您享有的权利不受影响。"
+   ],
+   [
+    "投诉",
+    "您可以先写信至 {e}。作为消费者，您也可以向居住地的消费者保护机构或有管辖权的法院提出申请。"
+   ]
+  ]
+ },
+ "ja": {
+  "baslik": "販売者と販売に関する情報",
+  "satici": "販売者",
+  "eposta": "メール",
+  "adres": "住所",
+  "telefon": "電話番号",
+  "p": [
+   [
+    "販売とお支払い",
+    "Vizus PROと『眼鏡技術 101』は、App StoreとGoogle Playでのみ販売しています。価格は、お支払いの前に購入画面に表示されます。代金はストアが受け取り、カード情報が当方に届くことはありません。解約と返金の申請は購入したストアに行ってください。ストアの規約も適用されます。解決しないことがあれば、当方にご連絡ください。"
+   ],
+   [
+    "お住まいの国での権利",
+    "お住まいの国の消費者を保護する強行規定により追加の権利が認められる場合、その権利は影響を受けません。"
+   ],
+   [
+    "購入の撤回",
+    "購入した内容は、お支払い後すぐに利用できるようになります。すぐに提供されるデジタルコンテンツの購入を撤回できるかどうかは、お住まいの国の法律によります。年間サブスクリプションはいつでも解約でき、解約すると次の期間の更新が止まります。ストアの返金制度と、サービスに不備がある場合の権利は留保されます。"
+   ],
+   [
+    "苦情と相談",
+    "まず {e} にご連絡ください。消費者として、お住まいの国の消費者相談機関や管轄の裁判所に申し立てることもできます。"
+   ]
+  ]
+ },
+ "ko": {
+  "baslik": "판매자 및 판매 정보",
+  "satici": "판매자",
+  "eposta": "이메일",
+  "adres": "주소",
+  "telefon": "전화",
+  "p": [
+   [
+    "판매와 결제",
+    "Vizus PRO와 『안경광학 101』 책은 App Store와 Google Play를 통해서만 판매됩니다. 가격은 결제 전에 구매 화면에 표시됩니다. 결제 대금은 스토어가 받으며, 카드 정보는 저희에게 전달되지 않습니다. 해지와 환불 요청은 구매한 스토어에 하며, 스토어의 자체 약관도 적용됩니다. 해결되지 않는 문제가 있으면 저희에게 이메일을 보내실 수 있습니다."
+   ],
+   [
+    "거주 국가에서의 권리",
+    "거주 국가의 소비자 보호 강행 규정이 추가 권리를 부여하는 경우, 그 권리는 유지됩니다."
+   ],
+   [
+    "청약 철회권",
+    "구매한 콘텐츠는 결제 직후 열립니다. 즉시 제공되는 디지털 콘텐츠의 구매를 철회할 수 있는지는 거주 국가의 법률에 따라 다릅니다. 연간 구독은 언제든지 해지할 수 있으며, 해지하면 다음 기간의 갱신이 중단됩니다. 스토어가 제공하는 환불 방법과 서비스에 하자가 있을 때의 권리는 유지됩니다."
+   ],
+   [
+    "불만 및 분쟁",
+    "먼저 {e} 주소로 문의하실 수 있습니다. 소비자로서 거주 국가의 소비자 보호 기관이나 관할 법원에 신청할 수도 있습니다."
+   ]
+  ]
+ },
+ "id": {
+  "baslik": "Penjual dan informasi penjualan",
+  "satici": "Penjual",
+  "eposta": "Email",
+  "adres": "Alamat",
+  "telefon": "Telepon",
+  "p": [
+   [
+    "Penjualan dan pembayaran",
+    "Vizus PRO dan buku Optik 101 hanya dijual melalui App Store dan Google Play. Harga ditampilkan di layar pembelian sebelum Anda membayar. Pembayaran diterima oleh toko; data kartu Anda tidak sampai kepada kami. Permintaan pembatalan dan pengembalian dana diajukan ke toko tempat Anda membeli, dan ketentuan toko itu juga berlaku. Jika ada hal yang belum selesai, Anda dapat menulis kepada kami."
+   ],
+   [
+    "Hak Anda di negara Anda",
+    "Jika aturan wajib perlindungan konsumen di negara tempat Anda tinggal memberi Anda hak tambahan, hak tersebut tetap berlaku."
+   ],
+   [
+    "Hak pembatalan pembelian",
+    "Konten yang Anda beli langsung terbuka setelah pembayaran. Apakah pembelian konten digital yang langsung disediakan dapat dibatalkan bergantung pada hukum negara tempat Anda tinggal. Anda dapat membatalkan langganan tahunan kapan saja; pembatalan menghentikan perpanjangan untuk periode berikutnya. Opsi pengembalian dana dari toko dan hak Anda jika layanan bermasalah tetap berlaku."
+   ],
+   [
+    "Keluhan",
+    "Anda dapat lebih dulu menulis ke {e}. Sebagai konsumen, Anda juga dapat mengajukan keluhan ke lembaga perlindungan konsumen atau pengadilan yang berwenang di negara tempat Anda tinggal."
+   ]
+  ]
+ },
+ "ms": {
+  "baslik": "Penjual dan maklumat jualan",
+  "satici": "Penjual",
+  "eposta": "E-mel",
+  "adres": "Alamat",
+  "telefon": "Telefon",
+  "p": [
+   [
+    "Jualan dan bayaran",
+    "Vizus PRO dan buku Optik 101 dijual hanya melalui App Store dan Google Play. Harga dipaparkan pada skrin pembelian sebelum anda membayar. Bayaran diterima oleh gedung; maklumat kad anda tidak sampai kepada kami. Permintaan pembatalan dan bayaran balik dibuat kepada gedung tempat anda membeli, dan terma gedung itu juga terpakai. Jika ada perkara yang belum selesai, anda boleh menulis kepada kami."
+   ],
+   [
+    "Hak anda di negara anda",
+    "Jika peraturan wajib perlindungan pengguna di negara tempat anda tinggal memberi anda hak tambahan, hak itu kekal terpelihara."
+   ],
+   [
+    "Hak menarik balik pembelian",
+    "Kandungan yang anda beli dibuka sebaik sahaja selepas bayaran. Sama ada pembelian kandungan digital yang dibekalkan serta-merta boleh ditarik balik bergantung pada undang-undang negara tempat anda tinggal. Anda boleh membatalkan langganan tahunan pada bila-bila masa; pembatalan menghentikan pembaharuan untuk tempoh berikutnya. Pilihan bayaran balik oleh gedung dan hak anda berkaitan perkhidmatan yang cacat kekal terpelihara."
+   ],
+   [
+    "Aduan",
+    "Anda boleh menulis kepada {e} terlebih dahulu. Sebagai pengguna, anda juga boleh memohon kepada pihak berkuasa pengguna atau mahkamah yang berkenaan di negara tempat anda tinggal."
+   ]
+  ]
+ },
+ "hi": {
+  "baslik": "विक्रेता और बिक्री की जानकारी",
+  "satici": "विक्रेता",
+  "eposta": "ईमेल",
+  "adres": "पता",
+  "telefon": "फ़ोन",
+  "p": [
+   [
+    "बिक्री और भुगतान",
+    "Vizus PRO और ऑप्टिशियनरी 101 पुस्तक केवल App Store और Google Play के माध्यम से बेची जाती हैं। भुगतान से पहले क़ीमत ख़रीद स्क्रीन पर दिखाई जाती है। भुगतान स्टोर लेता है; आपके कार्ड की जानकारी हम तक नहीं पहुँचती। रद्द करने और रिफ़ंड का अनुरोध उसी स्टोर से करें जहाँ से आपने ख़रीदा है; स्टोर की अपनी शर्तें भी लागू होती हैं। कोई बात न सुलझे तो आप हमें लिख सकते हैं।"
+   ],
+   [
+    "आपके देश में आपके अधिकार",
+    "यदि आपके निवास के देश के अनिवार्य उपभोक्ता संरक्षण नियम आपको अतिरिक्त अधिकार देते हैं, तो वे अधिकार सुरक्षित रहते हैं।"
+   ],
+   [
+    "ख़रीद वापस लेने का अधिकार",
+    "ख़रीदी गई सामग्री भुगतान के तुरंत बाद खुल जाती है। तुरंत उपलब्ध कराई गई डिजिटल सामग्री की ख़रीद वापस ली जा सकती है या नहीं, यह आपके निवास के देश के क़ानून पर निर्भर करता है। वार्षिक सदस्यता आप कभी भी रद्द कर सकते हैं; रद्द करने पर अगली अवधि का नवीनीकरण रुक जाता है। स्टोर के रिफ़ंड विकल्प और दोषपूर्ण सेवा से जुड़े आपके अधिकार सुरक्षित रहते हैं।"
+   ],
+   [
+    "शिकायत",
+    "पहले आप {e} पर लिख सकते हैं। उपभोक्ता के रूप में आप अपने निवास के देश की सक्षम उपभोक्ता संस्था या न्यायालय में भी आवेदन कर सकते हैं।"
+   ]
+  ]
+ }
+}
